@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T18:18:25Z",
+  "fetched_at": "2026-11-28T19:18:01Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,18 @@
       "source": "Digg",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
       "published": "2026-11-28T16:12:55Z"
+    },
+    {
+      "title": "I&M working to reduce outage frequency, duration",
+      "source": "News/Talk/Sports 94.9 WSJM",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXF0cFdiNDZ6S3hwa0JWU0w3ekRSa2RURG94MG5UbUU4cS1ZektiNDQwdzhqNkVxd0RYRUNYaW5lb19xNWhMVGVLanpTWHdMMnJ0M0w2cU5DOVp4T19pLTlQRWZfZDA3VURBaWN5QjdzM3VaMHg4YkdTN3VhYzBLMWxUalFSQQ?oc=5",
+      "published": "2026-11-28T14:04:34Z"
+    },
+    {
+      "title": "CYGNVS Launches Outage Communications Hub",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2RRdVlxbEw2YVBaaW1SaGJ1eVUtcGVUQUNkUy1IOVdLQVRianRDcnBmbFc4TE1RTFAxY1hveFZyTHRPRFNuMUFfbWkzRVZaTlR0ZEF6akJLRmZ1TmJaRTRIQzdDUm8tYmFIbEFXazFGeFc2c0pLaHdoV3pWcm1UWWpjNTFIUXJH?oc=5",
+      "published": "2026-11-28T13:43:50Z"
     },
     {
       "title": "74-Country Outage Forced Microsoft's (NASDAQ: MSFT) One-Hour Recovery Pledge, But The Company Admits It Isn't There Yet",
@@ -28,6 +40,18 @@
       "published": "2026-11-28T11:30:29Z"
     },
     {
+      "title": "10 popular companies that suffered recent hacking outages in US",
+      "source": "Tribune Online",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtbFJ2YVpDS1YtYUczZG90dE95UmdtdWUxQ1UweklQSXZHNGkzd3J3Nmh5SjlLZDNYLW13TXBpNGdaejV0VzRpMENnTFpUSGfSAZwBQVVfeXFMT1J4eFFUWHlQMFdoY29LVXJyQmM0aDNQOEdqbXdRSTRWWURJRlh5SV9hRVJIMUJyVDhVUnRhR0ZZZ2dhaTdBb1RmOUtBSV9iV0piLWRQS1liNDJVNngwN2k5Z3JWOE1LaE5EekgyS1BnYjZHU2dGMUpWTjVlbXZMeFFTMm9zV1ZWeHlSWjdEQnZTUTNvN2NhZGNIdUZa?oc=5",
+      "published": "2026-11-28T11:07:21Z"
+    },
+    {
+      "title": "Windows 11 frees more RAM as memory prices continue to rise",
+      "source": "Technobaboy",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdVlLcVF3bUlXLUxsX0xqNkRUcmZsR3A2UTh5TVZCckZiaTRKR1FrR01OMG9TeTE5NHlpLWRuYzRRZ0E0YmhZZjhJbDNpMmo4Y3VLS0NiNHo1UUs2dVNnZW9vYlcyR2lrZU1Ta0RyUEZzajNCbVJfOGJBUUkyMnhxczlLTHdpNU5yOF9fX3F2YmdRRzI4UFBReUtGZUVCZzJh?oc=5",
+      "published": "2026-11-28T09:57:36Z"
+    },
+    {
       "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
       "source": "INDIA New England News",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
@@ -38,6 +62,12 @@
       "source": "Magzter",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZWtxbndsSFJrVzJzY1ZGaDdUN191alB1Wnk4YlJCVUp0bEtNeDloeTRlYkF5ODZXRjJzWnNzTkJnQjBoRlJDbVRFZEl3UDFOSk94U2d3QVc3VDA3STA2bzNYSXRRM2hiWF8xMWdOWFc3R19zUFRYTkduQmNwVEVMOFNpM0NONkdmT1V1bnJqTGJ6Y0tnbFM2SVBLcXA2WW5nZEluQmhDUDBGMVloeVZIck8xNEZ3RDVuNG1vSkQyNFplTi13Wmh6R0l5ZHc3STBVQkZZ?oc=5",
       "published": "2026-11-28T08:26:55Z"
+    },
+    {
+      "title": "A man has to draw a line somewhere",
+      "source": "Miami Valley Today",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pTTFrLVd2YUJuXy1NSTlsdTVTV0hYWTFtQ1UxREptalFXRHlBeXFhZmlLQk5tWm1MRGpZS1ptalc1Zk9oRWhfalJWNUJkMW9xZVlGdkFwa0E2bEE2ejVTWnFTS3NjaHJ0eVBMaHh3U1FLQQ?oc=5",
+      "published": "2026-11-28T08:20:00Z"
     },
     {
       "title": "The Day The Email Died: How An Outlook Outage Helped Us Feel Connected",
@@ -58,44 +88,14 @@
       "published": "2026-11-28T01:22:38Z"
     },
     {
-      "title": "Microsoft (MSFT) Stock Edges Up to $492.85 in Afternoon Trading",
-      "source": "JournalArta",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzg0VEhWTTN1eVVQbHctSHZQd1A2T3hVX2UwUzJ2SWNoa21XQjU2QWtOcndJWFhuczU2cDZ3MV9aT2tjaGJzbVlDcVRLakhObUZqcjhWdkRUOWFYS3ZzTHZzUG1LeHlCZzdCSURxQVc4QV9DanlPa09YZjBDc1poZGJIRFFXSU50RjFIdXhFMUI1VzhkWU5TdjFtYlctb2s?oc=5",
-      "published": "2026-11-27T20:30:19Z"
-    },
-    {
-      "title": "Microsoft works to restore global Outlook outage affecting Teams and Copilot",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFZzaU8tbVRBMmRpb0V5bUlKcmc1VWstampqcjRwbkUtX2ZCR2NwRGtpZXh3RkVPd2RZUUEtdlkzOHlqR2h5c1F4Ymx2R2x6SExiZjVaUm1qVHRkaG5kTVJMYWFsVHhRSUtKM2ttb25hbmlhb29YTVE1Zl81ZlNucGFySktmWEpNaWJlczFlbk50Vm96M25lTEJkc1p6d3dWQndiXzVuWS1aZ0psY3phMkZudVhpYUNINHpJ?oc=5",
-      "published": "2026-11-27T19:01:14Z"
-    },
-    {
-      "title": "Microsoft Stocks Rise 0.26% as Code Red Targets One-Hour Outage Recovery",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeUFYRVZ6X21ZNW1UWmFlTUxyYjgzLWlQeUlBN19OUVo0ZldoSnNfWGstWTlCdFBlaFVFS19TcHlIa3IyTk5BQlVCbzlqUGFtM051UGV3WnE3MmVSLXdmd0RPZF8yX3dYMFo4NUxTakp6WmI2TVhueGh6MHNtSnFWS29pLVpPTG9FNE5wQzQtVHhBcjVCb3FMTzlJSWh6ei1qZzNqTTAzMHdaSlhHckpQa2daWEVFLU5wYXNfd0NUck03bl82eDhrUnlhYw?oc=5",
-      "published": "2026-11-27T18:23:20Z"
-    },
-    {
-      "title": "What Microsoft's latest Code Red move means for millions of people who use it every day",
-      "source": "UNILAD Tech",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFNkRjZ2NjFqMjFYTm5rMTBXd1prYUR3a1lua2hHaGsta0dhWVpkREdHbWtteWRLS2ZaUlVyQ29JeXZtUWZCZnVYM1VPOUV5U01sMUE5bEUzb1hkQzN3cG5iMzVYclNsSUhsSE1sbUkwYU5pZ1ZYdXFxNG9iOGxoUC1HY29uUzBNbmQwVTdaUWdYanBxV1FrSk5XS3NvU0piQXJIVg?oc=5",
-      "published": "2026-11-27T16:48:17Z"
-    },
-    {
-      "title": "Allstate roiled by tech outage over Thanksgiving week",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnhyX20tNWl0ZzUyT1Zia2VPYmI2WGx4czNSVTFnRm5OcVBJaThFX0pVSTBxRm5qTEZHbzhrSGh0SVNPazJBWFpIRmk2YmxLcGY2NC1MT0Nzdm1tM0haYWhqTWp5ODFZSlNYVXZrM0ZVdGVFTTlDdFloR20zXzFxZQ?oc=5",
-      "published": "2026-11-27T15:06:52Z"
-    },
-    {
-      "title": "What the Microsoft 365 disruption reveals about employee experience",
-      "source": "Spiceworks",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0Y3cEh6WDh6cWdyUENfYXNMZ3VVandYbkF2YTJXMnE1UFM1bjFkN1RhNWFrelJEQnRQM2RINUdUN1VwbnVUZGk1dmtuRENOdnA4VWdURGJnRVo1cVFHQVhvZXVseE9WXzhOblVCOFdVeHRUMUUwZjVmbG00dENjeWQ2T1FVMnpjX1kxMkZJRkdEQXc5M2dFYnNpQ3pEd1o0YklreHlGZw?oc=5",
-      "published": "2026-11-27T13:38:06Z"
+      "title": "JERA in talks with US tech giants for Japan data centres",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21WNG1ST3pWOHFYM0toaHZRR2REelY0OTZhWEZ1UkhkenplY3EyRjVHa1RiNmd6ZmFwY0hSLUtMeGpZc1hGQlZ6WUxWX0JmUDBib2N5ZHFUTUkzazNNWTVwLTZVV3Zud0NuZnZzZ1ZJeU5Gam9PRWZtMDBNSnpZekRMR0poQTN1NFNHMF9JVnkyTGoxcjNzenVrcXJxbHZ3ZGtHUkkwaTVXcEJCWWswSUtn0gG3AUFVX3lxTFBpN25FdlJzMFV3ZEE4ekpUa1lvWnNZUEJqYUtSRUFzT2xkZHZVMVFQUk5ReGFEYTQ3NFJoN3pJMXFyQkpUZl9PSXByMXdFTFJQYzViZjZ5XzhOSDJCWkxRZWhRTXNlWjZZR21vQVdmMElLdHVILXoxY2dBQ2E0WnBydjBHTHM3czZzanlqeFZNU0tidWpVLWtuQzVyRjVxV3JzWGllZi0zQnQzaHRFaHN1dlRzUGg1OA?oc=5",
+      "published": "2026-11-28T00:42:22Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-28T18:18:25Z",
+    "fetched_at": "2026-11-28T19:18:01Z",
     "items": [],
     "debug": {
       "bytes": 498,
