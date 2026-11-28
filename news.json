@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-11-28T12:18:13Z",
+  "fetched_at": "2026-11-28T13:18:34Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "74-Country Outage Forced Microsoft's (NASDAQ: MSFT) One-Hour Recovery Pledge, But The Company Admits It Isn't There Yet",
+      "source": "Foreign Policy Journal",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaG9ic0libkxRWnloX1RZMXVPcDRaVlFoOFgxWGp2Y3FhcFA1Tks0UUNhZDAxUExmb0hKbkdKdEt2Q1RyWk15VGljeXdSWFBlcl92TnN3OE9lOVlBOEQwMGFfeldaYk9PcFNwcXZ5aExNb0RvMkgySDhydnpibURyMDMzU0VRcndFS1dRalhxYnVZM0dwZlJjcHpNeXExM3hKeF9TdEpNc190TEJ0Ry1Sa1hmNVNvaVE2ZmVLZDlNWTRqUUxveVdlTmNueF9USHE2NEk2Tm1GMFlHemNvNWVVNVNLSzgtdE53aVY5N0NsdDVxNXNv?oc=5",
+      "published": "2026-11-28T12:55:00Z"
+    },
+    {
+      "title": "Microsoft meltdown: Outlook, Teams and Copilot hit by global outage",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcUdkZE1oOFJNQ3g5REZ2V1gzMXJmZnZla004ci1oelpldnFDYm1FaHREVXNSanRDRUgwTEI0U3NBU0FaNS1sOU1iQUNDZ0JVOW9qRy15UVdNeUQ2LXlLNDlENmJ0bVJjeXVST1l5dFZDUGZhaVRTM3FocU1ZMk1MTGJGQ1VYd3VpSmpQZTFpLUU0dmpIa1NmRE9mZlR0eTVLMlBCRzc0Z3FYaTlhZEoxc3RR?oc=5",
+      "published": "2026-11-28T11:51:47Z"
+    },
     {
       "title": "Microsoft 365 outage report: cause and recovery",
       "source": "NeoTeo",
@@ -10,16 +22,16 @@
       "published": "2026-11-28T11:32:38Z"
     },
     {
-      "title": "Microsoft meltdown: Outlook, Teams and Copilot hit by global outage",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcUdkZE1oOFJNQ3g5REZ2V1gzMXJmZnZla004ci1oelpldnFDYm1FaHREVXNSanRDRUgwTEI0U3NBU0FaNS1sOU1iQUNDZ0JVOW9qRy15UVdNeUQ2LXlLNDlENmJ0bVJjeXVST1l5dFZDUGZhaVRTM3FocU1ZMk1MTGJGQ1VYd3VpSmpQZTFpLUU0dmpIa1NmRE9mZlR0eTVLMlBCRzc0Z3FYaTlhZEoxc3RR?oc=5",
-      "published": "2026-11-28T10:52:58Z"
+      "title": "SARS issues warning as Microsoft outage disrupts SA businesses",
+      "source": "Bona Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUc3Q1luNmtxeDNqQkhuV1U4Rm1ldW1JTUZ5SkpSR3Z1SzhlMTJQaWhvR2hnZXlMTkZBQXVWWHBLNnVwZ25kdi1Jb3JsWi1QS0JjSlQ5WGFnUEdyWVhvaG9PQUpwcE1OM1hJd3FWeWNQUXRLbkY1QUxIZ1JxcUFmLThWUF8wQVczREFBdE5rR05GTE1sZnFXMmZvSmVTZjJuUmJB?oc=5",
+      "published": "2026-11-28T11:30:29Z"
     },
     {
       "title": "Microsoft outage hits South African businesses, government services and universities",
       "source": "IOL",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPendFUktGazBkcURFNFpQUjZEWnVwWWNNb1MwVkxjSFdpejVTOW13VExocHpTaTVRSmRaMnlkLTFDUzNzb2kxNm5oZUlRR185V2laWU5fYVFRbURRdExXUFVfVFBSSHRpYXBqb1NGVTVuMjlfSWRUZmx1U0hseEk0MGRrV0ZIWVU1MER2bVNOSWM2YUJhaVMtdUctdklJU20yQkRpZVIzb19OSDNqVE9uU3Vyb0JpbkcwMzZZdnJYaw?oc=5",
-      "published": "2026-11-28T09:40:43Z"
+      "published": "2026-11-28T10:38:53Z"
     },
     {
       "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
@@ -58,44 +70,32 @@
       "published": "2026-11-28T01:22:38Z"
     },
     {
+      "title": "JERA in talks with US tech giants for Japan data centres",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21WNG1ST3pWOHFYM0toaHZRR2REelY0OTZhWEZ1UkhkenplY3EyRjVHa1RiNmd6ZmFwY0hSLUtMeGpZc1hGQlZ6WUxWX0JmUDBib2N5ZHFUTUkzazNNWTVwLTZVV3Zud0NuZnZzZ1ZJeU5Gam9PRWZtMDBNSnpZekRMR0poQTN1NFNHMF9JVnkyTGoxcjNzenVrcXJxbHZ3ZGtHUkkwaTVXcEJCWWswSUtn0gG3AUFVX3lxTFBpN25FdlJzMFV3ZEE4ekpUa1lvWnNZUEJqYUtSRUFzT2xkZHZVMVFQUk5ReGFEYTQ3NFJoN3pJMXFyQkpUZl9PSXByMXdFTFJQYzViZjZ5XzhOSDJCWkxRZWhRTXNlWjZZR21vQVdmMElLdHVILXoxY2dBQ2E0WnBydjBHTHM3czZzanlqeFZNU0tidWpVLWtuQzVyRjVxV3JzWGllZi0zQnQzaHRFaHN1dlRzUGg1OA?oc=5",
+      "published": "2026-11-28T00:42:22Z"
+    },
+    {
+      "title": "Power restored at OR Tambo after outage, but delays persist",
+      "source": "https://www.thetraveler.org/",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHBsUlVRa2NnekFFeEhVYjdzNFBUYTI2S1hlaVRJMlViaVo1MmR3LXBtWG13RHN1LUN4QmszUzF1bExLTjQtYUNkT2NwclR1LWFEd1podThQTXpCWHdGUWZOTG51RThTd2NyRVpKRDJEWVpscXJYUWZJeFRMTjRjMTBMaXR6UzM5d3A2X1o4V3A?oc=5",
+      "published": "2026-11-28T00:12:37Z"
+    },
+    {
+      "title": "Allstate Outage Disrupts Claims, Roadside Help Over Holiday",
+      "source": "Newsmax",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXFMR3BzSmZBcE1VRjRmenNhSW9EdGN0dkdvNXJxR2twUmJGZmNlaHdfdWEzNE5uZG5CaFBmTzcwQXVkM2x3LWtyeFpOelRGeEk5ZE9oTGhyZGxOalRpUWl5ck1DbmpsWkwtTmNlUFpwRnp5TVU5OVRCNk1ZRDd3VzBjUTR3Mk5tSHc?oc=5",
+      "published": "2026-11-27T21:18:43Z"
+    },
+    {
       "title": "Microsoft (MSFT) Stock Edges Up to $492.85 in Afternoon Trading",
       "source": "JournalArta",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzg0VEhWTTN1eVVQbHctSHZQd1A2T3hVX2UwUzJ2SWNoa21XQjU2QWtOcndJWFhuczU2cDZ3MV9aT2tjaGJzbVlDcVRLakhObUZqcjhWdkRUOWFYS3ZzTHZzUG1LeHlCZzdCSURxQVc4QV9DanlPa09YZjBDc1poZGJIRFFXSU50RjFIdXhFMUI1VzhkWU5TdjFtYlctb2s?oc=5",
       "published": "2026-11-27T20:30:19Z"
-    },
-    {
-      "title": "Microsoft works to restore global Outlook outage affecting Teams and Copilot",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFZzaU8tbVRBMmRpb0V5bUlKcmc1VWstampqcjRwbkUtX2ZCR2NwRGtpZXh3RkVPd2RZUUEtdlkzOHlqR2h5c1F4Ymx2R2x6SExiZjVaUm1qVHRkaG5kTVJMYWFsVHhRSUtKM2ttb25hbmlhb29YTVE1Zl81ZlNucGFySktmWEpNaWJlczFlbk50Vm96M25lTEJkc1p6d3dWQndiXzVuWS1aZ0psY3phMkZudVhpYUNINHpJ?oc=5",
-      "published": "2026-11-27T19:01:14Z"
-    },
-    {
-      "title": "Microsoft Stocks Rise 0.26% as Code Red Targets One-Hour Outage Recovery",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeUFYRVZ6X21ZNW1UWmFlTUxyYjgzLWlQeUlBN19OUVo0ZldoSnNfWGstWTlCdFBlaFVFS19TcHlIa3IyTk5BQlVCbzlqUGFtM051UGV3WnE3MmVSLXdmd0RPZF8yX3dYMFo4NUxTakp6WmI2TVhueGh6MHNtSnFWS29pLVpPTG9FNE5wQzQtVHhBcjVCb3FMTzlJSWh6ei1qZzNqTTAzMHdaSlhHckpQa2daWEVFLU5wYXNfd0NUck03bl82eDhrUnlhYw?oc=5",
-      "published": "2026-11-27T18:23:20Z"
-    },
-    {
-      "title": "Allstate roiled by tech outage over Thanksgiving week",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnhyX20tNWl0ZzUyT1Zia2VPYmI2WGx4czNSVTFnRm5OcVBJaThFX0pVSTBxRm5qTEZHbzhrSGh0SVNPazJBWFpIRmk2YmxLcGY2NC1MT0Nzdm1tM0haYWhqTWp5ODFZSlNYVXZrM0ZVdGVFTTlDdFloR20zXzFxZQ?oc=5",
-      "published": "2026-11-27T15:06:52Z"
-    },
-    {
-      "title": "What the Microsoft 365 disruption reveals about employee experience",
-      "source": "Spiceworks",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0Y3cEh6WDh6cWdyUENfYXNMZ3VVandYbkF2YTJXMnE1UFM1bjFkN1RhNWFrelJEQnRQM2RINUdUN1VwbnVUZGk1dmtuRENOdnA4VWdURGJnRVo1cVFHQVhvZXVseE9WXzhOblVCOFdVeHRUMUUwZjVmbG00dENjeWQ2T1FVMnpjX1kxMkZJRkdEQXc5M2dFYnNpQ3pEd1o0YklreHlGZw?oc=5",
-      "published": "2026-11-27T13:38:06Z"
-    },
-    {
-      "title": "Allstate Outage: Can\u2019t Pay Your Bill? Here\u2019s What Happens to Your Coverage",
-      "source": "TechRepublic",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDh3bHB4SjIyOG53MDBPUnE1Vlg4VW5wSENaNjZpYk0zVlkycGR3dk95S0dUa1RjeWl5LV96T2NZS1R3bDhqYmlsNU5CRHRZT01lTEVKNmxDZFJqTF9LbEhEa2ltbHp4QUZOQkNBOHBMOHFXYlJKY3BFOFhWYk9XQw?oc=5",
-      "published": "2026-11-27T10:38:10Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-28T12:18:13Z",
+    "fetched_at": "2026-11-28T13:18:34Z",
     "items": [],
     "debug": {
       "bytes": 498,
