@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T18:18:06Z",
+  "fetched_at": "2026-11-29T18:53:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,34 +10,16 @@
       "published": "2026-11-29T15:40:20Z"
     },
     {
-      "title": "6 Downsides Of Switching From Microsoft To Google",
-      "source": "Engadget",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG1vZVZnTXRaOWlHNFdLa1A4WnVfakxJb1BYSDVlZWZTVnl3eWI4aktoMGNPZ0JCNjlYdnJTdGNGVEVfUWV2bEp3Y3I5UEpYRGxrTlhUWVdRa2RuS3VFV21VSGtVYnZTb214RGNwSzlEU3ZLMmd5TUtxSmVjSW5aUE5JVjc?oc=5",
-      "published": "2026-11-29T14:15:00Z"
-    },
-    {
       "title": "Allstate Tech Outage Disrupts Thanksgiving Roadside Assistance",
       "source": "Dosya Haber",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1BxNjFGRmw3bzc2dEtScmRTbGtFeXBpUmpTYUthQWl6RzRpV3VkU3N3Z0QzRHQteHNmV3VudmFWVlhiOXhfTl9TMHBLZHhyS0NBSVEwa3hVclZJZUJyZkVpM2tTX0xVajhVblh4Nmp1NzkydWpfanZqUXdHdmZzSHdVZklqRnVRT0VvbV94YUhIdFhnMC1ZT3NiWlQ0SVBHSmxUekhZaHY?oc=5",
       "published": "2026-11-29T11:45:47Z"
     },
     {
-      "title": "When the New Top 25 College Football Rankings Come Out Today After Rivalry Week",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHdOQmJaUnhEc3N6UkdTR0R3dmlQZmwtTkFQdk1VTmxPVzlxVngyYkxGZmZiS21DcWpUT2JsZ1JhWlY1ZjJFbWhLb0VzNzRQY0w2cGkzVm1oa3h6aWRTOUFIaTcxWnFxNDRoRUs5SGNpT3E4RzVBSmg2VDVmeVhPZ0VsV2lVdm4wTVY4dFdNQXdFNjdqT0xOSHJpRGYyM3M?oc=5",
-      "published": "2026-11-29T11:45:19Z"
-    },
-    {
       "title": "Delta Outage Delays 1,000+ Flights: What Fliers Should Do",
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlo2VkxvU1VfblUwZjBJdXlicXVRVnFnazE4bzlhbnFHUl9YUW03TXZSY19yVzV1b050Q3BwcUxyYW0zclNVVFNfQ0pEbnRuQU11UkxMZ2ZIdFpaU0VSSFVZVWpXZzhMYk5UcktQeXVmNExNMXNVRkpMT3ZCOTJsLVhtME9GWUwtQk1rdXhKVQ?oc=5",
       "published": "2026-11-29T09:59:35Z"
-    },
-    {
-      "title": "Agentic AI Enters the Contact Center Operating Layer",
-      "source": "CX Today",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNHdGT2EwbEh4SlhVT0w1M05EVzk0NlVfaHp1X2NCUllHeG5rb3FJR2F5OVdRTHVkZzdpSHBOeEVkZC1jYlRJeENlRkNCcDM1Q3BwYlpfdmZwemtZZEwyWkZaajFTUjR5b1Myc2E0aTFFUlpjTmxuMXVIay1jS0l2X1VR?oc=5",
-      "published": "2026-11-29T09:03:08Z"
     },
     {
       "title": "Why Scottish teachers look beyond \u2018fine\u2019 to spot when a child is struggling",
@@ -70,18 +52,6 @@
       "published": "2026-11-29T02:31:19Z"
     },
     {
-      "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days (MSFT:NASDAQ)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDBxY2gyV1RHR284b2RYQnJvT2JkTWFqWktLQ3hYSWw4VjlsRElFUUlDLUZJdWEzNmZnVzRHbXpkeHk5V1hiUmFqckdwQWYySk1IZFBkNFR6VnlOMjdFVkxncDlpNVJNb1J0eUtKcnVjQW5nSGdxZWh3ZURBNDZXTVYya3ZiTkZ6VUJfaFV0cUMtYVJ2SEV2bi02NjBVUDZLTHktXw?oc=5",
-      "published": "2026-11-29T00:05:11Z"
-    },
-    {
-      "title": "Pentagon denies hacking of Air Force cloud system",
-      "source": "\u9999\u6e2f\u96fb\u53f0\u65b0\u805e\u7db2",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzRDlwRm85VmdFNGQ3ZHlwQ0lHWFpjY0V1R2otbEtQUnlvV3BFUVhUaVVmRVRXOUVrTXZRUGNxNXJSQmNEelRCRE82LVFHYW1sNElfTG9Bb0s5Q2FCQXdIdDZaZE53cVQ2M1ctaGpaWQ?oc=5",
-      "published": "2026-11-28T22:17:00Z"
-    },
-    {
       "title": "Microsoft outage: Digital sovereignty now the new frontier of national security",
       "source": "Herald.co.zw",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkhGWkZnMHRUTmFHcEZxMWtNaVBQcHJmbzR3anVoN1hTSzhGX3ZtR3RxVWRuN29jX3N4Q2c4azM5S01KSFNNb29YQ3NGRXNsc0d0VGs0a0JfMUxrMGQ0VVVvLVZQUFlUZVFsb2RZaVFBSVdoVTdPTXZ2TVR1bFdRRG1aUklTeHNXNG5WYmNhX2luTTRveVo2alpVcF81S3hKSC02a1Fra1NCc2xSTUs0?oc=5",
@@ -92,10 +62,40 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEVZcml4ZkxsZG9ESy1tX3JPVDhBalZHbzdIaWlrQzhSUnM0ZExpMjBVWmZuaVJ1SWZRbFg0STFOVWp0b1RrckdiSmcwZ0d6VlNNdk5hM05XZ3hENm9zRFdiX0J6Rm9hbEQ5NjdabkhHa0xia29hNmZ0RjN5UlVwZEtTZHZ0VHlBdmNpcl9KQQ?oc=5",
       "published": "2026-11-28T21:28:43Z"
+    },
+    {
+      "title": "Wall Street\u2019s Next AI Opportunity Is Hiding in Cybersecurity",
+      "source": "InvestorPlace",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXpMN3llMGJMNnBWSmI2ZS05TkVWUERxOHpMeXZXUGRteWJ2emxmVVA2MlBYZXpjRVJ4a0N5TVBTNHNCRkZTb0pXQzRKZjVNVUw0aHNOWDFicVF2Z0NzY29RSmxRa2ZxZGZjUXhtTGlsZTBqVXZULVJlemFOd2JDdkl2Qk5MUVlZ?oc=5",
+      "published": "2026-11-28T21:07:02Z"
+    },
+    {
+      "title": "SARS issues warning as Microsoft outage disrupts SA businesses",
+      "source": "Bona Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUc3Q1luNmtxeDNqQkhuV1U4Rm1ldW1JTUZ5SkpSR3Z1SzhlMTJQaWhvR2hnZXlMTkZBQXVWWHBLNnVwZ25kdi1Jb3JsWi1QS0JjSlQ5WGFnUEdyWVhvaG9PQUpwcE1OM1hJd3FWeWNQUXRLbkY1QUxIZ1JxcUFmLThWUF8wQVczREFBdE5rR05GTE1sZnFXMmZvSmVTZjJuUmJB?oc=5",
+      "published": "2026-11-28T20:46:13Z"
+    },
+    {
+      "title": "How Google, OpenAI and Microsoft, all, triggered \u2018Code Red\u2019 for employees, but for completely different r",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYy1ZdEl0dkdqUi1qTTVELTRZYXp0ejl1OGpJU0FKaDd2RVNTZEttcWxTUE5BWm9PbjB6djNuamsxc2M4Y1NjVXgwcUx1Ty1BY3NwREFBWkZNRG5hU2dycHB1ZVF6OFFOd3I4djlKSThVU1dKc2ZRVDhqN0VoVEREVWVNZ0ZQV1dITGhCcnh6YmpCQVdyTjkxTzdPcHQ1bWtVUGRIN0tQLUxzT2k2aWZwZFM2YTcwMUlBcm9DYVBUOENvZnlpSWhKRkRUVjB4aVpkTkt0SkdnYzR1NU5fN1NiWm1FTkVzVzJBODNybkw3aUNmZFY3Zm95bjloZnNmV1BXZmhmb0JGenMzb3RtOHRIOVAtVER0d0HSAZwCQVVfeXFMTm4yWjItTFpyRWM0QTJic1Q1SUUxVzQxeHFYeHhqSk5DdVhqWDI5VlNlZkFFcWVTeERBZFFCeHFuVmFsTVFwMnIxQ3JleUJxQm5XbWFnUnBONnhQdnFsQmU5a0s1cllXaVo4bFNPdTdFa09FRmw2aEZwTTdSd19zSmV5VmctV0kxRHVNN2o4cnV0a2stOWFBMXJSTWUwNkJ3VXFsb01XRnRCd01XdTI4Y3g4X2s0OGZ5czJ6dklvempSeGZ2V0U3cHdITEpuQUVjUU9zeUZiVmlsemJfbW5NaVNobW5iQmhkcUg5RHM4cDBfR1Y4YmpwT0JpX0dNV1EwWHFlU0Q0WDZUNFBLd0JiNWJLN0xmUUUxd2U4WEU?oc=5",
+      "published": "2026-11-28T20:46:00Z"
+    },
+    {
+      "title": "If the Site Goes Down: 10 Low-Data Sportsbooks Compared on Outage Rules",
+      "source": "CryptoDaily",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU04zNnNtQVpTRVBSRUNqN28xN3U4S1Y2SDcxS2taQ25pVUp3MXQzSWpEbk5kWnpOdlY3MVA5WWRCZGhwTDJZcHV1YWczQTd1dXV0WGZuc29reWZjN2FSb2M2RWFlME8tNGthOFl5UUNzNzVJTjRmb3lCay1qN0ZHUUZCTGt2dThQbUl5Z2xxMGxJNDcyNDdTOFpRWmZqNWFlcVlERm9CTQ?oc=5",
+      "published": "2026-11-28T19:22:00Z"
+    },
+    {
+      "title": "I&M working to reduce outage frequency, duration",
+      "source": "News/Talk/Sports 94.9 WSJM",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXF0cFdiNDZ6S3hwa0JWU0w3ekRSa2RURG94MG5UbUU4cS1ZektiNDQwdzhqNkVxd0RYRUNYaW5lb19xNWhMVGVLanpTWHdMMnJ0M0w2cU5DOVp4T19pLTlQRWZfZDA3VURBaWN5QjdzM3VaMHg4YkdTN3VhYzBLMWxUalFSQQ?oc=5",
+      "published": "2026-11-28T18:09:28Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-29T18:18:06Z",
+    "fetched_at": "2026-11-29T18:53:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
