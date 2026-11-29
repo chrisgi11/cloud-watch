@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-11-29T19:18:34Z",
+  "fetched_at": "2026-11-29T20:17:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Cook County Circuit Court Clerk hit with service disruption after cybersecurity incident",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGFlMzY3SnlZeEFwajBmS2E5dFhMQ1VjeE5TWUpMckV4SGtibmllMzQtbW5JWGxTclF4ZUJmbUtiT2lxYW4yb1A0a1NsVjYxYUhuOTk1TGtlVUl0QXBQWkJGTVRPZmIySHExME9GVGJoRTlZeVM4eVlIejlPMDlnVk5HTFo5S3hHQ1U4d1FXX3JONFhWQkhJWXVLekl1MWVHcm5TRktjMXFDNkhXRFR2Tw?oc=5",
+      "published": "2026-11-29T19:45:29Z"
+    },
     {
       "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
       "source": "INDIA New England News",
@@ -86,16 +92,10 @@
       "source": "The420",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZi1VeDhTOXBIR3NIYjJFeUpudUJKZzBNRm5VUGtTQW9OazJfTnRwcVdIT3NubzZrZXMyZ3VjeUp4M21qXzhNUXJpZmNZYXdqWXUzdEtfekdEcG5TT29LVg?oc=5",
       "published": "2026-11-29T05:18:04Z"
-    },
-    {
-      "title": "Microsoft outage raises uncomfortable questions about business reliance on Big Tech",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVkwY0VXckx4clllNllTVXRYNHYtY1lTbFFicjF1RzZjMV9pWVVoeV9YOFhZdkhjOW9SNllPbVRITDhpVE1CeG9rNjZJM1ExTkxwQ3pydFUyYk1IS3Z3Q2oxVTdHZjdvYUphRHhzX2ZJdHhBLWRqck9wRUVYeEZGVHFfaHVabXhvVHdNYWdzS21WZU9yVGRXQkVyWUZBMW1fek8yTHNpVndpWEk2VUJWWldicHR1YXVzTHRRTlBwajZNaUxnTTBtNGVR?oc=5",
-      "published": "2026-11-29T02:54:06Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-29T19:18:34Z",
+    "fetched_at": "2026-11-29T20:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
