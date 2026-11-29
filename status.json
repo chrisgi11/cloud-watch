@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:18:29Z",
+  "generated_at": "2026-11-29T16:19:16Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -9,7 +9,7 @@
       "url": "https://statusgator.com/services/microsoft-teams",
       "status": "up",
       "status_text": "Microsoft Teams is up",
-      "sg_last_checked": "November 29, 2026 at 4:16 PM UTC",
+      "sg_last_checked": "November 29, 2026 at 4:11 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": {
@@ -18,7 +18,7 @@
         "severity": "Warn",
         "duration": "1d 9h 23m"
       },
-      "fetched_at": "2026-11-29T16:18:29Z",
+      "fetched_at": "2026-11-29T16:19:16Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -33,7 +33,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-29T16:18:29Z",
+      "fetched_at": "2026-11-29T16:19:16Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -48,7 +48,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-29T16:18:29Z",
+      "fetched_at": "2026-11-29T16:19:16Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -68,7 +68,7 @@
         "severity": "Warn",
         "duration": "9h 22m"
       },
-      "fetched_at": "2026-11-29T16:18:29Z",
+      "fetched_at": "2026-11-29T16:19:16Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -79,11 +79,11 @@
       "url": "https://statusgator.com/services/azure",
       "status": "up",
       "status_text": "Azure is up",
-      "sg_last_checked": "November 29, 2026 at 4:15 PM UTC",
+      "sg_last_checked": "November 29, 2026 at 4:05 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-29T16:18:29Z",
+      "fetched_at": "2026-11-29T16:19:16Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -103,7 +103,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-11-29T16:18:29Z",
+      "fetched_at": "2026-11-29T16:19:16Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -118,7 +118,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-29T16:18:29Z",
+      "fetched_at": "2026-11-29T16:19:16Z",
       "fetch_ok": true,
       "fetch_error": null
     }
