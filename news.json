@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-11-29T15:18:10Z",
+  "fetched_at": "2026-11-29T16:18:29Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Allstate Tech Outage Disrupts Thanksgiving Roadside Assistance",
+      "source": "Dosya Haber",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1BxNjFGRmw3bzc2dEtScmRTbGtFeXBpUmpTYUthQWl6RzRpV3VkU3N3Z0QzRHQteHNmV3VudmFWVlhiOXhfTl9TMHBLZHhyS0NBSVEwa3hVclZJZUJyZkVpM2tTX0xVajhVblh4Nmp1NzkydWpfanZqUXdHdmZzSHdVZklqRnVRT0VvbV94YUhIdFhnMC1ZT3NiWlQ0SVBHSmxUekhZaHY?oc=5",
+      "published": "2026-11-29T11:45:47Z"
+    },
     {
       "title": "Delta Outage Delays 1,000+ Flights: What Fliers Should Do",
       "source": "shattered.io",
@@ -76,12 +82,6 @@
       "published": "2026-11-28T19:22:00Z"
     },
     {
-      "title": "I&M working to reduce outage frequency, duration",
-      "source": "News/Talk/Sports 94.9 WSJM",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXF0cFdiNDZ6S3hwa0JWU0w3ekRSa2RURG94MG5UbUU4cS1ZektiNDQwdzhqNkVxd0RYRUNYaW5lb19xNWhMVGVLanpTWHdMMnJ0M0w2cU5DOVp4T19pLTlQRWZfZDA3VURBaWN5QjdzM3VaMHg4YkdTN3VhYzBLMWxUalFSQQ?oc=5",
-      "published": "2026-11-28T18:09:28Z"
-    },
-    {
       "title": "CYGNVS Launches Outage Communications Hub",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2RRdVlxbEw2YVBaaW1SaGJ1eVUtcGVUQUNkUy1IOVdLQVRianRDcnBmbFc4TE1RTFAxY1hveFZyTHRPRFNuMUFfbWkzRVZaTlR0ZEF6akJLRmZ1TmJaRTRIQzdDUm8tYmFIbEFXazFGeFc2c0pLaHdoV3pWcm1UWWpjNTFIUXJH?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-29T15:18:10Z",
+    "fetched_at": "2026-11-29T16:18:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
