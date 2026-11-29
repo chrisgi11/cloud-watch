@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T12:18:19Z",
+  "fetched_at": "2026-11-29T13:18:54Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlo2VkxvU1VfblUwZjBJdXlicXVRVnFnazE4bzlhbnFHUl9YUW03TXZSY19yVzV1b050Q3BwcUxyYW0zclNVVFNfQ0pEbnRuQU11UkxMZ2ZIdFpaU0VSSFVZVWpXZzhMYk5UcktQeXVmNExNMXNVRkpMT3ZCOTJsLVhtME9GWUwtQk1rdXhKVQ?oc=5",
       "published": "2026-11-29T09:20:26Z"
+    },
+    {
+      "title": "Agentic AI Enters the Contact Center Operating Layer",
+      "source": "CX Today",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0bTNaY2hxY2xvV2c5U1BTVlhjTHY5OUdYSEYyYzl4by1Cc1JTOHpzcXRoVFNxZnhWYUh5SkJUaUhaaDFTLVMxRXhURW5xYml0d2tUVGNpYU8zWnVrSmR2QndXbGs0VHhBdW1adEZhUHdLZW1EN0lsVkU2WjE?oc=5",
+      "published": "2026-11-29T09:02:50Z"
     },
     {
       "title": "Why Scottish teachers look beyond \u2018fine\u2019 to spot when a child is struggling",
@@ -40,6 +46,12 @@
       "published": "2026-11-29T02:31:19Z"
     },
     {
+      "title": "Pentagon denies hacking of Air Force cloud system",
+      "source": "\u9999\u6e2f\u96fb\u53f0\u65b0\u805e\u7db2",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzRDlwRm85VmdFNGQ3ZHlwQ0lHWFpjY0V1R2otbEtQUnlvV3BFUVhUaVVmRVRXOUVrTXZRUGNxNXJSQmNEelRCRE82LVFHYW1sNElfTG9Bb0s5Q2FCQXdIdDZaZE53cVQ2M1ctaGpaWQ?oc=5",
+      "published": "2026-11-28T22:17:00Z"
+    },
+    {
       "title": "Microsoft outage: Digital sovereignty now the new frontier of national security",
       "source": "Herald.co.zw",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkhGWkZnMHRUTmFHcEZxMWtNaVBQcHJmbzR3anVoN1hTSzhGX3ZtR3RxVWRuN29jX3N4Q2c4azM5S01KSFNNb29YQ3NGRXNsc0d0VGs0a0JfMUxrMGQ0VVVvLVZQUFlUZVFsb2RZaVFBSVdoVTdPTXZ2TVR1bFdRRG1aUklTeHNXNG5WYmNhX2luTTRveVo2alpVcF81S3hKSC02a1Fra1NCc2xSTUs0?oc=5",
@@ -50,6 +62,12 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEVZcml4ZkxsZG9ESy1tX3JPVDhBalZHbzdIaWlrQzhSUnM0ZExpMjBVWmZuaVJ1SWZRbFg0STFOVWp0b1RrckdiSmcwZ0d6VlNNdk5hM05XZ3hENm9zRFdiX0J6Rm9hbEQ5NjdabkhHa0xia29hNmZ0RjN5UlVwZEtTZHZ0VHlBdmNpcl9KQQ?oc=5",
       "published": "2026-11-28T21:28:43Z"
+    },
+    {
+      "title": "Wall Street\u2019s Next AI Opportunity Is Hiding in Cybersecurity",
+      "source": "InvestorPlace",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXpMN3llMGJMNnBWSmI2ZS05TkVWUERxOHpMeXZXUGRteWJ2emxmVVA2MlBYZXpjRVJ4a0N5TVBTNHNCRkZTb0pXQzRKZjVNVUw0aHNOWDFicVF2Z0NzY29RSmxRa2ZxZGZjUXhtTGlsZTBqVXZULVJlemFOd2JDdkl2Qk5MUVlZ?oc=5",
+      "published": "2026-11-28T21:07:02Z"
     },
     {
       "title": "SARS issues warning as Microsoft outage disrupts SA businesses",
@@ -74,28 +92,10 @@
       "source": "CryptoDaily",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU04zNnNtQVpTRVBSRUNqN28xN3U4S1Y2SDcxS2taQ25pVUp3MXQzSWpEbk5kWnpOdlY3MVA5WWRCZGhwTDJZcHV1YWczQTd1dXV0WGZuc29reWZjN2FSb2M2RWFlME8tNGthOFl5UUNzNzVJTjRmb3lCay1qN0ZHUUZCTGt2dThQbUl5Z2xxMGxJNDcyNDdTOFpRWmZqNWFlcVlERm9CTQ?oc=5",
       "published": "2026-11-28T19:22:00Z"
-    },
-    {
-      "title": "CYGNVS Launches Outage Communications Hub",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2RRdVlxbEw2YVBaaW1SaGJ1eVUtcGVUQUNkUy1IOVdLQVRianRDcnBmbFc4TE1RTFAxY1hveFZyTHRPRFNuMUFfbWkzRVZaTlR0ZEF6akJLRmZ1TmJaRTRIQzdDUm8tYmFIbEFXazFGeFc2c0pLaHdoV3pWcm1UWWpjNTFIUXJH?oc=5",
-      "published": "2026-11-28T13:43:50Z"
-    },
-    {
-      "title": "Microsoft 365 outage report: cause and recovery",
-      "source": "NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5",
-      "published": "2026-11-28T11:32:38Z"
-    },
-    {
-      "title": "The Day The Email Died: How An Outlook Outage Helped Us Feel Connected",
-      "source": "Yahoo Lifestyle Canada",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVzhuaDNfcTFkS0lCSEU1Y0tnYXJNa3dZWGJOa3JSMDJHS2tXVDM5cFdzZkRhYnlTRmdId2U4WWxaUklOV1pZQWQyRVdyWUc1bDJ2NFNWb2V2RC1WaDVtQjVDczhTQkU2TWhyc0hidUNIUUVibkdvRnlhWQ?oc=5",
-      "published": "2026-11-28T03:05:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-29T12:18:19Z",
+    "fetched_at": "2026-11-29T13:18:54Z",
     "items": [],
     "debug": {
       "bytes": 498,
