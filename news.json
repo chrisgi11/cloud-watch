@@ -1,14 +1,8 @@
 {
-  "fetched_at": "2026-11-29T00:18:19Z",
+  "fetched_at": "2026-11-29T01:18:17Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
-    {
-      "title": "Microsoft outage: Digital sovereignty now the new frontier of national security",
-      "source": "Herald.co.zw",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkhGWkZnMHRUTmFHcEZxMWtNaVBQcHJmbzR3anVoN1hTSzhGX3ZtR3RxVWRuN29jX3N4Q2c4azM5S01KSFNNb29YQ3NGRXNsc0d0VGs0a0JfMUxrMGQ0VVVvLVZQUFlUZVFsb2RZaVFBSVdoVTdPTXZ2TVR1bFdRRG1aUklTeHNXNG5WYmNhX2luTTRveVo2alpVcF81S3hKSC02a1Fra1NCc2xSTUs0?oc=5",
-      "published": "2026-11-28T22:02:11Z"
-    },
     {
       "title": "Microsoft meltdown: Outlook, Teams and Copilot hit by global outage",
       "source": "IOL",
@@ -28,28 +22,10 @@
       "published": "2026-11-28T20:46:13Z"
     },
     {
-      "title": "How Google, OpenAI and Microsoft, all, triggered \u2018Code Red\u2019 for employees, but for completely different r",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYy1ZdEl0dkdqUi1qTTVELTRZYXp0ejl1OGpJU0FKaDd2RVNTZEttcWxTUE5BWm9PbjB6djNuamsxc2M4Y1NjVXgwcUx1Ty1BY3NwREFBWkZNRG5hU2dycHB1ZVF6OFFOd3I4djlKSThVU1dKc2ZRVDhqN0VoVEREVWVNZ0ZQV1dITGhCcnh6YmpCQVdyTjkxTzdPcHQ1bWtVUGRIN0tQLUxzT2k2aWZwZFM2YTcwMUlBcm9DYVBUOENvZnlpSWhKRkRUVjB4aVpkTkt0SkdnYzR1NU5fN1NiWm1FTkVzVzJBODNybkw3aUNmZFY3Zm95bjloZnNmV1BXZmhmb0JGenMzb3RtOHRIOVAtVER0d0HSAZwCQVVfeXFMTm4yWjItTFpyRWM0QTJic1Q1SUUxVzQxeHFYeHhqSk5DdVhqWDI5VlNlZkFFcWVTeERBZFFCeHFuVmFsTVFwMnIxQ3JleUJxQm5XbWFnUnBONnhQdnFsQmU5a0s1cllXaVo4bFNPdTdFa09FRmw2aEZwTTdSd19zSmV5VmctV0kxRHVNN2o4cnV0a2stOWFBMXJSTWUwNkJ3VXFsb01XRnRCd01XdTI4Y3g4X2s0OGZ5czJ6dklvempSeGZ2V0U3cHdITEpuQUVjUU9zeUZiVmlsemJfbW5NaVNobW5iQmhkcUg5RHM4cDBfR1Y4YmpwT0JpX0dNV1EwWHFlU0Q0WDZUNFBLd0JiNWJLN0xmUUUxd2U4WEU?oc=5",
-      "published": "2026-11-28T20:46:00Z"
-    },
-    {
       "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
       "source": "INDIA New England News",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
       "published": "2026-11-28T19:58:11Z"
-    },
-    {
-      "title": "If the Site Goes Down: 10 Low-Data Sportsbooks Compared on Outage Rules",
-      "source": "CryptoDaily",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU04zNnNtQVpTRVBSRUNqN28xN3U4S1Y2SDcxS2taQ25pVUp3MXQzSWpEbk5kWnpOdlY3MVA5WWRCZGhwTDJZcHV1YWczQTd1dXV0WGZuc29reWZjN2FSb2M2RWFlME8tNGthOFl5UUNzNzVJTjRmb3lCay1qN0ZHUUZCTGt2dThQbUl5Z2xxMGxJNDcyNDdTOFpRWmZqNWFlcVlERm9CTQ?oc=5",
-      "published": "2026-11-28T19:22:00Z"
-    },
-    {
-      "title": "I&M working to reduce outage frequency, duration",
-      "source": "News/Talk/Sports 94.9 WSJM",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXF0cFdiNDZ6S3hwa0JWU0w3ekRSa2RURG94MG5UbUU4cS1ZektiNDQwdzhqNkVxd0RYRUNYaW5lb19xNWhMVGVLanpTWHdMMnJ0M0w2cU5DOVp4T19pLTlQRWZfZDA3VURBaWN5QjdzM3VaMHg4YkdTN3VhYzBLMWxUalFSQQ?oc=5",
-      "published": "2026-11-28T18:09:28Z"
     },
     {
       "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
@@ -64,12 +40,6 @@
       "published": "2026-11-28T13:43:50Z"
     },
     {
-      "title": "74-Country Outage Forced Microsoft's (NASDAQ: MSFT) One-Hour Recovery Pledge, But The Company Admits It Isn't There Yet",
-      "source": "Foreign Policy Journal",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaG9ic0libkxRWnloX1RZMXVPcDRaVlFoOFgxWGp2Y3FhcFA1Tks0UUNhZDAxUExmb0hKbkdKdEt2Q1RyWk15VGljeXdSWFBlcl92TnN3OE9lOVlBOEQwMGFfeldaYk9PcFNwcXZ5aExNb0RvMkgySDhydnpibURyMDMzU0VRcndFS1dRalhxYnVZM0dwZlJjcHpNeXExM3hKeF9TdEpNc190TEJ0Ry1Sa1hmNVNvaVE2ZmVLZDlNWTRqUUxveVdlTmNueF9USHE2NEk2Tm1GMFlHemNvNWVVNVNLSzgtdE53aVY5N0NsdDVxNXNv?oc=5",
-      "published": "2026-11-28T12:55:00Z"
-    },
-    {
       "title": "Microsoft 365 outage report: cause and recovery",
       "source": "NeoTeo",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5",
@@ -82,20 +52,50 @@
       "published": "2026-11-28T08:26:55Z"
     },
     {
-      "title": "The AI Opportunity Wall Street May Be Missing",
-      "source": "InvestorPlace",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFpNSUtRMzdkSHViSXRsYmRzVHRmV0VpbVZXMnY0QW5tSWFfSDZiLXZDVGN1a3cyWEhhS3VUTjBiMndmSDNTbk5wUDczbk8wS05fWDlYelpzNXZTOHdEQ19HZ0lZSDhRNzdoVGlNTi1DWFI3Vk1OMmRsOXZfc2VObVFvOFNaSnBLa3hvMTRIMnNYTkZI?oc=5",
-      "published": "2026-11-28T04:08:14Z"
-    },
-    {
       "title": "The Day The Email Died: How An Outlook Outage Helped Us Feel Connected",
       "source": "Yahoo Lifestyle Canada",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVzhuaDNfcTFkS0lCSEU1Y0tnYXJNa3dZWGJOa3JSMDJHS2tXVDM5cFdzZkRhYnlTRmdId2U4WWxaUklOV1pZQWQyRVdyWUc1bDJ2NFNWb2V2RC1WaDVtQjVDczhTQkU2TWhyc0hidUNIUUVibkdvRnlhWQ?oc=5",
       "published": "2026-11-28T03:05:00Z"
+    },
+    {
+      "title": "Microsoft outage hits Welsh police reports as NHS and pharmacies warn of delays",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDNBUl9HM0dUMFUzUzFxYVo0SHUyU3VWSkhfd0JBRUEtR2l5RVNXTm9pRmdGOFZmRE14czUxd2tHdEUtNkVLcDR6T3hWYjF5Z3l2eGFON0duQ3FZeTdjOElOVkVaWnRRdV9jV3pjcElER2hCYUVjN05jQkg5SDBGNWJ3blZZVkRaZGZCOHRjR2RfVWk0WnQ4?oc=5",
+      "published": "2026-11-28T01:52:01Z"
+    },
+    {
+      "title": "Microsoft Code Red outage: What the recovery goal means",
+      "source": "NeoTeo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSFJPT0p6SWs0V3loZ1RWZUt6amo1SVJuU1dQTjVGQmowS2ctS3FScmhNSldRTE0wcDVyMk5PYWFaLUg3VUYyY1o2MG1HeUdqQ3NyN0xvNjRwUXlpbWVWOGJMMGQwTVlXa216ZWVLSUFfZXIwOWxVdXlDRkdORnJnSXNDMGgwbmM?oc=5",
+      "published": "2026-11-28T01:22:38Z"
+    },
+    {
+      "title": "Microsoft (MSFT) Stock Edges Up to $492.85 in Afternoon Trading",
+      "source": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzg0VEhWTTN1eVVQbHctSHZQd1A2T3hVX2UwUzJ2SWNoa21XQjU2QWtOcndJWFhuczU2cDZ3MV9aT2tjaGJzbVlDcVRLakhObUZqcjhWdkRUOWFYS3ZzTHZzUG1LeHlCZzdCSURxQVc4QV9DanlPa09YZjBDc1poZGJIRFFXSU50RjFIdXhFMUI1VzhkWU5TdjFtYlctb2s?oc=5",
+      "published": "2026-11-27T20:30:19Z"
+    },
+    {
+      "title": "Microsoft works to restore global Outlook outage affecting Teams and Copilot",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFZzaU8tbVRBMmRpb0V5bUlKcmc1VWstampqcjRwbkUtX2ZCR2NwRGtpZXh3RkVPd2RZUUEtdlkzOHlqR2h5c1F4Ymx2R2x6SExiZjVaUm1qVHRkaG5kTVJMYWFsVHhRSUtKM2ttb25hbmlhb29YTVE1Zl81ZlNucGFySktmWEpNaWJlczFlbk50Vm96M25lTEJkc1p6d3dWQndiXzVuWS1aZ0psY3phMkZudVhpYUNINHpJ?oc=5",
+      "published": "2026-11-27T19:01:14Z"
+    },
+    {
+      "title": "Microsoft Stocks Rise 0.26% as Code Red Targets One-Hour Outage Recovery",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeUFYRVZ6X21ZNW1UWmFlTUxyYjgzLWlQeUlBN19OUVo0ZldoSnNfWGstWTlCdFBlaFVFS19TcHlIa3IyTk5BQlVCbzlqUGFtM051UGV3WnE3MmVSLXdmd0RPZF8yX3dYMFo4NUxTakp6WmI2TVhueGh6MHNtSnFWS29pLVpPTG9FNE5wQzQtVHhBcjVCb3FMTzlJSWh6ei1qZzNqTTAzMHdaSlhHckpQa2daWEVFLU5wYXNfd0NUck03bl82eDhrUnlhYw?oc=5",
+      "published": "2026-11-27T18:23:20Z"
+    },
+    {
+      "title": "What Microsoft's latest Code Red move means for millions of people who use it every day",
+      "source": "UNILAD Tech",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFNkRjZ2NjFqMjFYTm5rMTBXd1prYUR3a1lua2hHaGsta0dhWVpkREdHbWtteWRLS2ZaUlVyQ29JeXZtUWZCZnVYM1VPOUV5U01sMUE5bEUzb1hkQzN3cG5iMzVYclNsSUhsSE1sbUkwYU5pZ1ZYdXFxNG9iOGxoUC1HY29uUzBNbmQwVTdaUWdYanBxV1FrSk5XS3NvU0piQXJIVg?oc=5",
+      "published": "2026-11-27T16:48:17Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-29T00:18:19Z",
+    "fetched_at": "2026-11-29T01:18:17Z",
     "items": [],
     "debug": {
       "bytes": 498,
