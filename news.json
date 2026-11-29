@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-11-29T06:18:07Z",
+  "fetched_at": "2026-11-29T07:18:16Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Why Scottish teachers look beyond \u2018fine\u2019 to spot when a child is struggling",
+      "source": "Greenock Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTRmTGZiUGFndUV2OXJCTENPdlIzZE9QeDA4NGpkMjBuWENEeUc4WDdWZ3AxamdxV1RWeExoRlBFQ29PdmR5bEFmX09RY0g0QVo3NGpvRnhqVDY2Wm55LTgxTWJLWmQwUEViUG9XNFFqSDFVUWo3cm5oR1ZRZWlFR2I4Ry10Qkp6YnBzUXJaWEs1bVR5X1FpSmNmdzN2UTFyN0E?oc=5",
+      "published": "2026-11-29T07:00:00Z"
+    },
     {
       "title": "Microsoft launches \u2018Code Red\u2019 drive after historic outage exposes engineering flaws",
       "source": "Cyprus Mail",
@@ -82,20 +88,14 @@
       "published": "2026-11-28T16:12:55Z"
     },
     {
-      "title": "CYGNVS Launches Outage Communications Hub",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2RRdVlxbEw2YVBaaW1SaGJ1eVUtcGVUQUNkUy1IOVdLQVRianRDcnBmbFc4TE1RTFAxY1hveFZyTHRPRFNuMUFfbWkzRVZaTlR0ZEF6akJLRmZ1TmJaRTRIQzdDUm8tYmFIbEFXazFGeFc2c0pLaHdoV3pWcm1UWWpjNTFIUXJH?oc=5",
-      "published": "2026-11-28T13:43:50Z"
-    },
-    {
-      "title": "Microsoft 365 outage report: cause and recovery",
-      "source": "NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VVzVjdnBJa1ZWZXlDWmYtTzVIVm02V00yVWJ2ak80bDZVRUNuNkIzWFRmeFg4YTJ5bmpCWF91VTM4NGJqRlVWUWJuOFpaNnJubFV5VFJkdHpfSEIyMHpRZ041V2FEcHB3dmhPNzlKaER2VjBhVFU2cHZYbFRFb2s?oc=5",
-      "published": "2026-11-28T11:32:38Z"
+      "title": "Wall Street\u2019s Next AI Opportunity Is Hiding in Cybersecurity",
+      "source": "InvestorPlace",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXpMN3llMGJMNnBWSmI2ZS05TkVWUERxOHpMeXZXUGRteWJ2emxmVVA2MlBYZXpjRVJ4a0N5TVBTNHNCRkZTb0pXQzRKZjVNVUw0aHNOWDFicVF2Z0NzY29RSmxRa2ZxZGZjUXhtTGlsZTBqVXZULVJlemFOd2JDdkl2Qk5MUVlZ?oc=5",
+      "published": "2026-11-28T16:07:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-29T06:18:07Z",
+    "fetched_at": "2026-11-29T07:18:16Z",
     "items": [],
     "debug": {
       "bytes": 498,
