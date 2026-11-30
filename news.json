@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-11-30T17:17:59Z",
+  "fetched_at": "2026-11-30T18:18:31Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Regulators and Businesses Draw New Lines on Surveillance Pricing",
-      "source": "JD Supra",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUks4SXI5YS15aURoQUFzMmFZNkdQRElQR0p4WHNBaVN4R21QX3ViY0J2Q19xUlc2V1F6SFlqakpuSGczSDJUQW1hTEgwcEotMHEyVTdfekM1Vy1DSzJJU2NDVHg0S3VKeXlMV3ZSOHl1aEpqZnpUZ2ljaHhZeU5pdnFjRQ?oc=5",
-      "published": "2026-11-30T16:48:09Z"
+      "title": "Google admits its viral account ban was a mistake and promises an SMS fix, but losing your Google account is scarier than any Microsoft 365 outage",
+      "source": "Windows Latest",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTzBrVjNtbnNnU3hCeDhsTEtpRVdKaHJfaWhudVgxeTFxQU11MHYzNEpaQm1LMm83X1c4VXYxYnpnNkpGNEtTZHdFUEdiQ3NyWVRSSDJjMkh0YzZRSU5rQ3B0Qk0ySVVrY21HRDBETk5vUnowSU9xM1VNQ1k0OHpzQ1RPWVB1TmZhNUJwUnBlWGZLdm04c3hQNlAwRGI1QXN6RDdIZXhPbW9VTU9OSkY0dmJGbTdKQ1Z4cWNleVdyV3JxeEtJUFZZZmdNa3NZbTZzaUJaeEc5Y2tnYVpSN3AwbVpFV2ZnbFBtUEk4eHVMYjdlQ0ZoVWJKRDRfYkRrem5MeFd4TEREZjctbm41MGZxWU82X21oQQ?oc=5",
+      "published": "2026-11-30T18:00:40Z"
     },
     {
       "title": "Bluesky Down? Users Report Outage Spike 13 Times While Status Page Still Shows All Systems Up",
@@ -24,8 +24,8 @@
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Access, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORDBVLWJlX2cxZG1wWlQ1QUZtZDQwSTJuN3A5RmQzQmNPMDdzVlE3RDhhakVJMjVhMlJZUzRWMFhsOXJFQjZocV9XeEdxV0w0Y0tTV2pZaWVEM0xydWQ4b283eUVSeUJVRnBBVWpacFoxUmh3eHRlTThFeVZkOUR4Umh0R3dqek10VU9oR3RqLTU5VU91UGlkSHBsZl9fRHNFZS1UbkdjOXdUbEowLTR3LVNvRWJjRG1haTV4QzdGX2otYUQ4WGl5ZVY5Z1BsR1Azek5IOEJUbkNIZGpiWk9wNlQ4TkNGT0hGOXN2TF9KRXZMUXBENFVRVEdiVmREWDFVSzNYbHJ6cWZJMHNkMmQxeUJXU3RKdHNOZ2tXcFNxbEFpTk11dkFzQnVzNEh5d2k4RWktelEydzJmcGxVeW1lR0c1ekrSAcoCQVVfeXFMT2huWURDRTVBa3FoeTNfQzRkdEctS3pENFZfV1otUzZBb1lWYmZ2eEFUT0lDYWtfbU5ES3Rnbjk3a2pMT0ZJdVhOVXh6dFYwRWp1M1BOcjExS1Q0T3pySTJtdWxuSE1PMmhidS1fVHZoczlrUjI4NnVLT2RDZzlEZlNlcnd4X1dFMl9PRWszOWRRUXRyNC1wYzFzMG5kbkRFYkFXNWFXMVNic2ZjZUU3NzhkMExyYjIwem5mNFBteWx0cDZlRldJSEtCTDNDQ21LSFUtSU5IZGh5QmZueE02VWk4QzFqRzZhRmdKSDA3cmVja1pxTjNOcTgxazZOd3B1SjNQOXI5RVB1YUNYc2g1ZmU0YmhPbEpqVlpyM2xQWUk3X1JhYTNJVmNfN3ZxTEFNZWNwRGY5c3B2R1RoT1NjVkdFaWcyUk11NXln?oc=5",
-      "published": "2026-11-30T15:42:23Z"
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPaG5ZRENFNUFrcWh5M19DNGR0Ry1LekQ0Vl9XWi1TNkFvWVZiZnZ4QVRPSUNha19tTkRLdGduOTdrakxPRkl1WE5VeHp0VjBFanUzUE5yMTFLVDRPenJJMm11bG5ITU8yaGJ1LV9UdmhzOWtSMjg2dUtPZENnOURmU2Vyd3hfV0UyX09FazM5ZFFRdHI0LXBjMXMwbmRuREViQVc1YVcxU2JzZmNlRTc3OGQwTHJiMjB6bmY0UG15bHRwNmVGV0lIS0JMM0NDbUtIVS1JTkhkaHlCZm54TTZVaThDMWpHNmFGZ0pIMDdyZWNrWnFOM05xODFrNk53cHVKM1A5cjlFUHVhQ1hzaDVmZTRiaE9sSmpWWnIzbFBZSTdfUmFhM0lWY183dnFMQU1lY3BEZjlzcHZHVGhPU2NWR0VpZzJSTXU1eWfSAcoCQVVfeXFMT2huWURDRTVBa3FoeTNfQzRkdEctS3pENFZfV1otUzZBb1lWYmZ2eEFUT0lDYWtfbU5ES3Rnbjk3a2pMT0ZJdVhOVXh6dFYwRWp1M1BOcjExS1Q0T3pySTJtdWxuSE1PMmhidS1fVHZoczlrUjI4NnVLT2RDZzlEZlNlcnd4X1dFMl9PRWszOWRRUXRyNC1wYzFzMG5kbkRFYkFXNWFXMVNic2ZjZUU3NzhkMExyYjIwem5mNFBteWx0cDZlRldJSEtCTDNDQ21LSFUtSU5IZGh5QmZueE02VWk4QzFqRzZhRmdKSDA3cmVja1pxTjNOcTgxazZOd3B1SjNQOXI5RVB1YUNYc2g1ZmU0YmhPbEpqVlpyM2xQWUk3X1JhYTNJVmNfN3ZxTEFNZWNwRGY5c3B2R1RoT1NjVkdFaWcyUk11NXln?oc=5",
+      "published": "2026-11-30T15:42:24Z"
     },
     {
       "title": "Microsoft 365 Outage Disrupts Outlook, Teams Worldwide",
@@ -34,68 +34,68 @@
       "published": "2026-11-30T15:09:46Z"
     },
     {
-      "title": "Chase Software Bug Delays Transactions, Zelle Affected",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZm1VLWRJRlhoZlBzQ0hnRFY2OEpydlBwR1QxN2RpTURrT2lhUWUxdWx4dXQtSmFaMG1hQ2tRb3d2LThWaWRYSTl0RDdTeGRmdkEyV0k3cWR4TjB3LW5NakpDZUFGTG5oRkdpTFc0RzI5VWNEWjJGdHo0dzEzT2VDa0IzZkEweFZoN3RRbWJhVQ?oc=5",
-      "published": "2026-11-30T15:09:44Z"
-    },
-    {
       "title": "Microsoft 365 Outage Today: Is Microsoft 365 Not Working in the US? 37% of User Reports Point to Login Problems as Exchange and M365 Admin Center Issues Raise Fresh Concerns | Check Latest Update",
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPa3BxLW8xZlZWUnZPcXdWbXY5ajlnOG5fQTlXa0YzVmRYXzA5enlaWE1sdXBlckV0WXE5UlRBTXNlcVJWQ3gwTmhic25sWkUydUhUNDZhOHM1dWlWWUs2UG50NV81OTg5c3pBS3d5Zy1TVjQwSkpKTWJ6YkQzazJKeDZaTnh5XzRXRjZJdzRjYVdocC1adENCUFB4azhGMVE0X005NXo0NGpERXZTbHNyTklhQk1VUlNDeFFBQ0lnYXVmZlh3czBaYWlrSzlNdmh4WGMtZHRhM3NXN0J4YVYzaGdmQ1VYaHRjRldYbk9fTHJqU2lLUEZkQVNRTXFHLWpFQmZIZVlwTEkzQmhpX0liV3pkb1dBRV9Fbk9VSkx3Qms1MWF1dTlfOWgzcmxjSXhoR1RNLWhwTm1sbVh2amtrbndXY183ME5zNUN3MTNSX3lwelpMNVHSAdsCQVVfeXFMUEZvQjN3Mzczd09mOWxPdlQ5UGpHVEl6SnNqTjFIM1FjSVVUaWRVcXZtMjRWYmxPSjRDa05tVndCMXcySGl0OE1vcFRjakhzN1NfbHE3LTRqUlFxZ0oyUHFYUjdhX2dNOW11YWRWVTdxSXNtb3RvVjJzcjFqMFZFVGpuMWNPWmtQckRVSmRoZm85bUlVd3lRSEl3ekw0TXpnTmZwWGY5Nk11dENuejBLRV9lS2UzVkN5MmNkNjNoYTRWSkxTaHJjNWpMUDBGM0JJamdET2hSTS01TWk1Q0l1MVU2YTh6Mm1Ob0JjOEE1SlNoOElQRTk4cEdxYUh4YzV0b3doc3J6Rk04eGZWczFDNFY3NjJ4cE5KWEJTSll1djVvZjgwZU1MdXNVVFNrUFJGOTV4bUhUYVVmcmFYRDRLQmNLd045VC1KUURlQ2phTHF3aEgtSE1mVE4yVjQ?oc=5",
       "published": "2026-11-30T14:20:49Z"
     },
     {
-      "title": "RBA Warns AI and Cyber Risks Threaten Australian Financial System",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WYU5oaW0tclBKeVJ4Y2Y4ZFVrbEhjb0NZaGtZOElNSU1pVU1fbGUySGVkVXhZVDQ5U1BkSUVnTVE3MzVLOUZBdnVfMVVhMkFGY0x4SVF4S2JhU0xxMzg5SU8tVEFKVUk?oc=5",
-      "published": "2026-11-30T14:07:46Z"
-    },
-    {
-      "title": "RBA Warns AI and Cyber Threats Raise Financial Risks",
-      "source": "Peradaban.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tUkJLRWQtQWE1ZlVERmpDVkJuMHRDejVvMUdsX0Vidk1iYWRCS3JaZWhNVTlxU1FuTDRnYVoxbDRGV1BrSGVxWHVCb2FRSGU4N0x1aDdRdk9CN0NqdENzMllB?oc=5",
-      "published": "2026-11-30T14:00:26Z"
-    },
-    {
-      "title": "Does Anthropic's Claude Chatbot Sabotage Users?",
-      "source": "Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekdDQW9PZU5paHgwM2FhWXcxN1ZIbUVab0l1SGVVb3pTVzBDSS1jR1l0c3FfX3QwNnZFVk4yTmJKaTlVSkpBaG1YQW9UeVBmdzB3X055MTFxSzBOYUlua1ZMS0dCUWV0MFNYaXZDZDhyaXdmMWN1cFdPTHIxREtaTUhha1E?oc=5",
-      "published": "2026-11-30T13:35:09Z"
-    },
-    {
-      "title": "Cybersecurity Monday: The COVID Moment Is Here",
-      "source": "SemiAnalysis",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcnFDZ2Q1QkpXcVQ5NHZDYTlGQi0xOHRSQXpraW5sU29uRFpSZGZ1bkR4R3d0SzQ0enVGR2VmekFuSFVCN3gxRFI2YlFSdk1TbkVzUFJmeThobVMyelBzaFhJOWxiT3lUdGlWb2pLemVDWEJ1UGdzMDZ5TE4tQTBOWg?oc=5",
-      "published": "2026-11-30T13:22:31Z"
-    },
-    {
-      "title": "Amazon Launches AI-Powered Quick Docs, Quick Sheets and Quick Slides to Challenge Microsoft Word, Excel and PowerPoint",
-      "source": "Pragativadi",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORV9QN2NuaEhmV1VBems3cE1sd2xtbXYyZ1FDWHFXWWQwYzJaWFVBcHhZVXdJMjdZbktIbjhVbG80SHE0ODkyT2dIUk15dUcyU3hVazhWTDllSkpKX0sxamRiSGQ3SmtzRGNFWV92SlV2YmhyT3NJSS11cDhYa003bTBrbjh1M181OUh2b050T0hDQTE4eERLeWVFM0lSMnZ0YkdHOVZmWUxoc3VSNUZfYzcxVnNrVExKVEZlWnZCZDI5UzJwdGZpdmc0ZEgtczRZWVhHZlcyVVk?oc=5",
-      "published": "2026-11-30T13:17:04Z"
-    },
-    {
-      "title": "AWS Takes On Microsoft Office With AI-Native Quick Docs, Sheets, Slides",
-      "source": "SQ Magazine",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
-      "published": "2026-11-30T12:34:57Z"
-    },
-    {
       "title": "Here's what Downdetector actually reports when there's an outage",
       "source": "SFGATE",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQXlxMVdSSGUtTWh5aER0Y1N3eG10VldtZUpWTGVuVEQ0TnlTS0tzUF9ZakxjMDg0eENiRVJGOFY5aVJJWnpvNm9HbVc2N1lVVjRyUk44d0ItbkJHN2RUM3ZLZ0lxdHpZSXBjOVB3VnlHbDRqbkRXSQ?oc=5",
-      "published": "2026-11-30T12:08:44Z"
+      "published": "2026-11-30T12:08:47Z"
     },
     {
       "title": "Weekly Recap: Azure and revenue growth and one-hour security fixes",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdU1feV9GaEpNT25sbFYzZGhUdDgtdTdFTmpEOVlVdzdseEhJekViWG1hSXNuTXN3MkNJRkFKMzJtZ0xmVnNHZEM0TGk0Y3V0bV9OaDdfUTIyeGt3NTNKSFRoT0VIVXhhTml1bTVGZnVhbmdkMGRhRmZFanZIMmU2Ukh0S3dDSTNuNUN6dkVBakxfZVpaQjRXc3pnTHVkdTVKWkRyS2EwNGxwd0xva2k3eV9QM0pWOHV6MjlnbDh3bzF0cXNqQ2c?oc=5",
       "published": "2026-11-30T11:00:00Z"
+    },
+    {
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5",
+      "published": "2026-11-30T08:01:01Z"
+    },
+    {
+      "title": "The NSA patched a PHP bug officials say AI found. Its classified network went down for four days.",
+      "source": "Webcoda",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmd2YlpGZjBmcDlFTzlMaFNibjFPNm0yZTZRZk9ibjJ0clh6aEd6MDNLT0ZXWEIyam9BRzZiMWN5WUxIdzlkSmtWZlU2ZklZekZxVG1HWmJMWFM2T25UX2QyNzJoQi1GbzljNmozeUUzXzQtYUZXczF5eF9kZUtPMFJXRnRVMHVvb1ZkOVJvdVkzT3dhdXFsQw?oc=5",
+      "published": "2026-11-30T07:40:17Z"
+    },
+    {
+      "title": "DTA leads Australian govt contractual response to Microsoft outage",
+      "source": "Telecompaper",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVYyVTBqQ1NzX2NGRktmWDYyaS1xVXZJb1BtRkRLLVVyUTRiUUZlVVdxMDZXVjNyR29YeThibHFwcW1YOWxvU2hEUVp3OVMwOHJfMUNrOTZGbzZjeVVRdEU4MWk2V3FJQm5XRTMzTzVUOU5JeVl2SHp5c1NLdGhsRzZSRHZxNzRFRldWX1VtOEJoSmdwcUVBN1pqNmpQc2Y3RDJJUFFjWEpEZjZzV2c?oc=5",
+      "published": "2026-11-30T05:12:28Z"
+    },
+    {
+      "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
+      "source": "INDIA New England News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
+      "published": "2026-11-30T02:29:41Z"
+    },
+    {
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXVlQy0tUE16QlFxdUZaSmV2ZEVLVUQxaGVLeEZ5SldSZzBjdDhrVFBhaUFHTFhScVQ0eVNJYkZhcnFkZkVSX3ZpWWNoam1JRGFFb2JEZE9nelYtbzlYR1o4SWFzb1RRVGFWZFJ4RmdURDdKQXNGS1RTVlJOZnZjdGJBRXE3WW50dHZVUGNlZGljYUxTTVZ5dGtyN1Q3UmNKSUh4WEVMRmNYRTAtMXc?oc=5",
+      "published": "2026-11-30T02:20:00Z"
+    },
+    {
+      "title": "Google, OpenAI, Microsoft declare 'Code Red' for varied crises",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUdIBqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUQ?oc=5",
+      "published": "2026-11-29T23:31:18Z"
+    },
+    {
+      "title": "Allstate Restricts Some Services After Outage",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVklRem8yV1Q1QzdPcVZTcFpnMi1pZUVvS0NlYzlTZ2hhTEI1bUlEdmpvazNlb04tUlhTNTN1bTY1TkN6Y051aWtxZ0xNQWs4cS1yQzZBY1RJS0xDenFMYWhBcjNzRE03N0JqbW5xZlBiU1RJcHNqX3pGQWNfUlBtX0RFYWlfR3FDZEE?oc=5",
+      "published": "2026-11-29T20:33:46Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T17:17:59Z",
+    "fetched_at": "2026-11-30T18:18:32Z",
     "items": [],
     "debug": {
       "bytes": 498,
