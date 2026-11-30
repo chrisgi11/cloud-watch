@@ -1,13 +1,37 @@
 {
-  "fetched_at": "2026-11-30T07:18:43Z",
+  "fetched_at": "2026-11-30T08:18:38Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, spreadsheets and slides",
+      "source": "GeekWire",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0swc0dQdmNiYkIxR0ZGME9kUjRvTUtGMk4tSXp3QmlYU1NvekdMZEZKc1FoSERTb0xMZU1hSDBEQV9KcXp5RTFDRUE3aTRHTS1mcGNiSFVKd3piVVhyMWt3ZDhoX0tIbjBOVDdZeTYzcFNfeGxoSmlsRFJUcE1SMVlacm50VFhVT0kycDRuS3hQWmwzc2I2NzV1TndYV3gyWFNlVVNHWURVLTNXd2ptenBIdkxRb1o5ZUl5U1BLdnVCYzBzVDZR?oc=5",
+      "published": "2026-11-30T08:04:34Z"
+    },
+    {
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5",
+      "published": "2026-11-30T08:01:01Z"
+    },
+    {
+      "title": "The NSA patched a PHP bug officials say AI found. Its classified network went down for four days.",
+      "source": "Webcoda",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmd2YlpGZjBmcDlFTzlMaFNibjFPNm0yZTZRZk9ibjJ0clh6aEd6MDNLT0ZXWEIyam9BRzZiMWN5WUxIdzlkSmtWZlU2ZklZekZxVG1HWmJMWFM2T25UX2QyNzJoQi1GbzljNmozeUUzXzQtYUZXczF5eF9kZUtPMFJXRnRVMHVvb1ZkOVJvdVkzT3dhdXFsQw?oc=5",
+      "published": "2026-11-30T08:00:37Z"
+    },
     {
       "title": "DTA leads Australian govt contractual response to Microsoft outage",
       "source": "Telecompaper",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVYyVTBqQ1NzX2NGRktmWDYyaS1xVXZJb1BtRkRLLVVyUTRiUUZlVVdxMDZXVjNyR29YeThibHFwcW1YOWxvU2hEUVp3OVMwOHJfMUNrOTZGbzZjeVVRdEU4MWk2V3FJQm5XRTMzTzVUOU5JeVl2SHp5c1NLdGhsRzZSRHZxNzRFRldWX1VtOEJoSmdwcUVBN1pqNmpQc2Y3RDJJUFFjWEpEZjZzV2c?oc=5",
       "published": "2026-11-30T05:12:28Z"
+    },
+    {
+      "title": "Allstate Joins Expanding List of Companies Suffering Outages",
+      "source": "NTD News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOako4UE1oUE1femYzSWlPS1ZERkx6X1RWczFWZ0cxZGlzQm5oaEZ6NnZXMnVDSmpWZ2ttWWJCdHd5Q3N6dm1aU1hNQkJ1Q05LSTRIeS11STN3MWlsTXBvU3Faa2I1MFVBbjZZSVdLVUNPeHh6emZzMWhjQXNZdG1CWXhoWVZ0MF9jNWl5NG1fYnZxOGdTSXRvYQ?oc=5",
+      "published": "2026-11-30T03:34:10Z"
     },
     {
       "title": "Here Are Warning Signs As Scammers Exploit Wave Of Tech Outages",
@@ -23,8 +47,8 @@
     },
     {
       "title": "Operational Risk to Australian Financial System Rising, RBA Says",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19vdk9UUDZjMkktSFRna0p5ZVA4dWtKcjk0VnNqN0FqVWtUdUFobDBTZUVVRTRfYkhVaHJRcEZrYTVSM2IzUmx5ejhBYm9UVFczb2wybDZJSVVoYjRfOHBLVUJxRUFKMXc4bmI4dGxrVUpsajgwTjVCUzlBZ2pBR01ubWdXQUwwU29XVWJkNTZOS1dvQ3BwTS1ZVjBhaHNqOEx1UDNmTFRLNThpdUVudDYtbUM?oc=5",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXVlQy0tUE16QlFxdUZaSmV2ZEVLVUQxaGVLeEZ5SldSZzBjdDhrVFBhaUFHTFhScVQ0eVNJYkZhcnFkZkVSX3ZpWWNoam1JRGFFb2JEZE9nelYtbzlYR1o4SWFzb1RRVGFWZFJ4RmdURDdKQXNGS1RTVlJOZnZjdGJBRXE3WW50dHZVUGNlZGljYUxTTVZ5dGtyN1Q3UmNKSUh4WEVMRmNYRTAtMXc?oc=5",
       "published": "2026-11-30T02:20:00Z"
     },
     {
@@ -58,44 +82,20 @@
       "published": "2026-11-29T19:44:00Z"
     },
     {
-      "title": "Allstate Tech Outage Disrupts Thanksgiving Roadside Assistance",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1BxNjFGRmw3bzc2dEtScmRTbGtFeXBpUmpTYUthQWl6RzRpV3VkU3N3Z0QzRHQteHNmV3VudmFWVlhiOXhfTl9TMHBLZHhyS0NBSVEwa3hVclZJZUJyZkVpM2tTX0xVajhVblh4Nmp1NzkydWpfanZqUXdHdmZzSHdVZklqRnVRT0VvbV94YUhIdFhnMC1ZT3NiWlQ0SVBHSmxUekhZaHY?oc=5",
-      "published": "2026-11-29T11:45:47Z"
+      "title": "An almost perfect weekend for GABBA in Cadiz League",
+      "source": "Gibraltar Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcnd5aWlfcnVwOUV6bFdZODBKRXBkdTJ3a2hhMjRWN3E3Y0VBU1hWdFYxSTVZRHcwREV3dFA3cF9NU18wbkZKSUt5TEFMMzFNZnZGUDhjLVdyZXEwZDRfNnpQbWhuYldfbk5UTm8tTmpKVzdjRzZQSnJ3bElKV3ZZS1A2UQ?oc=5",
+      "published": "2026-11-29T18:26:02Z"
     },
     {
-      "title": "@TimbersFC vs. @FCDallas went down to PKs\ud83d\ude31\ud83d\udc40 // @AudiUSA MLS Cup Playoffs",
-      "source": "GhanaSoccernet",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGwzbWc2aFJOV25kNkhtc1BfY0QzcldCSTFIU3FtWGo1OXVuVnNCd05zUWFyMGo3dzhoNE1LejVpRy1hdzY3eTlPLUFHcFl0Z1RjY0hYbzBFM0FYTmxud2F4Z2ZPSFpIQW0wR3hxTk9Oa2I3YnZxei0xVFRaSkc4YjVzenlEcUJIeFo5dFpKelIxYU92bk41MUZlUVVkN3Rj?oc=5",
-      "published": "2026-11-29T10:04:09Z"
-    },
-    {
-      "title": "Delta Outage Delays 1,000+ Flights: What Fliers Should Do",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlo2VkxvU1VfblUwZjBJdXlicXVRVnFnazE4bzlhbnFHUl9YUW03TXZSY19yVzV1b050Q3BwcUxyYW0zclNVVFNfQ0pEbnRuQU11UkxMZ2ZIdFpaU0VSSFVZVWpXZzhMYk5UcktQeXVmNExNMXNVRkpMT3ZCOTJsLVhtME9GWUwtQk1rdXhKVQ?oc=5",
-      "published": "2026-11-29T09:59:35Z"
-    },
-    {
-      "title": "Why Scottish teachers look beyond \u2018fine\u2019 to spot when a child is struggling",
-      "source": "Greenock Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTRmTGZiUGFndUV2OXJCTENPdlIzZE9QeDA4NGpkMjBuWENEeUc4WDdWZ3AxamdxV1RWeExoRlBFQ29PdmR5bEFmX09RY0g0QVo3NGpvRnhqVDY2Wm55LTgxTWJLWmQwUEViUG9XNFFqSDFVUWo3cm5oR1ZRZWlFR2I4Ry10Qkp6YnBzUXJaWEs1bVR5X1FpSmNmdzN2UTFyN0E?oc=5",
-      "published": "2026-11-29T07:00:00Z"
-    },
-    {
-      "title": "Microsoft launches \u2018Code Red\u2019 drive after historic outage exposes engineering flaws",
-      "source": "Cyprus Mail",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnpYRWNxd3ZIc25xTmwtMkVqc0dkNzlWdTZlMWtwcGw5eGZWRXVncVBzeVk0Q2J1WnVhSWhOWlR6VC1KU2xtWlBvT1psaGJVQXZQZkZuTkVqbXNIZGM5cF9yekFRMWF3OGFxMjAwenBSVlU1ZmUxS2xnY0JSMkxhYUFqNXE4NGQ2Rk1CRV9zbGNjb2hlbHYxX1BvRnlCU1NISTVqYXhNM3ViX2ZSbXI4M1BCN3p1aGc?oc=5",
-      "published": "2026-11-29T06:00:00Z"
-    },
-    {
-      "title": "Google, OpenAI and Microsoft Hit \u2018Code Red\u2019: What Went Wrong?",
-      "source": "The420",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZi1VeDhTOXBIR3NIYjJFeUpudUJKZzBNRm5VUGtTQW9OazJfTnRwcVdIT3NubzZrZXMyZ3VjeUp4M21qXzhNUXJpZmNZYXdqWXUzdEtfekdEcG5TT29LVg?oc=5",
-      "published": "2026-11-29T05:18:04Z"
+      "title": "6 Downsides Of Switching From Microsoft To Google",
+      "source": "Engadget",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG1vZVZnTXRaOWlHNFdLa1A4WnVfakxJb1BYSDVlZWZTVnl3eWI4aktoMGNPZ0JCNjlYdnJTdGNGVEVfUWV2bEp3Y3I5UEpYRGxrTlhUWVdRa2RuS3VFV21VSGtVYnZTb214RGNwSzlEU3ZLMmd5TUtxSmVjSW5aUE5JVjc?oc=5",
+      "published": "2026-11-29T14:15:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T07:18:44Z",
+    "fetched_at": "2026-11-30T08:18:38Z",
     "items": [],
     "debug": {
       "bytes": 498,
