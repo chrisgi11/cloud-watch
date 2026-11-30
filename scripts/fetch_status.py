@@ -1,7 +1,7 @@
 """Fetch StatusGator public pages and run update.py. Runs in GitHub Actions.
 Usage: fetch_status.py [--force]   (without --force, obeys the Central-time schedule)"""
 import json, re, html, subprocess, sys, urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
@@ -31,13 +31,21 @@ def parse(body):
     i = next(j for j, l in enumerate(L) if l.startswith("Is ") and l.endswith("down?"))
     headline = L[i + 1]
     low = headline.lower()
-    if re.search(r"\bis down\b|\bdown$", low): st = "down"
+    if re.search(r"\bis down\b|\bdown$|\bmajor\b", low): st = "down"
     elif "maintenance" in low: st = "maintenance"
     elif re.search(r"\bis up\b", low): st = "up"
     elif re.search(r"issue|degrad|disrupt|partial|problem|outage|warn", low): st = "warn"
     else: st = "unknown"
-    k = next(j for j, l in enumerate(L) if l.startswith("StatusGator last checked"))
-    last = L[k + 1] if re.match(r"[A-Z][a-z]+ \d+, \d{4} at ", L[k + 1]) else None
+    last = None
+    k = next((j for j, l in enumerate(L) if l.startswith("StatusGator last checked")), None)
+    if k is not None and re.match(r"[A-Z][a-z]+ \d+, \d{4} at ", L[k + 1]):
+        last = L[k + 1]
+    else:  # some pages only say "Last checked from ... 2 min. 17 sec. ago"
+        m = next((re.search(r"Last checked .*? ((?:\d+ (?:hr|min|sec)\.? ?)+)ago", l) for l in L if l.startswith("Last checked from")), None)
+        if m:
+            secs = sum(int(n) * {"h": 3600, "m": 60, "s": 1}[u[0]] for n, u in re.findall(r"(\d+) (hr|min|sec)", m.group(1)))
+            t = datetime.now(ZoneInfo("UTC")) - timedelta(seconds=secs)
+            last = t.strftime("%B %-d, %Y at %-I:%M %p UTC")
     rep = next((l for l in L if "user-submitted reports" in l), "")
     m = re.search(r"There (?:have been|has been) (no|\d+) user-submitted", rep)
     reports = None if not m else (0 if m.group(1) == "no" else int(m.group(1)))
