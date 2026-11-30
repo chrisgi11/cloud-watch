@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:18:23Z",
+  "generated_at": "2026-11-30T20:27:20Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -9,7 +9,7 @@
       "url": "https://statusgator.com/services/microsoft-teams",
       "status": "up",
       "status_text": "Microsoft Teams is up",
-      "sg_last_checked": "November 30, 2026 at 8:16 PM UTC",
+      "sg_last_checked": "November 30, 2026 at 8:26 PM UTC",
       "reports_24h": 11,
       "active_incident": null,
       "latest_incident": {
@@ -18,7 +18,7 @@
         "severity": "Warn",
         "duration": "1d 9h 23m"
       },
-      "fetched_at": "2026-11-30T20:18:23Z",
+      "fetched_at": "2026-11-30T20:27:20Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -29,11 +29,11 @@
       "url": "https://statusgator.com/services/exchange-online",
       "status": "up",
       "status_text": "Exchange Online is up",
-      "sg_last_checked": "November 30, 2026 at 8:13 PM UTC",
+      "sg_last_checked": "November 30, 2026 at 8:23 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-30T20:18:23Z",
+      "fetched_at": "2026-11-30T20:27:20Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -44,11 +44,11 @@
       "url": "https://statusgator.com/services/microsoft-365-apps",
       "status": "up",
       "status_text": "Microsoft 365 apps is up",
-      "sg_last_checked": "November 30, 2026 at 8:17 PM UTC",
+      "sg_last_checked": "November 30, 2026 at 8:22 PM UTC",
       "reports_24h": 5,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-30T20:18:23Z",
+      "fetched_at": "2026-11-30T20:27:20Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -57,20 +57,20 @@
       "name": "Microsoft 365 suite",
       "covers": "Cross-service M365 incidents, admin center, Office.com",
       "url": "https://statusgator.com/services/microsoft-365-suite",
-      "status": "up",
-      "status_text": "Microsoft 365 suite is up",
-      "sg_last_checked": "November 30, 2026 at 3:13 PM UTC",
-      "reports_24h": 0,
-      "active_incident": null,
+      "status": "warn",
+      "status_text": "Minor Microsoft 365 suite outage",
+      "sg_last_checked": "November 30, 2026 at 8:24 PM UTC",
+      "reports_24h": null,
+      "active_incident": "Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal",
       "latest_incident": {
-        "title": "Users may be unable to connect to multiple Microsoft 365 services",
-        "start": "Nov 12, 2026 6:48 PM",
+        "title": "Admins and users may be unable to access the Microsoft 365 admin center or some apps within the My Apps portal",
+        "start": "Nov 30, 2026 7:39 PM",
         "severity": "Warn",
-        "duration": "9h 22m"
+        "duration": "1m"
       },
-      "fetched_at": "2026-11-30T15:18:23Z",
-      "fetch_ok": false,
-      "fetch_error": "StopIteration: "
+      "fetched_at": "2026-11-30T20:27:20Z",
+      "fetch_ok": true,
+      "fetch_error": null
     },
     {
       "id": "azure",
@@ -79,11 +79,11 @@
       "url": "https://statusgator.com/services/azure",
       "status": "up",
       "status_text": "Azure is up",
-      "sg_last_checked": "November 30, 2026 at 8:15 PM UTC",
+      "sg_last_checked": "November 30, 2026 at 8:25 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-30T20:18:23Z",
+      "fetched_at": "2026-11-30T20:27:20Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -94,7 +94,7 @@
       "url": "https://statusgator.com/services/microsoft-entra",
       "status": "up",
       "status_text": "Microsoft Entra is up",
-      "sg_last_checked": "November 30, 2026 at 8:13 PM UTC",
+      "sg_last_checked": "November 30, 2026 at 8:23 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -103,7 +103,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-11-30T20:18:23Z",
+      "fetched_at": "2026-11-30T20:27:20Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -114,11 +114,11 @@
       "url": "https://statusgator.com/services/power-platform",
       "status": "up",
       "status_text": "Power Platform is up",
-      "sg_last_checked": "November 30, 2026 at 8:15 PM UTC",
+      "sg_last_checked": "November 30, 2026 at 8:25 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-11-30T20:18:23Z",
+      "fetched_at": "2026-11-30T20:27:20Z",
       "fetch_ok": true,
       "fetch_error": null
     }
