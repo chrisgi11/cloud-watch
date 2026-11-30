@@ -1,25 +1,79 @@
 {
-  "fetched_at": "2026-11-30T12:18:49Z",
+  "fetched_at": "2026-11-30T13:18:05Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclptUTJLYzFpVFU1X190UXI2bGVkcE5KdFJCRGdNOGJEUFdaQ1RQRFF4NGszaEFSVWl5ZzNaeVptZzVDVWZZeTl4ak5aZGNSSTdrU2xRTkV0YmpBVlBqdWxCakxWRDdINVJkNlN2eEZKQm9EUEFHeTh5cF9Ub1ZmSWl6TWRNTGpSYXpn?oc=5",
+      "published": "2026-11-30T12:45:18Z"
+    },
+    {
+      "title": "AWS Takes On Microsoft Office With AI-Native Quick Docs, Sheets, Slides",
+      "source": "SQ Magazine",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
+      "published": "2026-11-30T12:34:57Z"
+    },
+    {
       "title": "Here's what Downdetector actually reports when there's an outage",
       "source": "SFGATE",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQXlxMVdSSGUtTWh5aER0Y1N3eG10VldtZUpWTGVuVEQ0TnlTS0tzUF9ZakxjMDg0eENiRVJGOFY5aVJJWnpvNm9HbVc2N1lVVjRyUk44d0ItbkJHN2RUM3ZLZ0lxdHpZSXBjOVB3VnlHbDRqbkRXSQ?oc=5",
-      "published": "2026-11-30T12:08:44Z"
+      "published": "2026-11-30T12:08:47Z"
     },
     {
-      "title": "HSBC down: Banking app not working on payday",
-      "source": "Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56VzRxS2g5dE5vdXlZZzM1V1RBMTF3ZkVmTW1mQ0wtSTN5cUNILTAydF9rckhOVkFwOGpsLXQ3WlpQWVA4aFYwdWtfYnJWYWZPaFFMaS1Id25ZZDBnQUVuXzQySFk3ODdrSjV3S1FuVEM1aDV1c1p2cXFGNDI5MEU?oc=5",
-      "published": "2026-11-30T10:45:42Z"
+      "title": "Amazon launches Quick Docs, Sheets and Slides to challenge Microsoft Word, Excel and PowerPoint in AI era | Hindustan Times",
+      "source": "Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdmk1UXVHMkstNlFtUndpNjdIV3Y2ZUFfTk9Kc1JhT0RldFE2NHd0NGw3bTlkdVVFNDE5cC1zN3FfZkpYT2h2ZmplUUhTZmZyNXVPeUY0VS1kQnB2MjJ5cWxOVFFVZWtjWVhHS1NzTVROMGZ0T0g5RE9lc3hLbWZ4TlFNN19DbjlzeE9nWUVUTFRMYU9KSU8tMjNhTzFiM2xKODZqbHNnZXpTQTMxcnRuRGtFbGRGUWZfMEcyenoxM1FaUFRCRmpiWnpKajhZU1lSQjNtc2pYRDd1c05mNS1hb3NzOWNCYzdTX0hzb3VxVnZOM2lUUm9LYmt6MU50bnVJcWZnS9IBigJBVV95cUxQWFc1d2NpSy1GYmZYRVREVk1iNHRrYUxRZUVVMjVkLWs5dDRjS3dQOEhvTzhCRG9hczlZaFF5LWNDcDlkTVBOYzFraUR0bE9Uejk3Um1sLVBSVTd2NU9lRjRkallJLWxRRHlKODQzSE5zS2dfWGEtaFpsUS03elAyNjhienpOY0pIcVljalpZQlY5N0FadUtSOW9ocDN5ZDJLbERicl9BQWNNdXl2STFUbDY3RFIteXpCZkJSQXhybndlODdjLTdFSzBGUURPcEdRQkZFRzdlbER6S2tHNWQtemVvdkJqRjlkcW13a0VyVXRoZko2d2IyZjZmWnAxSU5VOTBjbTJNZ2tWUQ?oc=5",
+      "published": "2026-11-30T11:36:44Z"
+    },
+    {
+      "title": "Cook County court clerk\u2019s office switches to paper-only operations after cyber incident",
+      "source": "Mezha.net",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWm1NbGNyTVdPM3k2Y0JDaGtpdTVVUnA0NWF2ZzA2b3RKYTF5MldKRUxTcVNEVi1GNFF6eDljTkdwRzhnWkozc0QzMXpGZEJDaEpkUWg3QjBJbTk0Mlp6MWhQblllSjVJY1VrR191R0gwNUVaZmdhcmJmSmdxSzlodUN3?oc=5",
+      "published": "2026-11-30T10:41:27Z"
+    },
+    {
+      "title": "US county court is now paper-only following cybersecurity incident",
+      "source": "The Verge",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORWxkSzVSRTJzVWUtbDluOTJwdkw2RXhjekhoMFBvOV9sZkpBV0NKTHZtQzlLLWNzcmVDZjJhT2NQT08wOUcwdnEyVk8tUkhlN0pzRldZVmZwbGxsU3BucGs5MGZEeFNYQWVwVUdZR0U2TjhPajlyc3phQzZEVHhrcW1vOXY1dzZ3T0hiMUdzRQ?oc=5",
+      "published": "2026-11-30T10:35:46Z"
     },
     {
       "title": "Amazon takes on Microsoft with new AI-powered office apps",
       "source": "NewsBytes",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzhYNGFmMXlYdHdsbkNDdDh6T0FoaC11b2F1UlQ2T0JPbmdVU1VKVVduSGFkMXFSLTZqVVBFaW9hbmNfTFdadHRrSDZ2aWRYR0RncjRiSVR6VVNoNnpoZ3plU1FmTy02ZTZMNDFYdHk3dURnUXJxNkp1aWJFQU41c2EtLWJWT1FUR1R5NXVEdzlDZ3NNZUlaV3FWTlZESWpaZWs1SmFfMWs?oc=5",
       "published": "2026-11-30T10:27:58Z"
+    },
+    {
+      "title": "Microsoft Fixes Word, Excel, and Outlook Bug: How to Update",
+      "source": "TechRepublic",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMl9tTHdyXzVISlk2UHpGX1lmUDhqQlRJcXBLdktGcTlwbndEQjBDdDJBb2pGZ3J4Y2o2eWNRMFRZOEhzdjEtWGlidXN3Tml2TTRDbFhpbG1YZl9UekRsX0RUZzdjMVozUGpWejl1MEg5blVvWFRzVjVpWHZ5VGZqOVdYc3drWHM?oc=5",
+      "published": "2026-11-30T10:27:08Z"
+    },
+    {
+      "title": "AWS Unveils Its AI Alternatives to Word, Excel, and PowerPoint",
+      "source": "Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGJIUTg3aGdhckMxcUdwcW5wTG0wZXp3TGczSjdmT09pWTZuMWpVQVJqeXRYcDk4a3Z6Q0lJanBQNkp0SFhPd1hQeFFkZXI3SkdkVVdHakhrNVVCYTVGdmtNMS1nNVM1MFJMTFlwa3I3dDRlVVcyOGtaZFBjSjNUYXdBMnhXeU9zMnllYlNWeEdrT2J1UjNPd3hB?oc=5",
+      "published": "2026-11-30T09:17:00Z"
+    },
+    {
+      "title": "Microchip to Separate DCS Unit, Lifts Outlook to \u00b11%",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jYjVmVGFVWGdOcjFJUWFzaWI2aGF1OGx5OTVDWGFqMlZIcUJSOEZQMTBCRGJuMkktak8wMTdzWlRub1hEUFBSTG96bFg2MDdSMldOczB2WDg0V2Z4MFhlREI2czRKOGluZnhrR0J0S1RUSWNKMXhWMmpRWGNlSE0?oc=5",
+      "published": "2026-11-30T08:49:27Z"
+    },
+    {
+      "title": "The hidden systemic threat: Third-party concentration risk in credit unions",
+      "source": "CUInsight",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTkyUVBpTVY1WlVMVG9xbTRvNmU3SG5EaXRFc3VTNS1rbEtUYkNGWHlMSWgwazVVTGRfLUJCRE5HcGNFSjJQZlZjTkN1WVhRRE9FMW1EVnFlaXAzdkFodVFPZG1ESXJkZk1IWFhaUXVxMW5Vcm5hbGpZei1udF9VcGM0RUFWbXgyZ2FUaG5Tb0Vfemk1OUZMRnhpTENSZlhxYWRn?oc=5",
+      "published": "2026-11-30T08:36:55Z"
+    },
+    {
+      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
+      "source": "GeekWire",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0swc0dQdmNiYkIxR0ZGME9kUjRvTUtGMk4tSXp3QmlYU1NvekdMZEZKc1FoSERTb0xMZU1hSDBEQV9KcXp5RTFDRUE3aTRHTS1mcGNiSFVKd3piVVhyMWt3ZDhoX0tIbjBOVDdZeTYzcFNfeGxoSmlsRFJUcE1SMVlacm50VFhVT0kycDRuS3hQWmwzc2I2NzV1TndYV3gyWFNlVVNHWURVLTNXd2ptenBIdkxRb1o5ZUl5U1BLdnVCYzBzVDZR?oc=5",
+      "published": "2026-11-30T08:04:34Z"
     },
     {
       "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
@@ -38,64 +92,10 @@
       "source": "Telecompaper",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVYyVTBqQ1NzX2NGRktmWDYyaS1xVXZJb1BtRkRLLVVyUTRiUUZlVVdxMDZXVjNyR29YeThibHFwcW1YOWxvU2hEUVp3OVMwOHJfMUNrOTZGbzZjeVVRdEU4MWk2V3FJQm5XRTMzTzVUOU5JeVl2SHp5c1NLdGhsRzZSRHZxNzRFRldWX1VtOEJoSmdwcUVBN1pqNmpQc2Y3RDJJUFFjWEpEZjZzV2c?oc=5",
       "published": "2026-11-30T05:15:11Z"
-    },
-    {
-      "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
-      "source": "INDIA New England News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
-      "published": "2026-11-30T02:29:41Z"
-    },
-    {
-      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 sets a one-hour recovery goal after a 24-hour reality check",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5a3lSUGM1cmpGNS1wZ2ZiQnNRRk1MZFk5OFJBeG1oSFZVVFNaeTJ5THZaWndab2VKeVB1RUdzVFhYN1dCRmNJMUJTZEJUQXlsQWc?oc=5",
-      "published": "2026-11-30T00:08:02Z"
-    },
-    {
-      "title": "Google, OpenAI, Microsoft declare 'Code Red' for varied crises",
-      "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUdIBqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUQ?oc=5",
-      "published": "2026-11-29T23:31:18Z"
-    },
-    {
-      "title": "Allstate Restricts Some Services After Outage",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVklRem8yV1Q1QzdPcVZTcFpnMi1pZUVvS0NlYzlTZ2hhTEI1bUlEdmpvazNlb04tUlhTNTN1bTY1TkN6Y051aWtxZ0xNQWs4cS1yQzZBY1RJS0xDenFMYWhBcjNzRE03N0JqbW5xZlBiU1RJcHNqX3pGQWNfUlBtX0RFYWlfR3FDZEE?oc=5",
-      "published": "2026-11-29T20:33:46Z"
-    },
-    {
-      "title": "Cook County Circuit Court Clerk hit with service disruption after cybersecurity incident",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGFlMzY3SnlZeEFwajBmS2E5dFhMQ1VjeE5TWUpMckV4SGtibmllMzQtbW5JWGxTclF4ZUJmbUtiT2lxYW4yb1A0a1NsVjYxYUhuOTk1TGtlVUl0QXBQWkJGTVRPZmIySHExME9GVGJoRTlZeVM4eVlIejlPMDlnVk5HTFo5S3hHQ1U4d1FXX3JONFhWQkhJWXVLekl1MWVHcm5TRktjMXFDNkhXRFR2Tw?oc=5",
-      "published": "2026-11-29T19:45:00Z"
-    },
-    {
-      "title": "Allstate Tech Outage Disrupts Thanksgiving Roadside Assistance",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1BxNjFGRmw3bzc2dEtScmRTbGtFeXBpUmpTYUthQWl6RzRpV3VkU3N3Z0QzRHQteHNmV3VudmFWVlhiOXhfTl9TMHBLZHhyS0NBSVEwa3hVclZJZUJyZkVpM2tTX0xVajhVblh4Nmp1NzkydWpfanZqUXdHdmZzSHdVZklqRnVRT0VvbV94YUhIdFhnMC1ZT3NiWlQ0SVBHSmxUekhZaHY?oc=5",
-      "published": "2026-11-29T11:45:47Z"
-    },
-    {
-      "title": "@TimbersFC vs. @FCDallas went down to PKs\ud83d\ude31\ud83d\udc40 // @AudiUSA MLS Cup Playoffs",
-      "source": "GhanaSoccernet",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGwzbWc2aFJOV25kNkhtc1BfY0QzcldCSTFIU3FtWGo1OXVuVnNCd05zUWFyMGo3dzhoNE1LejVpRy1hdzY3eTlPLUFHcFl0Z1RjY0hYbzBFM0FYTmxud2F4Z2ZPSFpIQW0wR3hxTk9Oa2I3YnZxei0xVFRaSkc4YjVzenlEcUJIeFo5dFpKelIxYU92bk41MUZlUVVkN3Rj?oc=5",
-      "published": "2026-11-29T10:04:09Z"
-    },
-    {
-      "title": "Grindr, Sniffies down due to the Cloudflare outage",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWS1IdHh1Xzl3aGEwRWd2WEtyVE5heW0xQmdhT0JWQ1NCTTMwS0VzQWNKb1E1NURqeEpkMFFWMWcyTWRPQ0Rzc3k3d2ZWRUtvSnd3b05hMmYwY09BbDVwU2RveEJzeC11c3RuT1NSeFkybTZORnlxQlJacy1iN1Y4M0Jva3dZaE5LWWdN?oc=5",
-      "published": "2026-11-29T10:00:00Z"
-    },
-    {
-      "title": "Delta Outage Delays 1,000+ Flights: What Fliers Should Do",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlo2VkxvU1VfblUwZjBJdXlicXVRVnFnazE4bzlhbnFHUl9YUW03TXZSY19yVzV1b050Q3BwcUxyYW0zclNVVFNfQ0pEbnRuQU11UkxMZ2ZIdFpaU0VSSFVZVWpXZzhMYk5UcktQeXVmNExNMXNVRkpMT3ZCOTJsLVhtME9GWUwtQk1rdXhKVQ?oc=5",
-      "published": "2026-11-29T09:59:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T12:18:49Z",
+    "fetched_at": "2026-11-30T13:18:05Z",
     "items": [],
     "debug": {
       "bytes": 498,
