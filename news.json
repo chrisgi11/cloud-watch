@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T15:18:21Z",
+  "fetched_at": "2026-11-30T16:18:29Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -46,6 +46,12 @@
       "published": "2026-11-30T13:35:09Z"
     },
     {
+      "title": "Amazon Launches AI-Powered Quick Docs, Quick Sheets and Quick Slides to Challenge Microsoft Word, Excel and PowerPoint",
+      "source": "Pragativadi",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORV9QN2NuaEhmV1VBems3cE1sd2xtbXYyZ1FDWHFXWWQwYzJaWFVBcHhZVXdJMjdZbktIbjhVbG80SHE0ODkyT2dIUk15dUcyU3hVazhWTDllSkpKX0sxamRiSGQ3SmtzRGNFWV92SlV2YmhyT3NJSS11cDhYa003bTBrbjh1M181OUh2b050T0hDQTE4eERLeWVFM0lSMnZ0YkdHOVZmWUxoc3VSNUZfYzcxVnNrVExKVEZlWnZCZDI5UzJwdGZpdmc0ZEgtczRZWVhHZlcyVVk?oc=5",
+      "published": "2026-11-30T13:17:04Z"
+    },
+    {
       "title": "AWS Takes On Microsoft Office With AI-Native Quick Docs, Sheets, Slides",
       "source": "SQ Magazine",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
@@ -55,19 +61,13 @@
       "title": "Here's what Downdetector actually reports when there's an outage",
       "source": "SFGATE",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQXlxMVdSSGUtTWh5aER0Y1N3eG10VldtZUpWTGVuVEQ0TnlTS0tzUF9ZakxjMDg0eENiRVJGOFY5aVJJWnpvNm9HbVc2N1lVVjRyUk44d0ItbkJHN2RUM3ZLZ0lxdHpZSXBjOVB3VnlHbDRqbkRXSQ?oc=5",
-      "published": "2026-11-30T12:08:47Z"
+      "published": "2026-11-30T12:08:44Z"
     },
     {
       "title": "Weekly Recap: Azure and revenue growth and one-hour security fixes",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdU1feV9GaEpNT25sbFYzZGhUdDgtdTdFTmpEOVlVdzdseEhJekViWG1hSXNuTXN3MkNJRkFKMzJtZ0xmVnNHZEM0TGk0Y3V0bV9OaDdfUTIyeGt3NTNKSFRoT0VIVXhhTml1bTVGZnVhbmdkMGRhRmZFanZIMmU2Ukh0S3dDSTNuNUN6dkVBakxfZVpaQjRXc3pnTHVkdTVKWkRyS2EwNGxwd0xva2k3eV9QM0pWOHV6MjlnbDh3bzF0cXNqQ2c?oc=5",
       "published": "2026-11-30T11:00:00Z"
-    },
-    {
-      "title": "US county court is now paper-only following cybersecurity incident",
-      "source": "The Verge",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORWxkSzVSRTJzVWUtbDluOTJwdkw2RXhjekhoMFBvOV9sZkpBV0NKTHZtQzlLLWNzcmVDZjJhT2NQT08wOUcwdnEyVk8tUkhlN0pzRldZVmZwbGxsU3BucGs5MGZEeFNYQWVwVUdZR0U2TjhPajlyc3phQzZEVHhrcW1vOXY1dzZ3T0hiMUdzRQ?oc=5",
-      "published": "2026-11-30T10:35:46Z"
     },
     {
       "title": "Amazon takes on Microsoft with new AI-powered office apps",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T15:18:21Z",
+    "fetched_at": "2026-11-30T16:18:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
