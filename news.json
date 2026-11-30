@@ -1,14 +1,8 @@
 {
-  "fetched_at": "2026-11-30T08:18:38Z",
+  "fetched_at": "2026-11-30T09:18:25Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
-    {
-      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, spreadsheets and slides",
-      "source": "GeekWire",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0swc0dQdmNiYkIxR0ZGME9kUjRvTUtGMk4tSXp3QmlYU1NvekdMZEZKc1FoSERTb0xMZU1hSDBEQV9KcXp5RTFDRUE3aTRHTS1mcGNiSFVKd3piVVhyMWt3ZDhoX0tIbjBOVDdZeTYzcFNfeGxoSmlsRFJUcE1SMVlacm50VFhVT0kycDRuS3hQWmwzc2I2NzV1TndYV3gyWFNlVVNHWURVLTNXd2ptenBIdkxRb1o5ZUl5U1BLdnVCYzBzVDZR?oc=5",
-      "published": "2026-11-30T08:04:34Z"
-    },
     {
       "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
       "source": "CNBC",
@@ -28,12 +22,6 @@
       "published": "2026-11-30T05:12:28Z"
     },
     {
-      "title": "Allstate Joins Expanding List of Companies Suffering Outages",
-      "source": "NTD News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOako4UE1oUE1femYzSWlPS1ZERkx6X1RWczFWZ0cxZGlzQm5oaEZ6NnZXMnVDSmpWZ2ttWWJCdHd5Q3N6dm1aU1hNQkJ1Q05LSTRIeS11STN3MWlsTXBvU3Faa2I1MFVBbjZZSVdLVUNPeHh6emZzMWhjQXNZdG1CWXhoWVZ0MF9jNWl5NG1fYnZxOGdTSXRvYQ?oc=5",
-      "published": "2026-11-30T03:34:10Z"
-    },
-    {
       "title": "Here Are Warning Signs As Scammers Exploit Wave Of Tech Outages",
       "source": "DailyVoice.com",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXVSd3FqdWZqZWhBOVVNdGNyWEtXV3VxbDR5d25RNVE3SGNtVlhmLVl2ZVZ0bExnbzdWZHZLdFRuWk9rbkFHUVA5OTNSQUJ0Mm9HUFhXTkNrSkdZSXJNU3F1WEFmYXNMd00xVGJwT2E5Nlk1THkzSE52RzJaMU1QY2M0ZGlHa3E5Y2x2azdHTkJOWmJUWlE?oc=5",
@@ -47,8 +35,8 @@
     },
     {
       "title": "Operational Risk to Australian Financial System Rising, RBA Says",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXVlQy0tUE16QlFxdUZaSmV2ZEVLVUQxaGVLeEZ5SldSZzBjdDhrVFBhaUFHTFhScVQ0eVNJYkZhcnFkZkVSX3ZpWWNoam1JRGFFb2JEZE9nelYtbzlYR1o4SWFzb1RRVGFWZFJ4RmdURDdKQXNGS1RTVlJOZnZjdGJBRXE3WW50dHZVUGNlZGljYUxTTVZ5dGtyN1Q3UmNKSUh4WEVMRmNYRTAtMXc?oc=5",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19vdk9UUDZjMkktSFRna0p5ZVA4dWtKcjk0VnNqN0FqVWtUdUFobDBTZUVVRTRfYkhVaHJRcEZrYTVSM2IzUmx5ejhBYm9UVFczb2wybDZJSVVoYjRfOHBLVUJxRUFKMXc4bmI4dGxrVUpsajgwTjVCUzlBZ2pBR01ubWdXQUwwU29XVWJkNTZOS1dvQ3BwTS1ZVjBhaHNqOEx1UDNmTFRLNThpdUVudDYtbUM?oc=5",
       "published": "2026-11-30T02:20:00Z"
     },
     {
@@ -76,26 +64,38 @@
       "published": "2026-11-29T19:45:00Z"
     },
     {
-      "title": "More than 8,000 MLGW customers without power Sunday afternoon",
-      "source": "FOX13 Memphis",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUkJVNDNuSUR6WGNjblItRlQwcjRVZWJHTFZrcFA2Zk1nYkd5dzNueG15TjhrVURwWFRiS3QxVmtQcml0TEJpYmlGbUtxVFVpOHFKN3VDRGRLczdSVElZZ0UxZVI1S0NWcmNVTmxQa3VLdnQxd3R2SFZ1SEd1NUY5WU9XOUNxN1NSVm9WODVjVjFoSzZueHBCVVQ0RGlMMWVSclZtWnNOUkRfRHE2M25QQ0NVTVhadkFBaDdaX093UTBxWUFyNm1qUk5aajlIdVMtOEhTc0JONXotUHdOcnc?oc=5",
-      "published": "2026-11-29T19:44:00Z"
+      "title": "Allstate Tech Outage Disrupts Thanksgiving Roadside Assistance",
+      "source": "Dosya Haber",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1BxNjFGRmw3bzc2dEtScmRTbGtFeXBpUmpTYUthQWl6RzRpV3VkU3N3Z0QzRHQteHNmV3VudmFWVlhiOXhfTl9TMHBLZHhyS0NBSVEwa3hVclZJZUJyZkVpM2tTX0xVajhVblh4Nmp1NzkydWpfanZqUXdHdmZzSHdVZklqRnVRT0VvbV94YUhIdFhnMC1ZT3NiWlQ0SVBHSmxUekhZaHY?oc=5",
+      "published": "2026-11-29T11:45:47Z"
     },
     {
-      "title": "An almost perfect weekend for GABBA in Cadiz League",
-      "source": "Gibraltar Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcnd5aWlfcnVwOUV6bFdZODBKRXBkdTJ3a2hhMjRWN3E3Y0VBU1hWdFYxSTVZRHcwREV3dFA3cF9NU18wbkZKSUt5TEFMMzFNZnZGUDhjLVdyZXEwZDRfNnpQbWhuYldfbk5UTm8tTmpKVzdjRzZQSnJ3bElKV3ZZS1A2UQ?oc=5",
-      "published": "2026-11-29T18:26:02Z"
+      "title": "@TimbersFC vs. @FCDallas went down to PKs\ud83d\ude31\ud83d\udc40 // @AudiUSA MLS Cup Playoffs",
+      "source": "GhanaSoccernet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGwzbWc2aFJOV25kNkhtc1BfY0QzcldCSTFIU3FtWGo1OXVuVnNCd05zUWFyMGo3dzhoNE1LejVpRy1hdzY3eTlPLUFHcFl0Z1RjY0hYbzBFM0FYTmxud2F4Z2ZPSFpIQW0wR3hxTk9Oa2I3YnZxei0xVFRaSkc4YjVzenlEcUJIeFo5dFpKelIxYU92bk41MUZlUVVkN3Rj?oc=5",
+      "published": "2026-11-29T10:04:09Z"
     },
     {
-      "title": "6 Downsides Of Switching From Microsoft To Google",
-      "source": "Engadget",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG1vZVZnTXRaOWlHNFdLa1A4WnVfakxJb1BYSDVlZWZTVnl3eWI4aktoMGNPZ0JCNjlYdnJTdGNGVEVfUWV2bEp3Y3I5UEpYRGxrTlhUWVdRa2RuS3VFV21VSGtVYnZTb214RGNwSzlEU3ZLMmd5TUtxSmVjSW5aUE5JVjc?oc=5",
-      "published": "2026-11-29T14:15:00Z"
+      "title": "Grindr, Sniffies down due to the Cloudflare outage",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWS1IdHh1Xzl3aGEwRWd2WEtyVE5heW0xQmdhT0JWQ1NCTTMwS0VzQWNKb1E1NURqeEpkMFFWMWcyTWRPQ0Rzc3k3d2ZWRUtvSnd3b05hMmYwY09BbDVwU2RveEJzeC11c3RuT1NSeFkybTZORnlxQlJacy1iN1Y4M0Jva3dZaE5LWWdN?oc=5",
+      "published": "2026-11-29T10:00:00Z"
+    },
+    {
+      "title": "Delta Outage Delays 1,000+ Flights: What Fliers Should Do",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlo2VkxvU1VfblUwZjBJdXlicXVRVnFnazE4bzlhbnFHUl9YUW03TXZSY19yVzV1b050Q3BwcUxyYW0zclNVVFNfQ0pEbnRuQU11UkxMZ2ZIdFpaU0VSSFVZVWpXZzhMYk5UcktQeXVmNExNMXNVRkpMT3ZCOTJsLVhtME9GWUwtQk1rdXhKVQ?oc=5",
+      "published": "2026-11-29T09:59:35Z"
+    },
+    {
+      "title": "Why Scottish teachers look beyond \u2018fine\u2019 to spot when a child is struggling",
+      "source": "Greenock Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTRmTGZiUGFndUV2OXJCTENPdlIzZE9QeDA4NGpkMjBuWENEeUc4WDdWZ3AxamdxV1RWeExoRlBFQ29PdmR5bEFmX09RY0g0QVo3NGpvRnhqVDY2Wm55LTgxTWJLWmQwUEViUG9XNFFqSDFVUWo3cm5oR1ZRZWlFR2I4Ry10Qkp6YnBzUXJaWEs1bVR5X1FpSmNmdzN2UTFyN0E?oc=5",
+      "published": "2026-11-29T07:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T08:18:38Z",
+    "fetched_at": "2026-11-30T09:18:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
