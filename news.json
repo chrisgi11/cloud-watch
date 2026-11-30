@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T06:18:02Z",
+  "fetched_at": "2026-11-30T07:18:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "Telecompaper",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVYyVTBqQ1NzX2NGRktmWDYyaS1xVXZJb1BtRkRLLVVyUTRiUUZlVVdxMDZXVjNyR29YeThibHFwcW1YOWxvU2hEUVp3OVMwOHJfMUNrOTZGbzZjeVVRdEU4MWk2V3FJQm5XRTMzTzVUOU5JeVl2SHp5c1NLdGhsRzZSRHZxNzRFRldWX1VtOEJoSmdwcUVBN1pqNmpQc2Y3RDJJUFFjWEpEZjZzV2c?oc=5",
       "published": "2026-11-30T05:12:28Z"
-    },
-    {
-      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "published": "2026-11-30T03:09:39Z"
     },
     {
       "title": "Here Are Warning Signs As Scammers Exploit Wave Of Tech Outages",
@@ -26,6 +20,12 @@
       "source": "INDIA New England News",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
       "published": "2026-11-30T02:29:41Z"
+    },
+    {
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19vdk9UUDZjMkktSFRna0p5ZVA4dWtKcjk0VnNqN0FqVWtUdUFobDBTZUVVRTRfYkhVaHJRcEZrYTVSM2IzUmx5ejhBYm9UVFczb2wybDZJSVVoYjRfOHBLVUJxRUFKMXc4bmI4dGxrVUpsajgwTjVCUzlBZ2pBR01ubWdXQUwwU29XVWJkNTZOS1dvQ3BwTS1ZVjBhaHNqOEx1UDNmTFRLNThpdUVudDYtbUM?oc=5",
+      "published": "2026-11-30T02:20:00Z"
     },
     {
       "title": "Microsoft\u2019s reported \u2018Code Red\u2019 sets a one-hour recovery goal after a 24-hour reality check",
@@ -50,6 +50,12 @@
       "source": "CBS News",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGFlMzY3SnlZeEFwajBmS2E5dFhMQ1VjeE5TWUpMckV4SGtibmllMzQtbW5JWGxTclF4ZUJmbUtiT2lxYW4yb1A0a1NsVjYxYUhuOTk1TGtlVUl0QXBQWkJGTVRPZmIySHExME9GVGJoRTlZeVM4eVlIejlPMDlnVk5HTFo5S3hHQ1U4d1FXX3JONFhWQkhJWXVLekl1MWVHcm5TRktjMXFDNkhXRFR2Tw?oc=5",
       "published": "2026-11-29T19:45:00Z"
+    },
+    {
+      "title": "More than 8,000 MLGW customers without power Sunday afternoon",
+      "source": "FOX13 Memphis",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUkJVNDNuSUR6WGNjblItRlQwcjRVZWJHTFZrcFA2Zk1nYkd5dzNueG15TjhrVURwWFRiS3QxVmtQcml0TEJpYmlGbUtxVFVpOHFKN3VDRGRLczdSVElZZ0UxZVI1S0NWcmNVTmxQa3VLdnQxd3R2SFZ1SEd1NUY5WU9XOUNxN1NSVm9WODVjVjFoSzZueHBCVVQ0RGlMMWVSclZtWnNOUkRfRHE2M25QQ0NVTVhadkFBaDdaX093UTBxWUFyNm1qUk5aajlIdVMtOEhTc0JONXotUHdOcnc?oc=5",
+      "published": "2026-11-29T19:44:00Z"
     },
     {
       "title": "Allstate Tech Outage Disrupts Thanksgiving Roadside Assistance",
@@ -86,16 +92,10 @@
       "source": "The420",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZi1VeDhTOXBIR3NIYjJFeUpudUJKZzBNRm5VUGtTQW9OazJfTnRwcVdIT3NubzZrZXMyZ3VjeUp4M21qXzhNUXJpZmNZYXdqWXUzdEtfekdEcG5TT29LVg?oc=5",
       "published": "2026-11-29T05:18:04Z"
-    },
-    {
-      "title": "Microsoft outage raises uncomfortable questions about business reliance on Big Tech",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVkwY0VXckx4clllNllTVXRYNHYtY1lTbFFicjF1RzZjMV9pWVVoeV9YOFhZdkhjOW9SNllPbVRITDhpVE1CeG9rNjZJM1ExTkxwQ3pydFUyYk1IS3Z3Q2oxVTdHZjdvYUphRHhzX2ZJdHhBLWRqck9wRUVYeEZGVHFfaHVabXhvVHdNYWdzS21WZU9yVGRXQkVyWUZBMW1fek8yTHNpVndpWEk2VUJWWldicHR1YXVzTHRRTlBwajZNaUxnTTBtNGVR?oc=5",
-      "published": "2026-11-29T02:54:06Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T06:18:02Z",
+    "fetched_at": "2026-11-30T07:18:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
