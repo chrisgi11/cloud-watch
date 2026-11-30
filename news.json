@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-11-30T13:18:05Z",
+  "fetched_at": "2026-11-30T14:18:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "RBA Warns AI and Cyber Risks Threaten Australian Financial System",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WYU5oaW0tclBKeVJ4Y2Y4ZFVrbEhjb0NZaGtZOElNSU1pVU1fbGUySGVkVXhZVDQ5U1BkSUVnTVE3MzVLOUZBdnVfMVVhMkFGY0x4SVF4S2JhU0xxMzg5SU8tVEFKVUk?oc=5",
+      "published": "2026-11-30T14:07:46Z"
+    },
+    {
+      "title": "RBA Warns AI and Cyber Threats Raise Financial Risks",
+      "source": "Peradaban.id",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tUkJLRWQtQWE1ZlVERmpDVkJuMHRDejVvMUdsX0Vidk1iYWRCS3JaZWhNVTlxU1FuTDRnYVoxbDRGV1BrSGVxWHVCb2FRSGU4N0x1aDdRdk9CN0NqdENzMllB?oc=5",
+      "published": "2026-11-30T14:00:26Z"
+    },
+    {
+      "title": "Does Anthropic's Claude Chatbot Sabotage Users?",
+      "source": "Tempo.co English",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekdDQW9PZU5paHgwM2FhWXcxN1ZIbUVab0l1SGVVb3pTVzBDSS1jR1l0c3FfX3QwNnZFVk4yTmJKaTlVSkpBaG1YQW9UeVBmdzB3X055MTFxSzBOYUlua1ZMS0dCUWV0MFNYaXZDZDhyaXdmMWN1cFdPTHIxREtaTUhha1E?oc=5",
+      "published": "2026-11-30T13:35:09Z"
+    },
     {
       "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
       "source": "Yahoo! Finance Canada",
@@ -22,10 +40,10 @@
       "published": "2026-11-30T12:08:47Z"
     },
     {
-      "title": "Amazon launches Quick Docs, Sheets and Slides to challenge Microsoft Word, Excel and PowerPoint in AI era | Hindustan Times",
-      "source": "Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdmk1UXVHMkstNlFtUndpNjdIV3Y2ZUFfTk9Kc1JhT0RldFE2NHd0NGw3bTlkdVVFNDE5cC1zN3FfZkpYT2h2ZmplUUhTZmZyNXVPeUY0VS1kQnB2MjJ5cWxOVFFVZWtjWVhHS1NzTVROMGZ0T0g5RE9lc3hLbWZ4TlFNN19DbjlzeE9nWUVUTFRMYU9KSU8tMjNhTzFiM2xKODZqbHNnZXpTQTMxcnRuRGtFbGRGUWZfMEcyenoxM1FaUFRCRmpiWnpKajhZU1lSQjNtc2pYRDd1c05mNS1hb3NzOWNCYzdTX0hzb3VxVnZOM2lUUm9LYmt6MU50bnVJcWZnS9IBigJBVV95cUxQWFc1d2NpSy1GYmZYRVREVk1iNHRrYUxRZUVVMjVkLWs5dDRjS3dQOEhvTzhCRG9hczlZaFF5LWNDcDlkTVBOYzFraUR0bE9Uejk3Um1sLVBSVTd2NU9lRjRkallJLWxRRHlKODQzSE5zS2dfWGEtaFpsUS03elAyNjhienpOY0pIcVljalpZQlY5N0FadUtSOW9ocDN5ZDJLbERicl9BQWNNdXl2STFUbDY3RFIteXpCZkJSQXhybndlODdjLTdFSzBGUURPcEdRQkZFRzdlbER6S2tHNWQtemVvdkJqRjlkcW13a0VyVXRoZko2d2IyZjZmWnAxSU5VOTBjbTJNZ2tWUQ?oc=5",
-      "published": "2026-11-30T11:36:44Z"
+      "title": "Weekly Recap: Azure and revenue growth and one-hour security fixes",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdU1feV9GaEpNT25sbFYzZGhUdDgtdTdFTmpEOVlVdzdseEhJekViWG1hSXNuTXN3MkNJRkFKMzJtZ0xmVnNHZEM0TGk0Y3V0bV9OaDdfUTIyeGt3NTNKSFRoT0VIVXhhTml1bTVGZnVhbmdkMGRhRmZFanZIMmU2Ukh0S3dDSTNuNUN6dkVBakxfZVpaQjRXc3pnTHVkdTVKWkRyS2EwNGxwd0xva2k3eV9QM0pWOHV6MjlnbDh3bzF0cXNqQ2c?oc=5",
+      "published": "2026-11-30T11:00:00Z"
     },
     {
       "title": "Cook County court clerk\u2019s office switches to paper-only operations after cyber incident",
@@ -64,12 +82,6 @@
       "published": "2026-11-30T08:49:27Z"
     },
     {
-      "title": "The hidden systemic threat: Third-party concentration risk in credit unions",
-      "source": "CUInsight",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTkyUVBpTVY1WlVMVG9xbTRvNmU3SG5EaXRFc3VTNS1rbEtUYkNGWHlMSWgwazVVTGRfLUJCRE5HcGNFSjJQZlZjTkN1WVhRRE9FMW1EVnFlaXAzdkFodVFPZG1ESXJkZk1IWFhaUXVxMW5Vcm5hbGpZei1udF9VcGM0RUFWbXgyZ2FUaG5Tb0Vfemk1OUZMRnhpTENSZlhxYWRn?oc=5",
-      "published": "2026-11-30T08:36:55Z"
-    },
-    {
       "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
       "source": "GeekWire",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0swc0dQdmNiYkIxR0ZGME9kUjRvTUtGMk4tSXp3QmlYU1NvekdMZEZKc1FoSERTb0xMZU1hSDBEQV9KcXp5RTFDRUE3aTRHTS1mcGNiSFVKd3piVVhyMWt3ZDhoX0tIbjBOVDdZeTYzcFNfeGxoSmlsRFJUcE1SMVlacm50VFhVT0kycDRuS3hQWmwzc2I2NzV1TndYV3gyWFNlVVNHWURVLTNXd2ptenBIdkxRb1o5ZUl5U1BLdnVCYzBzVDZR?oc=5",
@@ -80,22 +92,10 @@
       "source": "CNBC",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5",
       "published": "2026-11-30T08:01:01Z"
-    },
-    {
-      "title": "The NSA patched a PHP bug officials say AI found. Its classified network went down for four days.",
-      "source": "Webcoda",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmd2YlpGZjBmcDlFTzlMaFNibjFPNm0yZTZRZk9ibjJ0clh6aEd6MDNLT0ZXWEIyam9BRzZiMWN5WUxIdzlkSmtWZlU2ZklZekZxVG1HWmJMWFM2T25UX2QyNzJoQi1GbzljNmozeUUzXzQtYUZXczF5eF9kZUtPMFJXRnRVMHVvb1ZkOVJvdVkzT3dhdXFsQw?oc=5",
-      "published": "2026-11-30T07:40:17Z"
-    },
-    {
-      "title": "DTA leads Australian govt contractual response to Microsoft outage",
-      "source": "Telecompaper",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVYyVTBqQ1NzX2NGRktmWDYyaS1xVXZJb1BtRkRLLVVyUTRiUUZlVVdxMDZXVjNyR29YeThibHFwcW1YOWxvU2hEUVp3OVMwOHJfMUNrOTZGbzZjeVVRdEU4MWk2V3FJQm5XRTMzTzVUOU5JeVl2SHp5c1NLdGhsRzZSRHZxNzRFRldWX1VtOEJoSmdwcUVBN1pqNmpQc2Y3RDJJUFFjWEpEZjZzV2c?oc=5",
-      "published": "2026-11-30T05:15:11Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T13:18:05Z",
+    "fetched_at": "2026-11-30T14:18:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
