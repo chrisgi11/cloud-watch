@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-11-30T20:18:22Z",
+  "fetched_at": "2026-11-30T21:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "SignalTuner Launches Microsoft Teams App to Help Users Fix Meeting Connectivity Issues",
+      "source": "The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRXlfY1lnOV9OcDdmVm5lcElrcXY5QWtEVjlFYmFUNVp5UVFhSzJ0dWp2NjlJdmpMVERzdnhFcVhub2xjeGF1LVZEd2twbDBtdXptNkdmR1RmQ2h0WlZfMFpmRG5LVFA2Rjl6MVhaa3FKcHo4QU80ZVNKZ1ZNUjdEMl9GNUVidW5MX2ZaQk9iVWtYTEFWd1dTbFZ0cEJGTjhJOVRzdTc3MUZlRzJnQXJGdUNXT3J6UHlwWV9RcHc3UWVkRk0teF9KaG9VQWxnQ053M09UYXNiTnN2LVIwUHdkbHBn?oc=5",
+      "published": "2026-11-30T20:01:32Z"
+    },
     {
       "title": "\"This was a mistake on our part\": Google wrongly locked someone out of Gmail, and a former Satya Nadella advisor warns \"one mistake can lead to everything being locked out everywhere\"",
       "source": "Windows Latest",
@@ -40,6 +46,12 @@
       "published": "2026-11-30T14:20:49Z"
     },
     {
+      "title": "AWS Takes On Microsoft Office With AI-Native Quick Docs, Sheets, Slides",
+      "source": "SQ Magazine",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
+      "published": "2026-11-30T12:34:57Z"
+    },
+    {
       "title": "Here's what Downdetector actually reports when there's an outage",
       "source": "SFGATE",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQXlxMVdSSGUtTWh5aER0Y1N3eG10VldtZUpWTGVuVEQ0TnlTS0tzUF9ZakxjMDg0eENiRVJGOFY5aVJJWnpvNm9HbVc2N1lVVjRyUk44d0ItbkJHN2RUM3ZLZ0lxdHpZSXBjOVB3VnlHbDRqbkRXSQ?oc=5",
@@ -48,8 +60,14 @@
     {
       "title": "Weekly Recap: Azure and revenue growth and one-hour security fixes",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3U3d2JBQ0N1SDdSMkJTMm1aOGllWmY3LWVRSmo1c3ExdjdnbDRyaE9RVXotaUJ6T0dPWDg1NWFMNVlTRjlQS21OOFFERGtGeGRsZjZCR2NvQnMySTJvTjBrWFkweUdBQXhCYWR0SVQydzVRaVhfZnlNbFU0SGd1ZzBKZ1ZCZk9JUVNpV3ZxSFMxU3dTbGV5SjY5R3Y0UXE2YktIM0lmMjNZWFJoelJLYnIwbEQxdzBmSVRvMDNsU0syWUQw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdU1feV9GaEpNT25sbFYzZGhUdDgtdTdFTmpEOVlVdzdseEhJekViWG1hSXNuTXN3MkNJRkFKMzJtZ0xmVnNHZEM0TGk0Y3V0bV9OaDdfUTIyeGt3NTNKSFRoT0VIVXhhTml1bTVGZnVhbmdkMGRhRmZFanZIMmU2Ukh0S3dDSTNuNUN6dkVBakxfZVpaQjRXc3pnTHVkdTVKWkRyS2EwNGxwd0xva2k3eV9QM0pWOHV6MjlnbDh3bzF0cXNqQ2c?oc=5",
       "published": "2026-11-30T11:00:00Z"
+    },
+    {
+      "title": "Microsoft Fixes Word, Excel, and Outlook Bug: How to Update",
+      "source": "TechRepublic",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMl9tTHdyXzVISlk2UHpGX1lmUDhqQlRJcXBLdktGcTlwbndEQjBDdDJBb2pGZ3J4Y2o2eWNRMFRZOEhzdjEtWGlidXN3Tml2TTRDbFhpbG1YZl9UekRsX0RUZzdjMVozUGpWejl1MEg5blVvWFRzVjVpWHZ5VGZqOVdYc3drWHM?oc=5",
+      "published": "2026-11-30T10:27:08Z"
     },
     {
       "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
@@ -70,32 +88,14 @@
       "published": "2026-11-30T05:12:28Z"
     },
     {
-      "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
-      "source": "INDIA New England News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
-      "published": "2026-11-30T02:29:41Z"
-    },
-    {
       "title": "Google, OpenAI, Microsoft declare 'Code Red' for varied crises",
       "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUdIBqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUQ?oc=5",
-      "published": "2026-11-29T23:31:18Z"
-    },
-    {
-      "title": "Allstate Restricts Some Services After Outage",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVklRem8yV1Q1QzdPcVZTcFpnMi1pZUVvS0NlYzlTZ2hhTEI1bUlEdmpvazNlb04tUlhTNTN1bTY1TkN6Y051aWtxZ0xNQWs4cS1yQzZBY1RJS0xDenFMYWhBcjNzRE03N0JqbW5xZlBiU1RJcHNqX3pGQWNfUlBtX0RFYWlfR3FDZEE?oc=5",
-      "published": "2026-11-29T20:33:46Z"
-    },
-    {
-      "title": "Cook County Circuit Court Clerk hit with service disruption after cybersecurity incident",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGFlMzY3SnlZeEFwajBmS2E5dFhMQ1VjeE5TWUpMckV4SGtibmllMzQtbW5JWGxTclF4ZUJmbUtiT2lxYW4yb1A0a1NsVjYxYUhuOTk1TGtlVUl0QXBQWkJGTVRPZmIySHExME9GVGJoRTlZeVM4eVlIejlPMDlnVk5HTFo5S3hHQ1U4d1FXX3JONFhWQkhJWXVLekl1MWVHcm5TRktjMXFDNkhXRFR2Tw?oc=5",
-      "published": "2026-11-29T19:45:00Z"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDNwbUhkQWJXSWNIdDF2R1lJLVlETkRNX29MYXo5OXB0dDEtaWU0THBtdkdZUmZKYmlmS0JoazlGWlU0Uk5HM3FydkRDTHF6bmNuLWxkR01HdDZxMkZyUlkxYlRveE1GU1V2QjQ2LVg0N2ZNOWpLU1QzMlJyMHF4QU92dWt4Q3BNWC11RlNVLVMtUERYWVRuZHVWQkFUYWpkR2RRQ9IBqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUQ?oc=5",
+      "published": "2026-11-30T02:35:54Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T20:18:22Z",
+    "fetched_at": "2026-11-30T21:17:57Z",
     "items": [],
     "debug": {
       "bytes": 498,
