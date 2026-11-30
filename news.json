@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-11-30T11:18:30Z",
+  "fetched_at": "2026-11-30T12:18:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Here's what Downdetector actually reports when there's an outage",
+      "source": "SFGATE",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQXlxMVdSSGUtTWh5aER0Y1N3eG10VldtZUpWTGVuVEQ0TnlTS0tzUF9ZakxjMDg0eENiRVJGOFY5aVJJWnpvNm9HbVc2N1lVVjRyUk44d0ItbkJHN2RUM3ZLZ0lxdHpZSXBjOVB3VnlHbDRqbkRXSQ?oc=5",
+      "published": "2026-11-30T12:08:44Z"
+    },
     {
       "title": "HSBC down: Banking app not working on payday",
       "source": "Yahoo Finance UK",
@@ -32,12 +38,6 @@
       "source": "Telecompaper",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVYyVTBqQ1NzX2NGRktmWDYyaS1xVXZJb1BtRkRLLVVyUTRiUUZlVVdxMDZXVjNyR29YeThibHFwcW1YOWxvU2hEUVp3OVMwOHJfMUNrOTZGbzZjeVVRdEU4MWk2V3FJQm5XRTMzTzVUOU5JeVl2SHp5c1NLdGhsRzZSRHZxNzRFRldWX1VtOEJoSmdwcUVBN1pqNmpQc2Y3RDJJUFFjWEpEZjZzV2c?oc=5",
       "published": "2026-11-30T05:15:11Z"
-    },
-    {
-      "title": "Here Are Warning Signs As Scammers Exploit Wave Of Tech Outages",
-      "source": "DailyVoice.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXVSd3FqdWZqZWhBOVVNdGNyWEtXV3VxbDR5d25RNVE3SGNtVlhmLVl2ZVZ0bExnbzdWZHZLdFRuWk9rbkFHUVA5OTNSQUJ0Mm9HUFhXTkNrSkdZSXJNU3F1WEFmYXNMd00xVGJwT2E5Nlk1THkzSE52RzJaMU1QY2M0ZGlHa3E5Y2x2azdHTkJOWmJUWlE?oc=5",
-      "published": "2026-11-30T03:02:10Z"
     },
     {
       "title": "Microsoft Blames Software Flaw, Traffic Surge and Reduced Capacity for Global Microsoft 365 Outage",
@@ -76,6 +76,12 @@
       "published": "2026-11-29T11:45:47Z"
     },
     {
+      "title": "@TimbersFC vs. @FCDallas went down to PKs\ud83d\ude31\ud83d\udc40 // @AudiUSA MLS Cup Playoffs",
+      "source": "GhanaSoccernet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGwzbWc2aFJOV25kNkhtc1BfY0QzcldCSTFIU3FtWGo1OXVuVnNCd05zUWFyMGo3dzhoNE1LejVpRy1hdzY3eTlPLUFHcFl0Z1RjY0hYbzBFM0FYTmxud2F4Z2ZPSFpIQW0wR3hxTk9Oa2I3YnZxei0xVFRaSkc4YjVzenlEcUJIeFo5dFpKelIxYU92bk41MUZlUVVkN3Rj?oc=5",
+      "published": "2026-11-29T10:04:09Z"
+    },
+    {
       "title": "Grindr, Sniffies down due to the Cloudflare outage",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWS1IdHh1Xzl3aGEwRWd2WEtyVE5heW0xQmdhT0JWQ1NCTTMwS0VzQWNKb1E1NURqeEpkMFFWMWcyTWRPQ0Rzc3k3d2ZWRUtvSnd3b05hMmYwY09BbDVwU2RveEJzeC11c3RuT1NSeFkybTZORnlxQlJacy1iN1Y4M0Jva3dZaE5LWWdN?oc=5",
@@ -86,16 +92,10 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlo2VkxvU1VfblUwZjBJdXlicXVRVnFnazE4bzlhbnFHUl9YUW03TXZSY19yVzV1b050Q3BwcUxyYW0zclNVVFNfQ0pEbnRuQU11UkxMZ2ZIdFpaU0VSSFVZVWpXZzhMYk5UcktQeXVmNExNMXNVRkpMT3ZCOTJsLVhtME9GWUwtQk1rdXhKVQ?oc=5",
       "published": "2026-11-29T09:59:35Z"
-    },
-    {
-      "title": "Why Scottish teachers look beyond \u2018fine\u2019 to spot when a child is struggling",
-      "source": "Greenock Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTRmTGZiUGFndUV2OXJCTENPdlIzZE9QeDA4NGpkMjBuWENEeUc4WDdWZ3AxamdxV1RWeExoRlBFQ29PdmR5bEFmX09RY0g0QVo3NGpvRnhqVDY2Wm55LTgxTWJLWmQwUEViUG9XNFFqSDFVUWo3cm5oR1ZRZWlFR2I4Ry10Qkp6YnBzUXJaWEs1bVR5X1FpSmNmdzN2UTFyN0E?oc=5",
-      "published": "2026-11-29T07:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T11:18:31Z",
+    "fetched_at": "2026-11-30T12:18:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
