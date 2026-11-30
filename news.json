@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T03:18:02Z",
+  "fetched_at": "2026-11-30T04:17:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "INDIA New England News",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5",
       "published": "2026-11-30T02:29:41Z"
+    },
+    {
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19vdk9UUDZjMkktSFRna0p5ZVA4dWtKcjk0VnNqN0FqVWtUdUFobDBTZUVVRTRfYkhVaHJRcEZrYTVSM2IzUmx5ejhBYm9UVFczb2wybDZJSVVoYjRfOHBLVUJxRUFKMXc4bmI4dGxrVUpsajgwTjVCUzlBZ2pBR01ubWdXQUwwU29XVWJkNTZOS1dvQ3BwTS1ZVjBhaHNqOEx1UDNmTFRLNThpdUVudDYtbUM?oc=5",
+      "published": "2026-11-30T02:20:00Z"
     },
     {
       "title": "Microsoft\u2019s reported \u2018Code Red\u2019 sets a one-hour recovery goal after a 24-hour reality check",
@@ -44,12 +50,6 @@
       "source": "Dosya Haber",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1BxNjFGRmw3bzc2dEtScmRTbGtFeXBpUmpTYUthQWl6RzRpV3VkU3N3Z0QzRHQteHNmV3VudmFWVlhiOXhfTl9TMHBLZHhyS0NBSVEwa3hVclZJZUJyZkVpM2tTX0xVajhVblh4Nmp1NzkydWpfanZqUXdHdmZzSHdVZklqRnVRT0VvbV94YUhIdFhnMC1ZT3NiWlQ0SVBHSmxUekhZaHY?oc=5",
       "published": "2026-11-29T11:45:47Z"
-    },
-    {
-      "title": "@TimbersFC vs. @FCDallas went down to PKs\ud83d\ude31\ud83d\udc40 // @AudiUSA MLS Cup Playoffs",
-      "source": "GhanaSoccernet",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGwzbWc2aFJOV25kNkhtc1BfY0QzcldCSTFIU3FtWGo1OXVuVnNCd05zUWFyMGo3dzhoNE1LejVpRy1hdzY3eTlPLUFHcFl0Z1RjY0hYbzBFM0FYTmxud2F4Z2ZPSFpIQW0wR3hxTk9Oa2I3YnZxei0xVFRaSkc4YjVzenlEcUJIeFo5dFpKelIxYU92bk41MUZlUVVkN3Rj?oc=5",
-      "published": "2026-11-29T10:04:09Z"
     },
     {
       "title": "Delta Outage Delays 1,000+ Flights: What Fliers Should Do",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T03:18:02Z",
+    "fetched_at": "2026-11-30T04:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
