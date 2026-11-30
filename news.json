@@ -1,8 +1,32 @@
 {
-  "fetched_at": "2026-11-30T16:18:29Z",
+  "fetched_at": "2026-11-30T17:17:59Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Regulators and Businesses Draw New Lines on Surveillance Pricing",
+      "source": "JD Supra",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUks4SXI5YS15aURoQUFzMmFZNkdQRElQR0p4WHNBaVN4R21QX3ViY0J2Q19xUlc2V1F6SFlqakpuSGczSDJUQW1hTEgwcEotMHEyVTdfekM1Vy1DSzJJU2NDVHg0S3VKeXlMV3ZSOHl1aEpqZnpUZ2ljaHhZeU5pdnFjRQ?oc=5",
+      "published": "2026-11-30T16:48:09Z"
+    },
+    {
+      "title": "Bluesky Down? Users Report Outage Spike 13 Times While Status Page Still Shows All Systems Up",
+      "source": "International Business Times Australia",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BUUlJVi1VWURDcmcwMm1mY2xLWDNBalNSWWVSUlkzN0NYcG1wMS15Nnk3blUzTG4za0R2cDZNT1hWNHZxWlc4ZlI4Y1RvdFF3Z3ZKc2FKTVM1QXFpcU9OWkl3bnNKczM3TFRqZkl5a2pfbndtOVBR?oc=5",
+      "published": "2026-11-30T16:37:48Z"
+    },
+    {
+      "title": "NeuBird\u2019s AI agent can now join your outage call and run the response",
+      "source": "The Next Web",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tX0FfY2FVcVkxcmFXUi05MFBidWtlSWdMX01NQlhQTnhFV0ZQMVlfN2lrV2ZpY2t1dEZBSExBdXlUbk9BY1ppa3R4QThYS1BiRVQ0NzVmMFY4MFR5Smg5RXpaNE1YdXBySDhaTzBJV0phOUc0ajMtd05QUGU?oc=5",
+      "published": "2026-11-30T16:25:25Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Access, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORDBVLWJlX2cxZG1wWlQ1QUZtZDQwSTJuN3A5RmQzQmNPMDdzVlE3RDhhakVJMjVhMlJZUzRWMFhsOXJFQjZocV9XeEdxV0w0Y0tTV2pZaWVEM0xydWQ4b283eUVSeUJVRnBBVWpacFoxUmh3eHRlTThFeVZkOUR4Umh0R3dqek10VU9oR3RqLTU5VU91UGlkSHBsZl9fRHNFZS1UbkdjOXdUbEowLTR3LVNvRWJjRG1haTV4QzdGX2otYUQ4WGl5ZVY5Z1BsR1Azek5IOEJUbkNIZGpiWk9wNlQ4TkNGT0hGOXN2TF9KRXZMUXBENFVRVEdiVmREWDFVSzNYbHJ6cWZJMHNkMmQxeUJXU3RKdHNOZ2tXcFNxbEFpTk11dkFzQnVzNEh5d2k4RWktelEydzJmcGxVeW1lR0c1ekrSAcoCQVVfeXFMT2huWURDRTVBa3FoeTNfQzRkdEctS3pENFZfV1otUzZBb1lWYmZ2eEFUT0lDYWtfbU5ES3Rnbjk3a2pMT0ZJdVhOVXh6dFYwRWp1M1BOcjExS1Q0T3pySTJtdWxuSE1PMmhidS1fVHZoczlrUjI4NnVLT2RDZzlEZlNlcnd4X1dFMl9PRWszOWRRUXRyNC1wYzFzMG5kbkRFYkFXNWFXMVNic2ZjZUU3NzhkMExyYjIwem5mNFBteWx0cDZlRldJSEtCTDNDQ21LSFUtSU5IZGh5QmZueE02VWk4QzFqRzZhRmdKSDA3cmVja1pxTjNOcTgxazZOd3B1SjNQOXI5RVB1YUNYc2g1ZmU0YmhPbEpqVlpyM2xQWUk3X1JhYTNJVmNfN3ZxTEFNZWNwRGY5c3B2R1RoT1NjVkdFaWcyUk11NXln?oc=5",
+      "published": "2026-11-30T15:42:23Z"
+    },
     {
       "title": "Microsoft 365 Outage Disrupts Outlook, Teams Worldwide",
       "source": "Wisevoter",
@@ -14,12 +38,6 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZm1VLWRJRlhoZlBzQ0hnRFY2OEpydlBwR1QxN2RpTURrT2lhUWUxdWx4dXQtSmFaMG1hQ2tRb3d2LThWaWRYSTl0RDdTeGRmdkEyV0k3cWR4TjB3LW5NakpDZUFGTG5oRkdpTFc0RzI5VWNEWjJGdHo0dzEzT2VDa0IzZkEweFZoN3RRbWJhVQ?oc=5",
       "published": "2026-11-30T15:09:44Z"
-    },
-    {
-      "title": "Ownership changes, AI adoption test data-management",
-      "source": "Asian Hospitality",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbWc1TUw3MjRsUjE3enh2dS05REZvMmFoNm5XNW80ZlVEQndJR2UtbnlJeklzNFFMajk0ZVVnZENSaHJrd050TkNLaEE0UjdNNzlrSUNtd0NJeWpLblIwckdXSzVvRzZ4SUdMMC1wd3NTMHh1ZG5VcWNaRXk4ODVPc3kxUXRvTUR0WFktdA?oc=5",
-      "published": "2026-11-30T14:31:09Z"
     },
     {
       "title": "Microsoft 365 Outage Today: Is Microsoft 365 Not Working in the US? 37% of User Reports Point to Login Problems as Exchange and M365 Admin Center Issues Raise Fresh Concerns | Check Latest Update",
@@ -46,6 +64,12 @@
       "published": "2026-11-30T13:35:09Z"
     },
     {
+      "title": "Cybersecurity Monday: The COVID Moment Is Here",
+      "source": "SemiAnalysis",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcnFDZ2Q1QkpXcVQ5NHZDYTlGQi0xOHRSQXpraW5sU29uRFpSZGZ1bkR4R3d0SzQ0enVGR2VmekFuSFVCN3gxRFI2YlFSdk1TbkVzUFJmeThobVMyelBzaFhJOWxiT3lUdGlWb2pLemVDWEJ1UGdzMDZ5TE4tQTBOWg?oc=5",
+      "published": "2026-11-30T13:22:31Z"
+    },
+    {
       "title": "Amazon Launches AI-Powered Quick Docs, Quick Sheets and Quick Slides to Challenge Microsoft Word, Excel and PowerPoint",
       "source": "Pragativadi",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORV9QN2NuaEhmV1VBems3cE1sd2xtbXYyZ1FDWHFXWWQwYzJaWFVBcHhZVXdJMjdZbktIbjhVbG80SHE0ODkyT2dIUk15dUcyU3hVazhWTDllSkpKX0sxamRiSGQ3SmtzRGNFWV92SlV2YmhyT3NJSS11cDhYa003bTBrbjh1M181OUh2b050T0hDQTE4eERLeWVFM0lSMnZ0YkdHOVZmWUxoc3VSNUZfYzcxVnNrVExKVEZlWnZCZDI5UzJwdGZpdmc0ZEgtczRZWVhHZlcyVVk?oc=5",
@@ -68,34 +92,10 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdU1feV9GaEpNT25sbFYzZGhUdDgtdTdFTmpEOVlVdzdseEhJekViWG1hSXNuTXN3MkNJRkFKMzJtZ0xmVnNHZEM0TGk0Y3V0bV9OaDdfUTIyeGt3NTNKSFRoT0VIVXhhTml1bTVGZnVhbmdkMGRhRmZFanZIMmU2Ukh0S3dDSTNuNUN6dkVBakxfZVpaQjRXc3pnTHVkdTVKWkRyS2EwNGxwd0xva2k3eV9QM0pWOHV6MjlnbDh3bzF0cXNqQ2c?oc=5",
       "published": "2026-11-30T11:00:00Z"
-    },
-    {
-      "title": "Amazon takes on Microsoft with new AI-powered office apps",
-      "source": "NewsBytes",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzhYNGFmMXlYdHdsbkNDdDh6T0FoaC11b2F1UlQ2T0JPbmdVU1VKVVduSGFkMXFSLTZqVVBFaW9hbmNfTFdadHRrSDZ2aWRYR0RncjRiSVR6VVNoNnpoZ3plU1FmTy02ZTZMNDFYdHk3dURnUXJxNkp1aWJFQU41c2EtLWJWT1FUR1R5NXVEdzlDZ3NNZUlaV3FWTlZESWpaZWs1SmFfMWs?oc=5",
-      "published": "2026-11-30T10:27:58Z"
-    },
-    {
-      "title": "Microsoft Fixes Word, Excel, and Outlook Bug: How to Update",
-      "source": "TechRepublic",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMl9tTHdyXzVISlk2UHpGX1lmUDhqQlRJcXBLdktGcTlwbndEQjBDdDJBb2pGZ3J4Y2o2eWNRMFRZOEhzdjEtWGlidXN3Tml2TTRDbFhpbG1YZl9UekRsX0RUZzdjMVozUGpWejl1MEg5blVvWFRzVjVpWHZ5VGZqOVdYc3drWHM?oc=5",
-      "published": "2026-11-30T10:27:08Z"
-    },
-    {
-      "title": "AWS Unveils Its AI Alternatives to Word, Excel, and PowerPoint",
-      "source": "Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGJIUTg3aGdhckMxcUdwcW5wTG0wZXp3TGczSjdmT09pWTZuMWpVQVJqeXRYcDk4a3Z6Q0lJanBQNkp0SFhPd1hQeFFkZXI3SkdkVVdHakhrNVVCYTVGdmtNMS1nNVM1MFJMTFlwa3I3dDRlVVcyOGtaZFBjSjNUYXdBMnhXeU9zMnllYlNWeEdrT2J1UjNPd3hB?oc=5",
-      "published": "2026-11-30T09:17:00Z"
-    },
-    {
-      "title": "Microchip to Separate DCS Unit, Lifts Outlook to \u00b11%",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jYjVmVGFVWGdOcjFJUWFzaWI2aGF1OGx5OTVDWGFqMlZIcUJSOEZQMTBCRGJuMkktak8wMTdzWlRub1hEUFBSTG96bFg2MDdSMldOczB2WDg0V2Z4MFhlREI2czRKOGluZnhrR0J0S1RUSWNKMXhWMmpRWGNlSE0?oc=5",
-      "published": "2026-11-30T08:49:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T16:18:29Z",
+    "fetched_at": "2026-11-30T17:17:59Z",
     "items": [],
     "debug": {
       "bytes": 498,
