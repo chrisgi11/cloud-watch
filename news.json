@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-11-30T21:17:57Z",
+  "fetched_at": "2026-11-30T22:18:31Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Opinion | Asia\u2019s digital lifelines need local backstops",
+      "source": "South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUswS20xaGQ0RE9ieTk3R2xIY055bmo1dXFUV0tqZWFpNUhzVmZiQmdZZExRYmhldDVnRlIzYlZhUy1ZTlZCVEdLdFFRMmZuOWVfb0ZwcEZVckxWVzNHWVNWSG9QVlh6Uk5QTlhiYURxdUwyRHVnMTMtUTBuMktFd2pTVDdiY0tQbjJVbUh2WEh6eS1kOTZxeG5KaWR1M2xSenN2ZtIBpAFBVV95cUxNbDNzX0xaWkJFUVR4anQ4MjE1TXdOcjZTRlUzSk5HMDZWa0VOX0s2TnB0U3VKN0ZQNldRYWQya0swRTU4dm5pc3BnX0hsbmx5a0FyOGx6enJveVFuV0lhakoxSVZEajlURzVIRGpPV0dQbEcxUEFWa3NFajRtckl0NnIyenNERG4xX252bm1CbHFOUkhIRHRJandMa1p1ck5Ua25NVQ?oc=5",
+      "published": "2026-11-30T21:30:07Z"
+    },
     {
       "title": "SignalTuner Launches Microsoft Teams App to Help Users Fix Meeting Connectivity Issues",
       "source": "The Des Moines Register",
@@ -86,16 +92,10 @@
       "source": "Telecompaper",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVYyVTBqQ1NzX2NGRktmWDYyaS1xVXZJb1BtRkRLLVVyUTRiUUZlVVdxMDZXVjNyR29YeThibHFwcW1YOWxvU2hEUVp3OVMwOHJfMUNrOTZGbzZjeVVRdEU4MWk2V3FJQm5XRTMzTzVUOU5JeVl2SHp5c1NLdGhsRzZSRHZxNzRFRldWX1VtOEJoSmdwcUVBN1pqNmpQc2Y3RDJJUFFjWEpEZjZzV2c?oc=5",
       "published": "2026-11-30T05:12:28Z"
-    },
-    {
-      "title": "Google, OpenAI, Microsoft declare 'Code Red' for varied crises",
-      "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDNwbUhkQWJXSWNIdDF2R1lJLVlETkRNX29MYXo5OXB0dDEtaWU0THBtdkdZUmZKYmlmS0JoazlGWlU0Uk5HM3FydkRDTHF6bmNuLWxkR01HdDZxMkZyUlkxYlRveE1GU1V2QjQ2LVg0N2ZNOWpLU1QzMlJyMHF4QU92dWt4Q3BNWC11RlNVLVMtUERYWVRuZHVWQkFUYWpkR2RRQ9IBqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUQ?oc=5",
-      "published": "2026-11-30T02:35:54Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-11-30T21:17:57Z",
+    "fetched_at": "2026-11-30T22:18:31Z",
     "items": [],
     "debug": {
       "bytes": 498,
