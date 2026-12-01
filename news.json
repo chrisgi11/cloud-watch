@@ -1,19 +1,25 @@
 {
-  "fetched_at": "2026-12-01T09:18:27Z",
+  "fetched_at": "2026-12-01T10:18:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Expert on the outages at Microsoft, the FAA, and Chase: 'I do not think this is simply a coincidence'",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
-      "published": "2026-12-01T08:01:00Z"
+      "title": "Six Days of Outages Hit U.S. Systems",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmJDMVZQZDhrQmE2OGpiSHV2R3hkMEFzenZURHh4VXJaUDFGNlY2d0hydW9lbEY1MjliUnVRWHhYN29ENnJNSlN2OWdQX1pkOXlweC03LUZFZGVTWTFTdlRZSTF0VWd1eHJQTUZqdndHRUprVVdhR2YtMjN5UWJvWVAyMnoyTFpzWE0wclYtT0lmVFRzakVFV3B3?oc=5",
+      "published": "2026-12-01T09:19:35Z"
     },
     {
       "title": "Japan really 'gave a fax' during Microsoft outage",
       "source": "IOL",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
-      "published": "2026-12-01T07:48:43Z"
+      "published": "2026-12-01T08:46:57Z"
+    },
+    {
+      "title": "Expert on the outages at Microsoft, the FAA, and Chase: 'I do not think this is simply a coincidence'",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
+      "published": "2026-12-01T08:01:00Z"
     },
     {
       "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
@@ -86,16 +92,10 @@
       "source": "TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEFDOVE2ZjJ0X1NTY2dtdkNPVWZfT1lZa3M3S3YyTVlVbFEwVFhQNnkwSlp4NEtmS0pNZ0lmdjBybV95dmd4RVo5Q2swNnN5NnNQX3hkbUduSHBwd0dqT2xfOXV4R2RzaVlXbzJTSTF3aTB1a0xJZVRDWlJRQWtpV2t1UnlLM1V2a1YxOGsyb1drOU0ycW1GNFJQWXptWUdfYVJmVHlkU20xcldTS0tNcWxBVllPcU51?oc=5",
       "published": "2026-11-30T13:47:50Z"
-    },
-    {
-      "title": "AWS Takes On Microsoft Office With AI-Native Quick Docs, Sheets, Slides",
-      "source": "SQ Magazine",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
-      "published": "2026-11-30T12:34:57Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T09:18:27Z",
+    "fetched_at": "2026-12-01T10:18:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
