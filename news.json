@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T05:17:46Z",
+  "fetched_at": "2026-12-01T06:18:48Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,16 +10,16 @@
       "published": "2026-12-01T04:52:16Z"
     },
     {
+      "title": "Japan really 'gave a fax' during Microsoft outage",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
+      "published": "2026-12-01T03:55:35Z"
+    },
+    {
       "title": "Kagoya Data Center Outage Prolongs; Users Report 'Empty Recovery'",
       "source": "ASCII.jp",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSkFzYTBRb3FuWndXbnNVWlNSUEljRjhGOVFjV3V6WHdubUxjWWVnQTk5eGdGTWdUQzRPVUlDa0NYaHI0a2c4WDExX282Y1R6T1ZEczR3OF8?oc=5",
       "published": "2026-12-01T02:35:00Z"
-    },
-    {
-      "title": "Japan really 'gave a fax' during Microsoft outage",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
-      "published": "2026-12-01T01:59:04Z"
     },
     {
       "title": "The latest Microsoft outage won\u2019t be the last \u2013 incident response must catch up",
@@ -28,16 +28,22 @@
       "published": "2026-12-01T00:00:00Z"
     },
     {
+      "title": "Opinion | Asia\u2019s digital lifelines need local backstops",
+      "source": "South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUswS20xaGQ0RE9ieTk3R2xIY055bmo1dXFUV0tqZWFpNUhzVmZiQmdZZExRYmhldDVnRlIzYlZhUy1ZTlZCVEdLdFFRMmZuOWVfb0ZwcEZVckxWVzNHWVNWSG9QVlh6Uk5QTlhiYURxdUwyRHVnMTMtUTBuMktFd2pTVDdiY0tQbjJVbUh2WEh6eS1kOTZxeG5KaWR1M2xSenN2ZtIBpAFBVV95cUxNbDNzX0xaWkJFUVR4anQ4MjE1TXdOcjZTRlUzSk5HMDZWa0VOX0s2TnB0U3VKN0ZQNldRYWQya0swRTU4dm5pc3BnX0hsbmx5a0FyOGx6enJveVFuV0lhakoxSVZEajlURzVIRGpPV0dQbEcxUEFWa3NFajRtckl0NnIyenNERG4xX252bm1CbHFOUkhIRHRJandMa1p1ck5Ua25NVQ?oc=5",
+      "published": "2026-11-30T21:30:07Z"
+    },
+    {
+      "title": "SignalTuner Launches Microsoft Teams App to Help Users Fix Meeting Connectivity Issues",
+      "source": "The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRXlfY1lnOV9OcDdmVm5lcElrcXY5QWtEVjlFYmFUNVp5UVFhSzJ0dWp2NjlJdmpMVERzdnhFcVhub2xjeGF1LVZEd2twbDBtdXptNkdmR1RmQ2h0WlZfMFpmRG5LVFA2Rjl6MVhaa3FKcHo4QU80ZVNKZ1ZNUjdEMl9GNUVidW5MX2ZaQk9iVWtYTEFWd1dTbFZ0cEJGTjhJOVRzdTc3MUZlRzJnQXJGdUNXT3J6UHlwWV9RcHc3UWVkRk0teF9KaG9VQWxnQ053M09UYXNiTnN2LVIwUHdkbHBn?oc=5",
+      "published": "2026-11-30T20:01:32Z"
+    },
+    {
       "title": "\"This was a mistake on our part\": Google wrongly locked someone out of Gmail, and a former Satya Nadella advisor warns \"one mistake can lead to everything being locked out everywhere\"",
       "source": "Windows Latest",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTzBrVjNtbnNnU3hCeDhsTEtpRVdKaHJfaWhudVgxeTFxQU11MHYzNEpaQm1LMm83X1c4VXYxYnpnNkpGNEtTZHdFUEdiQ3NyWVRSSDJjMkh0YzZRSU5rQ3B0Qk0ySVVrY21HRDBETk5vUnowSU9xM1VNQ1k0OHpzQ1RPWVB1TmZhNUJwUnBlWGZLdm04c3hQNlAwRGI1QXN6RDdIZXhPbW9VTU9OSkY0dmJGbTdKQ1Z4cWNleVdyV3JxeEtJUFZZZmdNa3NZbTZzaUJaeEc5Y2tnYVpSN3AwbVpFV2ZnbFBtUEk4eHVMYjdlQ0ZoVWJKRDRfYkRrem5MeFd4TEREZjctbm41MGZxWU82X21oQQ?oc=5",
       "published": "2026-11-30T18:00:40Z"
-    },
-    {
-      "title": "Outlook down, US planes grounded, no hacker in sight: Why that\u2019s the scarier story",
-      "source": "NZ Herald",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVmgtZ2dlZktkSlAxMUtwM0p3bHBlLUNhVEoxZjlfSDdpWml1aDRCalE2c0F4eGNzVkxTNUoxOVBSNmNqMEpIYVhvOTJWV1ZCYzBKWERNX3lCemV1Q25rQXpNZ3FYQVVZdGV1YjRCeGFHb2RPYnJoanVwLW1yUm0wclFJRE4wTGw1Ynh5WUtNSDZTVFhoekdqT19jOUZ0NTktWUN1b1BZU0ViMWJFbUlEemIwdHlnQkkyTm82aVc4MThoaUl2S203MGlNV19iQzQwTUFvTG5fQS1Rcmo2SHhjRENyQ1JuaF84bUNHYkZVUTFXME9saXc?oc=5",
-      "published": "2026-11-30T17:09:47Z"
     },
     {
       "title": "Bluesky Down? Users Report Outage Spike 13 Times While Status Page Still Shows All Systems Up",
@@ -70,6 +76,12 @@
       "published": "2026-11-30T14:20:49Z"
     },
     {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "source": "TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEFDOVE2ZjJ0X1NTY2dtdkNPVWZfT1lZa3M3S3YyTVlVbFEwVFhQNnkwSlp4NEtmS0pNZ0lmdjBybV95dmd4RVo5Q2swNnN5NnNQX3hkbUduSHBwd0dqT2xfOXV4R2RzaVlXbzJTSTF3aTB1a0xJZVRDWlJRQWtpV2t1UnlLM1V2a1YxOGsyb1drOU0ycW1GNFJQWXptWUdfYVJmVHlkU20xcldTS0tNcWxBVllPcU51?oc=5",
+      "published": "2026-11-30T13:47:50Z"
+    },
+    {
       "title": "AWS Takes On Microsoft Office With AI-Native Quick Docs, Sheets, Slides",
       "source": "SQ Magazine",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
@@ -80,22 +92,10 @@
       "source": "SFGATE",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQXlxMVdSSGUtTWh5aER0Y1N3eG10VldtZUpWTGVuVEQ0TnlTS0tzUF9ZakxjMDg0eENiRVJGOFY5aVJJWnpvNm9HbVc2N1lVVjRyUk44d0ItbkJHN2RUM3ZLZ0lxdHpZSXBjOVB3VnlHbDRqbkRXSQ?oc=5",
       "published": "2026-11-30T12:08:47Z"
-    },
-    {
-      "title": "Weekly Recap: Azure and revenue growth and one-hour security fixes",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdU1feV9GaEpNT25sbFYzZGhUdDgtdTdFTmpEOVlVdzdseEhJekViWG1hSXNuTXN3MkNJRkFKMzJtZ0xmVnNHZEM0TGk0Y3V0bV9OaDdfUTIyeGt3NTNKSFRoT0VIVXhhTml1bTVGZnVhbmdkMGRhRmZFanZIMmU2Ukh0S3dDSTNuNUN6dkVBakxfZVpaQjRXc3pnTHVkdTVKWkRyS2EwNGxwd0xva2k3eV9QM0pWOHV6MjlnbDh3bzF0cXNqQ2c?oc=5",
-      "published": "2026-11-30T11:00:00Z"
-    },
-    {
-      "title": "HSBC down: Banking app not working on payday",
-      "source": "Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vVC01S1VYQURBbnNFVkJSNUpoWk5CWUVUWlJnQXZlbVpUdDBYU3Foc3EydFIxbkMzcWFvZTVhVGlaUEV5WEZxZWl6enlva2FFS2dHLWVWVV80OVdUanlDU2NfV3pnZnExbXQyNk9nR3B6M09CYXhTa2s3RGlwd1k?oc=5",
-      "published": "2026-11-30T10:45:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T05:17:46Z",
+    "fetched_at": "2026-12-01T06:18:48Z",
     "items": [],
     "debug": {
       "bytes": 498,
