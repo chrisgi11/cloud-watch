@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-01T12:18:30Z",
+  "fetched_at": "2026-12-01T13:18:34Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "News - Beyond the outage: what Microsoft\u2019s failure means for digital resilience",
+      "source": "teiss",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmlCb3dkQ3JHXzR1TExBVmw4RnFLNEhEc1FRVmZwZXN4ajdZNng5TDA4bEZVR3AyY2kwUnhpTGEtNmMxNnpPLTdJVEtqUkZ3b1FQVUxMd2doeXRrX0dxSHhUVzFRdUZiUlBnSk5IaW11bjFyM25EV2ExaXZkbGRRUk4yUnFfdXBiYkh4elpVVUZOcnJXLV9XcUx5OG5oOWNHWkxEUl9rWlc?oc=5",
+      "published": "2026-12-01T12:57:48Z"
+    },
+    {
+      "title": "Japan really 'gave a fax' during Microsoft outage",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
+      "published": "2026-12-01T11:41:56Z"
+    },
     {
       "title": "Exclusive Interview with Amazon CTO Werner Vogels: How the World's Largest Cloud Computing Giant Is Building the Next AI Era [101 Video Podcast]\uff5c\u7845\u8c37101",
       "source": "finance.biggo.com",
@@ -14,18 +26,6 @@
       "source": "The Whistler Newspaper",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWi1YOWE3TnNQQ2Q1UU1TZ1N6UlJqX1JZWWdzdGo3VDNzYmN0bEQ4dUtaYjVoTEdGczhuV01tcFhFTzE2alpGMy1qZG94WWVDUG1uamlnOUxlUnhYcHRQOWozelJZbDZaZjc1WEgxMjN3bEhjUTB1V2JkTVRsRy0tNUxPa1BUaXNBa3RhWQ?oc=5",
       "published": "2026-12-01T10:44:29Z"
-    },
-    {
-      "title": "Japan really 'gave a fax' during Microsoft outage",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
-      "published": "2026-12-01T10:43:33Z"
-    },
-    {
-      "title": "No critical data leakage reported in suspected cyberattack on regional organisation - Naivalarua",
-      "source": "Fijivillage",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXRMUGVqdEUtMi14NEs5U2lsbkt0cHFtQVNIZmhsY3dZUkRnbTBhWWZKOFowYXc4azdGbktCRzktQzhnQ2hJYzZJeDN2VjFzLW85ampwa2JpaVB6bVQtWEltR0RYUElIOERRNGFnQnVhWkkyX2daR2JpOXMzSlo4eEh2Zml2cURFYzJEdEhCbHZoTENnZzd0aFV2YnYtUUVfRDBhYXNEdVBuSk5yX0dISkxmZlVfYjBHaS1xeDFPVndrcHg3WTBoS2N3MFc?oc=5",
-      "published": "2026-12-01T10:26:24Z"
     },
     {
       "title": "German, French spot prices rise on longer French nuclear outage, colder outlook",
@@ -58,10 +58,22 @@
       "published": "2026-12-01T06:19:36Z"
     },
     {
+      "title": "019 Mobile outage in Israel linked to overnight network work",
+      "source": "KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmlSdUU4aTRlX2NRVkNtR2EzeVNUelV4X1pEYzZNMHVjc3Q5Mjk4eWJyQkppWWZYMHpzVlJQOE9jRld0X1FvOUxGQmRHOW5uaF9TN3FLb01PcnRWb3diY3g0NFFmS1pJczlyTmhyYldQOTZJOVIxYmJ6cWR4ZUtTcmQ1OGNGM2RwR2tVcXgxQTZvLWQtRXQ4MXJpZGRZUDJjQ0liTG1KWFFsQWRLcWlQQVN2WmxUNWlHVG5XM0JB?oc=5",
+      "published": "2026-12-01T05:06:11Z"
+    },
+    {
       "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
       "source": "The Malaysian Reserve",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkN3eTBCNnYySDdJVmF3MDZrUkhhWHpYTGNuMGpLSE42eVJQWGk2ajdCZ01EZEN3Tkg2S3Ezd3pERzJHUDUxOFBYeTJvUTk5OFUzZGhqUnl3R2xzTmpwa0VLZl9oRjZ2ZVlvWFdRckZPMkxiZy03ZkpJc0xQdEYtOWpoOVI0NkhsUldzbVduaEFjbTE4OThDZFVuc1dvNVk1Y21XZF9PNVJoOWYwVjRRczVNLVhHS1l2dVEzSw?oc=5",
       "published": "2026-12-01T05:01:55Z"
+    },
+    {
+      "title": "No critical data leakage reported in suspected cyberattack on regional organisation - Naivalarua",
+      "source": "Fijivillage",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRDhLMThVZFZuMm5hS1JsNE9Wd0RlOUJZWVFKTjBIS1d3TDFSa0hRWWpCY29YT0cyNHJBejdLZWpnbjRtQjBLTU1VV0lFSUVJZEZCbEY3a3RvRWNZa25UYVkyTElBU0k1VG9pS2lLOWZoMUkxR1d3ZHIyeXlSYzJNMUdYMUpnMjRoXzh1a2ZTeDZIam1tRU5SNF9Zclc5S19pWWhITWZVdWsxekRCSXJoSGhycWxMSzNuZ2tMTllRdms0eS1yOXphNUJLVkptNEVKV2hSdA?oc=5",
+      "published": "2026-12-01T04:48:42Z"
     },
     {
       "title": "Microsoft CEO Nadella links AI to temporary junior hiring slowdown",
@@ -80,22 +92,10 @@
       "source": "Kalkine Media",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmVpNUtTb2lxNlBDaEtxcDRONmdxYWpCeWxwaDlCV1JrS1JLVVZKTkc5cXViU0VfaTV5d1ZwdjRwbEVuT3R4UjdWRlVmRU9MbUpOZGtFWXZFczJnQjUtRGhmOFBkU2t3MHczZzdtVk85MlRYMDlPUE8xS3VsSDdnWW1WcUpVX2FrT21oeVZZWEhGQy1TdGJOQmJHS0NNU3J4dzE0bk5STTYxOGF2X1E?oc=5",
       "published": "2026-12-01T02:12:00Z"
-    },
-    {
-      "title": "Anthropic Says It Has Found Way to Break Advanced Data Protection Encryption",
-      "source": "Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXFjc0tHajhwa1lwWVd1YXpUNEJNY0N2Y3ltWHp0LXNBSnVpXzNQQ1g1bWQ0T0ZTbkVTcVZrWHk5VzFMaTRuRWxKV3FxTUtHYlRGdnRkck5nUVdUU1BrYjdtNVNENzZfMXNuLXpGeEMxeUlkM3IwcUliN0t3cFczTmFPV01zYlV4M2pqZG1YX0d2UlBjVkEzNjlaSm9jVy1abkpNa25NOUxZa3V0?oc=5",
-      "published": "2026-12-01T02:07:32Z"
-    },
-    {
-      "title": "The latest Microsoft outage won\u2019t be the last \u2013 incident response must catch up",
-      "source": "IT Pro",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUkyQ1lVakZSaV8zeG4zeEhPM0h0clltSWJpeDA1N1lJa3F1am1Cck55b3RLOVRZTEJaWWpfck5UUnZuV3JqSWYyQ2NrcDBvakpnXzZjNmlBZHlMeU9XX0tJUk5vVy0wcGpYZFU5LVItZTJQczhlRnRHZ1F2cEVsdGtnaUNsQkFCU1hoWjl3bDVDRlhyZUt1WUp0N2tQSk9vNlN2dWF2aERHeTdybHQ2alZRbkRLamRwZnpMQWV4aFNxRmhqV1FaLUJYYVd4Zw?oc=5",
-      "published": "2026-12-01T00:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T12:18:30Z",
+    "fetched_at": "2026-12-01T13:18:34Z",
     "items": [],
     "debug": {
       "bytes": 498,
