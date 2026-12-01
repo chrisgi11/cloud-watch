@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T11:57:18Z",
+  "fetched_at": "2026-12-01T12:18:30Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,18 @@
       "source": "The Whistler Newspaper",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWi1YOWE3TnNQQ2Q1UU1TZ1N6UlJqX1JZWWdzdGo3VDNzYmN0bEQ4dUtaYjVoTEdGczhuV01tcFhFTzE2alpGMy1qZG94WWVDUG1uamlnOUxlUnhYcHRQOWozelJZbDZaZjc1WEgxMjN3bEhjUTB1V2JkTVRsRy0tNUxPa1BUaXNBa3RhWQ?oc=5",
       "published": "2026-12-01T10:44:29Z"
+    },
+    {
+      "title": "Japan really 'gave a fax' during Microsoft outage",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
+      "published": "2026-12-01T10:43:33Z"
+    },
+    {
+      "title": "No critical data leakage reported in suspected cyberattack on regional organisation - Naivalarua",
+      "source": "Fijivillage",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXRMUGVqdEUtMi14NEs5U2lsbkt0cHFtQVNIZmhsY3dZUkRnbTBhWWZKOFowYXc4azdGbktCRzktQzhnQ2hJYzZJeDN2VjFzLW85ampwa2JpaVB6bVQtWEltR0RYUElIOERRNGFnQnVhWkkyX2daR2JpOXMzSlo4eEh2Zml2cURFYzJEdEhCbHZoTENnZzd0aFV2YnYtUUVfRDBhYXNEdVBuSk5yX0dISkxmZlVfYjBHaS1xeDFPVndrcHg3WTBoS2N3MFc?oc=5",
+      "published": "2026-12-01T10:26:24Z"
     },
     {
       "title": "German, French spot prices rise on longer French nuclear outage, colder outlook",
@@ -34,12 +46,6 @@
       "published": "2026-12-01T09:19:35Z"
     },
     {
-      "title": "Japan really 'gave a fax' during Microsoft outage",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
-      "published": "2026-12-01T08:46:57Z"
-    },
-    {
       "title": "Expert on the outages at Microsoft, the FAA, and Chase: 'I do not think this is simply a coincidence'",
       "source": "Fortune",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
@@ -50,18 +56,6 @@
       "source": "MEXC",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wek4xUDhTT05rMUZockNENGh2Zmptc2NlZ21vMkRWMkNlOFJFMlNfSXoybnUxWUZFTjhXWDBMNnlJaDhzdzJsaEZKZnNPdw?oc=5",
       "published": "2026-12-01T06:19:36Z"
-    },
-    {
-      "title": "No critical data leakage reported in suspected cyberattack on regional organisation - Naivalarua",
-      "source": "Fijivillage",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHRITkF1V0JweS1aMEQ1eHhfX2h5c3ZUQ285RWZXMHJaY1VrRC1NMjZRcWdlZy1aZVQ1dWxoNjRudFRqUWVLRmdaMnF6aEtLM2g0ZWV3Tmp4aXNfRmE5QlVuOWItajllZ3JkdFZnODFuXzlhVTR6T3htUERldFVGQWVLc3pmVzhMWHZFX2lFdVJNZUZzSDg0RFctMUV6anpBemhMZkFZbVJsQzlDUVZCSE9jSmh1RFhGM1NRVlRRajV0LS1oME1GTk05OEJCNTZrNERHQ0Jn?oc=5",
-      "published": "2026-12-01T05:20:01Z"
-    },
-    {
-      "title": "019 Mobile outage in Israel linked to overnight network work",
-      "source": "KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmlSdUU4aTRlX2NRVkNtR2EzeVNUelV4X1pEYzZNMHVjc3Q5Mjk4eWJyQkppWWZYMHpzVlJQOE9jRld0X1FvOUxGQmRHOW5uaF9TN3FLb01PcnRWb3diY3g0NFFmS1pJczlyTmhyYldQOTZJOVIxYmJ6cWR4ZUtTcmQ1OGNGM2RwR2tVcXgxQTZvLWQtRXQ4MXJpZGRZUDJjQ0liTG1KWFFsQWRLcWlQQVN2WmxUNWlHVG5XM0JB?oc=5",
-      "published": "2026-12-01T05:06:11Z"
     },
     {
       "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
@@ -92,10 +86,16 @@
       "source": "Tempo.co English",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXFjc0tHajhwa1lwWVd1YXpUNEJNY0N2Y3ltWHp0LXNBSnVpXzNQQ1g1bWQ0T0ZTbkVTcVZrWHk5VzFMaTRuRWxKV3FxTUtHYlRGdnRkck5nUVdUU1BrYjdtNVNENzZfMXNuLXpGeEMxeUlkM3IwcUliN0t3cFczTmFPV01zYlV4M2pqZG1YX0d2UlBjVkEzNjlaSm9jVy1abkpNa25NOUxZa3V0?oc=5",
       "published": "2026-12-01T02:07:32Z"
+    },
+    {
+      "title": "The latest Microsoft outage won\u2019t be the last \u2013 incident response must catch up",
+      "source": "IT Pro",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUkyQ1lVakZSaV8zeG4zeEhPM0h0clltSWJpeDA1N1lJa3F1am1Cck55b3RLOVRZTEJaWWpfck5UUnZuV3JqSWYyQ2NrcDBvakpnXzZjNmlBZHlMeU9XX0tJUk5vVy0wcGpYZFU5LVItZTJQczhlRnRHZ1F2cEVsdGtnaUNsQkFCU1hoWjl3bDVDRlhyZUt1WUp0N2tQSk9vNlN2dWF2aERHeTdybHQ2alZRbkRLamRwZnpMQWV4aFNxRmhqV1FaLUJYYVd4Zw?oc=5",
+      "published": "2026-12-01T00:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T11:57:18Z",
+    "fetched_at": "2026-12-01T12:18:30Z",
     "items": [],
     "debug": {
       "bytes": 498,
