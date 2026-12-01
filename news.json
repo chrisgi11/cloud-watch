@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-01T17:17:59Z",
+  "fetched_at": "2026-12-01T18:18:58Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Nadella Calls Outlook Outage a \u201cPerfect Storm.\u201d Microsoft\u2019s 48% Azure Growth Must Carry January",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTB0Uk1iOGEyR2pVYVNkRVZSN2FaLXl3MUdyd1ZoOC16b0ljMVdFYzAzNnJaMnVLVm1BOVhIMVNiMkk2Nml1enk3bTl6d3hobXFNTDJQNU9Ya0R5ZEpZVFppbHBjY0ExanAzRG9uU1NLTFA4S0g0UWpmZW53VUIzRThlUkJzRHFGZHQycXEzWWQzV1ZRaFNBcW52U3FjdHoyd2paTTVtR1UtcjdSTGhvaVd1Tk1NMTRaMHhYQnZSbmhKRXdBQ0VjYw?oc=5",
+      "published": "2026-12-01T16:30:09Z"
+    },
     {
       "title": "Is ChatGPT Down? OpenAI Outage Hits Conversations and Codex as User Reports Spike for Second Straight Day",
       "source": "International Business Times Australia",
@@ -22,10 +28,10 @@
       "published": "2026-12-01T12:57:16Z"
     },
     {
-      "title": "Nadella Calls Outlook Outage a \u201cPerfect Storm.\u201d Microsoft\u2019s 48% Azure Growth Must Carry January",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVTFHb3hSbkR2ejJtWXlRbURzQkdiU3J4S2hoNFNJTVl2V3ZreV9xX2JkaS05WElRYTlBMGxUWlE5REp2cWRHdkkxTDZhbzdnUFR0RXRIa3dSN0EzM0hmUkttbUNLUFgyZ2RQOU5LMi1FWWdBaXFFeFRrc1hwUG1rVFIwNzFaN0NrVU1SWFBOMWwyV1NmZDVGbjRSam9LMHlweFhz?oc=5",
-      "published": "2026-12-01T12:22:18Z"
+      "title": "Global Microsoft outage disrupts maritime communications",
+      "source": "www.rivieramm.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVctZElVZkZ1VFlNVllqTjBsVXp5a0dYcTBPdGZTcVA4MFNyZE1ZeV9qdzRoRzlBUmJQRTFlaFJfNlE4NlhTZzdXUFU0VE1XeEhvazFfN181aGxfUnhMUjVJampqc096c1ljT1hNRnJhbUNrUHF5QnM2ZnFIWW1RTUUtNlNzaXE0RVh1cy02SUtIM2pJR1RlTk54Q2gzckVkcThiRkxSZVVQX2c?oc=5",
+      "published": "2026-12-01T12:46:18Z"
     },
     {
       "title": "OPINION: The Concentration Risk Behind Our Digital Dependence",
@@ -86,16 +92,10 @@
       "source": "ASCII.jp",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSkFzYTBRb3FuWndXbnNVWlNSUEljRjhGOVFjV3V6WHdubUxjWWVnQTk5eGdGTWdUQzRPVUlDa0NYaHI0a2c4WDExX282Y1R6T1ZEczR3OF8?oc=5",
       "published": "2026-12-01T02:35:00Z"
-    },
-    {
-      "title": "Will Microsoft (NASDAQ:MSFT) Win Back Trust With Its Code Red Effort?",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmVpNUtTb2lxNlBDaEtxcDRONmdxYWpCeWxwaDlCV1JrS1JLVVZKTkc5cXViU0VfaTV5d1ZwdjRwbEVuT3R4UjdWRlVmRU9MbUpOZGtFWXZFczJnQjUtRGhmOFBkU2t3MHczZzdtVk85MlRYMDlPUE8xS3VsSDdnWW1WcUpVX2FrT21oeVZZWEhGQy1TdGJOQmJHS0NNU3J4dzE0bk5STTYxOGF2X1E?oc=5",
-      "published": "2026-12-01T02:12:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T17:17:59Z",
+    "fetched_at": "2026-12-01T18:18:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
