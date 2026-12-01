@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T08:18:59Z",
+  "fetched_at": "2026-12-01T09:18:27Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -13,7 +13,7 @@
       "title": "Japan really 'gave a fax' during Microsoft outage",
       "source": "IOL",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
-      "published": "2026-12-01T05:52:04Z"
+      "published": "2026-12-01T07:48:43Z"
     },
     {
       "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
@@ -40,10 +40,10 @@
       "published": "2026-12-01T00:00:00Z"
     },
     {
-      "title": "Opinion | Asia\u2019s digital lifelines need local backstops",
-      "source": "South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUswS20xaGQ0RE9ieTk3R2xIY055bmo1dXFUV0tqZWFpNUhzVmZiQmdZZExRYmhldDVnRlIzYlZhUy1ZTlZCVEdLdFFRMmZuOWVfb0ZwcEZVckxWVzNHWVNWSG9QVlh6Uk5QTlhiYURxdUwyRHVnMTMtUTBuMktFd2pTVDdiY0tQbjJVbUh2WEh6eS1kOTZxeG5KaWR1M2xSenN2ZtIBpAFBVV95cUxNbDNzX0xaWkJFUVR4anQ4MjE1TXdOcjZTRlUzSk5HMDZWa0VOX0s2TnB0U3VKN0ZQNldRYWQya0swRTU4dm5pc3BnX0hsbmx5a0FyOGx6enJveVFuV0lhakoxSVZEajlURzVIRGpPV0dQbEcxUEFWa3NFajRtckl0NnIyenNERG4xX252bm1CbHFOUkhIRHRJandMa1p1ck5Ua25NVQ?oc=5",
-      "published": "2026-11-30T21:30:07Z"
+      "title": "Allstate\u2019s tech outage enters second week as some systems come back online",
+      "source": "TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2hCekt6MFFhaEFHN0VVbzZNY2VWVlJxRFhkOHRRWWpMOWNXM0dxdkJUV3JsaGVnUXVMaWJwYjVSa2lBM2xEVjRfLUdBdnZaZU1zNVJEOWxnQksxMzlOaHZmU00xNXo2Ykw3MmExdnhCYVo4a3cyeUZ4RldFM0hYZWZHTlJaVlE4LWlYRHZsZ1daZUVocDJlTG1BMi12dWJSLUVtSzFyRUlCSklx?oc=5",
+      "published": "2026-11-30T23:27:25Z"
     },
     {
       "title": "\"This was a mistake on our part\": Google wrongly locked someone out of Gmail, and a former Satya Nadella advisor warns \"one mistake can lead to everything being locked out everywhere\"",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T08:18:59Z",
+    "fetched_at": "2026-12-01T09:18:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
