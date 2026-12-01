@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-01T02:18:35Z",
+  "fetched_at": "2026-12-01T03:18:08Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Kagoya Data Center Outage Prolongs; Users Report 'Empty Recovery'",
+      "source": "ASCII.jp",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSkFzYTBRb3FuWndXbnNVWlNSUEljRjhGOVFjV3V6WHdubUxjWWVnQTk5eGdGTWdUQzRPVUlDa0NYaHI0a2c4WDExX282Y1R6T1ZEczR3OF8?oc=5",
+      "published": "2026-12-01T02:35:00Z"
+    },
+    {
+      "title": "Japan really 'gave a fax' during Microsoft outage",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
+      "published": "2026-12-01T01:59:04Z"
+    },
     {
       "title": "The latest Microsoft outage won\u2019t be the last \u2013 incident response must catch up",
       "source": "IT Pro",
@@ -70,32 +82,20 @@
       "published": "2026-11-30T15:09:44Z"
     },
     {
+      "title": "Ownership changes, AI adoption test data-management",
+      "source": "Asian Hospitality",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbWc1TUw3MjRsUjE3enh2dS05REZvMmFoNm5XNW80ZlVEQndJR2UtbnlJeklzNFFMajk0ZVVnZENSaHJrd050TkNLaEE0UjdNNzlrSUNtd0NJeWpLblIwckdXSzVvRzZ4SUdMMC1wd3NTMHh1ZG5VcWNaRXk4ODVPc3kxUXRvTUR0WFktdA?oc=5",
+      "published": "2026-11-30T14:31:09Z"
+    },
+    {
       "title": "Microsoft 365 Outage Today: Is Microsoft 365 Not Working in the US? 37% of User Reports Point to Login Problems as Exchange and M365 Admin Center Issues Raise Fresh Concerns | Check Latest Update",
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPa3BxLW8xZlZWUnZPcXdWbXY5ajlnOG5fQTlXa0YzVmRYXzA5enlaWE1sdXBlckV0WXE5UlRBTXNlcVJWQ3gwTmhic25sWkUydUhUNDZhOHM1dWlWWUs2UG50NV81OTg5c3pBS3d5Zy1TVjQwSkpKTWJ6YkQzazJKeDZaTnh5XzRXRjZJdzRjYVdocC1adENCUFB4azhGMVE0X005NXo0NGpERXZTbHNyTklhQk1VUlNDeFFBQ0lnYXVmZlh3czBaYWlrSzlNdmh4WGMtZHRhM3NXN0J4YVYzaGdmQ1VYaHRjRldYbk9fTHJqU2lLUEZkQVNRTXFHLWpFQmZIZVlwTEkzQmhpX0liV3pkb1dBRV9Fbk9VSkx3Qms1MWF1dTlfOWgzcmxjSXhoR1RNLWhwTm1sbVh2amtrbndXY183ME5zNUN3MTNSX3lwelpMNVHSAdsCQVVfeXFMUEZvQjN3Mzczd09mOWxPdlQ5UGpHVEl6SnNqTjFIM1FjSVVUaWRVcXZtMjRWYmxPSjRDa05tVndCMXcySGl0OE1vcFRjakhzN1NfbHE3LTRqUlFxZ0oyUHFYUjdhX2dNOW11YWRWVTdxSXNtb3RvVjJzcjFqMFZFVGpuMWNPWmtQckRVSmRoZm85bUlVd3lRSEl3ekw0TXpnTmZwWGY5Nk11dENuejBLRV9lS2UzVkN5MmNkNjNoYTRWSkxTaHJjNWpMUDBGM0JJamdET2hSTS01TWk1Q0l1MVU2YTh6Mm1Ob0JjOEE1SlNoOElQRTk4cEdxYUh4YzV0b3doc3J6Rk04eGZWczFDNFY3NjJ4cE5KWEJTSll1djVvZjgwZU1MdXNVVFNrUFJGOTV4bUhUYVVmcmFYRDRLQmNLd045VC1KUURlQ2phTHF3aEgtSE1mVE4yVjQ?oc=5",
       "published": "2026-11-30T14:20:49Z"
-    },
-    {
-      "title": "RBA Warns AI and Cyber Risks Threaten Australian Financial System",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WYU5oaW0tclBKeVJ4Y2Y4ZFVrbEhjb0NZaGtZOElNSU1pVU1fbGUySGVkVXhZVDQ5U1BkSUVnTVE3MzVLOUZBdnVfMVVhMkFGY0x4SVF4S2JhU0xxMzg5SU8tVEFKVUk?oc=5",
-      "published": "2026-11-30T14:07:46Z"
-    },
-    {
-      "title": "RBA Warns AI and Cyber Threats Raise Financial Risks",
-      "source": "Peradaban.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tUkJLRWQtQWE1ZlVERmpDVkJuMHRDejVvMUdsX0Vidk1iYWRCS3JaZWhNVTlxU1FuTDRnYVoxbDRGV1BrSGVxWHVCb2FRSGU4N0x1aDdRdk9CN0NqdENzMllB?oc=5",
-      "published": "2026-11-30T14:00:26Z"
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "source": "TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEFDOVE2ZjJ0X1NTY2dtdkNPVWZfT1lZa3M3S3YyTVlVbFEwVFhQNnkwSlp4NEtmS0pNZ0lmdjBybV95dmd4RVo5Q2swNnN5NnNQX3hkbUduSHBwd0dqT2xfOXV4R2RzaVlXbzJTSTF3aTB1a0xJZVRDWlJRQWtpV2t1UnlLM1V2a1YxOGsyb1drOU0ycW1GNFJQWXptWUdfYVJmVHlkU20xcldTS0tNcWxBVllPcU51?oc=5",
-      "published": "2026-11-30T13:47:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T02:18:35Z",
+    "fetched_at": "2026-12-01T03:18:09Z",
     "items": [],
     "debug": {
       "bytes": 498,
