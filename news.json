@@ -1,25 +1,37 @@
 {
-  "fetched_at": "2026-12-01T22:18:15Z",
+  "fetched_at": "2026-12-01T23:18:02Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Outlook outage could cost Microsoft nearly $500 million in revenue \u2014 CNBC",
+      "source": "UA.NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM2lpWkNaV0NrajdJODZrZUVGY3BURkYzdnR0ZlgtdXNvQ0Y1bHhlRENMVFh0ZzYwY1daZzdFN04zMTFsOGo0R2NwcHI3M3M4WWVaUG9VNWxxa3F0WWxZWGt0QktjQjlaa1pqQlBDRWJpZEJaaHFYU3cwOGtGNk1pRWNwWFBfMkV0bDBfS3h6enJIY2RvbFdwTHlhSEppd1ZFdVZz?oc=5",
+      "published": "2026-12-01T23:11:34Z"
+    },
+    {
+      "title": "Microsoft Outlook outage threatens Microsoft 365 revenue growth",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWRsb0Z3a3pBUnNTQlUtVjczS2s4ZUJNbWJFVEdIaTk1N2hfdERTeFFvZUNMMm0wU0ZNMVJFa3JMdVNDNnlBelg1V3VWWUVwRlR6UXdMRVRValMzeG03ZEpJTDhuZEhQQjdRdERYYzlSc0tYa2xyVVhENV82Wm5vdjc1cU5ueE52b0IzbWJwU1VGVF9OSWc?oc=5",
+      "published": "2026-12-01T22:54:39Z"
+    },
+    {
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn0gGHAUFVX3lxTE90d1h1clM0bGp1UzM5djZjRXRaYVB2WGlJMU1fbHh4NnVzNS1VQXU5TnRwenBrMWFLVkJQbTRqbDR0Vm5fWURKQWRXaUhsNlpKaVJtY3RmajNkRmRydkRkUG44dm1La29CVThDZFIzd014WG55ZWtEdlRLV1J4Y1Y5ajlkdGpUaw?oc=5",
+      "published": "2026-12-01T22:37:56Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, Login, Inbox Loading, Sending and Receiving Messages and Calendar Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZWUyTEozSFZDQ0h5RlItWTJyaWtLS3Y2ck96bU9SV3hab1lDRFZ3OFEwUUg1T1o1YTVIamlQRTk3bENTXzlDNEZlVGZ0V203SWd3YUdNREhYRTJpYkhjTE5OUlJyTWtiV3J1dFlJcnhZUVNmYmF2d1Z2bUZ6QWVCY1ZqZURqNnIyOEtSbkhvNWlyem5mc2N6TjBzejBnd1FhWkdZMHRvWVF2N29xOUhZc3Jia0RfX09vajZReDdHenFNdjRTeXA3OW9GZHpfcFN1VHNyNFZJV1dhb0VwRlZfalpuclVqMVRLNDJTVVJxLS0zdEhXMWNpbktieExhWXE4WUhObklEd2tpa0NUOVdrSldLRFlpRENrNVhpTUhSVGVpVVY2MmF4M1NQem15TkoyelB2ZGxXVDE1NS1BU2Jtb2k2ajVFd09ZS0NBaEtMNzRxQTlVRWU5OXhmcmjSAdwCQVVfeXFMT2VlMkxKM0hWQ0NIeUZSLVkycmlrS0t2NnJPem1PUld4Wm9ZQ0RWdzhRMFFINU9aNWE1SGppUEU5N2xDU185QzRGZVRmdFdtN0lnd2FHTURIWEUyaWJIY0xOTlJSck1rYldydXRZSXJ4WVFTZmJhdndWdm1GekFlQmNWamVEajZyMjhLUm5IbzVpcnpuZnNjek4wc3owZ3dRYVpHWTB0b1lRdjdvcTlIWXNyYmtEX19Pb2o2UXg3R3pxTXY0U3lwNzlvRmR6X3BTdVRzcjRWSVdXYW9FcEZWX2pabnJVajFUSzQyU1VScS0tM3RIVzFjaW5LYnhMYVlxOFlITm5JRHdraWtDVDlXa0pXS0RZaURDazVYaU1IUlRlaVVWNjJheDNTUHpteU5KMnpQdmRsV1QxNTUtQVNibW9pNmo1RXdPWUtDQWhLTDc0cUE5VUVlOTl4ZnJo?oc=5",
+      "published": "2026-12-01T21:56:53Z"
+    },
+    {
       "title": "Microsoft 365 Outage Today: Is Microsoft 365 Down in the US? Users Report Outlook, Word, Excel, PowerPoint, Teams, OneDrive and SharePoint Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZ9IBxgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZw?oc=5",
-      "published": "2026-12-01T20:50:41Z"
-    },
-    {
-      "title": "Microsoft\u2019s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNW5Xb0daNUZyc3Uwc0dMNmh5Z3ZWaW9fbDVPYjY5NkV5RWV6N1RHUzZOSXVsSmFZcjRvVW5jNFFRZXJ3S3NlRm96YUFVREhYS2VScEJwWGhfbXctT0hpZlQzVzYydm5hR3BoVlQtdDBjZE1sTG5oUU1odzJRM1BIS1hHX0ZnY1JzLTFQWEsxd2kyNHRXeHVkbnZublZVYTNJ?oc=5",
-      "published": "2026-12-01T20:12:14Z"
-    },
-    {
-      "title": "UK Ministers Blame AI-Assisted Attack for Benefits Outage",
-      "source": "JournalArta",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbU1PVklvWEV1Um56ei1LeGE1UzlTc1BGeWdIUXR1UzVvWXRlYWJUVllhRF9RWG44WkE0LW9URUZZMlRpLUJxOGRWNFFCcXNxZnRsTENFOGhPb2tGc1RQXzNSS3BaSThyamNKdHNXVlJIaVc1dmtnWi1Ubm5vSDd1SWxxUkV0eUtPOTNjenVYQXNERk4xbF9uV2RwcC0?oc=5",
-      "published": "2026-12-01T19:38:48Z"
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSEJFM2RCcUtmclVqeFZGa2hPUUJiaUNBOG82ZlVkZ3czaXoxN1VjVmZqUUh3bkp4Q0d4TVJsRUxIZ3RnN2tmcllHRm8xcUdFLVh5T2VicjhndmNZY3J1MEx0Y19XaEZLNFNSNXhWcDlCSTV4by1KcFBablN0M2x4N1c1MkpaMjZ4RU1TY29vWjZ6bF9sY2xTaWk2b2VTa1BXV0RCdGxQaGhaZ296NmFrOTdkRTNTS0dTa2JVbGFyaDZTb1ZwWFpiLTJRbk4yRmItOHFyQWlIcVdYbE5IRFZodGp0elBzdF9OM1VWOHBXdjhFTVhNNF9NOGhfNXliQzR6TFlEbG1ZaXNydnZ0Q2VwMXpMZy1jaGZmSC0tSzZqdGFVcnRYN09oMWtuYlVyTmFuMUV0QlFzZ0RoZ0QzalY2b9IBxgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZw?oc=5",
+      "published": "2026-12-01T20:39:00Z"
     },
     {
       "title": "OpenGov software outage disrupts San Francisco\u2019s permit system",
@@ -30,7 +42,7 @@
     {
       "title": "Nadella Calls Outlook Outage a \u201cPerfect Storm.\u201d Microsoft\u2019s 48% Azure Growth Must Carry January",
       "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTB0Uk1iOGEyR2pVYVNkRVZSN2FaLXl3MUdyd1ZoOC16b0ljMVdFYzAzNnJaMnVLVm1BOVhIMVNiMkk2Nml1enk3bTl6d3hobXFNTDJQNU9Ya0R5ZEpZVFppbHBjY0ExanAzRG9uU1NLTFA4S0g0UWpmZW53VUIzRThlUkJzRHFGZHQycXEzWWQzV1ZRaFNBcW52U3FjdHoyd2paTTVtR1UtcjdSTGhvaVd1Tk1NMTRaMHhYQnZSbmhKRXdBQ0VjYw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaVp5UDZ5OENjWTZ1Q1ZpaHVqS29KT1R2dGdLdFR6VzVEYjhyZkEyNlpqdWFtY2hybHR6OTBBQ3ZrZ0VCNl9pLVVRMXpMNUFvRXp4cms3REtKOHRBcnJqTUNVMTZNU0VVQWVwdzNLNHJPMnhvRHNFeEI5ZFNULUtES3M1WEZ5aGIxNElJRzQzR3hMczV4emZNWTVpRXRmYWxjRWJ1NzY5YmQzbXZobFRsTXZOMjR3VV84RlQzUGRYSjQwUk9vbmx0SXJLMGtYWlJGbkFiQ0gtandnRms4VjNKU2EwSmV0MFl1eVFYTXB3?oc=5",
       "published": "2026-12-01T16:30:09Z"
     },
     {
@@ -38,12 +50,6 @@
       "source": "International Business Times Australia",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCdXNGRFhLRzFEMUh5eGJHa3k5b1E4blVnSmtKUEtRQWktNEY1Y29qLXVKSmlaSVJDd19sSGlNUU1EcnVmd0RjMHpnRVpfRDIzejdtTUpDa21MNUNwSmVrN3BsRzItOXpnM0YxN1JWMGstT0ZsbnFhYjRlSm9Jdw?oc=5",
       "published": "2026-12-01T15:08:49Z"
-    },
-    {
-      "title": "This Week: Microsoft Code Red, SolarWinds Avior",
-      "source": "UC Today",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iLTlaQ1lCUnNhWkRUTGpvOEhiTVQtNUswV0JIZUhxZThKVVBNVHVCRFY2RVp6TXlacUN4Ujd1cGNEeGtIbHY3WElFdlQyZG10SG9hQVE3aVYtMTFYZkRnOFVMX0tOMXFWWjgybTJNRk8xU1k?oc=5",
-      "published": "2026-12-01T15:01:17Z"
     },
     {
       "title": "News - Beyond the outage: what Microsoft\u2019s failure means for digital resilience",
@@ -58,44 +64,38 @@
       "published": "2026-12-01T11:59:25Z"
     },
     {
-      "title": "United States, nationwide flight departures suspended after a communication problem",
-      "source": "beninwebtv.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWI3dzdxMlBPS1pXUDdRbUV5OVc5enFVUk1fWGFINzlnZld0Q2J6RzJqLUdmSHhEVFBDTlAyN3pyV2c1UHZ1SUd2ZWJJamh0elpicFhmUUNXU0diQUw3VFZjRVMzblliS2VMSkx2T2ZTYS1QVnF5NXFNYXF3OWR0LS10UHpQOG1mVTFKVG9CVG5DNW43aGhqQlFDWGtMSG5tZ0dZaE5obUZiNEdvR3c?oc=5",
-      "published": "2026-12-01T11:47:07Z"
-    },
-    {
-      "title": "OPINION: The Concentration Risk Behind Our Digital Dependence",
-      "source": "The Whistler Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWi1YOWE3TnNQQ2Q1UU1TZ1N6UlJqX1JZWWdzdGo3VDNzYmN0bEQ4dUtaYjVoTEdGczhuV01tcFhFTzE2alpGMy1qZG94WWVDUG1uamlnOUxlUnhYcHRQOWozelJZbDZaZjc1WEgxMjN3bEhjUTB1V2JkTVRsRy0tNUxPa1BUaXNBa3RhWQ?oc=5",
-      "published": "2026-12-01T10:44:29Z"
-    },
-    {
-      "title": "No critical data leakage reported in suspected cyberattack on regional organisation - Naivalarua",
-      "source": "Fijivillage",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXRMUGVqdEUtMi14NEs5U2lsbkt0cHFtQVNIZmhsY3dZUkRnbTBhWWZKOFowYXc4azdGbktCRzktQzhnQ2hJYzZJeDN2VjFzLW85ampwa2JpaVB6bVQtWEltR0RYUElIOERRNGFnQnVhWkkyX2daR2JpOXMzSlo4eEh2Zml2cURFYzJEdEhCbHZoTENnZzd0aFV2YnYtUUVfRDBhYXNEdVBuSk5yX0dISkxmZlVfYjBHaS1xeDFPVndrcHg3WTBoS2N3MFc?oc=5",
-      "published": "2026-12-01T10:26:24Z"
-    },
-    {
       "title": "German, French spot prices rise on longer French nuclear outage, colder outlook",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ25obExBbnJ5Vm5jRmR2bXU0dDNqX1IwenlmdmQ3TG52bDc4MEttRkthQV9vSU1fOTNZd2V0dXlsSzF1RkRrbnUxNEc2Z05zYXBwOVBIRzJFUFl4bDIyYnNSbGd4UzJEdGN0R2thSWFFZ1NMSFVHVW9NM3BHUXJyTERMa2RtNERwUUhMVVYxWFhUcGhPWTNHRnY5WkZOcGl5aXF5WnlMYk5nckxlZDFjT09FVXBpU0g1a2Z3dllvbDhEUVMwSTZ2dEQ0dm9aNU1vQ3lGQ3gyeTM5V2tGbFBkTg?oc=5",
       "published": "2026-12-01T09:39:41Z"
     },
     {
-      "title": "Temporary Phone Service Disruption",
-      "source": "Waterford City & County Council",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03bmhJa1ZHa2QwclFFM3VQRWZ5QnQtc2l4cXZmWlFIczNNWEU1X2lXT0JmMER5RUZwS2wxVnd6MG8weTVnelE3QUhxUC1MU1p5WEdrZkdHQnNNdjZWeV9vUXRqNkVGLUxNMUV1REZiRzQ?oc=5",
-      "published": "2026-12-01T09:21:39Z"
+      "title": "Expert on the outages at Microsoft, the FAA, and Chase: \u2018I do not think this is simply a coincidence\u2019",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
+      "published": "2026-12-01T08:01:00Z"
     },
     {
-      "title": "Six Days of Outages Hit U.S. Systems",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmJDMVZQZDhrQmE2OGpiSHV2R3hkMEFzenZURHh4VXJaUDFGNlY2d0hydW9lbEY1MjliUnVRWHhYN29ENnJNSlN2OWdQX1pkOXlweC03LUZFZGVTWTFTdlRZSTF0VWd1eHJQTUZqdndHRUprVVdhR2YtMjN5UWJvWVAyMnoyTFpzWE0wclYtT0lmVFRzakVFV3B3?oc=5",
-      "published": "2026-12-01T09:19:35Z"
+      "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
+      "source": "The Malaysian Reserve",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWlLREhGa0NDdTlIZ2RQaEdfdVBRdzU5b0lNSjRDYXdYeE1QSzVSVGptSEpQMG1HLXlzNHNyR21hZm9qQi1PM2RHeHM3cU53NXp6aUJ1TUZvckxIblZMcmlhNHhJazlLM2dWeGlVX3JLNXBVWWR5clBaN1FGOFhSNUUxNEdJWWNJbHpWcl9rQnJGejMtYm81T0IxN2dFYV9Nc3FXa0Eyb0t0MDdzTkJLcXRoWndrUkE?oc=5",
+      "published": "2026-12-01T04:52:16Z"
+    },
+    {
+      "title": "The latest Microsoft outage won\u2019t be the last \u2013 incident response must catch up",
+      "source": "IT Pro",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUkyQ1lVakZSaV8zeG4zeEhPM0h0clltSWJpeDA1N1lJa3F1am1Cck55b3RLOVRZTEJaWWpfck5UUnZuV3JqSWYyQ2NrcDBvakpnXzZjNmlBZHlMeU9XX0tJUk5vVy0wcGpYZFU5LVItZTJQczhlRnRHZ1F2cEVsdGtnaUNsQkFCU1hoWjl3bDVDRlhyZUt1WUp0N2tQSk9vNlN2dWF2aERHeTdybHQ2alZRbkRLamRwZnpMQWV4aFNxRmhqV1FaLUJYYVd4Zw?oc=5",
+      "published": "2026-12-01T00:00:00Z"
+    },
+    {
+      "title": "Allstate\u2019s tech outage enters second week as some systems come back online",
+      "source": "TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2hCekt6MFFhaEFHN0VVbzZNY2VWVlJxRFhkOHRRWWpMOWNXM0dxdkJUV3JsaGVnUXVMaWJwYjVSa2lBM2xEVjRfLUdBdnZaZU1zNVJEOWxnQksxMzlOaHZmU00xNXo2Ykw3MmExdnhCYVo4a3cyeUZ4RldFM0hYZWZHTlJaVlE4LWlYRHZsZ1daZUVocDJlTG1BMi12dWJSLUVtSzFyRUlCSklx?oc=5",
+      "published": "2026-11-30T23:27:25Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T22:18:15Z",
+    "fetched_at": "2026-12-01T23:18:02Z",
     "items": [],
     "debug": {
       "bytes": 498,
