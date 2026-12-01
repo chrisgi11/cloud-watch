@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-01T19:18:13Z",
+  "fetched_at": "2026-12-01T20:18:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "OpenGov software outage disrupts San Francisco\u2019s permit system",
+      "source": "Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnJEOEdJS2N4SF96QXd6bEVySW4ydXdnQjF5LUFzWE0yYlF6SFh2UDlTNzBnNHpGQVFObjlxR1lUSWl0OU5iNDFLeWZfUFQ5U0JZVkZOczFWMGFxaVBkUDljNGxMeFRQWHNvMXExVmprU1hicUpJVUZfMjdaUHktdm5xRHp0X1FGeHdEZS16eWFGZw?oc=5",
+      "published": "2026-12-01T19:36:26Z"
+    },
     {
       "title": "Nadella Calls Outlook Outage a \u201cPerfect Storm.\u201d Microsoft\u2019s 48% Azure Growth Must Carry January",
       "source": "TIKR.com",
@@ -22,22 +28,28 @@
       "published": "2026-12-01T12:57:16Z"
     },
     {
+      "title": "Microsoft outage Outlook, Teams and Microsoft 365 disrupted",
+      "source": "beninwebtv.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWtKTHFpTS1WNjI3c2FaZTNsb0g1cUlQWUNTVE5IZnltbUw5bzJ0LTFWUWJlZFd4M25lbXFaTjAxbGk5QXlzMWo1SHVnc0dOczYxLTh5YnIwbkNqSF9HX1BuSXpYZzE1MTZaZkFlNTllZmJOQXFEdGd6ejh0SDhVcXNySnNfd3BtZFZLbFlR?oc=5",
+      "published": "2026-12-01T11:59:25Z"
+    },
+    {
       "title": "German, French spot prices rise on longer French nuclear outage, colder outlook",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ25obExBbnJ5Vm5jRmR2bXU0dDNqX1IwenlmdmQ3TG52bDc4MEttRkthQV9vSU1fOTNZd2V0dXlsSzF1RkRrbnUxNEc2Z05zYXBwOVBIRzJFUFl4bDIyYnNSbGd4UzJEdGN0R2thSWFFZ1NMSFVHVW9NM3BHUXJyTERMa2RtNERwUUhMVVYxWFhUcGhPWTNHRnY5WkZOcGl5aXF5WnlMYk5nckxlZDFjT09FVXBpU0g1a2Z3dllvbDhEUVMwSTZ2dEQ0dm9aNU1vQ3lGQ3gyeTM5V2tGbFBkTg?oc=5",
       "published": "2026-12-01T09:39:41Z"
     },
     {
-      "title": "Temporary Phone Service Disruption",
-      "source": "Waterford City & County Council",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03bmhJa1ZHa2QwclFFM3VQRWZ5QnQtc2l4cXZmWlFIczNNWEU1X2lXT0JmMER5RUZwS2wxVnd6MG8weTVnelE3QUhxUC1MU1p5WEdrZkdHQnNNdjZWeV9vUXRqNkVGLUxNMUV1REZiRzQ?oc=5",
-      "published": "2026-12-01T09:21:39Z"
-    },
-    {
       "title": "Six Days of Outages Hit U.S. Systems",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmJDMVZQZDhrQmE2OGpiSHV2R3hkMEFzenZURHh4VXJaUDFGNlY2d0hydW9lbEY1MjliUnVRWHhYN29ENnJNSlN2OWdQX1pkOXlweC03LUZFZGVTWTFTdlRZSTF0VWd1eHJQTUZqdndHRUprVVdhR2YtMjN5UWJvWVAyMnoyTFpzWE0wclYtT0lmVFRzakVFV3B3?oc=5",
       "published": "2026-12-01T09:19:35Z"
+    },
+    {
+      "title": "Expert on the outages at Microsoft, the FAA, and Chase: \u2018I do not think this is simply a coincidence\u2019",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
+      "published": "2026-12-01T08:01:00Z"
     },
     {
       "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
@@ -70,12 +82,6 @@
       "published": "2026-11-30T18:00:40Z"
     },
     {
-      "title": "Bluesky Down? Users Report Outage Spike 13 Times While Status Page Still Shows All Systems Up",
-      "source": "International Business Times Australia",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BUUlJVi1VWURDcmcwMm1mY2xLWDNBalNSWWVSUlkzN0NYcG1wMS15Nnk3blUzTG4za0R2cDZNT1hWNHZxWlc4ZlI4Y1RvdFF3Z3ZKc2FKTVM1QXFpcU9OWkl3bnNKczM3TFRqZkl5a2pfbndtOVBR?oc=5",
-      "published": "2026-11-30T16:37:48Z"
-    },
-    {
       "title": "NeuBird\u2019s AI agent can now join your outage call and run the response",
       "source": "The Next Web",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tX0FfY2FVcVkxcmFXUi05MFBidWtlSWdMX01NQlhQTnhFV0ZQMVlfN2lrV2ZpY2t1dEZBSExBdXlUbk9BY1ppa3R4QThYS1BiRVQ0NzVmMFY4MFR5Smg5RXpaNE1YdXBySDhaTzBJV0phOUc0ajMtd05QUGU?oc=5",
@@ -86,16 +92,10 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPaG5ZRENFNUFrcWh5M19DNGR0Ry1LekQ0Vl9XWi1TNkFvWVZiZnZ4QVRPSUNha19tTkRLdGduOTdrakxPRkl1WE5VeHp0VjBFanUzUE5yMTFLVDRPenJJMm11bG5ITU8yaGJ1LV9UdmhzOWtSMjg2dUtPZENnOURmU2Vyd3hfV0UyX09FazM5ZFFRdHI0LXBjMXMwbmRuREViQVc1YVcxU2JzZmNlRTc3OGQwTHJiMjB6bmY0UG15bHRwNmVGV0lIS0JMM0NDbUtIVS1JTkhkaHlCZm54TTZVaThDMWpHNmFGZ0pIMDdyZWNrWnFOM05xODFrNk53cHVKM1A5cjlFUHVhQ1hzaDVmZTRiaE9sSmpWWnIzbFBZSTdfUmFhM0lWY183dnFMQU1lY3BEZjlzcHZHVGhPU2NWR0VpZzJSTXU1eWfSAcoCQVVfeXFMT2huWURDRTVBa3FoeTNfQzRkdEctS3pENFZfV1otUzZBb1lWYmZ2eEFUT0lDYWtfbU5ES3Rnbjk3a2pMT0ZJdVhOVXh6dFYwRWp1M1BOcjExS1Q0T3pySTJtdWxuSE1PMmhidS1fVHZoczlrUjI4NnVLT2RDZzlEZlNlcnd4X1dFMl9PRWszOWRRUXRyNC1wYzFzMG5kbkRFYkFXNWFXMVNic2ZjZUU3NzhkMExyYjIwem5mNFBteWx0cDZlRldJSEtCTDNDQ21LSFUtSU5IZGh5QmZueE02VWk4QzFqRzZhRmdKSDA3cmVja1pxTjNOcTgxazZOd3B1SjNQOXI5RVB1YUNYc2g1ZmU0YmhPbEpqVlpyM2xQWUk3X1JhYTNJVmNfN3ZxTEFNZWNwRGY5c3B2R1RoT1NjVkdFaWcyUk11NXln?oc=5",
       "published": "2026-11-30T15:42:24Z"
-    },
-    {
-      "title": "Microsoft 365 Outage Disrupts Outlook, Teams Worldwide",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3NTZG4zSVRjNDFERUhTeEMwQnJfb3IwaHNxRFhyRUJvX1g3bzVPOEluTzd1dkllSU5oT3lkR2pvdjNycXJDWWxDU1RWTWxkTkNqQ1ptY3k2QzRYVHZGT3hNTzhvaUlEV2c1enU2dWJEdFhOYTRQUjc3Y2xPMDdzaUQyWjNCRjNKVXc?oc=5",
-      "published": "2026-11-30T15:09:46Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T19:18:13Z",
+    "fetched_at": "2026-12-01T20:18:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
