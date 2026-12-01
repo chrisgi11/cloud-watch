@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-01T06:18:48Z",
+  "fetched_at": "2026-12-01T08:18:59Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Expert on the outages at Microsoft, the FAA, and Chase: 'I do not think this is simply a coincidence'",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
+      "published": "2026-12-01T08:01:00Z"
+    },
+    {
+      "title": "Japan really 'gave a fax' during Microsoft outage",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
+      "published": "2026-12-01T05:52:04Z"
+    },
     {
       "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
       "source": "The Malaysian Reserve",
@@ -10,16 +22,16 @@
       "published": "2026-12-01T04:52:16Z"
     },
     {
-      "title": "Japan really 'gave a fax' during Microsoft outage",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTF4MDh5dm5vMGh2cjhfQy1mbzlLS001X0Z5c3hHS2hxdi1MXzJGMi1jZFZsS0tvTXVZZ0JTY0kzUnZoOGsxNnNnYV8zaFNCLWwwTUl0aVVOT2YtbzdoQk9PeGtSdUFyV3NaUENSNlRjWTM0S1Y5SUNCb0FEQk1RcjF0dWhONDZ4eTJnY0VaTHRpdTdIeUlBU2ViSVhkZXZBTFFwT2o4VkxSbjY3WTRr?oc=5",
-      "published": "2026-12-01T03:55:35Z"
-    },
-    {
       "title": "Kagoya Data Center Outage Prolongs; Users Report 'Empty Recovery'",
       "source": "ASCII.jp",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSkFzYTBRb3FuWndXbnNVWlNSUEljRjhGOVFjV3V6WHdubUxjWWVnQTk5eGdGTWdUQzRPVUlDa0NYaHI0a2c4WDExX282Y1R6T1ZEczR3OF8?oc=5",
       "published": "2026-12-01T02:35:00Z"
+    },
+    {
+      "title": "Will Microsoft (NASDAQ:MSFT) Win Back Trust With Its Code Red Effort?",
+      "source": "Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmVpNUtTb2lxNlBDaEtxcDRONmdxYWpCeWxwaDlCV1JrS1JLVVZKTkc5cXViU0VfaTV5d1ZwdjRwbEVuT3R4UjdWRlVmRU9MbUpOZGtFWXZFczJnQjUtRGhmOFBkU2t3MHczZzdtVk85MlRYMDlPUE8xS3VsSDdnWW1WcUpVX2FrT21oeVZZWEhGQy1TdGJOQmJHS0NNU3J4dzE0bk5STTYxOGF2X1E?oc=5",
+      "published": "2026-12-01T02:12:00Z"
     },
     {
       "title": "The latest Microsoft outage won\u2019t be the last \u2013 incident response must catch up",
@@ -32,12 +44,6 @@
       "source": "South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUswS20xaGQ0RE9ieTk3R2xIY055bmo1dXFUV0tqZWFpNUhzVmZiQmdZZExRYmhldDVnRlIzYlZhUy1ZTlZCVEdLdFFRMmZuOWVfb0ZwcEZVckxWVzNHWVNWSG9QVlh6Uk5QTlhiYURxdUwyRHVnMTMtUTBuMktFd2pTVDdiY0tQbjJVbUh2WEh6eS1kOTZxeG5KaWR1M2xSenN2ZtIBpAFBVV95cUxNbDNzX0xaWkJFUVR4anQ4MjE1TXdOcjZTRlUzSk5HMDZWa0VOX0s2TnB0U3VKN0ZQNldRYWQya0swRTU4dm5pc3BnX0hsbmx5a0FyOGx6enJveVFuV0lhakoxSVZEajlURzVIRGpPV0dQbEcxUEFWa3NFajRtckl0NnIyenNERG4xX252bm1CbHFOUkhIRHRJandMa1p1ck5Ua25NVQ?oc=5",
       "published": "2026-11-30T21:30:07Z"
-    },
-    {
-      "title": "SignalTuner Launches Microsoft Teams App to Help Users Fix Meeting Connectivity Issues",
-      "source": "The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRXlfY1lnOV9OcDdmVm5lcElrcXY5QWtEVjlFYmFUNVp5UVFhSzJ0dWp2NjlJdmpMVERzdnhFcVhub2xjeGF1LVZEd2twbDBtdXptNkdmR1RmQ2h0WlZfMFpmRG5LVFA2Rjl6MVhaa3FKcHo4QU80ZVNKZ1ZNUjdEMl9GNUVidW5MX2ZaQk9iVWtYTEFWd1dTbFZ0cEJGTjhJOVRzdTc3MUZlRzJnQXJGdUNXT3J6UHlwWV9RcHc3UWVkRk0teF9KaG9VQWxnQ053M09UYXNiTnN2LVIwUHdkbHBn?oc=5",
-      "published": "2026-11-30T20:01:32Z"
     },
     {
       "title": "\"This was a mistake on our part\": Google wrongly locked someone out of Gmail, and a former Satya Nadella advisor warns \"one mistake can lead to everything being locked out everywhere\"",
@@ -86,16 +92,10 @@
       "source": "SQ Magazine",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
       "published": "2026-11-30T12:34:57Z"
-    },
-    {
-      "title": "Here's what Downdetector actually reports when there's an outage",
-      "source": "SFGATE",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQXlxMVdSSGUtTWh5aER0Y1N3eG10VldtZUpWTGVuVEQ0TnlTS0tzUF9ZakxjMDg0eENiRVJGOFY5aVJJWnpvNm9HbVc2N1lVVjRyUk44d0ItbkJHN2RUM3ZLZ0lxdHpZSXBjOVB3VnlHbDRqbkRXSQ?oc=5",
-      "published": "2026-11-30T12:08:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T07:18:58Z",
+    "fetched_at": "2026-12-01T08:18:59Z",
     "items": [],
     "debug": {
       "bytes": 498,
