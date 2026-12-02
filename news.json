@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-02T05:18:30Z",
+  "fetched_at": "2026-12-02T06:18:40Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft faces nearly $500 million hit from Outlook outage",
+      "source": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHE3Ql9QcmR6NHRaNWdJUHdueDdrTmh1Vkx6OGZwRWpDZVJGZzdKV2tfN1I0Nk5xTmNxcnNKblFxTUZLMkRZX2JWN0RwMEk5UDE1bGFwOWtkUVBzdnF3N3YtNWdRVzNjNFM0aDRjeXhfRGNqdkR5ZDQxR0x3OGxzOHUzLXBZWnE5a0g2RkJBaGVGelpWcFQ5eUJFdVJpUmdQTU90eHFQaHM?oc=5",
+      "published": "2026-12-02T05:54:09Z"
+    },
+    {
+      "title": "Microsoft may have to pay nearly $500 million just for one big Outlook crash",
+      "source": "India Today",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdnpkcDVCNzFPUFFoTS1UY0hTT3NvQzI1a29NWGFQenNDWnI5TVNzcE5yV05hUFhKSXFXNkl3X3FtQVFCVzRFUThtS3NENHIzYWc1NXA5Tk1WRjI2MVV1bFZ6R2d6VHhBdUlUMHRQeXVmN1gwWE5McWZFSE1Lelg0NWZpTWtxLS1yelJvNG55clNnNDY0ZkJTTFhVczVUaGNMUkNYQ1g5bjZIZkpDeEpQLUdFMk5GR2hKYkpUODJLS3pQTlNMZmNfUWF5QzY1anVaYk5lM2Z2NVdPZ9IB3wFBVV95cUxOa0hUUDRYMEJyZlN5elAwaDZqVWlVRC1PMzFWT3R1V3FNa1hLaDZZQ2lzZmsxZm5GVE1IZXdoZVJCc2VOSGZMLXNSVlJMREpnOW9Fd3lnTGNHWkN6LVVvWmdvbnZoNlp1VVRFakc5RnlOYWQ3N3Y4TXpDMjN3ZjNpOGlzc210UnBoMXpPT3NNUkRPNWtudENGRUpELXFNMGl3bnlFZmliZHhLSlFXd1FhaTNtYVRZQm5jN09hcDZPSndySW1JeDFqdVdrdW5DckJJbTRrYVVaTHlmRS1GRThr?oc=5",
+      "published": "2026-12-02T05:33:43Z"
+    },
+    {
+      "title": "Microsoft Outlook outage seen costing up to $500M (MSFT:NASDAQ)",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2JFMHhSQ3lLM0ZNN3F5X0RtVElxMGdWUUNubkRxTThEOXF2S2UtOWtnMWJxWUZJdENUcm1NeURuZUk2MXNyRHVodFRpaWJfY3lBeUFzVkMwUHhMODdkYU1Tcmxwc3dmc1VuR1dLT05Qb1FCaldhakxYLW8xa2FQUHduaGJYNkwta0JneV9Ybw?oc=5",
+      "published": "2026-12-02T05:24:59Z"
+    },
     {
       "title": "Microsoft Outlook Outage Could Cut Nearly $500M Rev",
       "source": "Briefs Finance",
@@ -40,12 +58,6 @@
       "published": "2026-12-02T00:10:29Z"
     },
     {
-      "title": "News - Beyond the outage: what Microsoft\u2019s failure means for digital resilience",
-      "source": "teiss",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmlCb3dkQ3JHXzR1TExBVmw4RnFLNEhEc1FRVmZwZXN4ajdZNng5TDA4bEZVR3AyY2kwUnhpTGEtNmMxNnpPLTdJVEtqUkZ3b1FQVUxMd2doeXRrX0dxSHhUVzFRdUZiUlBnSk5IaW11bjFyM25EV2ExaXZkbGRRUk4yUnFfdXBiYkh4elpVVUZOcnJXLV9XcUx5OG5oOWNHWkxEUl9rWlc?oc=5",
-      "published": "2026-12-02T00:03:24Z"
-    },
-    {
       "title": "Global Microsoft Outage Disrupts Outlook and Teams",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYmtQMWpuczJLUmFHc0lEamlabWRldmNKd3B0Q19XOFI0eUFobkJaeVpaZk1ldldkVUhEdEZsNU5DSnNOLWtyS0UyT1E1NUYydnZDYkM2Tk1hbVlDUjBSMnJWZ3VOalRrVnRzQzdDM3RBQ1lTNUlYeXhFbkxKdmcxcloxU0pPQXoyOGxYcXRWQVk0YnVfM1E?oc=5",
@@ -80,22 +92,10 @@
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWRsb0Z3a3pBUnNTQlUtVjczS2s4ZUJNbWJFVEdIaTk1N2hfdERTeFFvZUNMMm0wU0ZNMVJFa3JMdVNDNnlBelg1V3VWWUVwRlR6UXdMRVRValMzeG03ZEpJTDhuZEhQQjdRdERYYzlSc0tYa2xyVVhENV82Wm5vdjc1cU5ueE52b0IzbWJwU1VGVF9OSWc?oc=5",
       "published": "2026-12-01T22:54:39Z"
-    },
-    {
-      "title": "Judson Althoff: Outlook Outage Could Cost Microsoft Nearly $500 Million in Lost Revenue",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ0NocHRVMlFSUHVCaXl3Mk9vV1hBQ3g3ZUdiQXZjbGhIbmlZcTBZSEpTSGNPQVBnQ2RmT3J3aDN0SWZtbkxseV9GM2pVbGpuNEVlZVdfalc4ZXdhZ1lmY1FCZUlNVlRwT3UwalJLc08yai1OUnZVSVJ5YnpfYk1UdlJKU1pMWkFwbVhRT2U3WkNYLW16SXRDMDd5U1pMaUI3MXlaMUVfbF9SYkdwRVRYUTlMTUI3d1hEVzdKYW4xWS1ta2JQS184clhMb2NMUVlCdXE3dTJ0UzhjbmVCbXRySE5n?oc=5",
-      "published": "2026-12-01T22:54:10Z"
-    },
-    {
-      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn0gGHAUFVX3lxTE90d1h1clM0bGp1UzM5djZjRXRaYVB2WGlJMU1fbHh4NnVzNS1VQXU5TnRwenBrMWFLVkJQbTRqbDR0Vm5fWURKQWRXaUhsNlpKaVJtY3RmajNkRmRydkRkUG44dm1La29CVThDZFIzd014WG55ZWtEdlRLV1J4Y1Y5ajlkdGpUaw?oc=5",
-      "published": "2026-12-01T22:37:56Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T05:18:31Z",
+    "fetched_at": "2026-12-02T06:18:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
