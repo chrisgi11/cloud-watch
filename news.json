@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T03:17:48Z",
+  "fetched_at": "2026-12-02T04:18:48Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -76,10 +76,10 @@
       "published": "2026-12-01T22:54:39Z"
     },
     {
-      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says - CNBC",
+      "title": "Judson Althoff: Outlook Outage Could Cost Microsoft Nearly $500 Million in Lost Revenue",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMmlsMkdlMmJIUk5ESzYyUnZGdm5vRnpYb2JrMHg0dUxoT0NObEJ1TzRZVDBEanJVNlQ0RkhjUTUyeWNvSk9TZXB4dk5rN0JhaWRsOW1DeHBTX2cway1OakdhTy1FNEhxR3M4Mk5pMjBlVkZaZDcyOFVyMlJMRFVLdlJRZF9jcTg2LUVKOXRUOEY3TUZHWEJZMk1lOTZ3eXdRZkR2MENWYkU3UEpFVzNKa2RCLW13ajMtNk9jM2dOTjlmbTF0YUFWd0R3LTB5UUJFRVFTRFNPSTg1NmhLZnBwbENJM3NhQUFKVWpj?oc=5",
-      "published": "2026-12-01T22:47:19Z"
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ0NocHRVMlFSUHVCaXl3Mk9vV1hBQ3g3ZUdiQXZjbGhIbmlZcTBZSEpTSGNPQVBnQ2RmT3J3aDN0SWZtbkxseV9GM2pVbGpuNEVlZVdfalc4ZXdhZ1lmY1FCZUlNVlRwT3UwalJLc08yai1OUnZVSVJ5YnpfYk1UdlJKU1pMWkFwbVhRT2U3WkNYLW16SXRDMDd5U1pMaUI3MXlaMUVfbF9SYkdwRVRYUTlMTUI3d1hEVzdKYW4xWS1ta2JQS184clhMb2NMUVlCdXE3dTJ0UzhjbmVCbXRySE5n?oc=5",
+      "published": "2026-12-01T22:54:10Z"
     },
     {
       "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T03:17:48Z",
+    "fetched_at": "2026-12-02T04:18:48Z",
     "items": [],
     "debug": {
       "bytes": 498,
