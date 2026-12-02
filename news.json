@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-02T00:18:02Z",
+  "fetched_at": "2026-12-02T01:18:17Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Outlook Outage Could Cost Nearly $500 Million In Lost Revenue",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMk1tNUtFemRYTDh1Y3VRdGUzY01fWXhQclZLMzVxNGxUclk0OEIyNXRvTTd1U1pKY05McWVnVTZrV2lZdDVJRnpGQ1F3c3QweHNtNXFmX2trSUF1ajBLbzFsMFZHdWIzdURoczlReGlxb1EwZ0ZKUzI2N3RIZlRONXlGMGpWekVwWUduaGlreXppTmg3U19YVnRaczF5NnlDRzJxYVQtV3NFTnExS04tZjZBQ2Q3QTVZekFwSGpKRzA?oc=5",
+      "published": "2026-12-02T00:45:15Z"
+    },
+    {
+      "title": "Outlook Outage's Cost Comes Into Focus as Microsoft Admits Microsoft 365 Commercial Cloud Revenue Took Nearly $500 Million Hit",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HUDBIdWVnQTRFTTBDRmhjR1lGNzdXS3FkTHA3d2VmZUdiZ1hrSHE0bTJBTlROdkMxN0lqWE13clBCQ01KbVBFQjctN1dtQnZiTzctVTdJN1ZQWllhdmdWMkNxdzVzRDRuOEl6RHhSRjFtYmNLU1E?oc=5",
+      "published": "2026-12-02T00:36:00Z"
+    },
     {
       "title": "Quantifying the Impact of the Microsoft Outlook Outage: Potential Losses Near $500 Million; Microsoft 365 Commercial Cloud Revenue Growth Expected to Decrease by 1-2 Percentage Points",
       "source": "Moomoo",
@@ -14,6 +26,12 @@
       "source": "Moomoo",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0ZRY08yOF9EZ1RSS2tqS0lLWkxJOFRjV053X3ZsRGZHTzNqZmxoZHBYTEo4R2ozVy0tYWk0Vlk5aEdVc0NuckVHYWpjLWtSMzAwZ1pWTWR2UXlLNmRRWjl3MTZMaks0THJoc0tKNzJtUUNma19nNUJNX1NpMlBLc00xSXRxWlJKNk15RmdnOXVMN2g0V01rYlhyd3F0OV80YVZjY2lNQk5wTlhTTXlGVWRkYTRLNFNFZmc?oc=5",
       "published": "2026-12-02T00:10:29Z"
+    },
+    {
+      "title": "News - Beyond the outage: what Microsoft\u2019s failure means for digital resilience",
+      "source": "teiss",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmlCb3dkQ3JHXzR1TExBVmw4RnFLNEhEc1FRVmZwZXN4ajdZNng5TDA4bEZVR3AyY2kwUnhpTGEtNmMxNnpPLTdJVEtqUkZ3b1FQVUxMd2doeXRrX0dxSHhUVzFRdUZiUlBnSk5IaW11bjFyM25EV2ExaXZkbGRRUk4yUnFfdXBiYkh4elpVVUZOcnJXLV9XcUx5OG5oOWNHWkxEUl9rWlc?oc=5",
+      "published": "2026-12-02T00:03:24Z"
     },
     {
       "title": "Global Microsoft Outage Disrupts Outlook and Teams",
@@ -52,6 +70,12 @@
       "published": "2026-12-01T22:54:39Z"
     },
     {
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says - CNBC",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMmlsMkdlMmJIUk5ESzYyUnZGdm5vRnpYb2JrMHg0dUxoT0NObEJ1TzRZVDBEanJVNlQ0RkhjUTUyeWNvSk9TZXB4dk5rN0JhaWRsOW1DeHBTX2cway1OakdhTy1FNEhxR3M4Mk5pMjBlVkZaZDcyOFVyMlJMRFVLdlJRZF9jcTg2LUVKOXRUOEY3TUZHWEJZMk1lOTZ3eXdRZkR2MENWYkU3UEpFVzNKa2RCLW13ajMtNk9jM2dOTjlmbTF0YUFWd0R3LTB5UUJFRVFTRFNPSTg1NmhLZnBwbENJM3NhQUFKVWpj?oc=5",
+      "published": "2026-12-01T22:47:19Z"
+    },
+    {
       "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
       "source": "CNBC",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn0gGHAUFVX3lxTE90d1h1clM0bGp1UzM5djZjRXRaYVB2WGlJMU1fbHh4NnVzNS1VQXU5TnRwenBrMWFLVkJQbTRqbDR0Vm5fWURKQWRXaUhsNlpKaVJtY3RmajNkRmRydkRkUG44dm1La29CVThDZFIzd014WG55ZWtEdlRLV1J4Y1Y5ajlkdGpUaw?oc=5",
@@ -68,34 +92,10 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSEJFM2RCcUtmclVqeFZGa2hPUUJiaUNBOG82ZlVkZ3czaXoxN1VjVmZqUUh3bkp4Q0d4TVJsRUxIZ3RnN2tmcllHRm8xcUdFLVh5T2VicjhndmNZY3J1MEx0Y19XaEZLNFNSNXhWcDlCSTV4by1KcFBablN0M2x4N1c1MkpaMjZ4RU1TY29vWjZ6bF9sY2xTaWk2b2VTa1BXV0RCdGxQaGhaZ296NmFrOTdkRTNTS0dTa2JVbGFyaDZTb1ZwWFpiLTJRbk4yRmItOHFyQWlIcVdYbE5IRFZodGp0elBzdF9OM1VWOHBXdjhFTVhNNF9NOGhfNXliQzR6TFlEbG1ZaXNydnZ0Q2VwMXpMZy1jaGZmSC0tSzZqdGFVcnRYN09oMWtuYlVyTmFuMUV0QlFzZ0RoZ0QzalY2b9IBxgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZw?oc=5",
       "published": "2026-12-01T20:39:00Z"
-    },
-    {
-      "title": "Nadella Calls Outlook Outage a \u201cPerfect Storm.\u201d Microsoft\u2019s 48% Azure Growth Must Carry January",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaVp5UDZ5OENjWTZ1Q1ZpaHVqS29KT1R2dGdLdFR6VzVEYjhyZkEyNlpqdWFtY2hybHR6OTBBQ3ZrZ0VCNl9pLVVRMXpMNUFvRXp4cms3REtKOHRBcnJqTUNVMTZNU0VVQWVwdzNLNHJPMnhvRHNFeEI5ZFNULUtES3M1WEZ5aGIxNElJRzQzR3hMczV4emZNWTVpRXRmYWxjRWJ1NzY5YmQzbXZobFRsTXZOMjR3VV84RlQzUGRYSjQwUk9vbmx0SXJLMGtYWlJGbkFiQ0gtandnRms4VjNKU2EwSmV0MFl1eVFYTXB3?oc=5",
-      "published": "2026-12-01T16:30:09Z"
-    },
-    {
-      "title": "Is ChatGPT Down? OpenAI Outage Hits Conversations and Codex as User Reports Spike for Second Straight Day",
-      "source": "International Business Times Australia",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCdXNGRFhLRzFEMUh5eGJHa3k5b1E4blVnSmtKUEtRQWktNEY1Y29qLXVKSmlaSVJDd19sSGlNUU1EcnVmd0RjMHpnRVpfRDIzejdtTUpDa21MNUNwSmVrN3BsRzItOXpnM0YxN1JWMGstT0ZsbnFhYjRlSm9Jdw?oc=5",
-      "published": "2026-12-01T15:08:49Z"
-    },
-    {
-      "title": "Microsoft outage Outlook, Teams and Microsoft 365 disrupted",
-      "source": "beninwebtv.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWtKTHFpTS1WNjI3c2FaZTNsb0g1cUlQWUNTVE5IZnltbUw5bzJ0LTFWUWJlZFd4M25lbXFaTjAxbGk5QXlzMWo1SHVnc0dOczYxLTh5YnIwbkNqSF9HX1BuSXpYZzE1MTZaZkFlNTllZmJOQXFEdGd6ejh0SDhVcXNySnNfd3BtZFZLbFlR?oc=5",
-      "published": "2026-12-01T11:59:25Z"
-    },
-    {
-      "title": "German, French spot prices rise on longer French nuclear outage, colder outlook",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ25obExBbnJ5Vm5jRmR2bXU0dDNqX1IwenlmdmQ3TG52bDc4MEttRkthQV9vSU1fOTNZd2V0dXlsSzF1RkRrbnUxNEc2Z05zYXBwOVBIRzJFUFl4bDIyYnNSbGd4UzJEdGN0R2thSWFFZ1NMSFVHVW9NM3BHUXJyTERMa2RtNERwUUhMVVYxWFhUcGhPWTNHRnY5WkZOcGl5aXF5WnlMYk5nckxlZDFjT09FVXBpU0g1a2Z3dllvbDhEUVMwSTZ2dEQ0dm9aNU1vQ3lGQ3gyeTM5V2tGbFBkTg?oc=5",
-      "published": "2026-12-01T09:39:41Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T00:18:02Z",
+    "fetched_at": "2026-12-02T01:18:17Z",
     "items": [],
     "debug": {
       "bytes": 498,
