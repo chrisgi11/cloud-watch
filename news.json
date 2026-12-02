@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T16:18:13Z",
+  "fetched_at": "2026-12-02T17:18:08Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "TipRanks",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWE5VdlNqajN4UWQxXzdWcTY0SG5uQUFTZVFYZ2kxd2ZtWXZsYTBfeThfakNxV2ZTa1lnakl0T3BqdHh1eHc2SHpuR1gzSHFVaTZfYlVjVjgzdE1rc0FmN205cm1Zc2YzcWhGTFM3QXM0dEFYeTRCUkJFLWg1WV9pajJkOTREcERXMnhCTjhhRzdYbEd1bHdzaWVmODRGODkw?oc=5",
       "published": "2026-12-02T15:23:19Z"
+    },
+    {
+      "title": "Microsoft stock: November outage to cut cloud growth this quarter",
+      "source": "ad-hoc-news.de",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0xISkFkbXhrSnBUalNoVEVJMWd1NHZralhRanIyUzNBXzJteFRXOXVsUVN4ODd4X3hxd2FsY2I2V2h6dUdWMGNnZWFjdnV3eFAwemZqa0wtTUdlU0dPaC1iT3BySzlyMGJSTjFjSTFmbEl1Qkl1R0JETS05N3hjbGhkcF9tdEhJNlVCSEdWc19vbDY5YU16aVFLZDUzNXhaakdzbTZpZi0tV1h5bTN0c25zdHQ3X0dqZDdJZk95UW0tNkhwRFE?oc=5",
+      "published": "2026-12-02T15:18:00Z"
     },
     {
       "title": "(MSFT) Outlook Outage May Cost Microsoft Nearly $500 Million in Revenue",
@@ -86,16 +92,10 @@
       "source": "Pluang",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblRqb1VkTGRSYU9jWE9LUHFqVGdhMXJhV2hmdGp3Rzh2TEFhdDVvSVV2VmZRdDRpeHdyRG9QRXJWcDlHX0NlNXAwa1RueDhJVHdwUm1saUFjLXZ1bnhkakRsdXRTVlNIYlE4SXl6UXhteEQzd0UwX21NNi00Z29kOWxkTzBETm81NEtXNGZ1eUw3QQ?oc=5",
       "published": "2026-12-02T08:08:35Z"
-    },
-    {
-      "title": "Microsoft Faces $500 Million Hit After Outlook Outage",
-      "source": "The Hans India",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUEliekh0VXhQYTlNZEVVRm56SFk2OG56aS16UFhGWEhJdGxhRkZJcU9lSGUwYWdBX0kxSWNjVzNsLW1CZXFnZ2E3cmhIOTVhb3RaMGEwZUtNREYzQ3h3Sk9FS0o5ZExvQnVHR1JPeEFXckthZ2R3dmJ2ckEtZWlmQ1ZvbUNIQ3pha2F0ZzFoQ0ZaaWpPMnZWTjRR0gGfAUFVX3lxTE5QV0p6Mk1QT3ZLdUpGTGRTOW9pcTkyREVTWTlIaG5FY0R3dXFVb0tsUTE4N0tEd1h3MExqS3l4aF9iOVRHRGVubjVrcjBId2FtZDBsaEZKbUtBMmtQOXJOOHh5TDdmTFdTQjdQdHVUbnUyNDNXWDRYU1VPQ2dNNzIzbUNCanJ5ZW16eWR3eE1JME5uaW54VFYtbUxtRFNzMA?oc=5",
-      "published": "2026-12-02T07:54:24Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T16:18:13Z",
+    "fetched_at": "2026-12-02T17:18:08Z",
     "items": [],
     "debug": {
       "bytes": 498,
