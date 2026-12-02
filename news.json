@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-02T01:18:17Z",
+  "fetched_at": "2026-12-02T02:18:10Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft (MSFT) Outlook Outage Could Cost Nearly $500 Million in Revenue",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVNPRUxFTHR2WDJQdG90cWJnTmE4U05PUVNsUlN4X3NOVjdmdVNGNWJBTWkzRzlfcEFKZUppR1ZqMTRGTmt6cUN6RGJyak5Tb1h6LTFlRmpvVkJpTVduQkFwZXdHYUE1QVFyd0s2X181RE1NSU85SG5FTGVQb3A4RkRTbmtMM0lrYUJqZXhzYndPN21sRzJ0dmJtbWR5blBsMWlEam52b2N1Rm84U0E?oc=5",
+      "published": "2026-12-02T01:18:02Z"
+    },
     {
       "title": "Microsoft Outlook Outage Could Cost Nearly $500 Million In Lost Revenue",
       "source": "marketscreener.com",
@@ -84,18 +90,12 @@
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, Login, Inbox Loading, Sending and Receiving Messages and Calendar Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZWUyTEozSFZDQ0h5RlItWTJyaWtLS3Y2ck96bU9SV3hab1lDRFZ3OFEwUUg1T1o1YTVIamlQRTk3bENTXzlDNEZlVGZ0V203SWd3YUdNREhYRTJpYkhjTE5OUlJyTWtiV3J1dFlJcnhZUVNmYmF2d1Z2bUZ6QWVCY1ZqZURqNnIyOEtSbkhvNWlyem5mc2N6TjBzejBnd1FhWkdZMHRvWVF2N29xOUhZc3Jia0RfX09vajZReDdHenFNdjRTeXA3OW9GZHpfcFN1VHNyNFZJV1dhb0VwRlZfalpuclVqMVRLNDJTVVJxLS0zdEhXMWNpbktieExhWXE4WUhObklEd2tpa0NUOVdrSldLRFlpRENrNVhpTUhSVGVpVVY2MmF4M1NQem15TkoyelB2ZGxXVDE1NS1BU2Jtb2k2ajVFd09ZS0NBaEtMNzRxQTlVRWU5OXhmcmjSAdwCQVVfeXFMT2VlMkxKM0hWQ0NIeUZSLVkycmlrS0t2NnJPem1PUld4Wm9ZQ0RWdzhRMFFINU9aNWE1SGppUEU5N2xDU185QzRGZVRmdFdtN0lnd2FHTURIWEUyaWJIY0xOTlJSck1rYldydXRZSXJ4WVFTZmJhdndWdm1GekFlQmNWamVEajZyMjhLUm5IbzVpcnpuZnNjek4wc3owZ3dRYVpHWTB0b1lRdjdvcTlIWXNyYmtEX19Pb2o2UXg3R3pxTXY0U3lwNzlvRmR6X3BTdVRzcjRWSVdXYW9FcEZWX2pabnJVajFUSzQyU1VScS0tM3RIVzFjaW5LYnhMYVlxOFlITm5JRHdraWtDVDlXa0pXS0RZaURDazVYaU1IUlRlaVVWNjJheDNTUHpteU5KMnpQdmRsV1QxNTUtQVNibW9pNmo1RXdPWUtDQWhLTDc0cUE5VUVlOTl4ZnJo?oc=5",
-      "published": "2026-12-01T21:56:53Z"
-    },
-    {
-      "title": "Microsoft 365 Outage Today: Is Microsoft 365 Down in the US? Users Report Outlook, Word, Excel, PowerPoint, Teams, OneDrive and SharePoint Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSEJFM2RCcUtmclVqeFZGa2hPUUJiaUNBOG82ZlVkZ3czaXoxN1VjVmZqUUh3bkp4Q0d4TVJsRUxIZ3RnN2tmcllHRm8xcUdFLVh5T2VicjhndmNZY3J1MEx0Y19XaEZLNFNSNXhWcDlCSTV4by1KcFBablN0M2x4N1c1MkpaMjZ4RU1TY29vWjZ6bF9sY2xTaWk2b2VTa1BXV0RCdGxQaGhaZ296NmFrOTdkRTNTS0dTa2JVbGFyaDZTb1ZwWFpiLTJRbk4yRmItOHFyQWlIcVdYbE5IRFZodGp0elBzdF9OM1VWOHBXdjhFTVhNNF9NOGhfNXliQzR6TFlEbG1ZaXNydnZ0Q2VwMXpMZy1jaGZmSC0tSzZqdGFVcnRYN09oMWtuYlVyTmFuMUV0QlFzZ0RoZ0QzalY2b9IBxgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZw?oc=5",
-      "published": "2026-12-01T20:39:00Z"
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQR0hoU1FrSEplbmtQWmtBWk1RMTZpTVQxQk15ckVOSThBQUtFdVE2Y2tTZ0N2V3lOd1NyQVl6U0k5QXBsSkRrNktJZ3ZyZDdTQWt0azVwcjZZOURSS294Q0tOcmlUS19RbFlfX3lWNU5JbGNUMGwyM2kzNEhuWjdNZk1LS0hkMEdSeUdISHZ5Z0dNYmxaSFp1S2JuUHZ2ZngyOFNRRC1uRHZyMDVmbGVMTXJYdzFHbzdzZk9EXzlXZFFvNVhtbkFHbEVLS0pkZ3FIRG9HWVY4NnBXenJGSkJqQ3EwbV8wN1NiZHJOTVFmV3gybzRFRzJFbXc2SC10MzZiZ0ZsbFNiS1hId1lOZDNJRGVXSE85M0lzOWl1ZVZFR1ZfUWM2Yi1DWHdxRE1KakZrdE1tUWI2T2M1ckV0d0lYRHJHaHd3Zmdyc19LdTFONThENm1LVmY40gHcAkFVX3lxTE9lZTJMSjNIVkNDSHlGUi1ZMnJpa0tLdjZyT3ptT1JXeFpvWUNEVnc4UTBRSDVPWjVhNUhqaVBFOTdsQ1NfOUM0RmVUZnRXbTdJZ3dhR01ESFhFMmliSGNMTk5SUnJNa2JXcnV0WUlyeFlRU2ZiYXZ3VnZtRnpBZUJjVmplRGo2cjI4S1JuSG81aXJ6bmZzY3pOMHN6MGd3UWFaR1kwdG9ZUXY3b3E5SFlzcmJrRF9fT29qNlF4N0d6cU12NFN5cDc5b0Zkel9wU3VUc3I0VklXV2FvRXBGVl9qWm5yVWoxVEs0MlNVUnEtLTN0SFcxY2luS2J4TGFZcThZSE5uSUR3a2lrQ1Q5V2tKV0tEWWlEQ2s1WGlNSFJUZWlVVjYyYXgzU1B6bXlOSjJ6UHZkbFdUMTU1LUFTYm1vaTZqNUV3T1lLQ0FoS0w3NHFBOVVFZTk5eGZyaA?oc=5",
+      "published": "2026-12-01T21:56:52Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T01:18:17Z",
+    "fetched_at": "2026-12-02T02:18:10Z",
     "items": [],
     "debug": {
       "bytes": 498,
