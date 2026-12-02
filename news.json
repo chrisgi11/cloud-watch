@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-02T14:18:38Z",
+  "fetched_at": "2026-12-02T15:18:40Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "(MSFT) Outlook Outage May Cost Microsoft Nearly $500 Million in Revenue",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnYtbHRYak9vY0hrRnRIaFdXLTBCWE9LbG5YYnhYRnA2azBnekZRUjB2OTBSZDIwQkNiTWFtU3RKcTl1bGE5V1hUYldsR0ljWkVUaGgzaktZbFY2WWVMWXF0enBOZk5OVXc5VXBKSHZ2UC0tWmppbTBPUlhJU0JIaXVwM2puVUl5YjhqQk9XcThvWS1raUlwOTBaSTlHakJpOU5PTEdPR0x5bUE?oc=5",
+      "published": "2026-12-02T14:47:07Z"
+    },
+    {
+      "title": "Microsoft: Outlook Outage May Cost Nearly $500 Million",
+      "source": "Newsmax",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONEdBRGctMU9WeW9tT1d5TzZVZTdGeTBuN1F2enhvLWpTSTgyb200T01MOERqQXViQ3Y2V0lKdWF4ZlA0RnN0S2tsRGFIcUt3bnVfVkw3ZVNDNUNsSXRiVUtVVV9IenZBdkdWcmxLU3hoOVdMOGVaTHZNZVRXTV8xUDdaajZrZw?oc=5",
+      "published": "2026-12-02T14:45:46Z"
+    },
     {
       "title": "Microsoft Outlook outage could cost $500 million in lost revenue",
       "source": "Jagonews24",
@@ -10,10 +22,10 @@
       "published": "2026-12-02T13:39:38Z"
     },
     {
-      "title": "Microsoft Outlook Outage and Cloud Revenue Exposure",
-      "source": "Kalkine India",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjJWNVRCWjZrNjB6UlphenFFZXliTFdBa1c0ZmtodVRTNFpIanhBZzNRSTZTZzZ4d2U2dWQyVmd4S2ZVLTFUWVI3MDJDNlBNUjY0Qi1UYTRtX2J1cExPdWlxN0FFeW1rSk5XR0VKWm91bG9EZ0JiVXN4TDNmSUpYTlplakJocUM4T3J2LW1QaVdTeHY0WU5KUnhWcU13NTdPT3kyeXVOZWdPaENXcnFVS1kxMS13akF2TVM4b1p1cnhzXzY2?oc=5",
-      "published": "2026-12-02T13:12:00Z"
+      "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
+      "source": "Times Now",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0lraFROMUlDcHJiN1VtMlFkUkhhSlU0NlZFZkgtcklBOFBNc3dqQ2xiOTk2cUZncktiMXNrZjV1NXBiVjVBdklNS0FrTlNWWS1YS1pQMmszSTl5aFhtNDY4X3VTMTUwOUZFeWx0aHAyY2dHb2RCeVNVVTJDN0doZS1uYXpKOG9sUzFZR2JkcTNJODd2REdjdnpJNmJLcFN2X0hwQ2c2N3otcTIzbFFad3dZLXNNRlA5ZmZ1bWNZTS1CRUItZUNwTFhYaEI2Z9IB0wFBVV95cUxObFpVdkJ2M3huNDJqWS1GaXNKck16aG1KQkl0ek5Ec3d4cl9FQm41aWx2Z21HNWpOYjFoNVEtdGFSWTNwNWxlMmdFa2xfenNpVktIMW5iQUhMUEhuVXJSeXpLRkpoekl3R2JnSjZoRmRmb2NPTjllUEY0RG9KOE5lbjhQVXNDOGtnNjZaQmtkZG5wdjlINlVCaGZQWHN6cjJ4ZEhYSEtZdjgtUFNZci1fMElRYUpKVzZLaFJxUXlFbGhGbWRuc3JnU0NOem9WNlJVOVM4?oc=5",
+      "published": "2026-12-02T12:30:00Z"
     },
     {
       "title": "Microsoft said November Outlook outage should cut commercial cloud growth 1 to 2 points",
@@ -80,22 +92,10 @@
       "source": "GuruFocus",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnJRYUplclVWZlFRX2NRRVNWb1FLSlhXXzRNRlpVc1FBQ1VUc3o5SmlGc1BkR2VYdWZ3MEhWdlZsby1fQWxoR0RYZ2JXVDN6cVkxaGljdUYtMTB2cWgzWE0wR3QtdjFGZVlacjJzV0dkNWpBeC1VUEhGRjFURDI4S1JZNWVVLXluQzg1cnhzYWE5X0Nma1k2akQyelYxTGtkZHc4YUVRM2ZKblk?oc=5",
       "published": "2026-12-02T07:11:51Z"
-    },
-    {
-      "title": "Microsoft (MSFT) Shares Slip as November Outlook Outage Could Cost $500M",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmtIN3lfaFp0WG04TnFWSk5ZUzZvNkRJU3ItWFRmR2N5SHNsSExyMGM4NUhLcEdvQVo0OWs4VXJUSmIxOHNmVmprWEFtRzAzQ0Ixb04yX0tVY3dqQTMyYUtJVzF0NnFIcVdTSFdEZzEyZm9aanpNSk1sRU5ZRFhhcXU4eWFGTTFCLVBtN1h4UWhYODhyakNiU3hfYzQ0S1NVcTVNanQ4a3JPSTY2?oc=5",
-      "published": "2026-12-02T07:11:51Z"
-    },
-    {
-      "title": "Microsoft services outage could cost the company nearly $500 million in lost revenue",
-      "source": "Mezha",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkp1WDI3TU4yRW9kVEtvRUZKbDJUZ01PZTJrZURJOFI4bHN5dWlNemNBZVR6RFlJX2pza1p6VkRTNDhUZmljRU9NUGxuVlVHNmhpVXhSZWUwU2lzWktuRGV3NndiQU1iZ2JoVzJsbkoxZnB2blNmcFRjQURCOXgyZXVHSdIBiAFBVV95cUxNVUwxakxIRm5neG83TFVhZTVvTGZlNm44TWhzZXlNVHlZenNGMWJaWVhVb0Y0S0trLXFzWjVGcno3MXJIMGdZRzhWdFQ1d3lpVFZGdDhUbTRMb1MwdW9uX2M4TkdzQ2hTaWNDeUdDRTFSOXlpTVpDenhpRFdBUDZzdHFGQy1Kb1l2?oc=5",
-      "published": "2026-12-02T07:05:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T14:18:38Z",
+    "fetched_at": "2026-12-02T15:18:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
