@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-02T19:26:37Z",
+  "fetched_at": "2026-12-02T20:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft executive: November's Outlook outage may have caused nearly $500 million in revenue losses",
+      "source": "\u5bcc\u9014\u725b\u725b",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2dYNHotSk4tMFhfaHJ0TTdrODdQRlR6SUVoY0xXaGU3QTRfRFpxeDhHbnZkbTVFV0Nac3FVcTZpazlGUnpPREVKQi1zXzJHSE9paTBYeU8zVWhxcW1NaHlnSUxfeF94cHdKMEdrRzVGUzR0YV9rSGdRQUtURVNqTmlyNnB1Q05kZG5heTBQYzEwQ3NrempCMUZ0LXJkU1RndUtxdkVLc21HMmphdE5ZWg?oc=5",
+      "published": "2026-12-02T18:44:39Z"
+    },
     {
       "title": "Microsoft forecasts a 1\u20132-point KPI impact from Outlook outage",
       "source": "NeoTeo",
@@ -11,7 +17,7 @@
     },
     {
       "title": "Microsoft Outlook Outage Could Cost the Company Half a Billion Dollars",
-      "source": "www.cheddar.com",
+      "source": "Cheddar",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFVvZnVpVUxROG90SXRwdlBlV3kxdGY2T2VSZWZXeDVrSWxhRHY3dEFPdTJoT2JaT2FOVDFNSGJrYTVGeGdzOWR1eVk0dWtjYU1oVzVLN1pTamQ0NHh3U2puZ296SFVFalp0dG9nN2FaZTFaM01JYTJKenZhZ1dBNjI4bDg0eVlHOXRCV2Q3MllNS3BsMl9VQ3p6Q0NWaFRHMFNv?oc=5",
       "published": "2026-12-02T18:37:57Z"
     },
@@ -64,28 +70,22 @@
       "published": "2026-12-02T14:45:46Z"
     },
     {
-      "title": "Microsoft\u2019s Recent Outage Costs $500 Million In Lost Revenue",
-      "source": "Baystreet.ca",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUdIBe0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUQ?oc=5",
-      "published": "2026-12-02T14:32:53Z"
-    },
-    {
       "title": "Microsoft Outlook outage could cost $500 million in lost revenue",
       "source": "Jagonews24",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YaWJiNjhKZ2JKSnUyUGo0UU9WVnpHbU1Fa1FGYnpLenhYQWxDaFBRZUFsNG1aUTU3VnZ3VDd1VFVtanBYamZqNktXUlZmTzUzcDFYeUhiRmVaRDJ5bWc?oc=5",
       "published": "2026-12-02T13:39:38Z"
     },
     {
-      "title": "Microsoft Outlook Outage and Cloud Revenue Exposure",
-      "source": "Kalkine India",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjJWNVRCWjZrNjB6UlphenFFZXliTFdBa1c0ZmtodVRTNFpIanhBZzNRSTZTZzZ4d2U2dWQyVmd4S2ZVLTFUWVI3MDJDNlBNUjY0Qi1UYTRtX2J1cExPdWlxN0FFeW1rSk5XR0VKWm91bG9EZ0JiVXN4TDNmSUpYTlplakJocUM4T3J2LW1QaVdTeHY0WU5KUnhWcU13NTdPT3kyeXVOZWdPaENXcnFVS1kxMS13akF2TVM4b1p1cnhzXzY2?oc=5",
-      "published": "2026-12-02T13:12:00Z"
-    },
-    {
       "title": "Microsoft said November Outlook outage should cut commercial cloud growth 1 to 2 points",
       "source": "Quartz",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qSEREUDlqRzVUY2U3U01ETzM4TS1BVGhIdlRhX3BBTUN2R0NrRXZINHR5eGk5dW1HZktpaDZMV3AwWUxYOVEzU1ZUV0VSSUE2elc1eDVyT1EzelROaUFiQndSWGE5cHBPbXd0SFZWZlg1S25IMUE?oc=5",
       "published": "2026-12-02T12:28:36Z"
+    },
+    {
+      "title": "Microsoft Outlook outage impacts governments, courts, hospitals and universities",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSk9KQ3dqNXpnb3pSWl92bU9QUkFGeTFwQzRzV19mY3c4TzJ6Y25XSHJVc040SDNkcGNJMURzRFUxSnhzcW1SV3AtNm8xXzBiMnZEQnhmcEg1endZY1hvMmNnUlhTYUw4bmFabXpDb2pDODJqYXBNSGdsdVppcXVuUjl2RWNHNDc2bGFLUE5SUkl2RG5RZV84dUFUamN1ZkdVRFdlUVBEd19SbHpiMERwWk4tR0Z4eTJ2ZXpWcUdn0gHDAUFVX3lxTFA5Q1pQWV9nZU9CcmhNTFNhaGhNQ2oyVFBybTcxZlhLSnlUeVMyckMxUlJuNW5lb3oxZDhfal9NVVJKS3VWZ0k5aC1rSG5PdGpHc0Y3N21pSGhtRnVOeDd6STlvWGZPRDVVUElNT05jczVpMFlaaGJrNDQ5RWhjbnlta1g5UllPYmdzU0tYYXFUazZuUm5KYWJKdnhuTXF0SmJTdzk0V0J0ZE5GUzlqLVljbXZZUnk0V2I0cFNaS1JrOUx2SQ?oc=5",
+      "published": "2026-12-02T11:47:21Z"
     },
     {
       "title": "Microsoft puts the cost of its daylong Outlook outage at up to $500 million",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T19:26:37Z",
+    "fetched_at": "2026-12-02T20:17:57Z",
     "items": [],
     "debug": {
       "bytes": 498,
