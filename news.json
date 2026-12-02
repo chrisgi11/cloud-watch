@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-02T18:18:40Z",
+  "fetched_at": "2026-12-02T19:26:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft forecasts a 1\u20132-point KPI impact from Outlook outage",
+      "source": "NeoTeo",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWxtMGRybTljUUp1eTA0WFpkSmR2VEFfY1VHQzUxUnRuTFpHclRrM0IwSkpwaGpCZkltcVdOTWNENXRid2ZnMktZVVFaQW13V3BKaTNsUi1DWTdRdU9Dc05KNDNQb3N3YVlSZ3FIZURKdU90THd3UEk5LXdiZjBDbXI3b1lQOWVTTmpjWHBSNks0Zw?oc=5",
+      "published": "2026-12-02T18:38:14Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage Could Cost the Company Half a Billion Dollars",
+      "source": "www.cheddar.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFVvZnVpVUxROG90SXRwdlBlV3kxdGY2T2VSZWZXeDVrSWxhRHY3dEFPdTJoT2JaT2FOVDFNSGJrYTVGeGdzOWR1eVk0dWtjYU1oVzVLN1pTamQ0NHh3U2puZ296SFVFalp0dG9nN2FaZTFaM01JYTJKenZhZ1dBNjI4bDg0eVlHOXRCV2Q3MllNS3BsMl9VQ3p6Q0NWaFRHMFNv?oc=5",
+      "published": "2026-12-02T18:37:57Z"
+    },
     {
       "title": "Microsoft Outage Cost Global Economy $7 Billion",
       "source": "Wisevoter",
@@ -12,8 +24,14 @@
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Receiving, Login, Inbox Loading and Microsoft 365 Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSGFiZGtVX1kxeW4tRV9ZVW1WQXpJOXhwR2trTWktTURVX2ppM09CaVZKSGYzWkx1R1d3eDdsQkhJU2xSSGt1MGRXY1ZKUHhUenB6aVoyZ1RxbmQ1T21TZVN0YmdEMU9JcnBNN09rbEVNUWttbzY4SDJycFNRVl9PYUNHeE10VWUydUtHTGhiLXZrZWQyekxFVFk2VHljWjVod19PcDZRZkxkLXN1b2JmUHMzbDRSUnhrTXZmaXh2U1dHMGxkWkhWLUx4SS1tRG95Z2FrcHFiVVN4ZFlPSDVRc3BWdFZqaUszTXJIQXpPN2lxNlpPV0hsR01jeGt4Mko1TFBRRVhObEpfUmRLZ0JWR3UtLVJyejlBUkxNX0FJTlU1TVdWNHljRDVnTUQ4TTJ5QmQ5QUZvbGFMdk84Ulc4blIzbW0zUdIBxgJBVV95cUxPSGFiZGtVX1kxeW4tRV9ZVW1WQXpJOXhwR2trTWktTURVX2ppM09CaVZKSGYzWkx1R1d3eDdsQkhJU2xSSGt1MGRXY1ZKUHhUenB6aVoyZ1RxbmQ1T21TZVN0YmdEMU9JcnBNN09rbEVNUWttbzY4SDJycFNRVl9PYUNHeE10VWUydUtHTGhiLXZrZWQyekxFVFk2VHljWjVod19PcDZRZkxkLXN1b2JmUHMzbDRSUnhrTXZmaXh2U1dHMGxkWkhWLUx4SS1tRG95Z2FrcHFiVVN4ZFlPSDVRc3BWdFZqaUszTXJIQXpPN2lxNlpPV0hsR01jeGt4Mko1TFBRRVhObEpfUmRLZ0JWR3UtLVJyejlBUkxNX0FJTlU1TVdWNHljRDVnTUQ4TTJ5QmQ5QUZvbGFMdk84Ulc4blIzbW0zUQ?oc=5",
-      "published": "2026-12-02T17:09:35Z"
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPdU84aWtUNXV2dUZNTUhSOTJsanFCVlJWR19mRlkwSWg4dkthVC04YjJ3ZWlQR2ZCcW1XZTR2VDZEU0oyUV9NS01DSDJ0WDMtV3drcU9JcXgtY3FKb01BN20wcDk0cFJ4V05UdG9HMXNQa2puN09YTkI1cEgtMWlienRDLVd0eE91LUZTdGRUcmk4T290bFlub282RjBLeTFyNW5welpFSFg2cjFVNVF2dGJXSzhyQnRGb0gxNmF0ekJpUW9Zbk1BU21qWnFLdFZRWkl1MTc5NllGQTQzX284TVpZclNtcUhWVEFtanByRUJWSGZoMEVSSGx5LXdoT2lLbkNBNkdtcEZWWUF6aUZobEkza3VFU2dtWWV2bERfYVhHenJCTFZGaXJRVHNSdnN1NW55ZGNyNGlnR0t6ZXRlWdIBxgJBVV95cUxPSGFiZGtVX1kxeW4tRV9ZVW1WQXpJOXhwR2trTWktTURVX2ppM09CaVZKSGYzWkx1R1d3eDdsQkhJU2xSSGt1MGRXY1ZKUHhUenB6aVoyZ1RxbmQ1T21TZVN0YmdEMU9JcnBNN09rbEVNUWttbzY4SDJycFNRVl9PYUNHeE10VWUydUtHTGhiLXZrZWQyekxFVFk2VHljWjVod19PcDZRZkxkLXN1b2JmUHMzbDRSUnhrTXZmaXh2U1dHMGxkWkhWLUx4SS1tRG95Z2FrcHFiVVN4ZFlPSDVRc3BWdFZqaUszTXJIQXpPN2lxNlpPV0hsR01jeGt4Mko1TFBRRVhObEpfUmRLZ0JWR3UtLVJyejlBUkxNX0FJTlU1TVdWNHljRDVnTUQ4TTJ5QmQ5QUZvbGFMdk84Ulc4blIzbW0zUQ?oc=5",
+      "published": "2026-12-02T17:09:34Z"
+    },
+    {
+      "title": "Microsoft Shares Test $475 Support as Outlook Outage Puts $500 Million Revenue Hit in Focus",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85MWRwdDZYZ2FGM0VmZlI1ZkpuVnhHOUtOVEdGS3lncE5VVE9sdV9OT2NpMXBQX0xtRTZhMnNrblI1QkJITDJ0NnZBWGJsR1BmallhRWN3eEVaTlNlbFhFWmdIMGkxNEF3M3NQMnlRREliNjQ2SXc?oc=5",
+      "published": "2026-12-02T16:55:00Z"
     },
     {
       "title": "Microsoft UK boss insists AI \u2018played no part\u2019 in global outage",
@@ -46,10 +64,22 @@
       "published": "2026-12-02T14:45:46Z"
     },
     {
+      "title": "Microsoft\u2019s Recent Outage Costs $500 Million In Lost Revenue",
+      "source": "Baystreet.ca",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUdIBe0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUQ?oc=5",
+      "published": "2026-12-02T14:32:53Z"
+    },
+    {
       "title": "Microsoft Outlook outage could cost $500 million in lost revenue",
       "source": "Jagonews24",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YaWJiNjhKZ2JKSnUyUGo0UU9WVnpHbU1Fa1FGYnpLenhYQWxDaFBRZUFsNG1aUTU3VnZ3VDd1VFVtanBYamZqNktXUlZmTzUzcDFYeUhiRmVaRDJ5bWc?oc=5",
       "published": "2026-12-02T13:39:38Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage and Cloud Revenue Exposure",
+      "source": "Kalkine India",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjJWNVRCWjZrNjB6UlphenFFZXliTFdBa1c0ZmtodVRTNFpIanhBZzNRSTZTZzZ4d2U2dWQyVmd4S2ZVLTFUWVI3MDJDNlBNUjY0Qi1UYTRtX2J1cExPdWlxN0FFeW1rSk5XR0VKWm91bG9EZ0JiVXN4TDNmSUpYTlplakJocUM4T3J2LW1QaVdTeHY0WU5KUnhWcU13NTdPT3kyeXVOZWdPaENXcnFVS1kxMS13akF2TVM4b1p1cnhzXzY2?oc=5",
+      "published": "2026-12-02T13:12:00Z"
     },
     {
       "title": "Microsoft said November Outlook outage should cut commercial cloud growth 1 to 2 points",
@@ -62,40 +92,10 @@
       "source": "Martin Cid Magazine",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmJKMXJ1eDR1ZkdyYW9YdnJGNGVaSXd6UkFCdHFUWElNcEU0WTlTR0c5dGNucTgtemNzQWM5aFJTYndtRVktWENrMzdxZF8xVGwtdXZnUThmMnd2RXNvUzFObmxJZUs0VW1SRGNQNWxLVXd6N3UwTVh3UWVpVEtVQUtsTQ?oc=5",
       "published": "2026-12-02T11:44:20Z"
-    },
-    {
-      "title": "Microsoft's Outlook outage could cost company nearly $500M",
-      "source": "NewsBytes",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVFOblFpV2hNOG1Oa05YYzZJMU1DenE1UlZjaFB5c1AwNC1OcngyRmFVc24xVVhTV3ZRM2JEM0JaTmo5QURkSDFGUTk4eTV0ZENKb3luMDgxWHNQeVZKUHFNWVJyTVhueTZ6anJyaUE0NE16SDlnWmJMTmdDSURWYjJQaGlSbldka1NyZjVRUWFKU0d1c2xsWkpzeFBvTmVCWVhIZ0JPY20?oc=5",
-      "published": "2026-12-02T09:41:15Z"
-    },
-    {
-      "title": "The nearly daylong outage in November that took down Microsoft\u2019s Outlook and other services could cost ne",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNcl9rSlVOZngxR2hsQnd6YUhfV1hESkxNNXpWbnktYURfOGdzWjYwMDFrTjc0OFgzRUVhQnJKU2lTOTZsc1IzRkNtekJkQWZUZjZ2V3ZOLXNPYTJIdkxPaTZuaG1aWHQ5YzJobUhUM3gyODE1TEJ5UWl1UHhBYmpEY3Y2c1ZXNE93c1pqdGpfQXRRR2J2NFhTbUs1OTNmQlhSRDZ2OFVmcktTUmdaWnVvM3lvNkl6V0NmYkthNjFSYmhqaVFpSWJWSG1uUjJJWFB1OHRwYzVadXQteU96YzhGSWxPZFp4d1JJMURPSUdpeXNKSzRXTHFOd1paR3pIdmVYTEJDTWFFTUNtS0lvaGpUT09lckFmUTdLdmdaZWMyT1oxZ21namx5OUZxcVBmYXlPVVBfM01lajZHYS0yQ3lVNlp2TnB5RF9tbTBXdzBKRkVCZmctb08tZndGV2lCb25zWHFKd21yTVc0d2ZuMGsxQVFydDB2UWlsbkNGaUtzNjJJTU3SAYgDQVVfeXFMUDRKQnk5WlpnTzd6cklzYTVZOG5XaGdkbmg3QjIyUUJ2MVVfMjBsZ0hRbWtOLVBkSG5wSUszTHdoX1IxSk1qTWJZUElwQUp6U1RTV3dCZGlMNmtJZjl4MzlaWGNQSlIzbExjeFprRUlweHNaeGx1a2JLOVBiN0FnNTFfOC1pVnNIRmQwR3Z6ZlZub0ViZEtCR2ZLeDdkczhoOE1na0dvRFNWZmpiRF9CdHpsRjVuU2JLSlo0UUlDSVJQWnRON2JjUjZueExqTXdKRHh6LWNVSE94dnEzcnVOZk5UdUtWUXRtZi1wWTRPQ2tiRFJJNW9UaGQwZDRBTGdJSTRhcjJ2UGh2VGNwMjN5LWtHRF9OZlBST29SM1M3VTlfeTNyUWpXTW5lMWp0a1BMSVg2SWVVZnpBcnpVTU8yRmpmSk9rejkyZkxsNGJNU0lIdWluazlNcmtkREtqeFdGVWgxdXZldWo5NFNHSkNDZldHZzREX0IyVkxoQXVpbkNBdnA3RGdiZW0?oc=5",
-      "published": "2026-12-02T09:41:00Z"
-    },
-    {
-      "title": "Microsoft recoups costs of major 365 outage in 13 hours",
-      "source": "Techzine Global",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEVJVHh2dUhHcVlSb0xMSGI1OGZZbDVuRmhoX1JfX29xUlNELTVhVW04a0JVazBSY2c2UlJIWW9LUmVwb3RhRlZlS2hBWDVJS1pjOUhELVQ2ZU9ZU20wZ0xSbXJ5cmNTb0JiZ0NRLTZWcmZkbnFJdU81SXp2V1BNYXFJTUpuY1pVVFVMRXhTS21DZUdZM0pvVVJNVnRVa1hSSjBZ?oc=5",
-      "published": "2026-12-02T08:26:31Z"
-    },
-    {
-      "title": "Microsoft (MSFT) Stock Price Prediction: Outlook outage hit, but $477 keeps Microsoft above the 200-day average",
-      "source": "Blockchain News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFZMVEJlaGdxTWw4d3lmWXhEb2F6aXVmMk80cWJFSkQtdjMyY0dLZk9mZlF3VmVrbnlDN1dzdEZaaDNWVTNDbzJqcVlaUHljRkpPdnV5RHpkVDBReExxb2NUV1JKRXV0R2FLQW1hclB1WnNYc08wWnRhY296MVZ0VmRLWTVRMlNLZi14NGsybVMxVHlmS2dF?oc=5",
-      "published": "2026-12-02T08:11:08Z"
-    },
-    {
-      "title": "Microsoft expects outage credits to reduce Micr...",
-      "source": "Pluang",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblRqb1VkTGRSYU9jWE9LUHFqVGdhMXJhV2hmdGp3Rzh2TEFhdDVvSVV2VmZRdDRpeHdyRG9QRXJWcDlHX0NlNXAwa1RueDhJVHdwUm1saUFjLXZ1bnhkakRsdXRTVlNIYlE4SXl6UXhteEQzd0UwX21NNi00Z29kOWxkTzBETm81NEtXNGZ1eUw3QQ?oc=5",
-      "published": "2026-12-02T08:08:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T18:18:40Z",
+    "fetched_at": "2026-12-02T19:26:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
