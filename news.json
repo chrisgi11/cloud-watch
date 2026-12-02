@@ -1,13 +1,49 @@
 {
-  "fetched_at": "2026-12-01T23:18:02Z",
+  "fetched_at": "2026-12-02T00:18:02Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Quantifying the Impact of the Microsoft Outlook Outage: Potential Losses Near $500 Million; Microsoft 365 Commercial Cloud Revenue Growth Expected to Decrease by 1-2 Percentage Points",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2tnZEZqUzZ0RlFvRVRlbWdPcEpxeEhxUG9Mb1RuV2lOaV9OWnlnVTJlMFZwaUhidXFfeEpZOF9ld3Jjdy1iLTR0end0TmdURTh1NXZHLV9uQU82OHNmMHRHMmtBYzY4VTc5SDNSMnl0MmlDcUZaTWpYaVR5MzhaaWhYMTJqUGVtU3NpYUFGcXlvNW9jYXRrdmZRZlZscEZqSHVfVnVOaFJ2LWR0ZE16VnUzYlBHZw?oc=5",
+      "published": "2026-12-02T00:16:18Z"
+    },
+    {
+      "title": "Quantified Impact of Microsoft (MSFT.US) Outlook Outage: Potential Losses Near $500 Million; Microsoft 365 Commercial Cloud Revenue Growth Forecast Revised Down by 1-2 Percentage Points",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0ZRY08yOF9EZ1RSS2tqS0lLWkxJOFRjV053X3ZsRGZHTzNqZmxoZHBYTEo4R2ozVy0tYWk0Vlk5aEdVc0NuckVHYWpjLWtSMzAwZ1pWTWR2UXlLNmRRWjl3MTZMaks0THJoc0tKNzJtUUNma19nNUJNX1NpMlBLc00xSXRxWlJKNk15RmdnOXVMN2g0V01rYlhyd3F0OV80YVZjY2lNQk5wTlhTTXlGVWRkYTRLNFNFZmc?oc=5",
+      "published": "2026-12-02T00:10:29Z"
+    },
+    {
+      "title": "Global Microsoft Outage Disrupts Outlook and Teams",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYmtQMWpuczJLUmFHc0lEamlabWRldmNKd3B0Q19XOFI0eUFobkJaeVpaZk1ldldkVUhEdEZsNU5DSnNOLWtyS0UyT1E1NUYydnZDYkM2Tk1hbVlDUjBSMnJWZ3VOalRrVnRzQzdDM3RBQ1lTNUlYeXhFbkxKdmcxcloxU0pPQXoyOGxYcXRWQVk0YnVfM1E?oc=5",
+      "published": "2026-12-01T23:59:05Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage Cuts Cloud Revenue",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWRlSWtCSFhsWEotT0NuMFkxWUhxY1FMMDhCdEcyWlpOb2hrU0dXUzB2MnZzVkFIazVKUFJJbmt0YWNxVGZKTjB0SzJDTFRJSl9aakoyZkxvUFB0QldaZHd6MjlxZVZCWXExbUVGV3RtWlZYQjNrenVmRTFpZHhkZ2FDTkhyZjR4ZGZUVUNn?oc=5",
+      "published": "2026-12-01T23:35:59Z"
+    },
+    {
+      "title": "Microsoft says its Outlook outage will cut 365 cloud growth by up to 2 points",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGdWTUl2X0JxaDRpVk5nZzUwMVlOcHEwMUdrY1o1VEhFdmFGOUhpVWRTcUpoYU1wU0NtZ3o1S0lnT0tCMnFSdEVNeTh1dzJ4SjhJYXp5NWtTcU9PZEhXMW5RdXR3ckRidXg0b2cwLURab0ExUVhXTEhNclNGTXJKYTlfc0ZpenVsT1FLRzRwZFBwaDJvd1VfVUp2V19GS0E?oc=5",
+      "published": "2026-12-01T23:23:01Z"
+    },
     {
       "title": "Outlook outage could cost Microsoft nearly $500 million in revenue \u2014 CNBC",
       "source": "UA.NEWS",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM2lpWkNaV0NrajdJODZrZUVGY3BURkYzdnR0ZlgtdXNvQ0Y1bHhlRENMVFh0ZzYwY1daZzdFN04zMTFsOGo0R2NwcHI3M3M4WWVaUG9VNWxxa3F0WWxZWGt0QktjQjlaa1pqQlBDRWJpZEJaaHFYU3cwOGtGNk1pRWNwWFBfMkV0bDBfS3h6enJIY2RvbFdwTHlhSEppd1ZFdVZz?oc=5",
       "published": "2026-12-01T23:11:34Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage Could Cut 365 Cloud Revenue by Nearly $500 Million",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QN2RsV1dfWkdFamNuejJRZHI2RFFVQ29mX1lkVUNTMTU4LTltVXRiLXR6Tmlad3JCRnpWSldhQWhCSWRyYWpTWm9waHgxdl9aMElyVG0wOHA?oc=5",
+      "published": "2026-12-01T22:56:31Z"
     },
     {
       "title": "Microsoft Outlook outage threatens Microsoft 365 revenue growth",
@@ -34,12 +70,6 @@
       "published": "2026-12-01T20:39:00Z"
     },
     {
-      "title": "OpenGov software outage disrupts San Francisco\u2019s permit system",
-      "source": "Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnJEOEdJS2N4SF96QXd6bEVySW4ydXdnQjF5LUFzWE0yYlF6SFh2UDlTNzBnNHpGQVFObjlxR1lUSWl0OU5iNDFLeWZfUFQ5U0JZVkZOczFWMGFxaVBkUDljNGxMeFRQWHNvMXExVmprU1hicUpJVUZfMjdaUHktdm5xRHp0X1FGeHdEZS16eWFGZw?oc=5",
-      "published": "2026-12-01T19:36:26Z"
-    },
-    {
       "title": "Nadella Calls Outlook Outage a \u201cPerfect Storm.\u201d Microsoft\u2019s 48% Azure Growth Must Carry January",
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaVp5UDZ5OENjWTZ1Q1ZpaHVqS29KT1R2dGdLdFR6VzVEYjhyZkEyNlpqdWFtY2hybHR6OTBBQ3ZrZ0VCNl9pLVVRMXpMNUFvRXp4cms3REtKOHRBcnJqTUNVMTZNU0VVQWVwdzNLNHJPMnhvRHNFeEI5ZFNULUtES3M1WEZ5aGIxNElJRzQzR3hMczV4emZNWTVpRXRmYWxjRWJ1NzY5YmQzbXZobFRsTXZOMjR3VV84RlQzUGRYSjQwUk9vbmx0SXJLMGtYWlJGbkFiQ0gtandnRms4VjNKU2EwSmV0MFl1eVFYTXB3?oc=5",
@@ -52,12 +82,6 @@
       "published": "2026-12-01T15:08:49Z"
     },
     {
-      "title": "News - Beyond the outage: what Microsoft\u2019s failure means for digital resilience",
-      "source": "teiss",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmlCb3dkQ3JHXzR1TExBVmw4RnFLNEhEc1FRVmZwZXN4ajdZNng5TDA4bEZVR3AyY2kwUnhpTGEtNmMxNnpPLTdJVEtqUkZ3b1FQVUxMd2doeXRrX0dxSHhUVzFRdUZiUlBnSk5IaW11bjFyM25EV2ExaXZkbGRRUk4yUnFfdXBiYkh4elpVVUZOcnJXLV9XcUx5OG5oOWNHWkxEUl9rWlc?oc=5",
-      "published": "2026-12-01T12:57:16Z"
-    },
-    {
       "title": "Microsoft outage Outlook, Teams and Microsoft 365 disrupted",
       "source": "beninwebtv.com",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWtKTHFpTS1WNjI3c2FaZTNsb0g1cUlQWUNTVE5IZnltbUw5bzJ0LTFWUWJlZFd4M25lbXFaTjAxbGk5QXlzMWo1SHVnc0dOczYxLTh5YnIwbkNqSF9HX1BuSXpYZzE1MTZaZkFlNTllZmJOQXFEdGd6ejh0SDhVcXNySnNfd3BtZFZLbFlR?oc=5",
@@ -68,34 +92,10 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ25obExBbnJ5Vm5jRmR2bXU0dDNqX1IwenlmdmQ3TG52bDc4MEttRkthQV9vSU1fOTNZd2V0dXlsSzF1RkRrbnUxNEc2Z05zYXBwOVBIRzJFUFl4bDIyYnNSbGd4UzJEdGN0R2thSWFFZ1NMSFVHVW9NM3BHUXJyTERMa2RtNERwUUhMVVYxWFhUcGhPWTNHRnY5WkZOcGl5aXF5WnlMYk5nckxlZDFjT09FVXBpU0g1a2Z3dllvbDhEUVMwSTZ2dEQ0dm9aNU1vQ3lGQ3gyeTM5V2tGbFBkTg?oc=5",
       "published": "2026-12-01T09:39:41Z"
-    },
-    {
-      "title": "Expert on the outages at Microsoft, the FAA, and Chase: \u2018I do not think this is simply a coincidence\u2019",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNxdlJieUxtSmstbTBqc3N3SWlxV1EweE9ZRUhDaW9KdE4weTdEeHpsQlNwcEFVcmt5YmVLYVNwZ2tRSWR2eU9wdnltOVUzNkZpOHNyb3YzMzFLMlRhNVF1Tk5uUEdycjJUVm9ESFRmeUNJNVJuQk1HNGpqMGxRTTNhTWkwdXp2bENyN3ln?oc=5",
-      "published": "2026-12-01T08:01:00Z"
-    },
-    {
-      "title": "Hong Leong Bank reports service outage, card payments and ATMs unaffected",
-      "source": "The Malaysian Reserve",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWlLREhGa0NDdTlIZ2RQaEdfdVBRdzU5b0lNSjRDYXdYeE1QSzVSVGptSEpQMG1HLXlzNHNyR21hZm9qQi1PM2RHeHM3cU53NXp6aUJ1TUZvckxIblZMcmlhNHhJazlLM2dWeGlVX3JLNXBVWWR5clBaN1FGOFhSNUUxNEdJWWNJbHpWcl9rQnJGejMtYm81T0IxN2dFYV9Nc3FXa0Eyb0t0MDdzTkJLcXRoWndrUkE?oc=5",
-      "published": "2026-12-01T04:52:16Z"
-    },
-    {
-      "title": "The latest Microsoft outage won\u2019t be the last \u2013 incident response must catch up",
-      "source": "IT Pro",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUkyQ1lVakZSaV8zeG4zeEhPM0h0clltSWJpeDA1N1lJa3F1am1Cck55b3RLOVRZTEJaWWpfck5UUnZuV3JqSWYyQ2NrcDBvakpnXzZjNmlBZHlMeU9XX0tJUk5vVy0wcGpYZFU5LVItZTJQczhlRnRHZ1F2cEVsdGtnaUNsQkFCU1hoWjl3bDVDRlhyZUt1WUp0N2tQSk9vNlN2dWF2aERHeTdybHQ2alZRbkRLamRwZnpMQWV4aFNxRmhqV1FaLUJYYVd4Zw?oc=5",
-      "published": "2026-12-01T00:00:00Z"
-    },
-    {
-      "title": "Allstate\u2019s tech outage enters second week as some systems come back online",
-      "source": "TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2hCekt6MFFhaEFHN0VVbzZNY2VWVlJxRFhkOHRRWWpMOWNXM0dxdkJUV3JsaGVnUXVMaWJwYjVSa2lBM2xEVjRfLUdBdnZaZU1zNVJEOWxnQksxMzlOaHZmU00xNXo2Ykw3MmExdnhCYVo4a3cyeUZ4RldFM0hYZWZHTlJaVlE4LWlYRHZsZ1daZUVocDJlTG1BMi12dWJSLUVtSzFyRUlCSklx?oc=5",
-      "published": "2026-11-30T23:27:25Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-01T23:18:02Z",
+    "fetched_at": "2026-12-02T00:18:02Z",
     "items": [],
     "debug": {
       "bytes": 498,
