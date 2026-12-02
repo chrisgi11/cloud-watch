@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T02:18:10Z",
+  "fetched_at": "2026-12-02T03:17:48Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -65,7 +65,7 @@
     },
     {
       "title": "Microsoft Outlook Outage Could Cut 365 Cloud Revenue by Nearly $500 Million",
-      "source": "www.tokenpost.com",
+      "source": "TOKENPOST",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QN2RsV1dfWkdFamNuejJRZHI2RFFVQ29mX1lkVUNTMTU4LTltVXRiLXR6Tmlad3JCRnpWSldhQWhCSWRyYWpTWm9waHgxdl9aMElyVG0wOHA?oc=5",
       "published": "2026-12-01T22:56:31Z"
     },
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-02T02:18:10Z",
+    "fetched_at": "2026-12-02T03:17:48Z",
     "items": [],
     "debug": {
       "bytes": 498,
