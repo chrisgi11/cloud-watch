@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-03T05:18:35Z",
+  "fetched_at": "2026-12-03T06:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft faces a major Outlook outage: \u2018no signs of a cyberattack\u2019",
+      "source": "Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nX1ppajJjUGdlMEtURHhTcjJhY3VGVEg1TFdiZ0wzTV9lQllPeGIybjhFdkhfWnpTTFQxZmF4LUw5d3doeFM3VGd3ZENTVzhCZVVra2VhbXN6VE9iRFFhMm43T3BHUdIBXEFVX3lxTE92WEFPajIzbDZKYThvQlMxVklLMk9vV0VyS0FfNGxhRG1NNFlfUTc1emZSaUxEUUZIYzFrT3dpZENXYTlfSVlJX0FpT0FSWFZqenF4dHpkc2s1R0pW?oc=5",
+      "published": "2026-12-03T04:47:56Z"
+    },
     {
       "title": "\u201cWe Let the World Down\u201d: Microsoft\u2019s Outlook Outage Could Cost Nearly $500 Million",
       "source": "24/7 Wall St.",
@@ -86,16 +92,10 @@
       "source": "Jagonews24",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YaWJiNjhKZ2JKSnUyUGo0UU9WVnpHbU1Fa1FGYnpLenhYQWxDaFBRZUFsNG1aUTU3VnZ3VDd1VFVtanBYamZqNktXUlZmTzUzcDFYeUhiRmVaRDJ5bWc?oc=5",
       "published": "2026-12-02T13:39:38Z"
-    },
-    {
-      "title": "Microsoft said November Outlook outage should cut commercial cloud growth 1 to 2 points",
-      "source": "Quartz",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qSEREUDlqRzVUY2U3U01ETzM4TS1BVGhIdlRhX3BBTUN2R0NrRXZINHR5eGk5dW1HZktpaDZMV3AwWUxYOVEzU1ZUV0VSSUE2elc1eDVyT1EzelROaUFiQndSWGE5cHBPbXd0SFZWZlg1S25IMUE?oc=5",
-      "published": "2026-12-02T12:28:36Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T05:18:35Z",
+    "fetched_at": "2026-12-03T06:17:57Z",
     "items": [],
     "debug": {
       "bytes": 498,
