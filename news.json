@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-03T19:17:43Z",
+  "fetched_at": "2026-12-03T21:18:09Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Loading, Sending and Receiving Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOOGtCY3Fxa2ZCRWNMSGRLSjBFaHR2U0s5cTJrNkM1NTItRU1ZbFFFVEVHcW5kR2pKS0pJZURlV0g5M3FTaHJneHlWal90VUVNalllai10clNtWW9BdkFPLWtPanZGYkJWWkpGWmgyaEQ2S0VQTThja0p5VnY2LUJVaUI5aU5hMXRubHJYOW1VeHBUOUNnTnpBazZHeHVBUXJCU1ZxR3dRczRmWDhNSVNhb2ROLXQ1SWU5bXJnWV9QRWo4OXBCVXdtS3p5WFRkakRxQ193ZFNaeHZhUXIydUx1V1ozWDVYaHE1YnY1Y2ktOWNaS3pncjJTby1scExRb3pkT1dUd1N6ZFhXSmJrazBJdERGQnJjUkdMR0R6QnYtQUcyZmRDWnRrc3pTY3MwVjlXZE5GelJWVDF5NUVxWVhZ0gHEAkFVX3lxTE81ZDFyQ3lCS3JVX1I0d3k4VjM4aFZ5OHF6U2tIUFZ0UVVlU3lhV0s2VHRHazVjYVlSX29LTFVHSUJGUS1JTDEyb2ltenVBOVZfa1VWd1c0NlJ6azlMbUlRN2dPSTh1VVJvMVQ1cmxySlJ0VFh3aE1FN01lZEtLQUxrOG1GV3huLUQ4V0dLSmkxVW1LSEFibFZVVTB0NzQxeTdIUUVET0lSOXozR2ZlRjhLclZ6V2RUd3JUdk9aNktaWGdwQUJRZmtZcmRCY0hSclFMbGZncnp4OS1SMVNUYmszYXkwbUlRUVE3SzZkamRUWnk2VEJPR1ZKZUVDLXhYN29keXJBQUtHRXNqNXp4NkRpVjRTRmJsamU2YVhaTFptMVNpU3o0VDFOM25MdWZGeGZmeEotNkdSd2wtYUx3eFdielJxcQ?oc=5",
-      "published": "2026-12-03T17:24:03Z"
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPNWQxckN5QktyVV9SNHd5OFYzOGhWeThxelNrSFBWdFFVZVN5YVdLNlR0R2s1Y2FZUl9vS0xVR0lCRlEtSUwxMm9pbXp1QTlWX2tVVndXNDZSems5TG1JUTdnT0k4dVVSbzFUNXJsckpSdFRYd2hNRTdNZWRLS0FMazhtRld4bi1EOFdHS0ppMVVtS0hBYmxWVVUwdDc0MXk3SFFFRE9JUjl6M0dmZUY4S3JWeldkVHdyVHZPWjZLWlhncEFCUWZrWXJkQmNIUnJRTGxmZ3J6eDktUjFTVGJrM2F5MG1JUVFRN0s2ZGpkVFp5NlRCT0dWSmVFQy14WDdvZHlyQUFLR0VzajV6eDZEaVY0U0ZibGplNmFYWkxabTFTaVN6NFQxTjNuTHVmRnhmZnhKLTZHUndsLWFMd3hXYnpScXHSAcQCQVVfeXFMTzVkMXJDeUJLclVfUjR3eThWMzhoVnk4cXpTa0hQVnRRVWVTeWFXSzZUdEdrNWNhWVJfb0tMVUdJQkZRLUlMMTJvaW16dUE5Vl9rVVZ3VzQ2UnprOUxtSVE3Z09JOHVVUm8xVDVybHJKUnRUWHdoTUU3TWVkS0tBTGs4bUZXeG4tRDhXR0tKaTFVbUtIQWJsVlVVMHQ3NDF5N0hRRURPSVI5ejNHZmVGOEtyVnpXZFR3clR2T1o2S1pYZ3BBQlFma1lyZEJjSFJyUUxsZmdyeng5LVIxU1RiazNheTBtSVFRUTdLNmRqZFRaeTZUQk9HVkplRUMteFg3b2R5ckFBS0dFc2o1eng2RGlWNFNGYmxqZTZhWFpMWm0xU2lTejRUMU4zbkx1ZkZ4ZmZ4Si02R1J3bC1hTHd4V2J6UnFx?oc=5",
+      "published": "2026-12-03T17:25:07Z"
     },
     {
       "title": "Microsoft Stock Drops as Encryption Fears Hit Big Tech and Costly Outlook Outage Still Haunts Investors",
@@ -26,6 +26,12 @@
       "source": "Wealth Professional",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUGdzRTdLWWV4WUZOT08ya2syZ2RKREphTXExaTFKVUhnbVhUUUs5a2p2R1MxNXE1aFB2aUxLQUYyeG9oRFlFN2xrYWM5NVh2TzBwUHJIZzk3eUxUeU45OTVJUTlHSURYTDRUbVdKV1R3M1BQaFltR1JlSXoyWUJCTkJRVTZTeEhlX3VPN2RXZlpNTl9TdjVGVU43dUh2dUNUcllnMVhQY3BVbXlrTW5UNTZFckljaTVDVTFaVlhUQjJtd00?oc=5",
       "published": "2026-12-03T12:31:07Z"
+    },
+    {
+      "title": "Microsoft 365 outage stemmed from network issue as Outlook and other services recover",
+      "source": "WOAI",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNLWpPTmNrOWRtNy11MGFEakVxdVNRZHE0N05ZUWFabWYwMHlqM2w5bnlGdDVFTEM3dlpnTjVuYnluclY3YU9XVGxBb0JTMVNXMmJhY3FYaFZfY1pYemhVWlZSRllEWjc4U2FGeTVQVDQtMGxrSFE5cXo2WlNsX3hCUWVuLXVCY0ktN3VWSEh0RGJ2SUFERXNnWkwtZWVPbXZ1cnJRWmRKNldlRXJQbzlCeFk3ZndWTHpkWkNqNzhCYm94WWhKWXpMYlBtUzc4d1U5OVdEdDBLSThSeFVsdGVNYUpxRkVWdmoyWUJiY0tCeTk2dEJHYnBUdTBVaWo4NTE0Q1B3MmJxNEVuODVLTEI5NnRpWUVaaUlMQ0EtTFJ2TldFX2JETkZkc1huMA?oc=5",
+      "published": "2026-12-03T12:05:49Z"
     },
     {
       "title": "EU Commission Email Outage Disrupts Officials",
@@ -86,16 +92,10 @@
       "source": "Cheddar",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFVvZnVpVUxROG90SXRwdlBlV3kxdGY2T2VSZWZXeDVrSWxhRHY3dEFPdTJoT2JaT2FOVDFNSGJrYTVGeGdzOWR1eVk0dWtjYU1oVzVLN1pTamQ0NHh3U2puZ296SFVFalp0dG9nN2FaZTFaM01JYTJKenZhZ1dBNjI4bDg0eVlHOXRCV2Q3MllNS3BsMl9VQ3p6Q0NWaFRHMFNv?oc=5",
       "published": "2026-12-02T18:37:57Z"
-    },
-    {
-      "title": "Microsoft UK boss insists AI \u2018played no part\u2019 in global outage",
-      "source": "City AM",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2xMLUpFNjhGXzAzMFZFMncyVjZldVV6SUhkd2VTX2RqZ216SGFMckxxQTc5SFFHYlNTbjhyMG8tN3paQVZ2STVNd2I1MHFHSG9Va2RCMXJud25sNjM3clNIbXlNTmQ3N0pxVGlvS1YySUotdHo3WVE0MmJBZVBVQ3kwZjVqRUlLX3dPVw?oc=5",
-      "published": "2026-12-02T17:48:30Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T20:18:18Z",
+    "fetched_at": "2026-12-03T21:18:09Z",
     "items": [],
     "debug": {
       "bytes": 498,
