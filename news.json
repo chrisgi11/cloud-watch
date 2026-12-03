@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T02:18:20Z",
+  "fetched_at": "2026-12-03T03:18:24Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWduekpPVFduN1I4NlZZTDlpUHhQc0czbm9oVjFVX0Y5dGUzRXFKbFY5ZWtWUExaNjRIaXNqaklFU2dSaXlIYXNuMmxyV0JYeHc3Wkt1WFNEWWsyNWpaTG9keGJCYWxJZnlILTIzZmRSUDctSWtPSVNDZnBXWHE3cHRnSzVGMXZQYTZqQ3Nock1fT0RoLXlaNnZNWlA3MGdGYTJweGdHYUFLcFhf?oc=5",
       "published": "2026-12-02T19:42:17Z"
+    },
+    {
+      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
+      "published": "2026-12-02T19:30:35Z"
     },
     {
       "title": "Microsoft executive: November's Outlook outage may have caused nearly $500 million in revenue losses",
@@ -86,16 +92,10 @@
       "source": "Baystreet.ca",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUdIBe0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUQ?oc=5",
       "published": "2026-12-02T14:32:53Z"
-    },
-    {
-      "title": "Microsoft Outlook outage could cost $500 million in lost revenue",
-      "source": "Jagonews24",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YaWJiNjhKZ2JKSnUyUGo0UU9WVnpHbU1Fa1FGYnpLenhYQWxDaFBRZUFsNG1aUTU3VnZ3VDd1VFVtanBYamZqNktXUlZmTzUzcDFYeUhiRmVaRDJ5bWc?oc=5",
-      "published": "2026-12-02T13:39:38Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T02:18:20Z",
+    "fetched_at": "2026-12-03T03:18:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
