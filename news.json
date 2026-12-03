@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-03T17:18:02Z",
+  "fetched_at": "2026-12-03T18:18:07Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Loading, Sending and Receiving Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOOGtCY3Fxa2ZCRWNMSGRLSjBFaHR2U0s5cTJrNkM1NTItRU1ZbFFFVEVHcW5kR2pKS0pJZURlV0g5M3FTaHJneHlWal90VUVNalllai10clNtWW9BdkFPLWtPanZGYkJWWkpGWmgyaEQ2S0VQTThja0p5VnY2LUJVaUI5aU5hMXRubHJYOW1VeHBUOUNnTnpBazZHeHVBUXJCU1ZxR3dRczRmWDhNSVNhb2ROLXQ1SWU5bXJnWV9QRWo4OXBCVXdtS3p5WFRkakRxQ193ZFNaeHZhUXIydUx1V1ozWDVYaHE1YnY1Y2ktOWNaS3pncjJTby1scExRb3pkT1dUd1N6ZFhXSmJrazBJdERGQnJjUkdMR0R6QnYtQUcyZmRDWnRrc3pTY3MwVjlXZE5GelJWVDF5NUVxWVhZ0gHEAkFVX3lxTE81ZDFyQ3lCS3JVX1I0d3k4VjM4aFZ5OHF6U2tIUFZ0UVVlU3lhV0s2VHRHazVjYVlSX29LTFVHSUJGUS1JTDEyb2ltenVBOVZfa1VWd1c0NlJ6azlMbUlRN2dPSTh1VVJvMVQ1cmxySlJ0VFh3aE1FN01lZEtLQUxrOG1GV3huLUQ4V0dLSmkxVW1LSEFibFZVVTB0NzQxeTdIUUVET0lSOXozR2ZlRjhLclZ6V2RUd3JUdk9aNktaWGdwQUJRZmtZcmRCY0hSclFMbGZncnp4OS1SMVNUYmszYXkwbUlRUVE3SzZkamRUWnk2VEJPR1ZKZUVDLXhYN29keXJBQUtHRXNqNXp4NkRpVjRTRmJsamU2YVhaTFptMVNpU3o0VDFOM25MdWZGeGZmeEotNkdSd2wtYUx3eFdielJxcQ?oc=5",
+      "published": "2026-12-03T17:24:03Z"
+    },
     {
       "title": "Microsoft Stock Drops as Encryption Fears Hit Big Tech and Costly Outlook Outage Still Haunts Investors",
       "source": "International Business Times Australia",
@@ -86,16 +92,10 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZERFY0NKZkcwN0V0bFVUdE9jYkx3UjZUWEdpa0hHSWwzcmF6NEVPN1pzbWtYSXE4UHBKbm9uTVZLMHZEZS1kQTA1VzU3T3dQSGFVZkZWellhck5FWkFkdGxTOUpQRVhKeHlsZFd6clVtWU5LVkxCZVJTQjNSYnVkSGZiTmRqZw?oc=5",
       "published": "2026-12-02T17:34:22Z"
-    },
-    {
-      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Receiving, Login, Inbox Loading and Microsoft 365 Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPdU84aWtUNXV2dUZNTUhSOTJsanFCVlJWR19mRlkwSWg4dkthVC04YjJ3ZWlQR2ZCcW1XZTR2VDZEU0oyUV9NS01DSDJ0WDMtV3drcU9JcXgtY3FKb01BN20wcDk0cFJ4V05UdG9HMXNQa2puN09YTkI1cEgtMWlienRDLVd0eE91LUZTdGRUcmk4T290bFlub282RjBLeTFyNW5welpFSFg2cjFVNVF2dGJXSzhyQnRGb0gxNmF0ekJpUW9Zbk1BU21qWnFLdFZRWkl1MTc5NllGQTQzX284TVpZclNtcUhWVEFtanByRUJWSGZoMEVSSGx5LXdoT2lLbkNBNkdtcEZWWUF6aUZobEkza3VFU2dtWWV2bERfYVhHenJCTFZGaXJRVHNSdnN1NW55ZGNyNGlnR0t6ZXRlWdIBxgJBVV95cUxPSGFiZGtVX1kxeW4tRV9ZVW1WQXpJOXhwR2trTWktTURVX2ppM09CaVZKSGYzWkx1R1d3eDdsQkhJU2xSSGt1MGRXY1ZKUHhUenB6aVoyZ1RxbmQ1T21TZVN0YmdEMU9JcnBNN09rbEVNUWttbzY4SDJycFNRVl9PYUNHeE10VWUydUtHTGhiLXZrZWQyekxFVFk2VHljWjVod19PcDZRZkxkLXN1b2JmUHMzbDRSUnhrTXZmaXh2U1dHMGxkWkhWLUx4SS1tRG95Z2FrcHFiVVN4ZFlPSDVRc3BWdFZqaUszTXJIQXpPN2lxNlpPV0hsR01jeGt4Mko1TFBRRVhObEpfUmRLZ0JWR3UtLVJyejlBUkxNX0FJTlU1TVdWNHljRDVnTUQ4TTJ5QmQ5QUZvbGFMdk84Ulc4blIzbW0zUQ?oc=5",
-      "published": "2026-12-02T17:09:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T17:18:03Z",
+    "fetched_at": "2026-12-03T18:18:07Z",
     "items": [],
     "debug": {
       "bytes": 498,
