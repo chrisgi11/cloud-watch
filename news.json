@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T21:18:09Z",
+  "fetched_at": "2026-12-03T22:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPNWQxckN5QktyVV9SNHd5OFYzOGhWeThxelNrSFBWdFFVZVN5YVdLNlR0R2s1Y2FZUl9vS0xVR0lCRlEtSUwxMm9pbXp1QTlWX2tVVndXNDZSems5TG1JUTdnT0k4dVVSbzFUNXJsckpSdFRYd2hNRTdNZWRLS0FMazhtRld4bi1EOFdHS0ppMVVtS0hBYmxWVVUwdDc0MXk3SFFFRE9JUjl6M0dmZUY4S3JWeldkVHdyVHZPWjZLWlhncEFCUWZrWXJkQmNIUnJRTGxmZ3J6eDktUjFTVGJrM2F5MG1JUVFRN0s2ZGpkVFp5NlRCT0dWSmVFQy14WDdvZHlyQUFLR0VzajV6eDZEaVY0U0ZibGplNmFYWkxabTFTaVN6NFQxTjNuTHVmRnhmZnhKLTZHUndsLWFMd3hXYnpScXHSAcQCQVVfeXFMTzVkMXJDeUJLclVfUjR3eThWMzhoVnk4cXpTa0hQVnRRVWVTeWFXSzZUdEdrNWNhWVJfb0tMVUdJQkZRLUlMMTJvaW16dUE5Vl9rVVZ3VzQ2UnprOUxtSVE3Z09JOHVVUm8xVDVybHJKUnRUWHdoTUU3TWVkS0tBTGs4bUZXeG4tRDhXR0tKaTFVbUtIQWJsVlVVMHQ3NDF5N0hRRURPSVI5ejNHZmVGOEtyVnpXZFR3clR2T1o2S1pYZ3BBQlFma1lyZEJjSFJyUUxsZmdyeng5LVIxU1RiazNheTBtSVFRUTdLNmRqZFRaeTZUQk9HVkplRUMteFg3b2R5ckFBS0dFc2o1eng2RGlWNFNGYmxqZTZhWFpMWm0xU2lTejRUMU4zbkx1ZkZ4ZmZ4Si02R1J3bC1hTHd4V2J6UnFx?oc=5",
       "published": "2026-12-03T17:25:07Z"
-    },
-    {
-      "title": "Microsoft Stock Drops as Encryption Fears Hit Big Tech and Costly Outlook Outage Still Haunts Investors",
-      "source": "International Business Times Australia",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTQ3cUdFZTZFRmtSZVMyYnpHcjVrMGYtOGcwaUVwbm1yTzNWZGthSmlKNnBENnBaTGU2M0k3XzdjWGJBc0xjTWJITi1vUDBjYmJzOHZPYk9TeHhSUFphb1A3WThIOHZKVHR5N1l5Q1pseVM1SkVneDZUR0cteVgyajU2MjZSWVhfSHpR?oc=5",
-      "published": "2026-12-03T15:32:51Z"
     },
     {
       "title": "Outlook Outage: Why you felt the relief",
@@ -92,10 +86,16 @@
       "source": "Cheddar",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFVvZnVpVUxROG90SXRwdlBlV3kxdGY2T2VSZWZXeDVrSWxhRHY3dEFPdTJoT2JaT2FOVDFNSGJrYTVGeGdzOWR1eVk0dWtjYU1oVzVLN1pTamQ0NHh3U2puZ296SFVFalp0dG9nN2FaZTFaM01JYTJKenZhZ1dBNjI4bDg0eVlHOXRCV2Q3MllNS3BsMl9VQ3p6Q0NWaFRHMFNv?oc=5",
       "published": "2026-12-02T18:37:57Z"
+    },
+    {
+      "title": "Microsoft UK boss insists AI \u2018played no part\u2019 in global outage",
+      "source": "City AM",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2xMLUpFNjhGXzAzMFZFMncyVjZldVV6SUhkd2VTX2RqZ216SGFMckxxQTc5SFFHYlNTbjhyMG8tN3paQVZ2STVNd2I1MHFHSG9Va2RCMXJud25sNjM3clNIbXlNTmQ3N0pxVGlvS1YySUotdHo3WVE0MmJBZVBVQ3kwZjVqRUlLX3dPVw?oc=5",
+      "published": "2026-12-02T17:48:30Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T21:18:09Z",
+    "fetched_at": "2026-12-03T22:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
