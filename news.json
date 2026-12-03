@@ -1,13 +1,19 @@
 {
-  "fetched_at": "2026-12-03T15:18:21Z",
+  "fetched_at": "2026-12-03T16:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Microsoft Stock Drops as Encryption Fears Hit Big Tech and Costly Outlook Outage Still Haunts Investors",
+      "source": "International Business Times Australia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTQ3cUdFZTZFRmtSZVMyYnpHcjVrMGYtOGcwaUVwbm1yTzNWZGthSmlKNnBENnBaTGU2M0k3XzdjWGJBc0xjTWJITi1vUDBjYmJzOHZPYk9TeHhSUFphb1A3WThIOHZKVHR5N1l5Q1pseVM1SkVneDZUR0cteVgyajU2MjZSWVhfSHpR?oc=5",
+      "published": "2026-12-03T15:32:51Z"
+    },
+    {
       "title": "Outlook Outage: Why you felt the relief",
       "source": "Fast Company South Africa",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnRBYURqcThCMU9yb2h6WWZUQkNXZ0ctWV9kM0d2ckZDY2E2ZjBJUFY0bUZzOEFUNzhuRlhWdnRsMmZHNUc4b013eVNvM0JLdnR6bDZOV0doeEE3anhwN1JHVUh4cmJweEQwUmRGSEh2Vk5jNWdnWkJaTVRITVVTNTQxQ2F2R2luTmZXMEoxbw?oc=5",
-      "published": "2026-12-03T12:53:19Z"
+      "published": "2026-12-03T13:08:41Z"
     },
     {
       "title": "Microsoft outage could cost nearly half a billion in lost revenue",
@@ -86,16 +92,10 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZERFY0NKZkcwN0V0bFVUdE9jYkx3UjZUWEdpa0hHSWwzcmF6NEVPN1pzbWtYSXE4UHBKbm9uTVZLMHZEZS1kQTA1VzU3T3dQSGFVZkZWellhck5FWkFkdGxTOUpQRVhKeHlsZFd6clVtWU5LVkxCZVJTQjNSYnVkSGZiTmRqZw?oc=5",
       "published": "2026-12-02T17:34:22Z"
-    },
-    {
-      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Receiving, Login, Inbox Loading and Microsoft 365 Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPdU84aWtUNXV2dUZNTUhSOTJsanFCVlJWR19mRlkwSWg4dkthVC04YjJ3ZWlQR2ZCcW1XZTR2VDZEU0oyUV9NS01DSDJ0WDMtV3drcU9JcXgtY3FKb01BN20wcDk0cFJ4V05UdG9HMXNQa2puN09YTkI1cEgtMWlienRDLVd0eE91LUZTdGRUcmk4T290bFlub282RjBLeTFyNW5welpFSFg2cjFVNVF2dGJXSzhyQnRGb0gxNmF0ekJpUW9Zbk1BU21qWnFLdFZRWkl1MTc5NllGQTQzX284TVpZclNtcUhWVEFtanByRUJWSGZoMEVSSGx5LXdoT2lLbkNBNkdtcEZWWUF6aUZobEkza3VFU2dtWWV2bERfYVhHenJCTFZGaXJRVHNSdnN1NW55ZGNyNGlnR0t6ZXRlWdIBxgJBVV95cUxPSGFiZGtVX1kxeW4tRV9ZVW1WQXpJOXhwR2trTWktTURVX2ppM09CaVZKSGYzWkx1R1d3eDdsQkhJU2xSSGt1MGRXY1ZKUHhUenB6aVoyZ1RxbmQ1T21TZVN0YmdEMU9JcnBNN09rbEVNUWttbzY4SDJycFNRVl9PYUNHeE10VWUydUtHTGhiLXZrZWQyekxFVFk2VHljWjVod19PcDZRZkxkLXN1b2JmUHMzbDRSUnhrTXZmaXh2U1dHMGxkWkhWLUx4SS1tRG95Z2FrcHFiVVN4ZFlPSDVRc3BWdFZqaUszTXJIQXpPN2lxNlpPV0hsR01jeGt4Mko1TFBRRVhObEpfUmRLZ0JWR3UtLVJyejlBUkxNX0FJTlU1TVdWNHljRDVnTUQ4TTJ5QmQ5QUZvbGFMdk84Ulc4blIzbW0zUQ?oc=5",
-      "published": "2026-12-02T17:09:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T15:18:21Z",
+    "fetched_at": "2026-12-03T16:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
