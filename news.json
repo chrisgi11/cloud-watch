@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T01:18:16Z",
+  "fetched_at": "2026-12-03T02:18:20Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEx3MTBETFc2aGdPeU9CeVlPODdpcmdDMGhaTTZINkhiYnlIQk1sdXpBY3pWaE9aTWlHY3pBcC1tazVQZ1U1OXNnV1p5UUhGZ1hTTXNraWJ0QkF2bWdDb0dWNW9HX1hPckVSTVdSTHo2SXFiNjN3MEl4Smx6aTRlMFlTWEFHa0drMVRDSS1RdG9UZm1QcW9YOFpWVmhJMlV0ZFZtaGNMQ2otM0FiMXYzcUVsOGMxMW84dDdINHJR?oc=5",
       "published": "2026-12-02T21:02:00Z"
+    },
+    {
+      "title": "Why did GitHub go down today? GitHub points to a database problem and a cascading failure",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWduekpPVFduN1I4NlZZTDlpUHhQc0czbm9oVjFVX0Y5dGUzRXFKbFY5ZWtWUExaNjRIaXNqaklFU2dSaXlIYXNuMmxyV0JYeHc3Wkt1WFNEWWsyNWpaTG9keGJCYWxJZnlILTIzZmRSUDctSWtPSVNDZnBXWHE3cHRnSzVGMXZQYTZqQ3Nock1fT0RoLXlaNnZNWlA3MGdGYTJweGdHYUFLcFhf?oc=5",
+      "published": "2026-12-02T19:42:17Z"
     },
     {
       "title": "Microsoft executive: November's Outlook outage may have caused nearly $500 million in revenue losses",
@@ -52,12 +58,6 @@
       "published": "2026-12-02T16:06:58Z"
     },
     {
-      "title": "Microsoft Outlook outage impacts governments, courts, hospitals and universities",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSk9KQ3dqNXpnb3pSWl92bU9QUkFGeTFwQzRzV19mY3c4TzJ6Y25XSHJVc040SDNkcGNJMURzRFUxSnhzcW1SV3AtNm8xXzBiMnZEQnhmcEg1endZY1hvMmNnUlhTYUw4bmFabXpDb2pDODJqYXBNSGdsdVppcXVuUjl2RWNHNDc2bGFLUE5SUkl2RG5RZV84dUFUamN1ZkdVRFdlUVBEd19SbHpiMERwWk4tR0Z4eTJ2ZXpWcUdn0gHDAUFVX3lxTFA5Q1pQWV9nZU9CcmhNTFNhaGhNQ2oyVFBybTcxZlhLSnlUeVMyckMxUlJuNW5lb3oxZDhfal9NVVJKS3VWZ0k5aC1rSG5PdGpHc0Y3N21pSGhtRnVOeDd6STlvWGZPRDVVUElNT05jczVpMFlaaGJrNDQ5RWhjbnlta1g5UllPYmdzU0tYYXFUazZuUm5KYWJKdnhuTXF0SmJTdzk0V0J0ZE5GUzlqLVljbXZZUnk0V2I0cFNaS1JrOUx2SQ?oc=5",
-      "published": "2026-12-02T15:40:18Z"
-    },
-    {
       "title": "Microsoft (MSFT) Says Outlook and Teams Outage Will Cost It $500 Million",
       "source": "TipRanks",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWE5VdlNqajN4UWQxXzdWcTY0SG5uQUFTZVFYZ2kxd2ZtWXZsYTBfeThfakNxV2ZTa1lnakl0T3BqdHh1eHc2SHpuR1gzSHFVaTZfYlVjVjgzdE1rc0FmN205cm1Zc2YzcWhGTFM3QXM0dEFYeTRCUkJFLWg1WV9pajJkOTREcERXMnhCTjhhRzdYbEd1bHdzaWVmODRGODkw?oc=5",
@@ -82,20 +82,20 @@
       "published": "2026-12-02T14:45:46Z"
     },
     {
+      "title": "Microsoft\u2019s Recent Outage Costs $500 Million In Lost Revenue",
+      "source": "Baystreet.ca",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUdIBe0FVX3lxTE0xMWNYc1pXTUpIX211OXNRanVFZFZ5T2t4SFpDN0hPb0lTcUZZMTAtRl9hbFhON196TmktQ05wYnc4UVpldVlTVTVfT0VtamJwXzVCQkxOem9yOHhXWnJCR2xaUjV6NDV6bzN2OUMwbWFkZWlWbUVNT09ZUQ?oc=5",
+      "published": "2026-12-02T14:32:53Z"
+    },
+    {
       "title": "Microsoft Outlook outage could cost $500 million in lost revenue",
       "source": "Jagonews24",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YaWJiNjhKZ2JKSnUyUGo0UU9WVnpHbU1Fa1FGYnpLenhYQWxDaFBRZUFsNG1aUTU3VnZ3VDd1VFVtanBYamZqNktXUlZmTzUzcDFYeUhiRmVaRDJ5bWc?oc=5",
       "published": "2026-12-02T13:39:38Z"
-    },
-    {
-      "title": "Microsoft said November Outlook outage should cut commercial cloud growth 1 to 2 points",
-      "source": "Quartz",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qSEREUDlqRzVUY2U3U01ETzM4TS1BVGhIdlRhX3BBTUN2R0NrRXZINHR5eGk5dW1HZktpaDZMV3AwWUxYOVEzU1ZUV0VSSUE2elc1eDVyT1EzelROaUFiQndSWGE5cHBPbXd0SFZWZlg1S25IMUE?oc=5",
-      "published": "2026-12-02T12:28:36Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T01:18:16Z",
+    "fetched_at": "2026-12-03T02:18:20Z",
     "items": [],
     "debug": {
       "bytes": 498,
