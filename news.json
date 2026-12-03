@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-03T07:18:53Z",
+  "fetched_at": "2026-12-03T08:18:14Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Outage Cuts Cloud Growth by 1-2 Points",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ18ySGJvbHRDODhqcTc2TFAxeEs4UVdaU0JqMmRWU1l4ZUlWZFpKRzBISGE3djZqWkRtT1BVOVlaM1FLOHdaRnBiRTNYNGwtSHlUUE5BeEYtanhIVGwtbUROMjRrVmRXOVZXdWRrRWpIRFctOEtTVGt1QW5QeVA4U2R1ZEJrU2xydi1PS2VsT0Y?oc=5",
+      "published": "2026-12-03T07:34:39Z"
+    },
     {
       "title": "Microsoft\u2019s commercial business CEO Judson Althoff on Outlook outage: We let the world down, it was not a",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdXZCek5yeV82WlQ3QXdJNVMwX1R3TXAwRFlKR2NlazFnRDVxckFBRlNRem5zUzNyOFpvUTc4amlaSmZMcUZ1V3k2S3k0azhHcDNYb0ZwY0NLUnQ5WU54T25rbmJWSG9sVTljQkVHRkhUTjhZdzBEcEtkWXZmZ3N0OVRVeGQwM3RDdUJXUkk5TkJMRVlBclVONnpCQTVKX2VORUlTdHVhS3BEMGpmTkpTbklCRmRuU2xtcjNXbnplVVBRS3AtNzZPVnozS192czdVdElLaXZuNnMtNE5MZ1JWenNrYlZ0U1VuX1E3V21wM0VvSnM5bWFKNy12OVlGOW5mVkZMVW1FbVpSWHlNb2RpOVJRZlJ4OGYtNmtRMUx3aF83eVE5WlZMbkVR0gGvAkFVX3lxTE5zTW5CZ1ZOc3h0aUw3WHBubm5oX3Bzcms3OXRBemItNkdvMjJlbUtVNVI1NzhUcWxnbXRldkZ3OTl2ZHBocFZfNUFneVQyR3NRUi1aSjJJVGVwd0pRODhMSEg2OEtHdk1KQ1B3ZVdwZzU5NGk4djQtYWR3V3dycVJvRVNfaWctcUg4cnRJSVVPYzZ0SVcwVXF5UV9KRDUxVVJLSW5yTWxSQjdhUUltZThHcFVSbUNoYUFUdDNLUHNLUU9LT1k4UU9va2lESVFvUkE3dXZZZmZOWUxIdHpTcWx6UDBtNm1iT2tRbW83c1U1cnFSQVk5Y0hlck9NbGVHVmYxTTF6WFVLOG1iRVVlWVVyb2NlbzVwcUd5QWhpaWc4TEVUT09lbmZDVGM5YzBoVQ?oc=5",
       "published": "2026-12-03T06:36:00Z"
-    },
-    {
-      "title": "Microsoft faces a major Outlook outage: \u2018no signs of a cyberattack\u2019",
-      "source": "Modern Ghana",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nX1ppajJjUGdlMEtURHhTcjJhY3VGVEg1TFdiZ0wzTV9lQllPeGIybjhFdkhfWnpTTFQxZmF4LUw5d3doeFM3VGd3ZENTVzhCZVVra2VhbXN6VE9iRFFhMm43T3BHUdIBXEFVX3lxTE92WEFPajIzbDZKYThvQlMxVklLMk9vV0VyS0FfNGxhRG1NNFlfUTc1emZSaUxEUUZIYzFrT3dpZENXYTlfSVlJX0FpT0FSWFZqenF4dHpkc2s1R0pW?oc=5",
-      "published": "2026-12-03T04:47:56Z"
     },
     {
       "title": "\u201cWe Let the World Down\u201d: Microsoft\u2019s Outlook Outage Could Cost Nearly $500 Million",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T07:18:53Z",
+    "fetched_at": "2026-12-03T08:18:14Z",
     "items": [],
     "debug": {
       "bytes": 498,
