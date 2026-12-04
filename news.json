@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T22:17:44Z",
+  "fetched_at": "2026-12-04T00:17:42Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -52,12 +52,6 @@
       "published": "2026-12-03T06:36:00Z"
     },
     {
-      "title": "Thousands affected as Microsoft services suffer prolonged disruption",
-      "source": "The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVA2OXlCN1JsXzJYSVVTSmRLUFQ0TUtWUjAxZDV3VjVhT3lZdjVBZ0lEQmlpeXRsNHUtMXFhemhhUE9MTDVLQUtuY19ES1RwOThyY0dQeUFsMlNfTGNZZmJXZUhsT2JJWUo0R0FfQm01b2I4aHNqT1VncElLdHUxZW9UNWNiMm9EVnU5ZUwtQVB0Q3F5QldB?oc=5",
-      "published": "2026-12-03T04:20:33Z"
-    },
-    {
       "title": "\u201cWe Let the World Down\u201d: Microsoft\u2019s Outlook Outage Could Cost Nearly $500 Million",
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEx3MTBETFc2aGdPeU9CeVlPODdpcmdDMGhaTTZINkhiYnlIQk1sdXpBY3pWaE9aTWlHY3pBcC1tazVQZ1U1OXNnV1p5UUhGZ1hTTXNraWJ0QkF2bWdDb0dWNW9HX1hPckVSTVdSTHo2SXFiNjN3MEl4Smx6aTRlMFlTWEFHa0drMVRDSS1RdG9UZm1QcW9YOFpWVmhJMlV0ZFZtaGNMQ2otM0FiMXYzcUVsOGMxMW84dDdINHJR?oc=5",
@@ -92,10 +86,16 @@
       "source": "City AM",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2xMLUpFNjhGXzAzMFZFMncyVjZldVV6SUhkd2VTX2RqZ216SGFMckxxQTc5SFFHYlNTbjhyMG8tN3paQVZ2STVNd2I1MHFHSG9Va2RCMXJud25sNjM3clNIbXlNTmQ3N0pxVGlvS1YySUotdHo3WVE0MmJBZVBVQ3kwZjVqRUlLX3dPVw?oc=5",
       "published": "2026-12-02T17:48:30Z"
+    },
+    {
+      "title": "Microsoft Outage Cost Global Economy $7 Billion",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZERFY0NKZkcwN0V0bFVUdE9jYkx3UjZUWEdpa0hHSWwzcmF6NEVPN1pzbWtYSXE4UHBKbm9uTVZLMHZEZS1kQTA1VzU3T3dQSGFVZkZWellhck5FWkFkdGxTOUpQRVhKeHlsZFd6clVtWU5LVkxCZVJTQjNSYnVkSGZiTmRqZw?oc=5",
+      "published": "2026-12-02T17:34:22Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-03T23:17:53Z",
+    "fetched_at": "2026-12-04T00:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
