@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T07:18:22Z",
+  "fetched_at": "2026-12-04T08:16:28Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -32,6 +32,18 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPNWQxckN5QktyVV9SNHd5OFYzOGhWeThxelNrSFBWdFFVZVN5YVdLNlR0R2s1Y2FZUl9vS0xVR0lCRlEtSUwxMm9pbXp1QTlWX2tVVndXNDZSems5TG1JUTdnT0k4dVVSbzFUNXJsckpSdFRYd2hNRTdNZWRLS0FMazhtRld4bi1EOFdHS0ppMVVtS0hBYmxWVVUwdDc0MXk3SFFFRE9JUjl6M0dmZUY4S3JWeldkVHdyVHZPWjZLWlhncEFCUWZrWXJkQmNIUnJRTGxmZ3J6eDktUjFTVGJrM2F5MG1JUVFRN0s2ZGpkVFp5NlRCT0dWSmVFQy14WDdvZHlyQUFLR0VzajV6eDZEaVY0U0ZibGplNmFYWkxabTFTaVN6NFQxTjNuTHVmRnhmZnhKLTZHUndsLWFMd3hXYnpScXHSAcQCQVVfeXFMTzVkMXJDeUJLclVfUjR3eThWMzhoVnk4cXpTa0hQVnRRVWVTeWFXSzZUdEdrNWNhWVJfb0tMVUdJQkZRLUlMMTJvaW16dUE5Vl9rVVZ3VzQ2UnprOUxtSVE3Z09JOHVVUm8xVDVybHJKUnRUWHdoTUU3TWVkS0tBTGs4bUZXeG4tRDhXR0tKaTFVbUtIQWJsVlVVMHQ3NDF5N0hRRURPSVI5ejNHZmVGOEtyVnpXZFR3clR2T1o2S1pYZ3BBQlFma1lyZEJjSFJyUUxsZmdyeng5LVIxU1RiazNheTBtSVFRUTdLNmRqZFRaeTZUQk9HVkplRUMteFg3b2R5ckFBS0dFc2o1eng2RGlWNFNGYmxqZTZhWFpMWm0xU2lTejRUMU4zbkx1ZkZ4ZmZ4Si02R1J3bC1hTHd4V2J6UnFx?oc=5",
       "published": "2026-12-03T17:25:07Z"
+    },
+    {
+      "title": "Demetriou: Protecting your business from system outages and cyber disasters",
+      "source": "Long Island Business News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0NjRnV2OXRxYlFzUXJLNGI5WUJmNDdQZzR1c0l0cW9SOWZwRENzVVNQeUxsaklpMG1VZ3VaU0ktMXp4T08ycjV5ZGk4MUhqTkItWnFJdEJSZDN5NkR5OEY3TDI4SXZlZ2ZOMlptZ1NmNGItTk95ZmxtM2VEemp5bGxSUWdGMmZUVzBBLQ?oc=5",
+      "published": "2026-12-03T17:24:52Z"
+    },
+    {
+      "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
+      "source": "The Johnstonian News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDNKLW0zejUwOG84MmVvNWFIUjhuWlhGWElJbV9mam5vYkNJSGJuS2dPUTlqbzR2ZTk3dmttb0h5ZTNZcURrcTM5WnZmN29sMTRoQVJ4T1E2THd0V2FTY1NZNi11ZnlwLTFvY3VYbWJEaUdwckVJUC1FUHRJX0tRejFtdWdEUk1xcmxEZjBFbGRSTTFnZjNvOG5IeU5LdmFMYmRIMUV6QWo0Ynl0WEx3YUNR?oc=5",
+      "published": "2026-12-03T17:05:32Z"
     },
     {
       "title": "Outlook Outage: Why you felt the relief",
@@ -80,22 +92,10 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ18ySGJvbHRDODhqcTc2TFAxeEs4UVdaU0JqMmRWU1l4ZUlWZFpKRzBISGE3djZqWkRtT1BVOVlaM1FLOHdaRnBiRTNYNGwtSHlUUE5BeEYtanhIVGwtbUROMjRrVmRXOVZXdWRrRWpIRFctOEtTVGt1QW5QeVA4U2R1ZEJrU2xydi1PS2VsT0Y?oc=5",
       "published": "2026-12-03T07:34:39Z"
-    },
-    {
-      "title": "Microsoft\u2019s commercial business CEO Judson Althoff on Outlook outage: We let the world down, it was not a",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdXZCek5yeV82WlQ3QXdJNVMwX1R3TXAwRFlKR2NlazFnRDVxckFBRlNRem5zUzNyOFpvUTc4amlaSmZMcUZ1V3k2S3k0azhHcDNYb0ZwY0NLUnQ5WU54T25rbmJWSG9sVTljQkVHRkhUTjhZdzBEcEtkWXZmZ3N0OVRVeGQwM3RDdUJXUkk5TkJMRVlBclVONnpCQTVKX2VORUlTdHVhS3BEMGpmTkpTbklCRmRuU2xtcjNXbnplVVBRS3AtNzZPVnozS192czdVdElLaXZuNnMtNE5MZ1JWenNrYlZ0U1VuX1E3V21wM0VvSnM5bWFKNy12OVlGOW5mVkZMVW1FbVpSWHlNb2RpOVJRZlJ4OGYtNmtRMUx3aF83eVE5WlZMbkVR0gGvAkFVX3lxTE5zTW5CZ1ZOc3h0aUw3WHBubm5oX3Bzcms3OXRBemItNkdvMjJlbUtVNVI1NzhUcWxnbXRldkZ3OTl2ZHBocFZfNUFneVQyR3NRUi1aSjJJVGVwd0pRODhMSEg2OEtHdk1KQ1B3ZVdwZzU5NGk4djQtYWR3V3dycVJvRVNfaWctcUg4cnRJSVVPYzZ0SVcwVXF5UV9KRDUxVVJLSW5yTWxSQjdhUUltZThHcFVSbUNoYUFUdDNLUHNLUU9LT1k4UU9va2lESVFvUkE3dXZZZmZOWUxIdHpTcWx6UDBtNm1iT2tRbW83c1U1cnFSQVk5Y0hlck9NbGVHVmYxTTF6WFVLOG1iRVVlWVVyb2NlbzVwcUd5QWhpaWc4TEVUT09lbmZDVGM5YzBoVQ?oc=5",
-      "published": "2026-12-03T06:36:00Z"
-    },
-    {
-      "title": "Thousands affected as Microsoft services suffer prolonged disruption",
-      "source": "The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVA2OXlCN1JsXzJYSVVTSmRLUFQ0TUtWUjAxZDV3VjVhT3lZdjVBZ0lEQmlpeXRsNHUtMXFhemhhUE9MTDVLQUtuY19ES1RwOThyY0dQeUFsMlNfTGNZZmJXZUhsT2JJWUo0R0FfQm01b2I4aHNqT1VncElLdHUxZW9UNWNiMm9EVnU5ZUwtQVB0Q3F5QldB?oc=5",
-      "published": "2026-12-03T04:20:33Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-04T07:18:23Z",
+    "fetched_at": "2026-12-04T08:16:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
