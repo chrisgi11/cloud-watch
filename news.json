@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-04T15:18:03Z",
+  "fetched_at": "2026-12-04T16:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft shares drop on OpenAI miss and cost concerns",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmNBNW01MENCb1dERWpFRmJLOWNuRlBzUVlhMU9CWU1VQkx4clMyY1piaGFlenJieU5yanJsLXZUUmNwT3QwNXJhRXQ4S0dVQlJ3X3JPT3dxTlE4ZHh1NDluN2ZiTXVsZms3a1BhamttVl9YWmxqcFVEZzN1M3NTNmlTUXJyRnRBek9wbzdIRklDc1dSU05sTFc5NlhQcW43YkJoU2R0N1NNZG1Y?oc=5",
+      "published": "2026-12-04T15:16:23Z"
+    },
+    {
+      "title": "Your Vendor's Outage Is Your Incident: Managing Third-Party Risk",
+      "source": "Infosecurity Magazine",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd2lBWHVQNExzY0k2UjMzQ2pydE91VHhYNnBBYmswWFVBVUItQlUyM3YybU15STVfNE1YX1BFSlpnNUNDUlBmajZfVDlUbzhKY3FBdDhvR1F3eUNrLXJRYlpfOXZ3X0k2b25qaW12aGlNNHV0MzJLcEJsYWg4UTBEWQ?oc=5",
+      "published": "2026-12-04T14:15:00Z"
+    },
+    {
+      "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
+      "source": "Times Now",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0lraFROMUlDcHJiN1VtMlFkUkhhSlU0NlZFZkgtcklBOFBNc3dqQ2xiOTk2cUZncktiMXNrZjV1NXBiVjVBdklNS0FrTlNWWS1YS1pQMmszSTl5aFhtNDY4X3VTMTUwOUZFeWx0aHAyY2dHb2RCeVNVVTJDN0doZS1uYXpKOG9sUzFZR2JkcTNJODd2REdjdnpJNmJLcFN2X0hwQ2c2N3otcTIzbFFad3dZLXNNRlA5ZmZ1bWNZTS1CRUItZUNwTFhYaEI2Z9IB0wFBVV95cUxObFpVdkJ2M3huNDJqWS1GaXNKck16aG1KQkl0ek5Ec3d4cl9FQm41aWx2Z21HNWpOYjFoNVEtdGFSWTNwNWxlMmdFa2xfenNpVktIMW5iQUhMUEhuVXJSeXpLRkpoekl3R2JnSjZoRmRmb2NPTjllUEY0RG9KOE5lbjhQVXNDOGtnNjZaQmtkZG5wdjlINlVCaGZQWHN6cjJ4ZEhYSEtZdjgtUFNZci1fMElRYUpKVzZLaFJxUXlFbGhGbWRuc3JnU0NOem9WNlJVOVM4?oc=5",
+      "published": "2026-12-04T09:36:00Z"
+    },
     {
       "title": "AI is expanding ambition, says AWS tech chief",
       "source": "ITWeb",
@@ -22,10 +40,40 @@
       "published": "2026-12-04T03:43:32Z"
     },
     {
+      "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
+      "source": "Security Affairs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3I2aGpwNFpTY3lYdTI1NkZTWm1XXzhoWmhneWZZendVSTdnN2NEaWNsZEpFa2FGaXhWZW1KZHFKdkJ1VW1oa1FhaThGVHlROEJfOXVkN2lJUUZaMmstNmVQeE9tQkRFOGpzWjBRLVhXZm4xVVh6dGctMnV4aGFyZDFrOF92LUJpelJFQ1diaXB4RFZWdXN0eGhYRDZWYkJZaFZoT1FTY9IBrAFBVV95cUxQY3djazdQbUpUV2xIMXREbzM0LWYwak9TbHZ2NzBac1FKNUxjbmRUN29kdFVnVzR6VVJLaHZ1OXNzb2FkeWJWTVh4dnhDdU9BXzlpT3RvZ01iVC1Dd3VuV192RnVoanNHM0oxLW5HUWlxeFJyeDRIN0RFSk41M0hwaXNxSUFTeHBoQTk5aGtqb24tdXBNeEFuTEFjWWw4RFprMWE0TnFtMzZuelRB?oc=5",
+      "published": "2026-12-04T00:40:03Z"
+    },
+    {
+      "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE9GaG5LTTZHaktEWExlT1ZUdDJxbEtmX2JzcVh3U3ZuTlNOcmRTZHM1ejQ5Y19feV9CVnpQMm1EYzdEeWtSZEpUWUVoUlh3S0NMNVA5Z3N6MjluYlR3ZV9TXzFLTklrd3JyNkNvX2xFMGtWUmctZ0ppeGJENnBOMXk4a0lINXYxZzlqam0tR0RUcmZOZUNF?oc=5",
+      "published": "2026-12-04T00:11:15Z"
+    },
+    {
+      "title": "The 10 Biggest Cloud Outages Of 2026",
+      "source": "CRN",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VRTBadDZhSWUzMHQzbEZ2Tmh1QWdlYkNiRW5yQ2gyZ2VXVGQyVGZ3NjJSWWd4TGhCZW80N2xIS015RWNwaVQ1ZXdXNlFHanJkaHpPdXhPQks4UE9PdzkyUFAwY2FQUzV6Z1g3QnF4S2ZLUWpIN3ZQSXFBdmI?oc=5",
+      "published": "2026-12-03T19:00:00Z"
+    },
+    {
+      "title": "Faxes and analogue phones: Europe\u2019s largest fund manager readies for cyber risks",
+      "source": "KELO-AM",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSS1LUDh6NUlwQUpzN19KRnJtT0xzVkJydG5SZU5EcE5GOXlCSHdESU0yNzRqQWp2d09hSUdhZC1jMUtwOXhCd2wtRXVkb3AweGdPdF9pdzJfX08tWFIzdFRNbXJTeU5EMGtkNmxBR0ZuV214b0p4OEtMUzZ5S3dJS3FhRUduejRQWmdUTW5CdUpEd0hBTUdmZ2R4U2JWZFFnSmZCemtOQkZvc3c?oc=5",
+      "published": "2026-12-03T18:48:35Z"
+    },
+    {
       "title": "Amundi Plans Fax Backup for Internet Outages",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFNSWngxMFBWNmhQY1RQbzRMYWRnRFFjNndyS0EwRXVhbXpZUEpwR1YyQ2hKdEhHTTI1UUNIelBCeWNNZlF0T2lSb0d1RmxJanIyaUxUcDhGa1FFR2tfUEJoaVZ4bU9HWlBQRnZud1h1YlEzcXNucmJtVklNZmFrMWdiOVUtWXhuRkhz?oc=5",
       "published": "2026-12-03T18:44:20Z"
+    },
+    {
+      "title": "Google Gemini Outage Today: Is Gemini Down? Users Report AI Chatbot, Login, Response Generation, App Access and Google AI Service Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQWDB3QTJnVEJCbnlhUGwyZGxKUlF0b20xUEdNX3RZY0hiOTNlbFpSeWpOUFlsT3JkZWJJQjgzUE9MeWFjeG1BMHZ0OTJfLVluSVJBRmJOQUVxLXVzcjR3cV9NVUVkSHdud1V2dHJCeGZqc2hxQXc5UFlLWkxpVzgyNl9xM0tjN1BxaXBRbkJudXdrTkdXN1k3cm1DcnM2VEtmOURSQ2pmSjVqWmNtV0ctSnltdmV0VDZKdDJXWDhTRGliVTc0bXRwSWZUcGRXWXIzRTQ2TEdSeGFOb192Q1ZrTjIya0Rqc1Jfemtkemw1ekthdHVkc0lOZng2Q1AyMnRQa1dPVG5GVllpV0lhNGluTFZlMGlUQy1LcVFYZDJMeGNMdk9WS1c4Rktpc0xSZERzenRiOUdnc9IBvAJBVV95cUxQVExZSzRmVFdTZkk4VWJsZE1jVWYzVjBrVkg0U3lRMTV0QXJaMVpaNThGMUNPZC1kS084YmVpZ1RvMF9oV0dDaUZmYjlYN1piVzVTanlXLWE3UE0ybzlRWFFwMGVEdXA4SjlFTVM2cHFiWENvUzRVWVNhQkUtMzB6eGszVTdHY3oxeEs3YjQ5QmVOWUd4RDBQN3c3aW5jUGx6LTloZjhCRmFiaGIyejJxRmFfVXl4eHBvRjk0c01GVkZiV3hCcDdudVhWYXgtQ1ctWHNFTW5ZQ2NDN0l6MWlmamRpYmlqNVpJZHVDZEVZNlV3NW9WRG5Pbk1OS1NGdFF5V0JZMDhMb3Vab1Y1WnBBMzRMOGhMcm02dlRIaVBtWWpuTmJyWkRpMUxHdVB4eGZxaTJqQy1tU3QyZjVD?oc=5",
+      "published": "2026-12-03T17:26:02Z"
     },
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Loading, Sending and Receiving Issues | Check Latest Downdetector Status",
@@ -34,68 +82,20 @@
       "published": "2026-12-03T17:25:07Z"
     },
     {
-      "title": "Outlook Outage: Why you felt the relief",
-      "source": "Fast Company South Africa",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnRBYURqcThCMU9yb2h6WWZUQkNXZ0ctWV9kM0d2ckZDY2E2ZjBJUFY0bUZzOEFUNzhuRlhWdnRsMmZHNUc4b013eVNvM0JLdnR6bDZOV0doeEE3anhwN1JHVUh4cmJweEQwUmRGSEh2Vk5jNWdnWkJaTVRITVVTNTQxQ2F2R2luTmZXMEoxbw?oc=5",
-      "published": "2026-12-03T13:53:53Z"
+      "title": "Demetriou: Protecting your business from system outages and cyber disasters",
+      "source": "Long Island Business News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0NjRnV2OXRxYlFzUXJLNGI5WUJmNDdQZzR1c0l0cW9SOWZwRENzVVNQeUxsaklpMG1VZ3VaU0ktMXp4T08ycjV5ZGk4MUhqTkItWnFJdEJSZDN5NkR5OEY3TDI4SXZlZ2ZOMlptZ1NmNGItTk95ZmxtM2VEemp5bGxSUWdGMmZUVzBBLQ?oc=5",
+      "published": "2026-12-03T17:24:52Z"
     },
     {
-      "title": "\u200bIT Outage At European Commission Sparks Cyberattack Fears Among Employees",
-      "source": "The 420.in",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGk2eEpoc0IzaGRFSks2Y0ZsOGdQMThNR3JYY1RKT0x3NFJQczNtOHd1akVyNnBWRkpTUk9DeTdTbFYxZlJEYXVKZUtNckpKUnVEQ3RaandoZDBhNTVkTXFPUlEtWU9faXlSQXRPVU1tbWRpVnBzWk5qZGFIbXNMWGJTdC03ZWVrRUxmcXJvYmZFdWd3V3Zr?oc=5",
-      "published": "2026-12-03T13:33:42Z"
-    },
-    {
-      "title": "Microsoft outage could cost nearly half a billion in lost revenue",
-      "source": "Wealth Professional",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUGdzRTdLWWV4WUZOT08ya2syZ2RKREphTXExaTFKVUhnbVhUUUs5a2p2R1MxNXE1aFB2aUxLQUYyeG9oRFlFN2xrYWM5NVh2TzBwUHJIZzk3eUxUeU45OTVJUTlHSURYTDRUbVdKV1R3M1BQaFltR1JlSXoyWUJCTkJRVTZTeEhlX3VPN2RXZlpNTl9TdjVGVU43dUh2dUNUcllnMVhQY3BVbXlrTW5UNTZFckljaTVDVTFaVlhUQjJtd00?oc=5",
-      "published": "2026-12-03T12:31:07Z"
-    },
-    {
-      "title": "Microsoft 365 outage stemmed from network issue as Outlook and other services recover",
-      "source": "WOAI",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNLWpPTmNrOWRtNy11MGFEakVxdVNRZHE0N05ZUWFabWYwMHlqM2w5bnlGdDVFTEM3dlpnTjVuYnluclY3YU9XVGxBb0JTMVNXMmJhY3FYaFZfY1pYemhVWlZSRllEWjc4U2FGeTVQVDQtMGxrSFE5cXo2WlNsX3hCUWVuLXVCY0ktN3VWSEh0RGJ2SUFERXNnWkwtZWVPbXZ1cnJRWmRKNldlRXJQbzlCeFk3ZndWTHpkWkNqNzhCYm94WWhKWXpMYlBtUzc4d1U5OVdEdDBLSThSeFVsdGVNYUpxRkVWdmoyWUJiY0tCeTk2dEJHYnBUdTBVaWo4NTE0Q1B3MmJxNEVuODVLTEI5NnRpWUVaaUlMQ0EtTFJ2TldFX2JETkZkc1huMA?oc=5",
-      "published": "2026-12-03T12:05:49Z"
-    },
-    {
-      "title": "EU Commission Email Outage Disrupts Officials",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0ljaF8zN2ZDYTM4clZBVy05MVJqME1oSE1yRGd6aXdYRTBGS1BCMEFzcXZVdmhyZjM1b3F0MXJPTi01NTNMRFpEajlEWGxLcjc4UDFvQ1BQaDNES2MzY09fSktiX3dBeWR2VnI2eV9UbXZNTmtrT080T0Fad0FWMnJlRXRkTkE?oc=5",
-      "published": "2026-12-03T10:39:54Z"
-    },
-    {
-      "title": "Cloudflare CEO Issues Urgent Encryption Warning After Undisclosed Security Briefing",
-      "source": "FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalFGcGVtV0htNWJEMUhhRGl4VzBJb0xRdnZUeVVEUC0wal8xUTNwaU5wQlMzX2F4bVdWZlVuNGtENTlSZXUtXzZOMHhTVnFET1lRNzNHaXMwc2I5SngxZEVaRmlHRWVZOU1MVlVQLWQ5VklNb05wbEVxQTZ1UWRVNW1lMG41S1dqay13UXNiYVRiRTRCbldYZXlNak9mN202MVJVV3RfcTYyQ0N4c2c?oc=5",
-      "published": "2026-12-03T09:04:06Z"
-    },
-    {
-      "title": "Microsoft Outage Cuts Cloud Growth by 1-2 Points",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ18ySGJvbHRDODhqcTc2TFAxeEs4UVdaU0JqMmRWU1l4ZUlWZFpKRzBISGE3djZqWkRtT1BVOVlaM1FLOHdaRnBiRTNYNGwtSHlUUE5BeEYtanhIVGwtbUROMjRrVmRXOVZXdWRrRWpIRFctOEtTVGt1QW5QeVA4U2R1ZEJrU2xydi1PS2VsT0Y?oc=5",
-      "published": "2026-12-03T07:34:39Z"
-    },
-    {
-      "title": "Microsoft\u2019s commercial business CEO Judson Althoff on Outlook outage: We let the world down, it was not a",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOdXZCek5yeV82WlQ3QXdJNVMwX1R3TXAwRFlKR2NlazFnRDVxckFBRlNRem5zUzNyOFpvUTc4amlaSmZMcUZ1V3k2S3k0azhHcDNYb0ZwY0NLUnQ5WU54T25rbmJWSG9sVTljQkVHRkhUTjhZdzBEcEtkWXZmZ3N0OVRVeGQwM3RDdUJXUkk5TkJMRVlBclVONnpCQTVKX2VORUlTdHVhS3BEMGpmTkpTbklCRmRuU2xtcjNXbnplVVBRS3AtNzZPVnozS192czdVdElLaXZuNnMtNE5MZ1JWenNrYlZ0U1VuX1E3V21wM0VvSnM5bWFKNy12OVlGOW5mVkZMVW1FbVpSWHlNb2RpOVJRZlJ4OGYtNmtRMUx3aF83eVE5WlZMbkVR0gGvAkFVX3lxTE5zTW5CZ1ZOc3h0aUw3WHBubm5oX3Bzcms3OXRBemItNkdvMjJlbUtVNVI1NzhUcWxnbXRldkZ3OTl2ZHBocFZfNUFneVQyR3NRUi1aSjJJVGVwd0pRODhMSEg2OEtHdk1KQ1B3ZVdwZzU5NGk4djQtYWR3V3dycVJvRVNfaWctcUg4cnRJSVVPYzZ0SVcwVXF5UV9KRDUxVVJLSW5yTWxSQjdhUUltZThHcFVSbUNoYUFUdDNLUHNLUU9LT1k4UU9va2lESVFvUkE3dXZZZmZOWUxIdHpTcWx6UDBtNm1iT2tRbW83c1U1cnFSQVk5Y0hlck9NbGVHVmYxTTF6WFVLOG1iRVVlWVVyb2NlbzVwcUd5QWhpaWc4TEVUT09lbmZDVGM5YzBoVQ?oc=5",
-      "published": "2026-12-03T06:36:00Z"
-    },
-    {
-      "title": "Thousands affected as Microsoft services suffer prolonged disruption",
-      "source": "The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVA2OXlCN1JsXzJYSVVTSmRLUFQ0TUtWUjAxZDV3VjVhT3lZdjVBZ0lEQmlpeXRsNHUtMXFhemhhUE9MTDVLQUtuY19ES1RwOThyY0dQeUFsMlNfTGNZZmJXZUhsT2JJWUo0R0FfQm01b2I4aHNqT1VncElLdHUxZW9UNWNiMm9EVnU5ZUwtQVB0Q3F5QldB?oc=5",
-      "published": "2026-12-03T04:20:33Z"
-    },
-    {
-      "title": "Taiwan's Openfind offers businesses backup email channel for Microsoft 365 outages",
-      "source": "Taiwan News",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zQjB1Y2NGdXlmaEt6RU0xNFNFMlliZjUtSjFqVlNJUXUyUzFwaGU1VkZFeFUtaUduY2hCUGRodWQwMHdoQnhkZzlaa2ZnSzlId09CN2hJd1I?oc=5",
-      "published": "2026-12-03T02:44:00Z"
+      "title": "Microsoft stock slips on outage costs and AI spending concerns",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdVVjNUNuamUzSHphUExrR0R0SW95Y1h4cWJFbXZndW1aQVlidUoxcUNnemZzamJkNjY0dlU0dzdUelJqbmlKWlJoVTltY2M1T0NRZEhzSS12cFU4dzM1SXVGQ1k0Q2xMZlBTZFBqaVlYZkxfVy04eTlBOWZmV29saGxFVEM1Y3ktdFJNUEFoUU5sRjA3dFc2eTJkRUdldElIdTBvU3VtMzdNbkZzdmIzbWMtR2pNQ28?oc=5",
+      "published": "2026-12-03T17:16:04Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-04T15:18:03Z",
+    "fetched_at": "2026-12-04T16:17:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
