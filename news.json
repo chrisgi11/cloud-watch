@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T23:17:40Z",
+  "fetched_at": "2026-12-04T23:55:38Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -48,7 +48,7 @@
     {
       "title": "Dnipro and part of Dnipropetrovsk Region left without power due to power grid failure \u2014 DTEK",
       "source": "Ukranews",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUJob19lUjFrZWQtYzRUck0tWC1JLVhsZ3FhQkZicGo2V3g2Q1NrN1phLXpVOHRuc0Q2MFBCek9iM2RMRVczekNZUThIY0Y1UVQ5TjJCczBRbEZaYm1PRHRwZTBTcnJFcFdpdXB0ZzgyQzZreExEcTN0OUI4VktXZlphdnR5YmpGanN3enlDWWRTWF9IRS12QnV2Qnc5NExxSVpkbURIZFNaalJfc2xlSjZIQmRSeXNxVHRhNmtGSi1xb2hlbXfSAdMBQVVfeXFMTkwxVEVhRmVNZjZUaFJkWVdWZlh4cmMwNWlibFl4bmMyYllEREFiRm42U25zSU94UFo3SFFOdk8yVHpLRDBzbUFkM0xHbW5uZ2NSaUh4TzBKNHE1YkdIa3VfZU5oYzh3TzE0TXhDd29mT3RSSV93VzB2cVphZUxZN2hNaXNXRTVmRmlua20tN1pFNGFCeXFSVENLakFueUNOVjNBdVpmc0VhRHRJWnp1U2NYU0lPM01FcmpheTA1Szlnem1udXcyblAzZml6czhFeG5kQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUJob19lUjFrZWQtYzRUck0tWC1JLVhsZ3FhQkZicGo2V3g2Q1NrN1phLXpVOHRuc0Q2MFBCek9iM2RMRVczekNZUThIY0Y1UVQ5TjJCczBRbEZaYm1PRHRwZTBTcnJFcFdpdXB0ZzgyQzZreExEcTN0OUI4VktXZlphdnR5YmpGanN3enlDWWRTWF9IRS12QnV2Qnc5NExxSVpkbURIZFNaalJfc2xlSjZIQmRSeXNxVHRhNmtGSi1xb2hlbXfSAcsBQVVfeXFMTkFQTlpXVlNaZk9pNnYyTFRSUU1ndWRpSGZqd1FXV1hLWHZaenBmYmhDT29tTFpOS2VwWE9lTjFreHd4aVJzTDcxcjRIaklTQ0FvQUpkem0taVhHaU0tTUhQVWlSczR0NENGdlhibDZVbENzc21sYmkxMHlpNk02ZjJOQUliLTdLM0dVR1FSS0xXYlR5U0prZTZZQ2FqYjNkNmRBR0VyZ2V6QVJQSGxUb3psLU04Q3ZNVWw0VVlnOExsQ0xHLVdYNW8xUVU?oc=5",
       "published": "2026-12-04T12:43:00Z"
     },
     {
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-04T23:17:41Z",
+    "fetched_at": "2026-12-04T23:55:38Z",
     "items": [],
     "debug": {
       "bytes": 498,
