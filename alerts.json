@@ -8,6 +8,6 @@
   "text": "Minor Microsoft Teams outage",
   "incident": "Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods",
   "url": "https://statusgator.com/services/microsoft-teams",
-  "sent": false
+  "sent": true
  }
 ]
