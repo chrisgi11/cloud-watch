@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T21:18:07Z",
+  "fetched_at": "2026-12-04T22:17:50Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -19,10 +19,10 @@
       "title": "Optimum internet outage reported in Kermit area after fiber lines vandalized, company says",
       "source": "WCHS",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2pWVlJVQ3J1akE4b3lFZEZHMi1fM0hhUWFpMTVoTElHZzV4M0RjUmtxQVBWdFl1QnJjeGYyNWNwTk1ySWh3VGZzZDVoZG1wWVNXQ1dhekNOcDh2NmxnY0hOVVdJZEIzM0xXNnFEUXNEbW51OGJRcF9oZEhWNDNrdEVPa29MZWxhTmgzS0tvaHRIT1RRUWYzMXZGZ1BlbTJIUDRPUUp6dEtSQW80bk9WRVFILWZ3VEp1a3Nj?oc=5",
-      "published": "2026-12-04T16:15:01Z"
+      "published": "2026-12-04T16:15:34Z"
     },
     {
-      "title": "Multiple Outages in the U.S.",
+      "title": "Multiple Outages in the U.S. - Should We Be Worried?",
       "source": "Techeconomy",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HMkFEVVVXX2xMbVRTQURGU0wxY1IweXVLN2FYczNUMHV5a01uX1BPLVI5XzExcVVCaGlnRFdjTGlOQllNR2tXV21XQnZ0clJweHkza3ZOazVKdFEtbWVranh1TTFBa2N4b3REWlNpTndlNURpX1V2Nmp3?oc=5",
       "published": "2026-12-04T16:09:35Z"
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-04T21:18:07Z",
+    "fetched_at": "2026-12-04T22:17:50Z",
     "items": [],
     "debug": {
       "bytes": 498,
