@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:18:10Z",
+  "fetched_at": "2026-12-04T19:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -31,7 +31,7 @@
       "title": "Thousands across east London left without water after broken valve",
       "source": "London Evening Standard",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnR2bllsS3lFNlp3RFBoT2Vxd284Q1BQLVU0Z3JEX2JDeEl1cXJ1Y3dROUI0Sk13ZDJOdEU5MHMyYk5neGVvRFRUQUEyZ0dBdnFIdl9idUtBUWpNdHpFZFpEWmsycW1iaHZVQXl0WWtldXFLSDZGa05pQ0M4TXBzWGFWQmMwc3dnbjhkSUpwN18?oc=5",
-      "published": "2026-12-04T10:54:54Z"
+      "published": "2026-12-04T10:11:38Z"
     },
     {
       "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
@@ -52,22 +52,28 @@
       "published": "2026-12-04T08:41:13Z"
     },
     {
+      "title": "Eight tech giants call for stronger encryption as AI advances raise security fears",
+      "source": "The Eastleigh Voice",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOHRWaEhJU0FpQUgzbDRqVmlndTIxQUJpc3E5SWIxdEo4LVRLYjhnMkRrRkh4ZndjTkR1RURNNlQzYnZJaXYwazRrdTB6aFdVT09LOVZBdmw5VklyckdtVDdTaE5wdXdZY3I0VzQ4cjhpYkhWUFFEYmFyeEVwZVdtbUtreWFBTFNOYmFzcWtiUXFmbmg0d250TXhQTHY4ckFtMTlTRmZsaTBzSHE2RkNvUnNCdVhJTExpeDItYnNuT1IwclB3dXY4UnM2c1ZlTEx2?oc=5",
+      "published": "2026-12-04T04:15:47Z"
+    },
+    {
       "title": "Thames Water outage: 14 London postcodes affected",
       "source": "UKNIP",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVExwSDhXc0xMUmtlLXBXSHFhRVVZTmRjOFJoTjVPcTFlSHpUeGRhWE9rU0dKLWZIOW8wVXhPQm1FYV85d1ZvLUJWWkhrazJtcHFKaHE1bVZKSVRfd3BkX1h2ZDFPWG9fWFl0OHJZdUN1eERPdDJHdTYxYkZpTjhJZ2dfVEJkOVlncEp5R3ln?oc=5",
       "published": "2026-12-04T03:43:32Z"
     },
     {
+      "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
+      "source": "Security Affairs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3I2aGpwNFpTY3lYdTI1NkZTWm1XXzhoWmhneWZZendVSTdnN2NEaWNsZEpFa2FGaXhWZW1KZHFKdkJ1VW1oa1FhaThGVHlROEJfOXVkN2lJUUZaMmstNmVQeE9tQkRFOGpzWjBRLVhXZm4xVVh6dGctMnV4aGFyZDFrOF92LUJpelJFQ1diaXB4RFZWdXN0eGhYRDZWYkJZaFZoT1FTY9IBrAFBVV95cUxQY3djazdQbUpUV2xIMXREbzM0LWYwak9TbHZ2NzBac1FKNUxjbmRUN29kdFVnVzR6VVJLaHZ1OXNzb2FkeWJWTVh4dnhDdU9BXzlpT3RvZ01iVC1Dd3VuV192RnVoanNHM0oxLW5HUWlxeFJyeDRIN0RFSk41M0hwaXNxSUFTeHBoQTk5aGtqb24tdXBNeEFuTEFjWWw4RFprMWE0TnFtMzZuelRB?oc=5",
+      "published": "2026-12-04T00:40:03Z"
+    },
+    {
       "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
       "source": "TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE9GaG5LTTZHaktEWExlT1ZUdDJxbEtmX2JzcVh3U3ZuTlNOcmRTZHM1ejQ5Y19feV9CVnpQMm1EYzdEeWtSZEpUWUVoUlh3S0NMNVA5Z3N6MjluYlR3ZV9TXzFLTklrd3JyNkNvX2xFMGtWUmctZ0ppeGJENnBOMXk4a0lINXYxZzlqam0tR0RUcmZOZUNF?oc=5",
       "published": "2026-12-04T00:11:15Z"
-    },
-    {
-      "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
-      "source": "Security Affairs",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3djazdQbUpUV2xIMXREbzM0LWYwak9TbHZ2NzBac1FKNUxjbmRUN29kdFVnVzR6VVJLaHZ1OXNzb2FkeWJWTVh4dnhDdU9BXzlpT3RvZ01iVC1Dd3VuV192RnVoanNHM0oxLW5HUWlxeFJyeDRIN0RFSk41M0hwaXNxSUFTeHBoQTk5aGtqb24tdXBNeEFuTEFjWWw4RFprMWE0TnFtMzZuelRB0gGsAUFVX3lxTFBjd2NrN1BtSlRXbEgxdERvMzQtZjBqT1NsdnY3MFpzUUo1TGNuZFQ3b2R0VWdXNHpVUktodnU5c3NvYWR5YlZNWHh2eEN1T0FfOWlPdG9nTWJULUN3dW5XX3ZGdWhqc0czSjEtbkdRaXF4UnJ4NEg3REVKTjUzSHBpc3FJQVN4cGhBOTloa2pvbi11cE14QW5MQWNZbDhEWmsxYTROcW0zNm56VEE?oc=5",
-      "published": "2026-12-03T23:29:59Z"
     },
     {
       "title": "The 10 Biggest Cloud Outages Of 2026",
@@ -86,16 +92,10 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFNSWngxMFBWNmhQY1RQbzRMYWRnRFFjNndyS0EwRXVhbXpZUEpwR1YyQ2hKdEhHTTI1UUNIelBCeWNNZlF0T2lSb0d1RmxJanIyaUxUcDhGa1FFR2tfUEJoaVZ4bU9HWlBQRnZud1h1YlEzcXNucmJtVklNZmFrMWdiOVUtWXhuRkhz?oc=5",
       "published": "2026-12-03T18:44:20Z"
-    },
-    {
-      "title": "Thames Water Repairs Broken Valve After East London Outage",
-      "source": "SuaraGarut.ID",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LQzNtVU9OM3ExYm5lZm92VlVHa1JVOWx4aGpsQmJ1VEFrLXdBM2p0dUtzLWJIZEdJMkc2VjNPY3lFNE92WEtaenVyUDRVOS1ibXRWNGk1R2NzNVNGX0E?oc=5",
-      "published": "2026-12-03T17:47:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-04T18:18:10Z",
+    "fetched_at": "2026-12-04T19:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
