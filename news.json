@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T13:18:25Z",
+  "fetched_at": "2026-12-04T14:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "Lockton",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZXQxUDhPWEZlNVNPYmFoeDFWRnBfTE44b2UwdE5IY3pkR214d214S2NnalBnZ2loakpCZUl6SDRfVlBNbVJ2Q1pPeGFIWERRRkxnSXkwUFBpQXByYzhIVEItMEUxR3NXaFN6bWh1dUE2Y0pLd0EwUFBWVHZDLXlLS01rSXAtS1NVckV1UUM1cWU5NmZnZ1RRaXQwM3VRXzBzUlNuZko0NjJYeFhuNGRkZW10NUttWURranZsWUtpUGFXeDV2ZGNSUU9oaXpqeWpJQTBnYTVjMFpFU0NXNHE5cXI4N3NycGhv?oc=5",
       "published": "2026-12-04T08:41:13Z"
+    },
+    {
+      "title": "Amundi Plans Fax Backup for Internet Outages",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFNSWngxMFBWNmhQY1RQbzRMYWRnRFFjNndyS0EwRXVhbXpZUEpwR1YyQ2hKdEhHTTI1UUNIelBCeWNNZlF0T2lSb0d1RmxJanIyaUxUcDhGa1FFR2tfUEJoaVZ4bU9HWlBQRnZud1h1YlEzcXNucmJtVklNZmFrMWdiOVUtWXhuRkhz?oc=5",
+      "published": "2026-12-03T18:44:20Z"
     },
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Loading, Sending and Receiving Issues | Check Latest Downdetector Status",
@@ -64,10 +70,10 @@
       "published": "2026-12-03T06:36:00Z"
     },
     {
-      "title": "Thousands affected as Microsoft services suffer prolonged disruption",
-      "source": "The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVA2OXlCN1JsXzJYSVVTSmRLUFQ0TUtWUjAxZDV3VjVhT3lZdjVBZ0lEQmlpeXRsNHUtMXFhemhhUE9MTDVLQUtuY19ES1RwOThyY0dQeUFsMlNfTGNZZmJXZUhsT2JJWUo0R0FfQm01b2I4aHNqT1VncElLdHUxZW9UNWNiMm9EVnU5ZUwtQVB0Q3F5QldB?oc=5",
-      "published": "2026-12-03T04:20:33Z"
+      "title": "Google Explains the Root Cause of the 47 Minutes Global Outage of its Services",
+      "source": "CISO Mag",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0htNUVkXzMyNzI4alM3bTNRQ3ZYUjI4aEFrbXp1a2hLWTA2bTV4Y0llcWpydXprTVB0THd0XzBqSFFFWWJnRlBfaW1CbHp3ZmZqT1NZTzBGeGFSVWVKSnA4Tl9aSlliOWZ3ZVpuUC05RWE1amxIN0hkMzM3WjR0dS00Z3NLSzdPVTVGWGM4c3ZmMkdYR3JpNGJVRTRXTFM50gGgAUFVX3lxTE1XSG01RWRfMzI3MjhqUzdtM1FDdlhSMjhoQWttenVraEtZMDZtNXhjSWVxanJ1emtNUHRMd3RfMGpIUUVZYmdGUF9pbUJsendmZmpPU1lPMEZ4YVJVZUpKcDhOX1pKWWI5ZndlWm5QLTlFYTVqbEg3SGQzMzdaNHR1LTRnc0tLN09VNUZYYzhzdmYyR1hHcmk0YlVFNFdMUzk?oc=5",
+      "published": "2026-12-03T02:27:32Z"
     },
     {
       "title": "Rankin Inlet endures another outage as power plant repairs continue",
@@ -86,16 +92,10 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWduekpPVFduN1I4NlZZTDlpUHhQc0czbm9oVjFVX0Y5dGUzRXFKbFY5ZWtWUExaNjRIaXNqaklFU2dSaXlIYXNuMmxyV0JYeHc3Wkt1WFNEWWsyNWpaTG9keGJCYWxJZnlILTIzZmRSUDctSWtPSVNDZnBXWHE3cHRnSzVGMXZQYTZqQ3Nock1fT0RoLXlaNnZNWlA3MGdGYTJweGdHYUFLcFhf?oc=5",
       "published": "2026-12-02T19:42:17Z"
-    },
-    {
-      "title": "Microsoft executive: November's Outlook outage may have caused nearly $500 million in revenue losses",
-      "source": "\u5bcc\u9014\u725b\u725b",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2dYNHotSk4tMFhfaHJ0TTdrODdQRlR6SUVoY0xXaGU3QTRfRFpxeDhHbnZkbTVFV0Nac3FVcTZpazlGUnpPREVKQi1zXzJHSE9paTBYeU8zVWhxcW1NaHlnSUxfeF94cHdKMEdrRzVGUzR0YV9rSGdRQUtURVNqTmlyNnB1Q05kZG5heTBQYzEwQ3NrempCMUZ0LXJkU1RndUtxdkVLc21HMmphdE5ZWg?oc=5",
-      "published": "2026-12-02T18:44:39Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-04T13:18:25Z",
+    "fetched_at": "2026-12-04T14:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
