@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-04T05:17:49Z",
+  "fetched_at": "2026-12-04T06:17:55Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Thames Water outage: 14 London postcodes affected",
+      "source": "UKNIP",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVExwSDhXc0xMUmtlLXBXSHFhRVVZTmRjOFJoTjVPcTFlSHpUeGRhWE9rU0dKLWZIOW8wVXhPQm1FYV85d1ZvLUJWWkhrazJtcHFKaHE1bVZKSVRfd3BkX1h2ZDFPWG9fWFl0OHJZdUN1eERPdDJHdTYxYkZpTjhJZ2dfVEJkOVlncEp5R3ln?oc=5",
+      "published": "2026-12-04T03:24:01Z"
+    },
+    {
+      "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
+      "source": "Security Affairs",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3djazdQbUpUV2xIMXREbzM0LWYwak9TbHZ2NzBac1FKNUxjbmRUN29kdFVnVzR6VVJLaHZ1OXNzb2FkeWJWTVh4dnhDdU9BXzlpT3RvZ01iVC1Dd3VuV192RnVoanNHM0oxLW5HUWlxeFJyeDRIN0RFSk41M0hwaXNxSUFTeHBoQTk5aGtqb24tdXBNeEFuTEFjWWw4RFprMWE0TnFtMzZuelRB0gGsAUFVX3lxTFBjd2NrN1BtSlRXbEgxdERvMzQtZjBqT1NsdnY3MFpzUUo1TGNuZFQ3b2R0VWdXNHpVUktodnU5c3NvYWR5YlZNWHh2eEN1T0FfOWlPdG9nTWJULUN3dW5XX3ZGdWhqc0czSjEtbkdRaXF4UnJ4NEg3REVKTjUzSHBpc3FJQVN4cGhBOTloa2pvbi11cE14QW5MQWNZbDhEWmsxYTROcW0zNm56VEE?oc=5",
+      "published": "2026-12-03T23:29:59Z"
+    },
     {
       "title": "Amundi Plans Fax Backup for Internet Outages",
       "source": "Wisevoter",
@@ -40,6 +52,12 @@
       "published": "2026-12-03T12:05:49Z"
     },
     {
+      "title": "European Commission IT Outage Leaves Thousands Unable to Work After Overnight Maintenance",
+      "source": "cedarnews.net",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkFqYWlQTnluVlZiS3dGc3FjUjZKbUNZRncwdGNHRHlhM2hMejExcWdadkVkWjdGb0xRaTFYd2phOHloTWNLV1FHWmIxTWxNbjVDRjBsaHl5T1pMbWlPNGMwR2FEZHhjWDd5d2FvY3RVTVBLM2p2UUlMOG5rQy1XeDI4RFdMUDVRbUVIaTRmMU9sTldhSlo1YzExRE45T0stSzlvQlM0UDMzdWh1dkFmZV94cWFfX3p0VmNvTDVMOTF0MlcxMkJ2WUd3?oc=5",
+      "published": "2026-12-03T11:59:34Z"
+    },
+    {
       "title": "EU Commission Email Outage Disrupts Officials",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0ljaF8zN2ZDYTM4clZBVy05MVJqME1oSE1yRGd6aXdYRTBGS1BCMEFzcXZVdmhyZjM1b3F0MXJPTi01NTNMRFpEajlEWGxLcjc4UDFvQ1BQaDNES2MzY09fSktiX3dBeWR2VnI2eV9UbXZNTmtrT080T0Fad0FWMnJlRXRkTkE?oc=5",
@@ -70,32 +88,14 @@
       "published": "2026-12-03T04:20:33Z"
     },
     {
-      "title": "Microsoft Outlook outage impacts governments, courts, hospitals and universities",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSk9KQ3dqNXpnb3pSWl92bU9QUkFGeTFwQzRzV19mY3c4TzJ6Y25XSHJVc040SDNkcGNJMURzRFUxSnhzcW1SV3AtNm8xXzBiMnZEQnhmcEg1endZY1hvMmNnUlhTYUw4bmFabXpDb2pDODJqYXBNSGdsdVppcXVuUjl2RWNHNDc2bGFLUE5SUkl2RG5RZV84dUFUamN1ZkdVRFdlUVBEd19SbHpiMERwWk4tR0Z4eTJ2ZXpWcUdn0gHDAUFVX3lxTFA5Q1pQWV9nZU9CcmhNTFNhaGhNQ2oyVFBybTcxZlhLSnlUeVMyckMxUlJuNW5lb3oxZDhfal9NVVJKS3VWZ0k5aC1rSG5PdGpHc0Y3N21pSGhtRnVOeDd6STlvWGZPRDVVUElNT05jczVpMFlaaGJrNDQ5RWhjbnlta1g5UllPYmdzU0tYYXFUazZuUm5KYWJKdnhuTXF0SmJTdzk0V0J0ZE5GUzlqLVljbXZZUnk0V2I0cFNaS1JrOUx2SQ?oc=5",
-      "published": "2026-12-03T03:09:31Z"
-    },
-    {
-      "title": "Google Explains the Root Cause of the 47 Minutes Global Outage of its Services",
-      "source": "CISO Mag",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0htNUVkXzMyNzI4alM3bTNRQ3ZYUjI4aEFrbXp1a2hLWTA2bTV4Y0llcWpydXprTVB0THd0XzBqSFFFWWJnRlBfaW1CbHp3ZmZqT1NZTzBGeGFSVWVKSnA4Tl9aSlliOWZ3ZVpuUC05RWE1amxIN0hkMzM3WjR0dS00Z3NLSzdPVTVGWGM4c3ZmMkdYR3JpNGJVRTRXTFM50gGgAUFVX3lxTE1XSG01RWRfMzI3MjhqUzdtM1FDdlhSMjhoQWttenVraEtZMDZtNXhjSWVxanJ1emtNUHRMd3RfMGpIUUVZYmdGUF9pbUJsendmZmpPU1lPMEZ4YVJVZUpKcDhOX1pKWWI5ZndlWm5QLTlFYTVqbEg3SGQzMzdaNHR1LTRnc0tLN09VNUZYYzhzdmYyR1hHcmk0YlVFNFdMUzk?oc=5",
-      "published": "2026-12-03T02:27:32Z"
-    },
-    {
-      "title": "Rankin Inlet endures another outage as power plant repairs continue",
-      "source": "Nunatsiaq News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmdZdDJPY1RxMUtGYmpzQ0RlbnE2REd5ZnlQdVBIdG9uazdKSVNEZzAtSGlPUFFYY2tRMDUyWXVVVW9HTTliZjBFNUpLVVhfSERZLUkwT1k3eHpUR2NSZTJ0eDVnWFZObksyZzFQUkJGWGxrbXZvNUQxb3F3NVhTTHg2ZklaOTVDQzBIcldmU2p3ZzMzYURiX21lNjdsMkU5aXRBbHdkYWVydw?oc=5",
-      "published": "2026-12-02T23:02:00Z"
-    },
-    {
-      "title": "\u201cWe Let the World Down\u201d: Microsoft\u2019s Outlook Outage Could Cost Nearly $500 Million",
-      "source": "24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEx3MTBETFc2aGdPeU9CeVlPODdpcmdDMGhaTTZINkhiYnlIQk1sdXpBY3pWaE9aTWlHY3pBcC1tazVQZ1U1OXNnV1p5UUhGZ1hTTXNraWJ0QkF2bWdDb0dWNW9HX1hPckVSTVdSTHo2SXFiNjN3MEl4Smx6aTRlMFlTWEFHa0drMVRDSS1RdG9UZm1QcW9YOFpWVmhJMlV0ZFZtaGNMQ2otM0FiMXYzcUVsOGMxMW84dDdINHJR?oc=5",
-      "published": "2026-12-02T21:02:00Z"
+      "title": "Taiwan's Openfind offers businesses backup email channel for Microsoft 365 outages",
+      "source": "Taiwan News",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zQjB1Y2NGdXlmaEt6RU0xNFNFMlliZjUtSjFqVlNJUXUyUzFwaGU1VkZFeFUtaUduY2hCUGRodWQwMHdoQnhkZzlaa2ZnSzlId09CN2hJd1I?oc=5",
+      "published": "2026-12-03T02:44:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-04T05:17:49Z",
+    "fetched_at": "2026-12-04T06:17:55Z",
     "items": [],
     "debug": {
       "bytes": 498,
