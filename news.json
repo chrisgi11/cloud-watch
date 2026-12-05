@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T06:50:32Z",
+  "fetched_at": "2026-12-05T07:18:13Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -58,6 +58,12 @@
       "published": "2026-12-04T19:55:07Z"
     },
     {
+      "title": "Senate to Weigh Cyber Director Nominee After Nationwide Outages",
+      "source": "Legis1",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUHhraWl3bjNFVm5OVV9FM1ZvMklHVzJKYjhrTDlKOHVYaUtaeVJjQzQ5WjhDZFVZV2VsSkoxT3Uyd09DcmdZUkJ0bXhCOU9FVktEb0ItUHZlZVVXdWNWd0dRWFk1dWFlaEFMV1VCcUM4YzJ5M2c?oc=5",
+      "published": "2026-12-04T17:36:44Z"
+    },
+    {
       "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
       "source": "The Register",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXR3OEoxS0hMdGNtd3BGUWtjOHNiVWRkS2libl9mNFl1S1A0TTl2WFhXNlZtX1l0YVk3bHFrRUdNMWtYNExJOEF3RURZY2QwTUo0STA5dDBJQVJYX1g5OWFQQmxaWjBadDhsZVhPRHNBQlFnY3JQdy1LakxBSmpZMDZyTmdHMndkTFBnLXRJczJZSkVJWllyTmNJTktONmcxN3FPRGtfOTNkUW9CUzBiUXNobnVzVHB6?oc=5",
@@ -86,16 +92,10 @@
       "source": "ukranews",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUJob19lUjFrZWQtYzRUck0tWC1JLVhsZ3FhQkZicGo2V3g2Q1NrN1phLXpVOHRuc0Q2MFBCek9iM2RMRVczekNZUThIY0Y1UVQ5TjJCczBRbEZaYm1PRHRwZTBTcnJFcFdpdXB0ZzgyQzZreExEcTN0OUI4VktXZlphdnR5YmpGanN3enlDWWRTWF9IRS12QnV2Qnc5NExxSVpkbURIZFNaalJfc2xlSjZIQmRSeXNxVHRhNmtGSi1xb2hlbXfSAcsBQVVfeXFMTkFQTlpXVlNaZk9pNnYyTFRSUU1ndWRpSGZqd1FXV1hLWHZaenBmYmhDT29tTFpOS2VwWE9lTjFreHd4aVJzTDcxcjRIaklTQ0FvQUpkem0taVhHaU0tTUhQVWlSczR0NENGdlhibDZVbENzc21sYmkxMHlpNk02ZjJOQUliLTdLM0dVR1FSS0xXYlR5U0prZTZZQ2FqYjNkNmRBR0VyZ2V6QVJQSGxUb3psLU04Q3ZNVWw0VVlnOExsQ0xHLVdYNW8xUVU?oc=5",
       "published": "2026-12-04T12:43:00Z"
-    },
-    {
-      "title": "Thousands across east London left without water after broken valve",
-      "source": "London Evening Standard",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnR2bllsS3lFNlp3RFBoT2Vxd284Q1BQLVU0Z3JEX2JDeEl1cXJ1Y3dROUI0Sk13ZDJOdEU5MHMyYk5neGVvRFRUQUEyZ0dBdnFIdl9idUtBUWpNdHpFZFpEWmsycW1iaHZVQXl0WWtldXFLSDZGa05pQ0M4TXBzWGFWQmMwc3dnbjhkSUpwN18?oc=5",
-      "published": "2026-12-04T10:00:29Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T06:50:33Z",
+    "fetched_at": "2026-12-05T07:18:13Z",
     "items": [],
     "debug": {
       "bytes": 498,
