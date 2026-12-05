@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T16:17:45Z",
+  "fetched_at": "2026-12-05T17:17:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -19,7 +19,13 @@
       "title": "Global Cybersecurity Preparedness & IT Resilience: Lessons from Major Technology Outages",
       "source": "Beinsure",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRy1XSWo5YTJ2Xy1HdEV2cG9fck9OTlhFMUlqRzBQQlM1U0VtVDVqUldxRDJNX09pNzJwRUpRVUptS0ZiQkpJak5laUUxSFJobUFCTkdGLUVaSzJiQWVWMm5Cck52Unl6V0NaN3dkZzVXekNlUE9GZQ?oc=5",
-      "published": "2026-12-05T14:46:06Z"
+      "published": "2026-12-05T14:45:52Z"
+    },
+    {
+      "title": "Microsoft\u2019s 60,000-Employee Buyout Deadline Nears - Find Details",
+      "source": "The Hans India",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnVZNkRnQ21vLWtVdVpIQVJTcU5GMG9PRzgwOFAzYWZWX0NJb1ZoM0V5TWN5cTRmMG1nR3ZqMDI2ZlVXY3NXX2xJaEtMMzl1cElreFBOYlN3cXVyVS1YZGl3U084THBxWF9JY0hzcDRuazByV0pyQW1HY3Z3SUpkOW1qS2NGRUJoWW1pVlhscmFOOVdoU041RHltcXRxaTlUTjNnM2xlbFBVd9IBqgFBVV95cUxNcnVZNkRnQ21vLWtVdVpIQVJTcU5GMG9PRzgwOFAzYWZWX0NJb1ZoM0V5TWN5cTRmMG1nR3ZqMDI2ZlVXY3NXX2xJaEtMMzl1cElreFBOYlN3cXVyVS1YZGl3U084THBxWF9JY0hzcDRuazByV0pyQW1HY3Z3SUpkOW1qS2NGRUJoWW1pVlhscmFOOVdoU041RHltcXRxaTlUTjNnM2xlbFBVdw?oc=5",
+      "published": "2026-12-05T12:24:19Z"
     },
     {
       "title": "Outages show why artificial intelligence needs discernment | Opinion",
@@ -38,6 +44,12 @@
       "source": "The Straits Times",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOank0eUROZEt3V19aeTdOUmZNTmZ4N1h5Y21qSTBUaWhkNXZfWk9mVGI3MmxSYTlOMzZkWVVwUVcybno2Ykt4UDM3Z090RU5iUmNQNkdwb0UyQnNXRi1XQzlwMXoxV3Y4bG8zcUplb3VKSDdnNTkxNFFWeEpFV25QZS1xTHpBcjFjNDNGUnNaUU9TSjR4VXpRdGpNVi04bFFfSC1zX1hXRXZic2tDMUEwOTJiLTQ0ZVluM19qNzBMbXRHQQ?oc=5",
       "published": "2026-12-05T10:26:00Z"
+    },
+    {
+      "title": "GSU officers survive police helicopter crash-landing in Lamu",
+      "source": "https://streamlinefeed.co.ke/",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFdNQm53TjRvWGtEaEpYRXFLRzRMMTVJdVRPckk2eVgybGRNTXdrME9VcTUyR3RUOFhoUWlicVZKSS1XUHpsMjlmTlhqZ1lKTlJpZko0S0xEMF9CSWRPc0N4b2l4VERfek5GdjR1SVJvb0RmeW5Fc3c3MnNWeHRBamFnd0J1TFJaaGFXVURhZzdJQXctc25JRmZn?oc=5",
+      "published": "2026-12-05T08:16:11Z"
     },
     {
       "title": "Microsoft Teams Update Breaks Meeting Joins, Fix by December 9",
@@ -80,22 +92,10 @@
       "source": "Magzter",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHhuZ1R6b0xZMUdOUVZ5YllNVVBrcmZtSHR6ME8xb2ROMlh3OWFWUzVVbVZkeXFlSS0yeUNPZU85cmw0dlpqUVNuMWxkSzc4T3VQNHhWbmMtaElHZzN0MnBWMXR4SElWWXZ5Q1hmUkRoR1ItWjFneFhxX2F5ekV4WlN2UjJCSndCVFZr?oc=5",
       "published": "2026-12-05T02:36:14Z"
-    },
-    {
-      "title": "Microsoft Slides as AI Doubts Weigh and an Outlook Blackout Eats Into Cloud Growth",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeWFhd3I2Mm56NHlGcUlyaVlPN2ZuY25xc0U5TEV3bFhjSzFpVkxsN25wOEZkWHkwZnJJOHZtT21xLXZPMFZFS3I1anRhYmRJMjB3NFo2XzFOa3RBQWlZeDdzeWpnSWhLX0I2RU1rdlA3ZUE0SFJuZ21kaDJTckVlZWRxdFdycDJsb2MxeDJuWnhBOG1oSE9rQTh6dmUyR3hsWFR1UVJWaF9fMUlBT3loNUpHSmpfOUk2QWk4WU1YU2p1MHExZ211OFZmWGlSd0hDbkpzVldEX2RMU1RBMnJVQ2FDTjllbVpnSVE?oc=5",
-      "published": "2026-12-04T20:33:06Z"
-    },
-    {
-      "title": "The Outage Hiding Between Two Correct Settings",
-      "source": "DevOps.com",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZejRKVkdORGVlSTE3UmNUYkZpVTZ0Y1piMEFxSHhraE9DYnNRY3dKMHhKb1JFeENLdUlJZHMyVThBOE5XYjlrMmRXaVBRaTBta0daZXl5dVdpRFdUbGVGbVllUl9CNEloMU53ZXNXX2lXUnM?oc=5",
-      "published": "2026-12-04T20:22:19Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T16:17:45Z",
+    "fetched_at": "2026-12-05T17:17:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
