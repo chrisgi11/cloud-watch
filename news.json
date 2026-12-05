@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T01:17:44Z",
+  "fetched_at": "2026-12-05T02:17:58Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -55,7 +55,7 @@
       "title": "Thousands across east London left without water after broken valve",
       "source": "London Evening Standard",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnR2bllsS3lFNlp3RFBoT2Vxd284Q1BQLVU0Z3JEX2JDeEl1cXJ1Y3dROUI0Sk13ZDJOdEU5MHMyYk5neGVvRFRUQUEyZ0dBdnFIdl9idUtBUWpNdHpFZFpEWmsycW1iaHZVQXl0WWtldXFLSDZGa05pQ0M4TXBzWGFWQmMwc3dnbjhkSUpwN18?oc=5",
-      "published": "2026-12-04T10:11:38Z"
+      "published": "2026-12-04T10:54:56Z"
     },
     {
       "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T01:17:44Z",
+    "fetched_at": "2026-12-05T02:17:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
