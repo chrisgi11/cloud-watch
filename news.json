@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T21:17:47Z",
+  "fetched_at": "2026-12-05T22:17:45Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -40,6 +40,12 @@
       "published": "2026-12-05T20:07:00Z"
     },
     {
+      "title": "Microsoft's Azure Faces EU Gatekeeper Scrutiny as OpenAI Revenue Miss Weighs on Shares",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeW1uS3VKMU1TcHdEQ2tXaHYyR21xZnJ2OHZiR2p2NldVQ0FPQm9nVWlvZUhLby1GdnI0WXROd3lMVU11Yy1UR2xmSEV4aEdrQ0FJMzRTcFVDWkJwWHltNURyY0pLeHNEQ0k4UHZqZGd0Uk9jMlpwQVZ6a2k4RDBrV1B3YU5mME91UmwxUG1zaDdkbUk3dTAyMkNBd3V4SjB1MlNWQ29fQ2Vqc3VHZVpiMUNmMTZqbGFFbmtzdTRxNXNVNlF4ME96MHlKWURmUVBGQXVlWklmSHNmZDVNU2VGZTdRMjloUnBPOUFsY21scw?oc=5",
+      "published": "2026-12-05T17:23:01Z"
+    },
+    {
       "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
@@ -50,6 +56,12 @@
       "source": "PCMag Australia",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUo5UElfQXF6X2Q3ek5TUzRrenVqZXBmLUlVSV9MZnF4d0ptczk4ejA0d2xGUlZBVVN0Wm51WEwxTmF0bTB6V25vbXVIWnFUa3BiVUd1b2psZ0o4R29jd2JkaHlkTnd2RUc4Um1YTmtJdDBFVXJYWlN2ejEyZDJSQXozbUs5aGZLTmx1RWpkZGFUU1hQR2VfdG94RmNLQlh4eDZReEdHUFdaQ3k3clFkTHZralNQVHhOem5tOEtR?oc=5",
       "published": "2026-12-05T15:00:00Z"
+    },
+    {
+      "title": "Microsoft Backs Post-Quantum Encryption Push as AI Revenue Doubts and an Outlook Outage Take Their T",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ3FtRXZnZHpiRk90aWNMaWhkUExucUdjbnJMY0FWa2ZHbjJHQVFXSlBDeW9vTlFFODMySXQ2NFBZVy1SU2Z6UEQxYkIyaVo1Qk1mdER0dkNNWFhDc2xCaDlJNkxZU0VTVzAtekdwU1JKOTE3Zk0tVnVsQm5fTXlVck54cTJGNWNiTUQyeG1ZRm5JV211aTB1RkMtczNTX1REUTZ2V2tSRzRXYUxNNF9pMmM0UUtiNG5sNmVLS1FYQktxWEVwdDRzbmtJdVhzV2Y5eDBndEozQ2lNZm9lTEhpam1iYklNUGFKcVM0T25pTzZYd3VHR0ttVFFQc2FWSlE?oc=5",
+      "published": "2026-12-05T14:12:45Z"
     },
     {
       "title": "Microsoft\u2019s 60,000-Employee Buyout Deadline Nears - Find Details",
@@ -80,22 +92,10 @@
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OHZhYkc2emxFMmtCUUZEaFRPY2xkUkVnUHYxazR4SHUxeWZjZGROZzV0ODBHTDJJdm9udm9jTk1sM1pPVnRGZmZPczA2Ty1vU2h0SE1MWlpqQng2QUxsT3Y3aTREeFpSVm9YZXBrU2VRdVFYWWZEZXBB?oc=5",
       "published": "2026-12-05T06:11:59Z"
-    },
-    {
-      "title": "Allied Bank myABL App Down: Complete Outage Hits Services Across Pakistan",
-      "source": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjl2Q0tHcTlESWNKMW96ZTM2cDlNb1ZDT2F1YW5MeGZnWG16OFZMTFAxMnNXcWxQRzliQjFqM3dhRWVsVV9hb3QxdXltSjMyUkFLM21FMi15dGNhejNWVHFZREVoU25VZnByaVlrZlpwbE50VzYxOF83X0J2YjNRTzVueDBDeVRPTkg3N0llRXJIZnRlOGltMjE2V3VuZXM?oc=5",
-      "published": "2026-12-05T05:28:02Z"
-    },
-    {
-      "title": "Tech this week: AWS chips, Jio-Accenture AI deal, ChatGPT Dots and India\u2019s new telecom rules",
-      "source": "The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXlQWmowWnZOelVlUnd6eGJiNzhrWWZyVTlPVUFFenp0cEJtYVluc1FacHk1NG1EdUFxcENTS1lhZ2JzeUtubVh6dVVrdkRnSHRjMzI2WWFGQUJyczZsZUJVYko3aS1PaHU0U1kwMlMwWkhmLUlzbGxpMUFGam8zSGVZaEtiekstcnJCeTJkeXk4RXBkaXBzRG5Tb3gwNHRzUG5ZNWttWVlRT3lDNkotMlh3cHVMUUJVSFRHR2laT2t1cTJjWHpFQk0zcGNPQdIB1AFBVV95cUxPMG9KN1NkSGFOYkY2alhaLUliX1hnLTVsTEM3TGlBYk1kdjdvNkdQM2tuZmdOVER4MkxvWGtZUGFJSEtObGNpaWtFemZNV2kweTNra0xGRVlvRHBiZ0p1c1RTMVB5a2UxMmNmQVo3ck05cG1XQmhsMS01cFY2bHkzOWx0Tnl6NWgwZjVsYnJmampyUzNKSmZhd1hvRHlBYkNRdEtNWHBKNFd6RlNDbWFEWjdPaEd5U2N6cXlDRndjaHpydjJUeHpMWUZIQkJrU3FvWGlxRg?oc=5",
-      "published": "2026-12-05T05:23:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T21:17:47Z",
+    "fetched_at": "2026-12-05T22:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
