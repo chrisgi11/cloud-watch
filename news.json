@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-05T05:17:41Z",
+  "fetched_at": "2026-12-05T06:18:01Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Teams Update Breaks Meeting Joins, Fix by December 9",
+      "source": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OHZhYkc2emxFMmtCUUZEaFRPY2xkUkVnUHYxazR4SHUxeWZjZGROZzV0ODBHTDJJdm9udm9jTk1sM1pPVnRGZmZPczA2Ty1vU2h0SE1MWlpqQng2QUxsT3Y3aTREeFpSVm9YZXBrU2VRdVFYWWZEZXBB?oc=5",
+      "published": "2026-12-05T06:10:57Z"
+    },
+    {
+      "title": "Tech this week: AWS chips, Jio-Accenture AI deal, ChatGPT Dots and India\u2019s new telecom rules",
+      "source": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXlQWmowWnZOelVlUnd6eGJiNzhrWWZyVTlPVUFFenp0cEJtYVluc1FacHk1NG1EdUFxcENTS1lhZ2JzeUtubVh6dVVrdkRnSHRjMzI2WWFGQUJyczZsZUJVYko3aS1PaHU0U1kwMlMwWkhmLUlzbGxpMUFGam8zSGVZaEtiekstcnJCeTJkeXk4RXBkaXBzRG5Tb3gwNHRzUG5ZNWttWVlRT3lDNkotMlh3cHVMUUJVSFRHR2laT2t1cTJjWHpFQk0zcGNPQdIB1AFBVV95cUxPMG9KN1NkSGFOYkY2alhaLUliX1hnLTVsTEM3TGlBYk1kdjdvNkdQM2tuZmdOVER4MkxvWGtZUGFJSEtObGNpaWtFemZNV2kweTNra0xGRVlvRHBiZ0p1c1RTMVB5a2UxMmNmQVo3ck05cG1XQmhsMS01cFY2bHkzOWx0Tnl6NWgwZjVsYnJmampyUzNKSmZhd1hvRHlBYkNRdEtNWHBKNFd6RlNDbWFEWjdPaEd5U2N6cXlDRndjaHpydjJUeHpMWUZIQkJrU3FvWGlxRg?oc=5",
+      "published": "2026-12-05T05:23:34Z"
+    },
     {
       "title": "Microsoft Sinks as OpenAI Misses Targets and an Outlook Outage Bites Into Cloud Growth",
       "source": "AD HOC NEWS",
@@ -76,26 +88,14 @@
       "published": "2026-12-04T12:43:00Z"
     },
     {
-      "title": "Thousands across east London left without water after broken valve",
-      "source": "London Evening Standard",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnR2bllsS3lFNlp3RFBoT2Vxd284Q1BQLVU0Z3JEX2JDeEl1cXJ1Y3dROUI0Sk13ZDJOdEU5MHMyYk5neGVvRFRUQUEyZ0dBdnFIdl9idUtBUWpNdHpFZFpEWmsycW1iaHZVQXl0WWtldXFLSDZGa05pQ0M4TXBzWGFWQmMwc3dnbjhkSUpwN18?oc=5",
-      "published": "2026-12-04T10:00:29Z"
-    },
-    {
-      "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
-      "source": "Times Now",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0lraFROMUlDcHJiN1VtMlFkUkhhSlU0NlZFZkgtcklBOFBNc3dqQ2xiOTk2cUZncktiMXNrZjV1NXBiVjVBdklNS0FrTlNWWS1YS1pQMmszSTl5aFhtNDY4X3VTMTUwOUZFeWx0aHAyY2dHb2RCeVNVVTJDN0doZS1uYXpKOG9sUzFZR2JkcTNJODd2REdjdnpJNmJLcFN2X0hwQ2c2N3otcTIzbFFad3dZLXNNRlA5ZmZ1bWNZTS1CRUItZUNwTFhYaEI2Z9IB0wFBVV95cUxObFpVdkJ2M3huNDJqWS1GaXNKck16aG1KQkl0ek5Ec3d4cl9FQm41aWx2Z21HNWpOYjFoNVEtdGFSWTNwNWxlMmdFa2xfenNpVktIMW5iQUhMUEhuVXJSeXpLRkpoekl3R2JnSjZoRmRmb2NPTjllUEY0RG9KOE5lbjhQVXNDOGtnNjZaQmtkZG5wdjlINlVCaGZQWHN6cjJ4ZEhYSEtZdjgtUFNZci1fMElRYUpKVzZLaFJxUXlFbGhGbWRuc3JnU0NOem9WNlJVOVM4?oc=5",
-      "published": "2026-12-04T09:36:00Z"
-    },
-    {
-      "title": "AI is expanding ambition, says AWS tech chief",
-      "source": "ITWeb",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjRWMkVkWTZWWDEya3g4NjJnT0pLRGJfc2lKdENPWDBxVlUtTEtzdnUyb3VWNEl6UlozQ05GbURvQ3d4LUItWmt3SDNTUS1jT29nbTk2TzdBclRWMWJvb29IS01RbVh5b2NILWtFeWZ1NnpjOS1vV1lNZHJodTR2b2g4cnVIc0pMNkFTRGtsR25YcFNlWUR3MA?oc=5",
-      "published": "2026-12-04T08:53:14Z"
+      "title": "EasyPaisa Faces Prolonged Outage as App Keeps Hanging and Users Report Failed Transactions Across Pakistan",
+      "source": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2x0OENrLXdycVFRaUZRWF9LakF5eFgzem9wVjBFLTdiaU5QNUd1Y2VKTkhJd1gwZnU1UjdwVzdjQUpHRXdmVEtwVFNtNFhZNERPZ3FmcmpSbFR2eUY3cDFtaUZoTVZkX1Q5MlhmSFJqWW1EazFvRlFWY3F3RWRZdXpvanVWdTUwUGJmR3Rwc3hrb1ZJQ29PaC1WS0diejdSbGxvTnBjSmN2QTRo?oc=5",
+      "published": "2026-12-04T12:41:22Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T05:17:41Z",
+    "fetched_at": "2026-12-05T06:18:01Z",
     "items": [],
     "debug": {
       "bytes": 498,
