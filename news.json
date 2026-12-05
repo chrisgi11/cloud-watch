@@ -1,19 +1,25 @@
 {
-  "fetched_at": "2026-12-05T15:17:51Z",
+  "fetched_at": "2026-12-05T16:09:59Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
+      "published": "2026-12-05T15:32:47Z"
+    },
+    {
+      "title": "Tired of OneDrive, Microsoft 365 Pushing Files to the Cloud? Here's How to Stop It",
+      "source": "PCMag Australia",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUo5UElfQXF6X2Q3ek5TUzRrenVqZXBmLUlVSV9MZnF4d0ptczk4ejA0d2xGUlZBVVN0Wm51WEwxTmF0bTB6V25vbXVIWnFUa3BiVUd1b2psZ0o4R29jd2JkaHlkTnd2RUc4Um1YTmtJdDBFVXJYWlN2ejEyZDJSQXozbUs5aGZLTmx1RWpkZGFUU1hQR2VfdG94RmNLQlh4eDZReEdHUFdaQ3k3clFkTHZralNQVHhOem5tOEtR?oc=5",
+      "published": "2026-12-05T15:00:00Z"
+    },
     {
       "title": "Global Cybersecurity Preparedness & IT Resilience: Lessons from Major Technology Outages",
       "source": "Beinsure",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRy1XSWo5YTJ2Xy1HdEV2cG9fck9OTlhFMUlqRzBQQlM1U0VtVDVqUldxRDJNX09pNzJwRUpRVUptS0ZiQkpJak5laUUxSFJobUFCTkdGLUVaSzJiQWVWMm5Cck52Unl6V0NaN3dkZzVXekNlUE9GZQ?oc=5",
       "published": "2026-12-05T14:46:06Z"
-    },
-    {
-      "title": "Microsoft\u2019s 60,000-Employee Buyout Deadline Nears - Find Details",
-      "source": "The Hans India",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnVZNkRnQ21vLWtVdVpIQVJTcU5GMG9PRzgwOFAzYWZWX0NJb1ZoM0V5TWN5cTRmMG1nR3ZqMDI2ZlVXY3NXX2xJaEtMMzl1cElreFBOYlN3cXVyVS1YZGl3U084THBxWF9JY0hzcDRuazByV0pyQW1HY3Z3SUpkOW1qS2NGRUJoWW1pVlhscmFOOVdoU041RHltcXRxaTlUTjNnM2xlbFBVd9IBqgFBVV95cUxNcnVZNkRnQ21vLWtVdVpIQVJTcU5GMG9PRzgwOFAzYWZWX0NJb1ZoM0V5TWN5cTRmMG1nR3ZqMDI2ZlVXY3NXX2xJaEtMMzl1cElreFBOYlN3cXVyVS1YZGl3U084THBxWF9JY0hzcDRuazByV0pyQW1HY3Z3SUpkOW1qS2NGRUJoWW1pVlhscmFOOVdoU041RHltcXRxaTlUTjNnM2xlbFBVdw?oc=5",
-      "published": "2026-12-05T12:24:19Z"
     },
     {
       "title": "Outages show why artificial intelligence needs discernment | Opinion",
@@ -86,16 +92,10 @@
       "source": "DevOps.com",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZejRKVkdORGVlSTE3UmNUYkZpVTZ0Y1piMEFxSHhraE9DYnNRY3dKMHhKb1JFeENLdUlJZHMyVThBOE5XYjlrMmRXaVBRaTBta0daZXl5dVdpRFdUbGVGbVllUl9CNEloMU53ZXNXX2lXUnM?oc=5",
       "published": "2026-12-04T20:22:19Z"
-    },
-    {
-      "title": "Schools Must Plan Now for the Next Big Tech Outage, Experts Warn",
-      "source": "Education Week",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVERfcm0xS1hPYUE3MXg0SDJCN3c0aEZvTS1SMlNpVDV3RENlNnhsMHRTMWtVUDVzMllOMlhqajJwUlFDSlp6ZzhzVWVwVm85OGZHd25LMkJGQno3bXpqWVNjV1JlOF9CSng5N2duLUdtTDVnWGx6aF9Zd0VOWVQ3Yjd3S0ZTUU15Q3NFREVxZXdmNXg4SkpUZFk1bnlRT0tnWVZuUFV4YkQ?oc=5",
-      "published": "2026-12-04T19:55:07Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T15:17:52Z",
+    "fetched_at": "2026-12-05T16:09:59Z",
     "items": [],
     "debug": {
       "bytes": 498,
