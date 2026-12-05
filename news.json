@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T22:17:45Z",
+  "fetched_at": "2026-12-05T22:42:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -26,6 +26,12 @@
       "source": "Pluang",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWF3Yl92aHpXNGhHWkNGVFBPbjlIbTJ3Y3NwV1VLUGt1RlV6RTQ3Y2R1QTNEa05RaG8tVlRsQkIyU0ZNTWRsVlVMNjk2TU55S3NOU19pQm5vS210eHFYd1RRdnRJQXBYTk9JcFE3ZXk4UnNlWWg5ODVXaHZuQmNMM0t4R1BGY1R1LXgyeA?oc=5",
       "published": "2026-12-05T20:24:23Z"
+    },
+    {
+      "title": "Microsoft Shares Fall 2%-4%, Erasing $320 Billion in Value",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JMUlXb2d4bF9ON2hXVllCVGh0a2xjb2JUNU5sRVhESGNaV2JfNnJpUVJFcWdlbTdDUGNROERrdjJldXM1WlBmcXRKaW1YRXJsbk9Tbk9FeWQ?oc=5",
+      "published": "2026-12-05T20:11:16Z"
     },
     {
       "title": "Microsoft stock drops 2\u20134%, losing $320 billion in market value",
@@ -86,16 +92,10 @@
       "source": "The Straits Times",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOank0eUROZEt3V19aeTdOUmZNTmZ4N1h5Y21qSTBUaWhkNXZfWk9mVGI3MmxSYTlOMzZkWVVwUVcybno2Ykt4UDM3Z090RU5iUmNQNkdwb0UyQnNXRi1XQzlwMXoxV3Y4bG8zcUplb3VKSDdnNTkxNFFWeEpFV25QZS1xTHpBcjFjNDNGUnNaUU9TSjR4VXpRdGpNVi04bFFfSC1zX1hXRXZic2tDMUEwOTJiLTQ0ZVluM19qNzBMbXRHQQ?oc=5",
       "published": "2026-12-05T10:26:00Z"
-    },
-    {
-      "title": "Microsoft Teams Update Breaks Meeting Joins, Fix by December 9",
-      "source": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OHZhYkc2emxFMmtCUUZEaFRPY2xkUkVnUHYxazR4SHUxeWZjZGROZzV0ODBHTDJJdm9udm9jTk1sM1pPVnRGZmZPczA2Ty1vU2h0SE1MWlpqQng2QUxsT3Y3aTREeFpSVm9YZXBrU2VRdVFYWWZEZXBB?oc=5",
-      "published": "2026-12-05T06:11:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T22:17:46Z",
+    "fetched_at": "2026-12-05T22:42:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
