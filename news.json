@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-05T03:17:41Z",
+  "fetched_at": "2026-12-05T04:17:52Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft voluntary exit offer for 60,000 employees: What is the deadline, who is eligible and why is it offering buyouts?",
+      "source": "Mathrubhumi English",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkZ1YVZnRDExR1hMM3dFcUN4S3lzQl9mc2s1RVZxa0tnRjh5TUxHeV9UX0tMSDF0NEw2VnU0YWpqbnBOTVExLTgtRkNDeC1TQ1Npa0o4cXk0THZocFRPd2hXWmFySi0tZUE2cXBqaXFneFRWcTc2b1NVZWh5S1RJeko5UUNjU0ZJUjY1OU1KWnA1NzRoLWV6b3RObXp4ZHh6bTNONUpBWEl6blYzWlpZWm44UDVoTWxmRllv0gHAAUFVX3lxTE5uLVBZUU5vLUNmSy11RDRwOUtnNDFBUmpzZGlfOE04SjFBNHBOX3Y1ZTJ1enBLSnNhS0tqREtFOWRYT1dvV3lZRENTNXZYUzctUFpDUkdQTVhERDYzbE54OTVZVTFkTndDdThEcXMzX2Y4dWVrTVlMWndTTlkyVF9ieFMtc0g3RWY0NGlDelBONGRRUzNSM2xIZ3huamVDTVp5dlNIa2dzZEk4R1NlUk15RFpCamdKdkpzdmlnZW1pXw?oc=5",
+      "published": "2026-12-05T03:48:14Z"
+    },
     {
       "title": "Global Outlook and Microsoft 365 outage disrupts emails and Teams",
       "source": "B\u00e9nin Web TV",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVhNeEFUdzNwbWk2QV9lZUNxVTFHMlNYOFZ1aXlsVEtrdDk0bzF3MUVPalFrdlNyQlR5NVMzcjFGNU1tMTJranBuX21MR2ZscXBacXUxaVFsOGVSTzJfZGxnR0VHSDdhS08tTnNib2gxMWpIZDhWT292NC01VFlPSEhTeGhMcTZsLXBZTFpTMkZvLUNCbFE?oc=5",
       "published": "2026-12-05T02:44:51Z"
+    },
+    {
+      "title": "Microsoft Slides as AI Doubts Weigh and an Outlook Blackout Eats Into Cloud Growth",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeWFhd3I2Mm56NHlGcUlyaVlPN2ZuY25xc0U5TEV3bFhjSzFpVkxsN25wOEZkWHkwZnJJOHZtT21xLXZPMFZFS3I1anRhYmRJMjB3NFo2XzFOa3RBQWlZeDdzeWpnSWhLX0I2RU1rdlA3ZUE0SFJuZ21kaDJTckVlZWRxdFdycDJsb2MxeDJuWnhBOG1oSE9rQTh6dmUyR3hsWFR1UVJWaF9fMUlBT3loNUpHSmpfOUk2QWk4WU1YU2p1MHExZ211OFZmWGlSd0hDbkpzVldEX2RMU1RBMnJVQ2FDTjllbVpnSVE?oc=5",
+      "published": "2026-12-04T20:33:06Z"
     },
     {
       "title": "The Outage Hiding Between Two Correct Settings",
@@ -80,22 +92,10 @@
       "source": "Lockton",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZXQxUDhPWEZlNVNPYmFoeDFWRnBfTE44b2UwdE5IY3pkR214d214S2NnalBnZ2loakpCZUl6SDRfVlBNbVJ2Q1pPeGFIWERRRkxnSXkwUFBpQXByYzhIVEItMEUxR3NXaFN6bWh1dUE2Y0pLd0EwUFBWVHZDLXlLS01rSXAtS1NVckV1UUM1cWU5NmZnZ1RRaXQwM3VRXzBzUlNuZko0NjJYeFhuNGRkZW10NUttWURranZsWUtpUGFXeDV2ZGNSUU9oaXpqeWpJQTBnYTVjMFpFU0NXNHE5cXI4N3NycGhv?oc=5",
       "published": "2026-12-04T08:41:13Z"
-    },
-    {
-      "title": "Microsoft Ties Up Loose Ends: Dividend Set, Snowflake Deepens Azure Bet, and a Cloud Outage Leaves a",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc0hYUFFLQ2dkQS1aTGlhdlpaTlVpYUhscS1GSjVjQ1VKQXlFdUNXQTlwYXktVHpQSkN1S0xxWmdqX2FFVC1HbGVkQWJVdm12WDk1bVBpMGI3VXBEUk1HYVprM096dnVWRGVmd0hya0Z3TXl1QzRXR1pTNEZOc3I3MDZBT3I3NE9yWHA4dVpHNXRaQmQzN1lBaXhNekJDM3JyVlFSYWdTTXBON0pYNnkySF9vbEtRekpRY0NZd1IzQWRiVjRYT1FJWk13aGxHeVVBUXhSUU05dG9VQ2tFalRoZEZFOU9iVEhrbUVJSTRLWlVDcWZQV3lncG03cGtnQQ?oc=5",
-      "published": "2026-12-04T06:43:14Z"
-    },
-    {
-      "title": "Eight tech giants call for stronger encryption as AI advances raise security fears",
-      "source": "The Eastleigh Voice",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOHRWaEhJU0FpQUgzbDRqVmlndTIxQUJpc3E5SWIxdEo4LVRLYjhnMkRrRkh4ZndjTkR1RURNNlQzYnZJaXYwazRrdTB6aFdVT09LOVZBdmw5VklyckdtVDdTaE5wdXdZY3I0VzQ4cjhpYkhWUFFEYmFyeEVwZVdtbUtreWFBTFNOYmFzcWtiUXFmbmg0d250TXhQTHY4ckFtMTlTRmZsaTBzSHE2RkNvUnNCdVhJTExpeDItYnNuT1IwclB3dXY4UnM2c1ZlTEx2?oc=5",
-      "published": "2026-12-04T04:15:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T03:17:41Z",
+    "fetched_at": "2026-12-05T04:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
