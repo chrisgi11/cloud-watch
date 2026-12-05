@@ -1,13 +1,19 @@
 {
-  "fetched_at": "2026-12-05T02:17:58Z",
+  "fetched_at": "2026-12-05T03:17:41Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Global Outlook and Microsoft 365 outage disrupts emails and Teams",
+      "source": "B\u00e9nin Web TV",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVhNeEFUdzNwbWk2QV9lZUNxVTFHMlNYOFZ1aXlsVEtrdDk0bzF3MUVPalFrdlNyQlR5NVMzcjFGNU1tMTJranBuX21MR2ZscXBacXUxaVFsOGVSTzJfZGxnR0VHSDdhS08tTnNib2gxMWpIZDhWT292NC01VFlPSEhTeGhMcTZsLXBZTFpTMkZvLUNCbFE?oc=5",
+      "published": "2026-12-05T02:44:51Z"
+    },
+    {
       "title": "The Outage Hiding Between Two Correct Settings",
       "source": "DevOps.com",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZejRKVkdORGVlSTE3UmNUYkZpVTZ0Y1piMEFxSHhraE9DYnNRY3dKMHhKb1JFeENLdUlJZHMyVThBOE5XYjlrMmRXaVBRaTBta0daZXl5dVdpRFdUbGVGbVllUl9CNEloMU53ZXNXX2lXUnM?oc=5",
-      "published": "2026-12-04T20:15:00Z"
+      "published": "2026-12-04T20:22:19Z"
     },
     {
       "title": "Schools Must Plan Now for the Next Big Tech Outage, Experts Warn",
@@ -86,16 +92,10 @@
       "source": "The Eastleigh Voice",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOHRWaEhJU0FpQUgzbDRqVmlndTIxQUJpc3E5SWIxdEo4LVRLYjhnMkRrRkh4ZndjTkR1RURNNlQzYnZJaXYwazRrdTB6aFdVT09LOVZBdmw5VklyckdtVDdTaE5wdXdZY3I0VzQ4cjhpYkhWUFFEYmFyeEVwZVdtbUtreWFBTFNOYmFzcWtiUXFmbmg0d250TXhQTHY4ckFtMTlTRmZsaTBzSHE2RkNvUnNCdVhJTExpeDItYnNuT1IwclB3dXY4UnM2c1ZlTEx2?oc=5",
       "published": "2026-12-04T04:15:47Z"
-    },
-    {
-      "title": "Thames Water outage: 14 London postcodes affected",
-      "source": "UKNIP",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVExwSDhXc0xMUmtlLXBXSHFhRVVZTmRjOFJoTjVPcTFlSHpUeGRhWE9rU0dKLWZIOW8wVXhPQm1FYV85d1ZvLUJWWkhrazJtcHFKaHE1bVZKSVRfd3BkX1h2ZDFPWG9fWFl0OHJZdUN1eERPdDJHdTYxYkZpTjhJZ2dfVEJkOVlncEp5R3ln?oc=5",
-      "published": "2026-12-04T03:43:32Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T02:17:58Z",
+    "fetched_at": "2026-12-05T03:17:41Z",
     "items": [],
     "debug": {
       "bytes": 498,
