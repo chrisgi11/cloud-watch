@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-05T18:18:05Z",
+  "fetched_at": "2026-12-05T19:17:38Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Nine-hour Second Link customs outage sparks five-hour jam",
+      "source": "Citizens Journal",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZkWENyRXBLQUo2ZkR5QUh5OXRuMlRadzA5dVdkOGg2UDVyT2JMUEE4c0o3eHE5QVV3bkktV3lvUm9hcVN1VXY1Z0NPREhQZ0Nrc0RCWThmZDZwT3FRSVo5VFRQd0pBT2Q2VlkydXo5dHhVMUJoTUhUSEFYNkMzOHluQi1YN3d4?oc=5",
+      "published": "2026-12-05T16:00:01Z"
+    },
     {
       "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
       "source": "Nacionale",
@@ -20,6 +26,18 @@
       "source": "Beinsure",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRy1XSWo5YTJ2Xy1HdEV2cG9fck9OTlhFMUlqRzBQQlM1U0VtVDVqUldxRDJNX09pNzJwRUpRVUptS0ZiQkpJak5laUUxSFJobUFCTkdGLUVaSzJiQWVWMm5Cck52Unl6V0NaN3dkZzVXekNlUE9GZQ?oc=5",
       "published": "2026-12-05T14:45:52Z"
+    },
+    {
+      "title": "American Bar Association takes website offline after AI-powered cyberattack",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPelFxLUNxMnJLRWlXTU03UmdyY2tiZndMTFgtOU5wMFVwM0J6dVJCcl9sMl85Nmg5NDJqSDZGRTIzbnJhaWFJSS0tOVNpWERBemxZTjVTTk0yd2cyWWw1NklDb3BOZWlnaE9YbGJhWFVQSEVBendxZW9oNnhLM2JvcTRxSnpXaEJNZk1sTUxqUVVxQ2diOGRFUS1QcHZ6WjVvVEU2S2syTmRpZVBVTk0zYjAwVDIwVWhnN1ZIUUFtdE9Gd2UydFFzbzJxSUcwWHA0Y0tKVXFZLTBTLUNKQnBSSlZKSVdrbHFfN1JibmluSkloSWZKRTl6bExjSnpMd9IBxwFBVV95cUxOVklrQ3dKdWhmT3NqZTk5NEJpUzNzVkVZdUd5c2N5ZWZuaFRWdnBFaXNGb3piYmdtRGRoTGhUeEZidUdpTDloQUxUbkVHc2Y4aHV3TnZ0VXNoc2FzVENvYlluRFJ1a2xaenFFWl8yS0x1aDVyM1l2OWZVa0JrNzVaOWJrdTZVdFZhRVpHTmNMclFYOVhGdlIzcGFjdmlKdEU1MHRVUG9tZ1NwWlA3SUhWNjRLeTRHMTk4eTJHSmI4M0ZMd0hvYmxv?oc=5",
+      "published": "2026-12-05T13:50:57Z"
+    },
+    {
+      "title": "Microsoft and FAA Outages Raise Cyber Preparedness Concerns Across the US",
+      "source": "Aktualita.co",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4QXR0WFNyWkxpUUFiY2NUSm1XX296SjNnYjJJLV9VRmNXOGpsX2J0bkIxYUhFMk44SDNjN081LXhIN1FGLXg4aUxGdjFxbnNXRm1kcFBPWF9YcHlOczdSclZpMHBvMUZsWjJXNlI5eDlfV3ZZTEZv?oc=5",
+      "published": "2026-12-05T13:25:30Z"
     },
     {
       "title": "Microsoft\u2019s 60,000-Employee Buyout Deadline Nears - Find Details",
@@ -46,6 +64,12 @@
       "published": "2026-12-05T10:26:00Z"
     },
     {
+      "title": "Komdigi Warns Google Over Rupiah Exchange Rate Display Error",
+      "source": "Tempo.co English",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFMtLXg5RTQwOFZPMHVpUWE3Y25XZ2RwVExvTGgzUWQ1VWdoQVVBRTZjbEdiNE80aTVTUjZUeHZiZFRGMERxcWswR0JTOEtOWkpzY1NSR1dMeUIzTjVEUk1jNFFIazBTNVlxWWliT1F4S2JpUTF5SHhqa3JBRXhUanRqOWF6Z3pJN3ZnYVFybXNmN1lLMFMtaA?oc=5",
+      "published": "2026-12-05T08:18:18Z"
+    },
+    {
       "title": "GSU officers survive police helicopter crash-landing in Lamu",
       "source": "https://streamlinefeed.co.ke/",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFdNQm53TjRvWGtEaEpYRXFLRzRMMTVJdVRPckk2eVgybGRNTXdrME9VcTUyR3RUOFhoUWlicVZKSS1XUHpsMjlmTlhqZ1lKTlJpZko0S0xEMF9CSWRPc0N4b2l4VERfek5GdjR1SVJvb0RmeW5Fc3c3MnNWeHRBamFnd0J1TFJaaGFXVURhZzdJQXctc25JRmZn?oc=5",
@@ -68,34 +92,10 @@
       "source": "The Financial Express",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXlQWmowWnZOelVlUnd6eGJiNzhrWWZyVTlPVUFFenp0cEJtYVluc1FacHk1NG1EdUFxcENTS1lhZ2JzeUtubVh6dVVrdkRnSHRjMzI2WWFGQUJyczZsZUJVYko3aS1PaHU0U1kwMlMwWkhmLUlzbGxpMUFGam8zSGVZaEtiekstcnJCeTJkeXk4RXBkaXBzRG5Tb3gwNHRzUG5ZNWttWVlRT3lDNkotMlh3cHVMUUJVSFRHR2laT2t1cTJjWHpFQk0zcGNPQdIB1AFBVV95cUxPMG9KN1NkSGFOYkY2alhaLUliX1hnLTVsTEM3TGlBYk1kdjdvNkdQM2tuZmdOVER4MkxvWGtZUGFJSEtObGNpaWtFemZNV2kweTNra0xGRVlvRHBiZ0p1c1RTMVB5a2UxMmNmQVo3ck05cG1XQmhsMS01cFY2bHkzOWx0Tnl6NWgwZjVsYnJmampyUzNKSmZhd1hvRHlBYkNRdEtNWHBKNFd6RlNDbWFEWjdPaEd5U2N6cXlDRndjaHpydjJUeHpMWUZIQkJrU3FvWGlxRg?oc=5",
       "published": "2026-12-05T05:23:34Z"
-    },
-    {
-      "title": "Microsoft Sinks as OpenAI Misses Targets and an Outlook Outage Bites Into Cloud Growth",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQWtPNXdJTTlsT0FLb2wybFBFNS1nY0trM0F3Mld2U2RxLVdBYmNSdDN4a2dnSU1PZDRaTm0tTnZaM0dGdVVMR3EweE02LUFRSjBFMXJvWjE0eGotSDZlQWRDdGlXbDlHWlBzZVhRRHRzRzdNMmJBMVR2RGhMNmZ4MGlrZGxudXU4VXFKZnFxdUR2MHpDUEJZVTNyeTY4NHBFVDFTUzBHWDZncFB3UDV4UFZUM0VXdGJ0anNQbmZTZ2MxbXhvOVlUT0tiWXZpdWsyMWt3VmxiN0E2cmRLLU5GZ3ZuM0xqMW44UmkzbGxlZw?oc=5",
-      "published": "2026-12-05T04:32:56Z"
-    },
-    {
-      "title": "Microsoft voluntary exit offer for 60,000 employees: What is the deadline, who is eligible and why is it offering buyouts?",
-      "source": "Mathrubhumi English",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkZ1YVZnRDExR1hMM3dFcUN4S3lzQl9mc2s1RVZxa0tnRjh5TUxHeV9UX0tMSDF0NEw2VnU0YWpqbnBOTVExLTgtRkNDeC1TQ1Npa0o4cXk0THZocFRPd2hXWmFySi0tZUE2cXBqaXFneFRWcTc2b1NVZWh5S1RJeko5UUNjU0ZJUjY1OU1KWnA1NzRoLWV6b3RObXp4ZHh6bTNONUpBWEl6blYzWlpZWm44UDVoTWxmRllv0gHAAUFVX3lxTE5uLVBZUU5vLUNmSy11RDRwOUtnNDFBUmpzZGlfOE04SjFBNHBOX3Y1ZTJ1enBLSnNhS0tqREtFOWRYT1dvV3lZRENTNXZYUzctUFpDUkdQTVhERDYzbE54OTVZVTFkTndDdThEcXMzX2Y4dWVrTVlMWndTTlkyVF9ieFMtc0g3RWY0NGlDelBONGRRUzNSM2xIZ3huamVDTVp5dlNIa2dzZEk4R1NlUk15RFpCamdKdkpzdmlnZW1pXw?oc=5",
-      "published": "2026-12-05T03:48:14Z"
-    },
-    {
-      "title": "Global Outlook and Microsoft 365 outage disrupts emails and Teams",
-      "source": "B\u00e9nin Web TV",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVhNeEFUdzNwbWk2QV9lZUNxVTFHMlNYOFZ1aXlsVEtrdDk0bzF3MUVPalFrdlNyQlR5NVMzcjFGNU1tMTJranBuX21MR2ZscXBacXUxaVFsOGVSTzJfZGxnR0VHSDdhS08tTnNib2gxMWpIZDhWT292NC01VFlPSEhTeGhMcTZsLXBZTFpTMkZvLUNCbFE?oc=5",
-      "published": "2026-12-05T02:44:51Z"
-    },
-    {
-      "title": "When everything goes down | New Zealand Listener - news",
-      "source": "Magzter",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHhuZ1R6b0xZMUdOUVZ5YllNVVBrcmZtSHR6ME8xb2ROMlh3OWFWUzVVbVZkeXFlSS0yeUNPZU85cmw0dlpqUVNuMWxkSzc4T3VQNHhWbmMtaElHZzN0MnBWMXR4SElWWXZ5Q1hmUkRoR1ItWjFneFhxX2F5ekV4WlN2UjJCSndCVFZr?oc=5",
-      "published": "2026-12-05T02:36:14Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T18:18:05Z",
+    "fetched_at": "2026-12-05T19:17:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
