@@ -1,8 +1,32 @@
 {
-  "fetched_at": "2026-12-05T20:17:58Z",
+  "fetched_at": "2026-12-05T21:17:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Shares Fall as OpenAI Revenue Stalls",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPek9WcDctRXRWUzRSblE3bkd1bjNRU2ZzRnhxckh5UnJIelZVTjRvQTBLWFBxY2l4LUxXRGw0aERPNHBHMlRGYzExdFpublZKOEMycEszWmlkU1ZxeERBODQta0JmZ2JjeDJkMFlYcTUtTlFpdDVjVXc5UWRCby1PNDM4WDNVblM1MkpjOA?oc=5",
+      "published": "2026-12-05T20:37:00Z"
+    },
+    {
+      "title": "Global Cybersecurity Preparedness & IT Resilience: Lessons from Major Technology Outages",
+      "source": "Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRy1XSWo5YTJ2Xy1HdEV2cG9fck9OTlhFMUlqRzBQQlM1U0VtVDVqUldxRDJNX09pNzJwRUpRVUptS0ZiQkpJak5laUUxSFJobUFCTkdGLUVaSzJiQWVWMm5Cck52Unl6V0NaN3dkZzVXekNlUE9GZQ?oc=5",
+      "published": "2026-12-05T20:31:45Z"
+    },
+    {
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVUVkSWk3UVAtOUQ4OXhfUGNscU5kSmVQdmhVWmZGVjMxaVV1QmxiazJRZjlSZjFYYXFPNHVXVUdZd0VfTFdSS1Bjb0lwVE54LWd5NTlMMHFrSTc5X2czQUZudzhCZjBqR2RuNk5JZ2tVOS0yRDRuNnVYdWN3WDNmRjcwM011TUFqQlAzN0hMNDQ5REl2ZG5fMFVUdi01MkZkVS1HZ1ZSSTZKbWxSUElhYWZtLTJkcFQxb1p3Q0xFbC1faklXLUhHTlkwZklvSUw4OGU5cDhvM0Flek93UkdKWm5QVS0wQ1BKRXc3T1FlOHJkeWlIOGJLUHVCX2RjUmswZlZ3WHQ3M083NWNY?oc=5",
+      "published": "2026-12-05T20:28:26Z"
+    },
+    {
+      "title": "Microsoft shares fell 8.7% this week after an o...",
+      "source": "Pluang",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWF3Yl92aHpXNGhHWkNGVFBPbjlIbTJ3Y3NwV1VLUGt1RlV6RTQ3Y2R1QTNEa05RaG8tVlRsQkIyU0ZNTWRsVlVMNjk2TU55S3NOU19pQm5vS210eHFYd1RRdnRJQXBYTk9JcFE3ZXk4UnNlWWg5ODVXaHZuQmNMM0t4R1BGY1R1LXgyeA?oc=5",
+      "published": "2026-12-05T20:24:23Z"
+    },
     {
       "title": "Microsoft stock drops 2\u20134%, losing $320 billion in market value",
       "source": "Crypto Briefing",
@@ -16,18 +40,6 @@
       "published": "2026-12-05T20:07:00Z"
     },
     {
-      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-      "source": "The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGZWa2RGVmlVYVFpNWxCYTRjM2V1QVFHMjVZQWgwbGNBSU1EakJ5TzN2VGlVNVhqTHRERDNGT3VzNTZsMk5IcXZad1VfV1d2UkM1dngxVC1uTXhkOEZDZ0NnTHF6RXBRVzdtQ19JbG03bXVSVXloVUZGM3lXUVBIU3lzWWNkN19UZ2ZBN1lZYnUtRGFQYTV3eUVHbWx6SUhycmpMUW5JWUN2UUpZZVRqVFJ5SUNwQXBfN1BvRGVaX2dRRjVVeHNRelNTSndneDhHaXZGamhUQnl3dw?oc=5",
-      "published": "2026-12-05T19:59:47Z"
-    },
-    {
-      "title": "Nine-hour Second Link customs outage sparks five-hour jam",
-      "source": "Citizens Journal",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZkWENyRXBLQUo2ZkR5QUh5OXRuMlRadzA5dVdkOGg2UDVyT2JMUEE4c0o3eHE5QVV3bkktV3lvUm9hcVN1VXY1Z0NPREhQZ0Nrc0RCWThmZDZwT3FRSVo5VFRQd0pBT2Q2VlkydXo5dHhVMUJoTUhUSEFYNkMzOHluQi1YN3d4?oc=5",
-      "published": "2026-12-05T16:00:01Z"
-    },
-    {
       "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
@@ -38,18 +50,6 @@
       "source": "PCMag Australia",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUo5UElfQXF6X2Q3ek5TUzRrenVqZXBmLUlVSV9MZnF4d0ptczk4ejA0d2xGUlZBVVN0Wm51WEwxTmF0bTB6V25vbXVIWnFUa3BiVUd1b2psZ0o4R29jd2JkaHlkTnd2RUc4Um1YTmtJdDBFVXJYWlN2ejEyZDJSQXozbUs5aGZLTmx1RWpkZGFUU1hQR2VfdG94RmNLQlh4eDZReEdHUFdaQ3k3clFkTHZralNQVHhOem5tOEtR?oc=5",
       "published": "2026-12-05T15:00:00Z"
-    },
-    {
-      "title": "Global Cybersecurity Preparedness & IT Resilience: Lessons from Major Technology Outages",
-      "source": "Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRy1XSWo5YTJ2Xy1HdEV2cG9fck9OTlhFMUlqRzBQQlM1U0VtVDVqUldxRDJNX09pNzJwRUpRVUptS0ZiQkpJak5laUUxSFJobUFCTkdGLUVaSzJiQWVWMm5Cck52Unl6V0NaN3dkZzVXekNlUE9GZQ?oc=5",
-      "published": "2026-12-05T14:45:52Z"
-    },
-    {
-      "title": "Microsoft and FAA Outages Raise Cyber Preparedness Concerns Across the US",
-      "source": "Aktualita.co",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4QXR0WFNyWkxpUUFiY2NUSm1XX296SjNnYjJJLV9VRmNXOGpsX2J0bkIxYUhFMk44SDNjN081LXhIN1FGLXg4aUxGdjFxbnNXRm1kcFBPWF9YcHlOczdSclZpMHBvMUZsWjJXNlI5eDlfV3ZZTEZv?oc=5",
-      "published": "2026-12-05T13:25:30Z"
     },
     {
       "title": "Microsoft\u2019s 60,000-Employee Buyout Deadline Nears - Find Details",
@@ -76,12 +76,6 @@
       "published": "2026-12-05T10:26:00Z"
     },
     {
-      "title": "Komdigi Warns Google Over Rupiah Exchange Rate Display Error",
-      "source": "Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFMtLXg5RTQwOFZPMHVpUWE3Y25XZ2RwVExvTGgzUWQ1VWdoQVVBRTZjbEdiNE80aTVTUjZUeHZiZFRGMERxcWswR0JTOEtOWkpzY1NSR1dMeUIzTjVEUk1jNFFIazBTNVlxWWliT1F4S2JpUTF5SHhqa3JBRXhUanRqOWF6Z3pJN3ZnYVFybXNmN1lLMFMtaA?oc=5",
-      "published": "2026-12-05T08:18:18Z"
-    },
-    {
       "title": "Microsoft Teams Update Breaks Meeting Joins, Fix by December 9",
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OHZhYkc2emxFMmtCUUZEaFRPY2xkUkVnUHYxazR4SHUxeWZjZGROZzV0ODBHTDJJdm9udm9jTk1sM1pPVnRGZmZPczA2Ty1vU2h0SE1MWlpqQng2QUxsT3Y3aTREeFpSVm9YZXBrU2VRdVFYWWZEZXBB?oc=5",
@@ -92,10 +86,16 @@
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjl2Q0tHcTlESWNKMW96ZTM2cDlNb1ZDT2F1YW5MeGZnWG16OFZMTFAxMnNXcWxQRzliQjFqM3dhRWVsVV9hb3QxdXltSjMyUkFLM21FMi15dGNhejNWVHFZREVoU25VZnByaVlrZlpwbE50VzYxOF83X0J2YjNRTzVueDBDeVRPTkg3N0llRXJIZnRlOGltMjE2V3VuZXM?oc=5",
       "published": "2026-12-05T05:28:02Z"
+    },
+    {
+      "title": "Tech this week: AWS chips, Jio-Accenture AI deal, ChatGPT Dots and India\u2019s new telecom rules",
+      "source": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXlQWmowWnZOelVlUnd6eGJiNzhrWWZyVTlPVUFFenp0cEJtYVluc1FacHk1NG1EdUFxcENTS1lhZ2JzeUtubVh6dVVrdkRnSHRjMzI2WWFGQUJyczZsZUJVYko3aS1PaHU0U1kwMlMwWkhmLUlzbGxpMUFGam8zSGVZaEtiekstcnJCeTJkeXk4RXBkaXBzRG5Tb3gwNHRzUG5ZNWttWVlRT3lDNkotMlh3cHVMUUJVSFRHR2laT2t1cTJjWHpFQk0zcGNPQdIB1AFBVV95cUxPMG9KN1NkSGFOYkY2alhaLUliX1hnLTVsTEM3TGlBYk1kdjdvNkdQM2tuZmdOVER4MkxvWGtZUGFJSEtObGNpaWtFemZNV2kweTNra0xGRVlvRHBiZ0p1c1RTMVB5a2UxMmNmQVo3ck05cG1XQmhsMS01cFY2bHkzOWx0Tnl6NWgwZjVsYnJmampyUzNKSmZhd1hvRHlBYkNRdEtNWHBKNFd6RlNDbWFEWjdPaEd5U2N6cXlDRndjaHpydjJUeHpMWUZIQkJrU3FvWGlxRg?oc=5",
+      "published": "2026-12-05T05:23:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T20:17:58Z",
+    "fetched_at": "2026-12-05T21:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
