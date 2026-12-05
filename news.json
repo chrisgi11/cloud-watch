@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T00:17:43Z",
+  "fetched_at": "2026-12-05T01:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -55,7 +55,7 @@
       "title": "Thousands across east London left without water after broken valve",
       "source": "London Evening Standard",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnR2bllsS3lFNlp3RFBoT2Vxd284Q1BQLVU0Z3JEX2JDeEl1cXJ1Y3dROUI0Sk13ZDJOdEU5MHMyYk5neGVvRFRUQUEyZ0dBdnFIdl9idUtBUWpNdHpFZFpEWmsycW1iaHZVQXl0WWtldXFLSDZGa05pQ0M4TXBzWGFWQmMwc3dnbjhkSUpwN18?oc=5",
-      "published": "2026-12-04T10:54:05Z"
+      "published": "2026-12-04T10:11:38Z"
     },
     {
       "title": "Year Ender 2026: Major Tech Outages That Disrupted The Digital World",
@@ -76,6 +76,12 @@
       "published": "2026-12-04T08:41:13Z"
     },
     {
+      "title": "Microsoft Ties Up Loose Ends: Dividend Set, Snowflake Deepens Azure Bet, and a Cloud Outage Leaves a",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc0hYUFFLQ2dkQS1aTGlhdlpaTlVpYUhscS1GSjVjQ1VKQXlFdUNXQTlwYXktVHpQSkN1S0xxWmdqX2FFVC1HbGVkQWJVdm12WDk1bVBpMGI3VXBEUk1HYVprM096dnVWRGVmd0hya0Z3TXl1QzRXR1pTNEZOc3I3MDZBT3I3NE9yWHA4dVpHNXRaQmQzN1lBaXhNekJDM3JyVlFSYWdTTXBON0pYNnkySF9vbEtRekpRY0NZd1IzQWRiVjRYT1FJWk13aGxHeVVBUXhSUU05dG9VQ2tFalRoZEZFOU9iVEhrbUVJSTRLWlVDcWZQV3lncG03cGtnQQ?oc=5",
+      "published": "2026-12-04T06:43:14Z"
+    },
+    {
       "title": "Eight tech giants call for stronger encryption as AI advances raise security fears",
       "source": "The Eastleigh Voice",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOHRWaEhJU0FpQUgzbDRqVmlndTIxQUJpc3E5SWIxdEo4LVRLYjhnMkRrRkh4ZndjTkR1RURNNlQzYnZJaXYwazRrdTB6aFdVT09LOVZBdmw5VklyckdtVDdTaE5wdXdZY3I0VzQ4cjhpYkhWUFFEYmFyeEVwZVdtbUtreWFBTFNOYmFzcWtiUXFmbmg0d250TXhQTHY4ckFtMTlTRmZsaTBzSHE2RkNvUnNCdVhJTExpeDItYnNuT1IwclB3dXY4UnM2c1ZlTEx2?oc=5",
@@ -86,16 +92,10 @@
       "source": "UKNIP",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVExwSDhXc0xMUmtlLXBXSHFhRVVZTmRjOFJoTjVPcTFlSHpUeGRhWE9rU0dKLWZIOW8wVXhPQm1FYV85d1ZvLUJWWkhrazJtcHFKaHE1bVZKSVRfd3BkX1h2ZDFPWG9fWFl0OHJZdUN1eERPdDJHdTYxYkZpTjhJZ2dfVEJkOVlncEp5R3ln?oc=5",
       "published": "2026-12-04T03:43:32Z"
-    },
-    {
-      "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
-      "source": "Security Affairs",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3I2aGpwNFpTY3lYdTI1NkZTWm1XXzhoWmhneWZZendVSTdnN2NEaWNsZEpFa2FGaXhWZW1KZHFKdkJ1VW1oa1FhaThGVHlROEJfOXVkN2lJUUZaMmstNmVQeE9tQkRFOGpzWjBRLVhXZm4xVVh6dGctMnV4aGFyZDFrOF92LUJpelJFQ1diaXB4RFZWdXN0eGhYRDZWYkJZaFZoT1FTY9IBrAFBVV95cUxQY3djazdQbUpUV2xIMXREbzM0LWYwak9TbHZ2NzBac1FKNUxjbmRUN29kdFVnVzR6VVJLaHZ1OXNzb2FkeWJWTVh4dnhDdU9BXzlpT3RvZ01iVC1Dd3VuV192RnVoanNHM0oxLW5HUWlxeFJyeDRIN0RFSk41M0hwaXNxSUFTeHBoQTk5aGtqb24tdXBNeEFuTEFjWWw4RFprMWE0TnFtMzZuelRB?oc=5",
-      "published": "2026-12-04T00:40:03Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T00:17:43Z",
+    "fetched_at": "2026-12-05T01:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
