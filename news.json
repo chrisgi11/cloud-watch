@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T11:18:07Z",
+  "fetched_at": "2026-12-05T12:17:59Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,10 +10,22 @@
       "published": "2026-12-05T11:02:00Z"
     },
     {
+      "title": "Microsoft Signs Quantum-Safe Pledge While AI Jitters and an Outlook Outage Weigh on the Stock",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeTg0cUxTaFlrbUt2TFRyY1NSV3hhSkdaeldGNDFpbTl1TmZmY0hISk16TWVpVC1haGN4ZWdqdWExUXhQN21TUWgxVFFKMlpmQ3NzZ1k1eTZ4SkltR0Q4aWx0M3JWbWowZTZ1M3o1VFNKX1lqZ2xWM24zYS02eWpzNlVKUTVXaF96ajAwYXJhdW42SVdYWHlaaUo0blNxcjNkdUFxbk5LS0x0cjZGckw5dXlHb05kZ1lVME1WY1QzLWVjUjVMTTJYTnk2OFVpeURIaFZtVnduQmRLVkZJU3hQeUd3TVE3QUdFTll6T2dzZmEzXzFfY014MQ?oc=5",
+      "published": "2026-12-05T10:42:58Z"
+    },
+    {
+      "title": "Instarem suspends all services, freezes Amaze cards after detecting \u2018irregular activity\u2019",
+      "source": "The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOank0eUROZEt3V19aeTdOUmZNTmZ4N1h5Y21qSTBUaWhkNXZfWk9mVGI3MmxSYTlOMzZkWVVwUVcybno2Ykt4UDM3Z090RU5iUmNQNkdwb0UyQnNXRi1XQzlwMXoxV3Y4bG8zcUplb3VKSDdnNTkxNFFWeEpFV25QZS1xTHpBcjFjNDNGUnNaUU9TSjR4VXpRdGpNVi04bFFfSC1zX1hXRXZic2tDMUEwOTJiLTQ0ZVluM19qNzBMbXRHQQ?oc=5",
+      "published": "2026-12-05T10:26:00Z"
+    },
+    {
       "title": "Microsoft Teams Update Breaks Meeting Joins, Fix by December 9",
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OHZhYkc2emxFMmtCUUZEaFRPY2xkUkVnUHYxazR4SHUxeWZjZGROZzV0ODBHTDJJdm9udm9jTk1sM1pPVnRGZmZPczA2Ty1vU2h0SE1MWlpqQng2QUxsT3Y3aTREeFpSVm9YZXBrU2VRdVFYWWZEZXBB?oc=5",
-      "published": "2026-12-05T06:10:57Z"
+      "published": "2026-12-05T06:11:58Z"
     },
     {
       "title": "Tech this week: AWS chips, Jio-Accenture AI deal, ChatGPT Dots and India\u2019s new telecom rules",
@@ -80,22 +92,10 @@
       "source": "The Register",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXR3OEoxS0hMdGNtd3BGUWtjOHNiVWRkS2libl9mNFl1S1A0TTl2WFhXNlZtX1l0YVk3bHFrRUdNMWtYNExJOEF3RURZY2QwTUo0STA5dDBJQVJYX1g5OWFQQmxaWjBadDhsZVhPRHNBQlFnY3JQdy1LakxBSmpZMDZyTmdHMndkTFBnLXRJczJZSkVJWllyTmNJTktONmcxN3FPRGtfOTNkUW9CUzBiUXNobnVzVHB6?oc=5",
       "published": "2026-12-04T16:15:00Z"
-    },
-    {
-      "title": "Multiple Outages in the U.S. - Should We Be Worried?",
-      "source": "Techeconomy",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HMkFEVVVXX2xMbVRTQURGU0wxY1IweXVLN2FYczNUMHV5a01uX1BPLVI5XzExcVVCaGlnRFdjTGlOQllNR2tXV21XQnZ0clJweHkza3ZOazVKdFEtbWVranh1TTFBa2N4b3REWlNpTndlNURpX1V2Nmp3?oc=5",
-      "published": "2026-12-04T16:09:35Z"
-    },
-    {
-      "title": "Microsoft shares drop on OpenAI miss and cost concerns",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmNBNW01MENCb1dERWpFRmJLOWNuRlBzUVlhMU9CWU1VQkx4clMyY1piaGFlenJieU5yanJsLXZUUmNwT3QwNXJhRXQ4S0dVQlJ3X3JPT3dxTlE4ZHh1NDluN2ZiTXVsZms3a1BhamttVl9YWmxqcFVEZzN1M3NTNmlTUXJyRnRBek9wbzdIRklDc1dSU05sTFc5NlhQcW43YkJoU2R0N1NNZG1Y?oc=5",
-      "published": "2026-12-04T15:41:48Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T11:18:07Z",
+    "fetched_at": "2026-12-05T12:18:00Z",
     "items": [],
     "debug": {
       "bytes": 498,
