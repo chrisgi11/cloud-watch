@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T12:17:59Z",
+  "fetched_at": "2026-12-05T13:18:14Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -58,12 +58,6 @@
       "published": "2026-12-05T02:36:14Z"
     },
     {
-      "title": "Thousands across east London left without water after broken valve",
-      "source": "London Evening Standard",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnR2bllsS3lFNlp3RFBoT2Vxd284Q1BQLVU0Z3JEX2JDeEl1cXJ1Y3dROUI0Sk13ZDJOdEU5MHMyYk5neGVvRFRUQUEyZ0dBdnFIdl9idUtBUWpNdHpFZFpEWmsycW1iaHZVQXl0WWtldXFLSDZGa05pQ0M4TXBzWGFWQmMwc3dnbjhkSUpwN18?oc=5",
-      "published": "2026-12-04T20:59:22Z"
-    },
-    {
       "title": "Microsoft Slides as AI Doubts Weigh and an Outlook Blackout Eats Into Cloud Growth",
       "source": "AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeWFhd3I2Mm56NHlGcUlyaVlPN2ZuY25xc0U5TEV3bFhjSzFpVkxsN25wOEZkWHkwZnJJOHZtT21xLXZPMFZFS3I1anRhYmRJMjB3NFo2XzFOa3RBQWlZeDdzeWpnSWhLX0I2RU1rdlA3ZUE0SFJuZ21kaDJTckVlZWRxdFdycDJsb2MxeDJuWnhBOG1oSE9rQTh6dmUyR3hsWFR1UVJWaF9fMUlBT3loNUpHSmpfOUk2QWk4WU1YU2p1MHExZ211OFZmWGlSd0hDbkpzVldEX2RMU1RBMnJVQ2FDTjllbVpnSVE?oc=5",
@@ -92,10 +86,16 @@
       "source": "The Register",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXR3OEoxS0hMdGNtd3BGUWtjOHNiVWRkS2libl9mNFl1S1A0TTl2WFhXNlZtX1l0YVk3bHFrRUdNMWtYNExJOEF3RURZY2QwTUo0STA5dDBJQVJYX1g5OWFQQmxaWjBadDhsZVhPRHNBQlFnY3JQdy1LakxBSmpZMDZyTmdHMndkTFBnLXRJczJZSkVJWllyTmNJTktONmcxN3FPRGtfOTNkUW9CUzBiUXNobnVzVHB6?oc=5",
       "published": "2026-12-04T16:15:00Z"
+    },
+    {
+      "title": "Multiple Outages in the U.S. - Should We Be Worried?",
+      "source": "Techeconomy",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HMkFEVVVXX2xMbVRTQURGU0wxY1IweXVLN2FYczNUMHV5a01uX1BPLVI5XzExcVVCaGlnRFdjTGlOQllNR2tXV21XQnZ0clJweHkza3ZOazVKdFEtbWVranh1TTFBa2N4b3REWlNpTndlNURpX1V2Nmp3?oc=5",
+      "published": "2026-12-04T16:09:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-05T12:18:00Z",
+    "fetched_at": "2026-12-05T13:18:14Z",
     "items": [],
     "debug": {
       "bytes": 498,
