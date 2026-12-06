@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T01:17:55Z",
+  "fetched_at": "2026-12-06T02:17:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Wailoa fault causes widespread Western power outage",
+      "source": "FBC News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnlwdkp3dFpUbjdlM1R0U3RXZ2JWUFVtSEl2eExiamxSRlNUbEZOYktyeWU3czZrYkJoMDRSbWRDQXBERnRZOGI2Z2FLclh1eGs5X09OazZVRVlDNy04aEZSZEo1b3FoRm5ka3pnTEdja0hUcEJKZWttWUVoeGZzeWFFdlJoNEdSa2g0WQ?oc=5",
+      "published": "2026-12-06T01:34:31Z"
+    },
     {
       "title": "Microsoft shares fall 2\u20134% as OpenAI revenue stall and cloud outage weigh",
       "source": "PrimeXBT",
@@ -22,16 +28,16 @@
       "published": "2026-12-05T20:31:45Z"
     },
     {
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVUVkSWk3UVAtOUQ4OXhfUGNscU5kSmVQdmhVWmZGVjMxaVV1QmxiazJRZjlSZjFYYXFPNHVXVUdZd0VfTFdSS1Bjb0lwVE54LWd5NTlMMHFrSTc5X2czQUZudzhCZjBqR2RuNk5JZ2tVOS0yRDRuNnVYdWN3WDNmRjcwM011TUFqQlAzN0hMNDQ5REl2ZG5fMFVUdi01MkZkVS1HZ1ZSSTZKbWxSUElhYWZtLTJkcFQxb1p3Q0xFbC1faklXLUhHTlkwZklvSUw4OGU5cDhvM0Flek93UkdKWm5QVS0wQ1BKRXc3T1FlOHJkeWlIOGJLUHVCX2RjUmswZlZ3WHQ3M083NWNY?oc=5",
+      "published": "2026-12-05T20:28:26Z"
+    },
+    {
       "title": "Microsoft shares fell 8.7% this week after an o...",
       "source": "Pluang",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWF3Yl92aHpXNGhHWkNGVFBPbjlIbTJ3Y3NwV1VLUGt1RlV6RTQ3Y2R1QTNEa05RaG8tVlRsQkIyU0ZNTWRsVlVMNjk2TU55S3NOU19pQm5vS210eHFYd1RRdnRJQXBYTk9JcFE3ZXk4UnNlWWg5ODVXaHZuQmNMM0t4R1BGY1R1LXgyeA?oc=5",
       "published": "2026-12-05T20:24:23Z"
-    },
-    {
-      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaUFHcTkzdW10ak42dVppTlFoSFVSUVpTVUNmZlVaSmtPSVN4eV96QkQyZjk1NVlSOHphNFp6RUpXSWdUazFwODVaM1hkM0kzLTY4VGQtNmxRMmlrbWFEeXd3SENnaUItT2NzcjRyYml0Tm1uZS1PT3JhcnhaRGVpU0tqdW9JTXBjWlM3a3J6U1JEeXgtSE1VLXlxVjFjbkIyZGZ5b0piWHNtUUp3MVNnRVp4eUtZZWlmUkZTbWhXZV9nRFlPNV9WczJEMmtMand2X1VsdE1rRWtzNnBEOGNTbUxBZUpnOExMTVhHeUZKNFVsbEJ4UERSR0VEZjZHb3QyMXl6a3BnSE1heDU1?oc=5",
-      "published": "2026-12-05T20:20:22Z"
     },
     {
       "title": "Microsoft Shares Fall 2%-4%, Erasing $320 Billion in Value",
@@ -86,16 +92,10 @@
       "source": "AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ3FtRXZnZHpiRk90aWNMaWhkUExucUdjbnJMY0FWa2ZHbjJHQVFXSlBDeW9vTlFFODMySXQ2NFBZVy1SU2Z6UEQxYkIyaVo1Qk1mdER0dkNNWFhDc2xCaDlJNkxZU0VTVzAtekdwU1JKOTE3Zk0tVnVsQm5fTXlVck54cTJGNWNiTUQyeG1ZRm5JV211aTB1RkMtczNTX1REUTZ2V2tSRzRXYUxNNF9pMmM0UUtiNG5sNmVLS1FYQktxWEVwdDRzbmtJdVhzV2Y5eDBndEozQ2lNZm9lTEhpam1iYklNUGFKcVM0T25pTzZYd3VHR0ttVFFQc2FWSlE?oc=5",
       "published": "2026-12-05T14:12:45Z"
-    },
-    {
-      "title": "Microsoft and FAA Outages Raise Cyber Preparedness Concerns Across the US",
-      "source": "Aktualita.co",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4QXR0WFNyWkxpUUFiY2NUSm1XX296SjNnYjJJLV9VRmNXOGpsX2J0bkIxYUhFMk44SDNjN081LXhIN1FGLXg4aUxGdjFxbnNXRm1kcFBPWF9YcHlOczdSclZpMHBvMUZsWjJXNlI5eDlfV3ZZTEZv?oc=5",
-      "published": "2026-12-05T13:25:30Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T01:17:55Z",
+    "fetched_at": "2026-12-06T02:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
