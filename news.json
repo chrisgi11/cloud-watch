@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-06T02:17:47Z",
+  "fetched_at": "2026-12-06T03:17:48Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "The battle for the AI workspace that could redefine how we work",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdHNuSjdidmRCNVB4V0ZPOUZzTHM4b2lGRy1uVm1YSHpOcjlXWVA4dW0tVUt6OHA5YXplYUlPS005TzVWcTNTUDVSVm1nUHVTZDQteVhSN0VIWlFhaEdtalllTnBwUGZ0NE9lUzdvUWZ4Z3NyeFFsYngwdHNVSDNyNUpuYmFqY2t5Qk43dVhNYk95NGNOQzFXZmFybDNQeExpZUQ5OGJhb2pSZU16UnVkR1V0X2V4dVExYmxmQVBDZ000bWR3WlJneS1pRFdMdnBhTzZBOV92SDZEbHVINGhVN1hEONIB6AFBVV95cUxNT3hJTzBxZy1KREkwTk0wSWFvcW1KUGlUaHVVUzMxazI2T083ZndWOVRhZFpSb0VaZEtPUGNUbHJOc0RKaUljYzZNaHpUUF9TcHFBMHI0OVQzR1pHcWJwZmNDZUNWenhGZW1GWmNfMmVmbl9vYjdhUUlfelhUWTdUWnJHSUFrVzlZblNoQ0dCUEhaYUtxUTgtX2RTdU1oLWkzV0hkN0ZWREJwSWdtWGpxSWU0dWJCVXFpbkpyXzNsOXh2VnU0ZVZQZ2pWU3REQzk3S2ZYWnFCWUpORFFVVzdDZXFXeldROVJL?oc=5",
+      "published": "2026-12-06T02:20:29Z"
+    },
+    {
+      "title": "Standard Chartered Singapore's online, mobile banking services remain unavailable on Dec 6",
+      "source": "The Business Times",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOE5RS05wVmQxZUFGWTc0OXpZQVByQXF0SHF4NXNfTjg5a3hkV0FYOVdSMjQ2c3g2dDNLVy1JSVh1c2l0cGFFR1ZHRFlSM0tRcEFDdGFsYkVqazQwRDRldmg4SWozMlc3UzhyLWc3WFc3a1o5VmJmVVRIZF9qS1VVWXhSTlprdnB1TWxWbzR6RWdkaVBMRlR5MFk3eVZTamluTlAyMXd4N01CLURTazcwLVpvQks2Z09uWW91c1VuTXVESUh6bmcwTkhVbHFxcVRFX0h6bnFhSmtBTVI5R1FFSXpQTWhjMUk?oc=5",
+      "published": "2026-12-06T01:40:00Z"
+    },
     {
       "title": "Wailoa fault causes widespread Western power outage",
       "source": "FBC News",
@@ -80,22 +92,10 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
       "published": "2026-12-05T15:32:47Z"
-    },
-    {
-      "title": "Tired of OneDrive, Microsoft 365 Pushing Files to the Cloud? Here's How to Stop It",
-      "source": "PCMag Australia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUo5UElfQXF6X2Q3ek5TUzRrenVqZXBmLUlVSV9MZnF4d0ptczk4ejA0d2xGUlZBVVN0Wm51WEwxTmF0bTB6V25vbXVIWnFUa3BiVUd1b2psZ0o4R29jd2JkaHlkTnd2RUc4Um1YTmtJdDBFVXJYWlN2ejEyZDJSQXozbUs5aGZLTmx1RWpkZGFUU1hQR2VfdG94RmNLQlh4eDZReEdHUFdaQ3k3clFkTHZralNQVHhOem5tOEtR?oc=5",
-      "published": "2026-12-05T15:00:00Z"
-    },
-    {
-      "title": "Microsoft Backs Post-Quantum Encryption Push as AI Revenue Doubts and an Outlook Outage Take Their T",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ3FtRXZnZHpiRk90aWNMaWhkUExucUdjbnJMY0FWa2ZHbjJHQVFXSlBDeW9vTlFFODMySXQ2NFBZVy1SU2Z6UEQxYkIyaVo1Qk1mdER0dkNNWFhDc2xCaDlJNkxZU0VTVzAtekdwU1JKOTE3Zk0tVnVsQm5fTXlVck54cTJGNWNiTUQyeG1ZRm5JV211aTB1RkMtczNTX1REUTZ2V2tSRzRXYUxNNF9pMmM0UUtiNG5sNmVLS1FYQktxWEVwdDRzbmtJdVhzV2Y5eDBndEozQ2lNZm9lTEhpam1iYklNUGFKcVM0T25pTzZYd3VHR0ttVFFQc2FWSlE?oc=5",
-      "published": "2026-12-05T14:12:45Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T02:17:47Z",
+    "fetched_at": "2026-12-06T03:17:48Z",
     "items": [],
     "debug": {
       "bytes": 498,
