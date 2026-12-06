@@ -6,6 +6,6 @@
   {"id": "azure", "name": "Azure", "slug": "azure", "covers": "Azure platform", "group": "Microsoft 365 and Azure"},
   {"id": "entra", "name": "Microsoft Entra", "slug": "microsoft-entra", "covers": "Entra ID sign-in and identity", "group": "Microsoft 365 and Azure"},
   {"id": "power-platform", "name": "Power Platform", "slug": "power-platform", "covers": "Power Automate, Power Apps", "group": "Microsoft 365 and Azure"},
-  {"id": "aws", "name": "Amazon Web Services", "slug": "amazon-web-services", "covers": "AWS platform (all regions and services)", "group": "AWS and Google Cloud Platform"},
-  {"id": "gcp", "name": "Google Cloud Platform", "slug": "google-cloud", "covers": "Google Cloud services", "group": "AWS and Google Cloud Platform"}
+  {"id": "aws", "name": "Amazon Web Services", "slug": "amazon-web-services", "covers": "AWS platform (all regions and services)", "group": "Amazon Web Services"},
+  {"id": "gcp", "name": "Google Cloud Platform", "slug": "google-cloud", "covers": "Google Cloud services", "group": "Google Cloud Platform"}
 ]
