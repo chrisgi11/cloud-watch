@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T03:17:48Z",
+  "fetched_at": "2026-12-06T03:33:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Instarem suspends all services, freezes Amaze cards after detecting 'irregular activity', Singapore News",
+      "source": "AsiaOne.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFkwWXZoaHZTM2dmS2FDUXlXazM4cWQ0RkNGbGU0VzVHMWpzUnFEQ1FLa2M2MS1zRXpXUnRJZi1ZcHNPMmw4TjkxOHhpZzBYRDQ0dDJBb0plNVFod3RhemxYNEgwcnQ5VmE3QW95SmZWQlZ3WjdQRk9GblN5MnZfaDZUekRvSkZTMjlFM3RXUUNyN3Rnb19VbV9qT2RRcDl1MWFrU0NhQnY5ckNrSnZfU09rYjl4aXI3SDFz?oc=5",
+      "published": "2026-12-06T03:23:00Z"
+    },
     {
       "title": "The battle for the AI workspace that could redefine how we work",
       "source": "The Economic Times",
@@ -40,16 +46,16 @@
       "published": "2026-12-05T20:31:45Z"
     },
     {
-      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVUVkSWk3UVAtOUQ4OXhfUGNscU5kSmVQdmhVWmZGVjMxaVV1QmxiazJRZjlSZjFYYXFPNHVXVUdZd0VfTFdSS1Bjb0lwVE54LWd5NTlMMHFrSTc5X2czQUZudzhCZjBqR2RuNk5JZ2tVOS0yRDRuNnVYdWN3WDNmRjcwM011TUFqQlAzN0hMNDQ5REl2ZG5fMFVUdi01MkZkVS1HZ1ZSSTZKbWxSUElhYWZtLTJkcFQxb1p3Q0xFbC1faklXLUhHTlkwZklvSUw4OGU5cDhvM0Flek93UkdKWm5QVS0wQ1BKRXc3T1FlOHJkeWlIOGJLUHVCX2RjUmswZlZ3WHQ3M083NWNY?oc=5",
-      "published": "2026-12-05T20:28:26Z"
-    },
-    {
       "title": "Microsoft shares fell 8.7% this week after an o...",
       "source": "Pluang",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWF3Yl92aHpXNGhHWkNGVFBPbjlIbTJ3Y3NwV1VLUGt1RlV6RTQ3Y2R1QTNEa05RaG8tVlRsQkIyU0ZNTWRsVlVMNjk2TU55S3NOU19pQm5vS210eHFYd1RRdnRJQXBYTk9JcFE3ZXk4UnNlWWg5ODVXaHZuQmNMM0t4R1BGY1R1LXgyeA?oc=5",
       "published": "2026-12-05T20:24:23Z"
+    },
+    {
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaUFHcTkzdW10ak42dVppTlFoSFVSUVpTVUNmZlVaSmtPSVN4eV96QkQyZjk1NVlSOHphNFp6RUpXSWdUazFwODVaM1hkM0kzLTY4VGQtNmxRMmlrbWFEeXd3SENnaUItT2NzcjRyYml0Tm1uZS1PT3JhcnhaRGVpU0tqdW9JTXBjWlM3a3J6U1JEeXgtSE1VLXlxVjFjbkIyZGZ5b0piWHNtUUp3MVNnRVp4eUtZZWlmUkZTbWhXZV9nRFlPNV9WczJEMmtMand2X1VsdE1rRWtzNnBEOGNTbUxBZUpnOExMTVhHeUZKNFVsbEJ4UERSR0VEZjZHb3QyMXl6a3BnSE1heDU1?oc=5",
+      "published": "2026-12-05T20:20:22Z"
     },
     {
       "title": "Microsoft Shares Fall 2%-4%, Erasing $320 Billion in Value",
@@ -70,6 +76,12 @@
       "published": "2026-12-05T20:07:00Z"
     },
     {
+      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS1JyNURwUUJXVm1FTXE0NWpONDM0aTF2Y3NQZ056T3NCWFZHQTlRbWpxbWh2bXNXM25TWHhDd1A0VHZWRmhETWdmUklRZlJMYkhuWGs0MllCU012WWZHUUNkOXNTSHE5RGRoY3VHaDBVUTVSNS00X0xzNXBvcUMwem5wa1Q3LVlrRzJWQnBhWXk3UlFNUzI0azhTbjBPb2k0RkV5MGc5Vjh1VzI4NlB5WGVPVTlGYXRrMFU5Q0xVTTRJOEd4UDRxdG12ODVaeXM?oc=5",
+      "published": "2026-12-05T17:50:55Z"
+    },
+    {
       "title": "Microsoft's Azure Faces EU Gatekeeper Scrutiny as OpenAI Revenue Miss Weighs on Shares",
       "source": "AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeW1uS3VKMU1TcHdEQ2tXaHYyR21xZnJ2OHZiR2p2NldVQ0FPQm9nVWlvZUhLby1GdnI0WXROd3lMVU11Yy1UR2xmSEV4aEdrQ0FJMzRTcFVDWkJwWHltNURyY0pLeHNEQ0k4UHZqZGd0Uk9jMlpwQVZ6a2k4RDBrV1B3YU5mME91UmwxUG1zaDdkbUk3dTAyMkNBd3V4SjB1MlNWQ29fQ2Vqc3VHZVpiMUNmMTZqbGFFbmtzdTRxNXNVNlF4ME96MHlKWURmUVBGQXVlWklmSHNmZDVNU2VGZTdRMjloUnBPOUFsY21scw?oc=5",
@@ -80,22 +92,10 @@
       "source": "Citizens Journal",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZkWENyRXBLQUo2ZkR5QUh5OXRuMlRadzA5dVdkOGg2UDVyT2JMUEE4c0o3eHE5QVV3bkktV3lvUm9hcVN1VXY1Z0NPREhQZ0Nrc0RCWThmZDZwT3FRSVo5VFRQd0pBT2Q2VlkydXo5dHhVMUJoTUhUSEFYNkMzOHluQi1YN3d4?oc=5",
       "published": "2026-12-05T15:42:10Z"
-    },
-    {
-      "title": "NERC warns Carolinas face elevated winter power outage risks",
-      "source": "Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV0tIZWV6eVg3bWhuSTNVMWVPeUMxOXAxcVo1VGNOV2pTVnNxRjNaTDVUS3VqNzZiaHlxZHNKckFQWXN0Snc0QTVoMWZ5NHZtMExKVW5Bc0hvUHJKRHFJclFZVnZsWmlUdEFYX0U5V3BzMlhZMFpoRDFsYTJsd3V3MlMzd2o?oc=5",
-      "published": "2026-12-05T15:39:23Z"
-    },
-    {
-      "title": "How do you prepare for a cyber or tech outage? What experts advise after the Microsoft, FAA and Chase outages",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGt4WDBpa3VUVjkyWk0wbkw4dGxuR2p6VjVuUm9xamdMdFJMRlp2RWwxRkpXcGNaV1IxUVNMc2FVMDdZeEdxN3NTYnNib2EteUhkeUtsQ1pjak42VUF3b1k1T3JwWm5PMkh1MmZWRk5waG9YdTlDZk12RElHQmJwWms0UjY0VWM3VUZsM0ROajlQUnZVQmU3Ujd4Sm5kd09INjNlQzhPWFNxb2xYOUtqUklySko0QQ?oc=5",
-      "published": "2026-12-05T15:32:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T03:17:48Z",
+    "fetched_at": "2026-12-06T03:33:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
