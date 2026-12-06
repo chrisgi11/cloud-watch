@@ -69,6 +69,8 @@
   th.num { text-align: right; }
   .svc a { color: var(--text); font-weight: 600; text-decoration: none; }
   .svc a:hover { text-decoration: underline; }
+  tr.grp td { padding: 16px 10px 6px; font-weight: 650; font-size: 15px; border-bottom: 1px solid var(--axis); }
+  tbody tr.grp:first-child td { padding-top: 6px; }
   .covers { color: var(--text-3); font-size: 12px; }
   .status { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; white-space: nowrap; }
   .dot {
@@ -125,6 +127,8 @@
     }
     tr { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; }
     td { border: 0; padding: 4px 0; grid-column: 1 / -1; }
+    tr.grp { background: none; box-shadow: none; padding: 6px 0 0; margin: 14px 0 6px; display: block; }
+    tr.grp td { padding: 0; font-size: 16px; border: 0; }
     td.svc { min-width: 0; padding-top: 0; font-size: 15px; grid-column: 1; grid-row: 1; }
     td[data-label="Status"] { grid-column: 2; grid-row: 1; display: block; padding-top: 0; text-align: right; }
     td[data-label="Status"][data-label]::before { content: none !important; }
@@ -231,7 +235,7 @@ function sgChecked(text) {
 }
 
 function stripFor(id, history) {
-  const pts = history.slice(-STRIP_POINTS);
+  const pts = history.filter(p => p.s && id in p.s).slice(-STRIP_POINTS);
   const pad = STRIP_POINTS - pts.length;
   let html = "";
   for (let i = 0; i < pad; i++) html += `<span class="cell" data-tip="No check recorded"></span>`;
@@ -254,10 +258,16 @@ function incidentCell(svc) {
 }
 
 function render(status, history) {
+  let lastGroup = null;
   const rows = status.services.map(svc => {
     const s = svc.status || "unknown";
+    let grp = "";
+    if (svc.group && svc.group !== lastGroup && status.services.some(x => x.group && x.group !== svc.group)) {
+      grp = `<tr class="grp"><td colspan="6">${esc(svc.group)}</td></tr>`;
+    }
+    lastGroup = svc.group;
     const fetchNote = svc.fetch_ok === false ? `<div class="checked stale">Last fetch failed — showing previous data</div>` : "";
-    return `<tr>
+    return grp + `<tr>
       <td class="svc"><a href="${esc(svc.url)}" target="_blank" rel="noopener">${esc(svc.name)}</a><div class="covers">${esc(svc.covers)}</div></td>
       <td data-label="Status"><span class="status s-${s}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${LABEL[s]}</span>${fetchNote}</td>
       <td class="num" data-label="User reports (24h)">${svc.reports_24h ?? "<span class='muted'>—</span>"}</td>

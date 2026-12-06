@@ -1,9 +1,11 @@
 [
-  {"id": "teams",          "name": "Microsoft Teams",      "slug": "microsoft-teams",     "covers": "Teams chat, calls, meetings"},
-  {"id": "exchange",       "name": "Exchange Online",      "slug": "exchange-online",     "covers": "Outlook / Exchange Online mail"},
-  {"id": "m365-apps",      "name": "Microsoft 365 apps",   "slug": "microsoft-365-apps",  "covers": "SharePoint Online, OneDrive and other M365 cloud services"},
-  {"id": "m365-suite",     "name": "Microsoft 365 suite",  "slug": "microsoft-365-suite", "covers": "Cross-service M365 incidents, admin center, Office.com"},
-  {"id": "azure",          "name": "Azure",                "slug": "azure",               "covers": "Azure platform"},
-  {"id": "entra",          "name": "Microsoft Entra",      "slug": "microsoft-entra",     "covers": "Entra ID sign-in and identity"},
-  {"id": "power-platform", "name": "Power Platform",       "slug": "power-platform",      "covers": "Power Automate, Power Apps"}
+  {"id": "teams", "name": "Microsoft Teams", "slug": "microsoft-teams", "covers": "Teams chat, calls, meetings", "group": "Microsoft 365 and Azure"},
+  {"id": "exchange", "name": "Exchange Online", "slug": "exchange-online", "covers": "Outlook / Exchange Online mail", "group": "Microsoft 365 and Azure"},
+  {"id": "m365-apps", "name": "Microsoft 365 apps", "slug": "microsoft-365-apps", "covers": "SharePoint Online, OneDrive and other M365 cloud services", "group": "Microsoft 365 and Azure"},
+  {"id": "m365-suite", "name": "Microsoft 365 suite", "slug": "microsoft-365-suite", "covers": "Cross-service M365 incidents, admin center, Office.com", "group": "Microsoft 365 and Azure"},
+  {"id": "azure", "name": "Azure", "slug": "azure", "covers": "Azure platform", "group": "Microsoft 365 and Azure"},
+  {"id": "entra", "name": "Microsoft Entra", "slug": "microsoft-entra", "covers": "Entra ID sign-in and identity", "group": "Microsoft 365 and Azure"},
+  {"id": "power-platform", "name": "Power Platform", "slug": "power-platform", "covers": "Power Automate, Power Apps", "group": "Microsoft 365 and Azure"},
+  {"id": "aws", "name": "Amazon Web Services", "slug": "amazon-web-services", "covers": "AWS platform (all regions and services)", "group": "AWS and Google Cloud Platform"},
+  {"id": "gcp", "name": "Google Cloud Platform", "slug": "google-cloud", "covers": "Google Cloud services", "group": "AWS and Google Cloud Platform"}
 ]

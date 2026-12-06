@@ -71,7 +71,7 @@ def main():
         sid = svc["id"]
         url = f"https://statusgator.com/services/{svc['slug']}"
         r = results.get(sid)
-        base = {"id": sid, "name": svc["name"], "covers": svc["covers"], "url": url}
+        base = {"id": sid, "name": svc["name"], "covers": svc["covers"], "url": url, "group": svc.get("group", "")}
         if not isinstance(r, dict) or "error" in r:
             failures.append(sid)
             prev = previous.get(sid)
