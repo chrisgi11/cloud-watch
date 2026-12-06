@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-06T20:55:25Z",
+  "fetched_at": "2026-12-06T21:17:54Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "US military says F-16 went down in the Mideast after \u2018incorrect targeting\u2019 by another US aircraft",
+      "source": "KSAT",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXRxQllJUmxva3hUSkl5SmhiUFJvMzVvZXJFZzNONTBtb2RzTmRub0hDMS04UzRIQXVkb0xsc1hHUUhsMFp5RWUwMVZiNmhjVHVfdTJfVF90SnM1T3QyUDFIdHF4bWxaQ1hTRVEyRzVfMVBFQnkzOVlsX3N6UXpRMTl4b2lZd19FR2szVkxXaEpfS04yUXRxU29HODgtX1kzRTJBMldLeVhnZW5rdHdkNmpObHJNLUR4d1ZGQmVDUG9uUUhlRmlxSUdEb2pORi1mVm5JSVJ6Z1NQZw?oc=5",
+      "published": "2026-12-06T20:44:15Z"
+    },
     {
       "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here\u2019s Why COST Bulls Are Excited.",
       "source": "Barchart.com",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWROT1B4aFAzWmJEbXFfWmdCRWMxUmlxeFFyQ1VPcjFzbzg0aGhxNHVycmViODRkTFRuaGRyeW9uV0Y3MGlOSHd4eVE3U2V4R3N5bUNpejJMZUFub2dTZG4zckVVUFVDd2M5NDFySngxQjNhOGRpSU0wSFZXWVhJR005R29VRnlYT1ZpekRNSW5CYmFxakk1RXFYdUlkZWctN3R4ZC13WjBTSmw3dUJfM0RKUVZSLTVXY1c0dzFoeGxjWXlxYVd3V1BnNVVMYkE?oc=5",
       "published": "2026-12-06T19:30:02Z"
+    },
+    {
+      "title": "Iowa State University power outage delays Cyclone women's game",
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1drdWtNT1VoeUR1T2doS2had2VyeUFzeG82RWt2X0NiQUJYaGJCVVdyTnVwekpQa25nLWFJSmZ5RXdIeXd0NEZnb0N0bF9ZU3NCU19LenlYcjduNGtJdFJkLThZeE80emd6TlJQdkV3ZTNZZmhQc0pJbDNreUlFeTRpUFhwclF3UUtrNnRMWmdGZUt4a1YxMXBXZ2ZOMGFEcXdRYnMzZW1jSnFHYlE?oc=5",
+      "published": "2026-12-06T19:29:36Z"
     },
     {
       "title": "\"You have to get used to living with discomfort\": AWS executive on the AI revolution",
@@ -32,12 +44,6 @@
       "source": "Howl.Link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xcGRpQk9XY2s5WERyYk1mMjJGM25XcjQ3ZEJmM0VZc1ZoLTNGM09hMUJOM1RhZWJIZU0w?oc=5",
       "published": "2026-12-06T13:30:57Z"
-    },
-    {
-      "title": "Vineland Lawsuit Puts Microsoft's Nebius Capacity Deal Under the Microscope as Cloud Guidance and Di",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQXhES2V1b0N0bmR3N3hPRVgzOU9ZakE2cF90OUx3OGJwRTV2TzhfaVdkQVZHRUoxd0g3U2VYelRLV1d2d3RiMU9NRVdyNUdsSmc4SkhTNXo0MnlhTWh2a2dILXN3TTQ0VDJRbzNTTGNGVjZWOEhJNzhjNmdMdmd1Vkh1X0dzcUYzNkJLcFZhMTZDaFE4c3lDcnhnQWZBNHFoc3MxVjZhY3c5S1h5WDdBRWJRbXl5Znl2RDByS2VxTHYyeU1fcGVlRzM2eFQxSHQ4MWEtZHVSbnRHTnpTQlhCY1RPQjdnT1B0VWpCaVpjd195LUxWZ1E1X0xFbDZFdw?oc=5",
-      "published": "2026-12-06T12:33:50Z"
     },
     {
       "title": "Standard Chartered Service Outage Hits Digital Banking Across Multiple Markets",
@@ -86,16 +92,10 @@
       "source": "Ball State Daily News",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcE9PMGVWa01HS0F1X1VMUzRCYkhVeVl4bTRZWmYta0Z0aHhucG5FcDBvaHQ0eDhDd21DcGF5YkQ5REpscUxOaHpiUG1faHRfbTY4TlRtZWY3QWtCR3BPcXZvX29fLWxsaGQ3Y19sN21icU1qTjRfRWZ2YUp2T3dLVWNn?oc=5",
       "published": "2026-12-06T07:24:42Z"
-    },
-    {
-      "title": "MuncieToySwap_Bright_Dec.5_2026_-3.jpg",
-      "source": "Ball State Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVzZSN3FkQmFpdV96MThqVUpuOVItYV9nb2R1SmxORmNnYW9tbk1TQzlLbmZzdzl4LW5KMW9HUjVjYXNNeUNYQ19ORU12aEl4QnNrYUl5NW5oS0Q3TG9UVGc1anFTTnh4ZGh3T0hfT0F1VHNjc3NRRHBDMHNwSjBaX2hB?oc=5",
-      "published": "2026-12-06T07:24:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T20:55:25Z",
+    "fetched_at": "2026-12-06T21:17:54Z",
     "items": [],
     "debug": {
       "bytes": 498,
