@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T19:17:39Z",
+  "fetched_at": "2026-12-06T20:17:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here\u2019s Why COST Bulls Are Excited.",
+      "source": "Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWROT1B4aFAzWmJEbXFfWmdCRWMxUmlxeFFyQ1VPcjFzbzg0aGhxNHVycmViODRkTFRuaGRyeW9uV0Y3MGlOSHd4eVE3U2V4R3N5bUNpejJMZUFub2dTZG4zckVVUFVDd2M5NDFySngxQjNhOGRpSU0wSFZXWVhJR005R29VRnlYT1ZpekRNSW5CYmFxakk1RXFYdUlkZWctN3R4ZC13WjBTSmw3dUJfM0RKUVZSLTVXY1c0dzFoeGxjWXlxYVd3V1BnNVVMYkE?oc=5",
+      "published": "2026-12-06T19:30:02Z"
+    },
     {
       "title": "\"You have to get used to living with discomfort\": AWS executive on the AI revolution",
       "source": "CTech",
@@ -86,16 +92,10 @@
       "source": "Ball State Daily News",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcURrcG1La19DYy1RUDdrZEU3S2tqQTNIWmtGckpHNDFTME5TdGJ0RXhLelJKUFYtY0s1SXZTUXB4MVl6aUJldjFMRGVJREtJNWtVREFOQWFYVlM1Zzh5Rk1OWXFfcDRNWi1JdTdZaHhqWjVPYkxhTG02R0ZINnBfSDN3?oc=5",
       "published": "2026-12-06T07:24:41Z"
-    },
-    {
-      "title": "Google and Microsoft Outage: 74 Countries, $7B Hit",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFBuREM3SWctQnd4cmRkYWlwdW5oN0RCVW5mMDFJXzFjNGFTNlpxQ2ZaVll4bV9WYzBrNS1jakk1VjVyNUt2VFVxR0o1MVpENVV4MHpvd0xjQkRZcGsxY1JYN2NJTFBkWmg4RU1Ca3pET0JsaU1GOThwcUJWRW0ydWVmUlJLNmQxbnhpUGZ6NA?oc=5",
-      "published": "2026-12-06T05:04:23Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T19:17:39Z",
+    "fetched_at": "2026-12-06T20:17:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
