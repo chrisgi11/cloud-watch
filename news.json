@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T03:33:43Z",
+  "fetched_at": "2026-12-06T04:17:58Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Wake Forest went down 11 in the ACC title game and never flinched",
+      "source": "On3",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUoyanhDczNQTkM5dHI4NzlOckpHSEhXcnJXdHJDdWx0S0h5VnpNRXQ2YkFFWlM1Tkw1RE9PRUE3ZjJwUDdJc0JubDEwZGFyRUVWcWp4cEFrN3VwXzdDZDdJQXprS3p1MzAtUm9EbVlISDl4eFZoN2Zyd0U2bUQ5Q24tY3BaRGNiNVpPVEJqTmpaLWQ4RHNkcDRqV0Q3QWljb2dzQVkzak1PaVlSN2N6a0J4eGw1TW9m?oc=5",
+      "published": "2026-12-06T04:07:13Z"
+    },
     {
       "title": "Instarem suspends all services, freezes Amaze cards after detecting 'irregular activity', Singapore News",
       "source": "AsiaOne.com",
@@ -76,12 +82,6 @@
       "published": "2026-12-05T20:07:00Z"
     },
     {
-      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS1JyNURwUUJXVm1FTXE0NWpONDM0aTF2Y3NQZ056T3NCWFZHQTlRbWpxbWh2bXNXM25TWHhDd1A0VHZWRmhETWdmUklRZlJMYkhuWGs0MllCU012WWZHUUNkOXNTSHE5RGRoY3VHaDBVUTVSNS00X0xzNXBvcUMwem5wa1Q3LVlrRzJWQnBhWXk3UlFNUzI0azhTbjBPb2k0RkV5MGc5Vjh1VzI4NlB5WGVPVTlGYXRrMFU5Q0xVTTRJOEd4UDRxdG12ODVaeXM?oc=5",
-      "published": "2026-12-05T17:50:55Z"
-    },
-    {
       "title": "Microsoft's Azure Faces EU Gatekeeper Scrutiny as OpenAI Revenue Miss Weighs on Shares",
       "source": "AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeW1uS3VKMU1TcHdEQ2tXaHYyR21xZnJ2OHZiR2p2NldVQ0FPQm9nVWlvZUhLby1GdnI0WXROd3lMVU11Yy1UR2xmSEV4aEdrQ0FJMzRTcFVDWkJwWHltNURyY0pLeHNEQ0k4UHZqZGd0Uk9jMlpwQVZ6a2k4RDBrV1B3YU5mME91UmwxUG1zaDdkbUk3dTAyMkNBd3V4SjB1MlNWQ29fQ2Vqc3VHZVpiMUNmMTZqbGFFbmtzdTRxNXNVNlF4ME96MHlKWURmUVBGQXVlWklmSHNmZDVNU2VGZTdRMjloUnBPOUFsY21scw?oc=5",
@@ -91,11 +91,11 @@
       "title": "Nine-hour Second Link customs outage sparks five-hour jam",
       "source": "Citizens Journal",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZkWENyRXBLQUo2ZkR5QUh5OXRuMlRadzA5dVdkOGg2UDVyT2JMUEE4c0o3eHE5QVV3bkktV3lvUm9hcVN1VXY1Z0NPREhQZ0Nrc0RCWThmZDZwT3FRSVo5VFRQd0pBT2Q2VlkydXo5dHhVMUJoTUhUSEFYNkMzOHluQi1YN3d4?oc=5",
-      "published": "2026-12-05T15:42:10Z"
+      "published": "2026-12-05T15:57:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T03:33:44Z",
+    "fetched_at": "2026-12-06T04:17:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
