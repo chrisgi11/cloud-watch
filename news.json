@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T07:18:17Z",
+  "fetched_at": "2026-12-06T08:18:04Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFBuREM3SWctQnd4cmRkYWlwdW5oN0RCVW5mMDFJXzFjNGFTNlpxQ2ZaVll4bV9WYzBrNS1jakk1VjVyNUt2VFVxR0o1MVpENVV4MHpvd0xjQkRZcGsxY1JYN2NJTFBkWmg4RU1Ca3pET0JsaU1GOThwcUJWRW0ydWVmUlJLNmQxbnhpUGZ6NA?oc=5",
       "published": "2026-12-06T05:04:23Z"
-    },
-    {
-      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "published": "2026-12-06T04:07:30Z"
     },
     {
       "title": "Wake Forest went down 11 in the ACC title game and never flinched",
@@ -64,16 +58,16 @@
       "published": "2026-12-05T20:31:45Z"
     },
     {
-      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVUVkSWk3UVAtOUQ4OXhfUGNscU5kSmVQdmhVWmZGVjMxaVV1QmxiazJRZjlSZjFYYXFPNHVXVUdZd0VfTFdSS1Bjb0lwVE54LWd5NTlMMHFrSTc5X2czQUZudzhCZjBqR2RuNk5JZ2tVOS0yRDRuNnVYdWN3WDNmRjcwM011TUFqQlAzN0hMNDQ5REl2ZG5fMFVUdi01MkZkVS1HZ1ZSSTZKbWxSUElhYWZtLTJkcFQxb1p3Q0xFbC1faklXLUhHTlkwZklvSUw4OGU5cDhvM0Flek93UkdKWm5QVS0wQ1BKRXc3T1FlOHJkeWlIOGJLUHVCX2RjUmswZlZ3WHQ3M083NWNY?oc=5",
-      "published": "2026-12-05T20:28:26Z"
-    },
-    {
       "title": "Microsoft shares fell 8.7% this week after an o...",
       "source": "Pluang",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWF3Yl92aHpXNGhHWkNGVFBPbjlIbTJ3Y3NwV1VLUGt1RlV6RTQ3Y2R1QTNEa05RaG8tVlRsQkIyU0ZNTWRsVlVMNjk2TU55S3NOU19pQm5vS210eHFYd1RRdnRJQXBYTk9JcFE3ZXk4UnNlWWg5ODVXaHZuQmNMM0t4R1BGY1R1LXgyeA?oc=5",
       "published": "2026-12-05T20:24:23Z"
+    },
+    {
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMWRweERfUVZHRjBGcU01RnQ1YVVmWV82bElYdU53WGprbHVXRHdHempCZnZJRjR2aXFidDdJODZZNFlGN0VON2RzcVptTFplVDc3amVXOWR0bTZHRktaZ1ZHMVFqQ2IycDBDZjRmZmxGOGJFTEV6OHViVXBhdHBlSnFYZ2VKazRmTFNsWnVKWUM3SHBCXzNxUE1sZHJZbUFaeTJ4SzJFOHBfUnhaeFdfZ2lycmFpbnhqOVdrcWlNdXhNN1JDZ3cyWG9kRzNFQURDZEJCdDFLVWxELTNpbkt5UmJSTHRsTDRxMTJEdWlpLU51SGtLMUg5WWM2QVh6ZG9TNVFXZ3RaUUJrNDNvdHlV?oc=5",
+      "published": "2026-12-05T20:20:14Z"
     },
     {
       "title": "Microsoft Shares Fall 2%-4%, Erasing $320 Billion in Value",
@@ -92,10 +86,16 @@
       "source": "bsinews.id",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTVdXdlpUMHNOZ3BMVm96Y3dsY0FMOUppMldkeWt4WVc1RVBJbTEwRW9fc1c0SkpyZDAxS2pPSnVwanFDWmMyVnBIUGoxVWx4X25sLTRQblpqNlZSbkZVVGl6NnR1Q3pPSDFjLVY1eDE?oc=5",
       "published": "2026-12-05T20:07:00Z"
+    },
+    {
+      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS1JyNURwUUJXVm1FTXE0NWpONDM0aTF2Y3NQZ056T3NCWFZHQTlRbWpxbWh2bXNXM25TWHhDd1A0VHZWRmhETWdmUklRZlJMYkhuWGs0MllCU012WWZHUUNkOXNTSHE5RGRoY3VHaDBVUTVSNS00X0xzNXBvcUMwem5wa1Q3LVlrRzJWQnBhWXk3UlFNUzI0azhTbjBPb2k0RkV5MGc5Vjh1VzI4NlB5WGVPVTlGYXRrMFU5Q0xVTTRJOEd4UDRxdG12ODVaeXM?oc=5",
+      "published": "2026-12-05T17:50:55Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T07:18:17Z",
+    "fetched_at": "2026-12-06T08:18:04Z",
     "items": [],
     "debug": {
       "bytes": 498,
