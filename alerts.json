@@ -19,6 +19,6 @@
   "text": "Test of the workflow email sender (RESEND_API_KEY).",
   "incident": "",
   "url": "https://cloudwatch.chrisgill.com/",
-  "sent": false
+  "sent": true
  }
 ]
