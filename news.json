@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T16:17:50Z",
+  "fetched_at": "2026-12-06T17:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "The Mt Kenya Times",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSb1F2aFprVWUzcnFkd1NhMmJ3b0ZNTk5ibFdkODNPTHRDS3BRbFpvRFVXSGE4dE1JTEhFSnBiSDZRY2dqN01jVnRrazJsNjlscmtudWVsZFRDZGFVQkxUOWcyRFJvTVZoX3cwbjRVR3YzUmlDcDd2VlRR?oc=5",
       "published": "2026-12-06T15:08:06Z"
+    },
+    {
+      "title": "United Airlines reports major system outage as US air travel faces fresh disruption",
+      "source": "TRT World",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XeTlLa3BVTnRZZ01yWnk4SGNVZnpaRXk0dV9KQWpLUGVWX0JSOTgtYXF5eDlTN1VnLVlGQnJ0UzJLSmRDa0VMbFNWb2ZtMVgyUjdSNExFZEE?oc=5",
+      "published": "2026-12-06T14:30:35Z"
     },
     {
       "title": "Transnet declares force majeure after outage disrupts five South African container terminals",
@@ -86,16 +92,10 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFBuREM3SWctQnd4cmRkYWlwdW5oN0RCVW5mMDFJXzFjNGFTNlpxQ2ZaVll4bV9WYzBrNS1jakk1VjVyNUt2VFVxR0o1MVpENVV4MHpvd0xjQkRZcGsxY1JYN2NJTFBkWmg4RU1Ca3pET0JsaU1GOThwcUJWRW0ydWVmUlJLNmQxbnhpUGZ6NA?oc=5",
       "published": "2026-12-06T05:04:23Z"
-    },
-    {
-      "title": "Wake Forest went down 11 in the ACC title game and never flinched",
-      "source": "On3",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUoyanhDczNQTkM5dHI4NzlOckpHSEhXcnJXdHJDdWx0S0h5VnpNRXQ2YkFFWlM1Tkw1RE9PRUE3ZjJwUDdJc0JubDEwZGFyRUVWcWp4cEFrN3VwXzdDZDdJQXprS3p1MzAtUm9EbVlISDl4eFZoN2Zyd0U2bUQ5Q24tY3BaRGNiNVpPVEJqTmpaLWQ4RHNkcDRqV0Q3QWljb2dzQVkzak1PaVlSN2N6a0J4eGw1TW9m?oc=5",
-      "published": "2026-12-06T04:07:13Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T16:17:50Z",
+    "fetched_at": "2026-12-06T17:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
