@@ -4,7 +4,7 @@ on:
     - cron: "*/10 * * * *"   # frequent tries; the script refreshes only when the data is due
   workflow_dispatch:
   push:
-    paths: [".github/workflows/status.yml", "scripts/fetch_status.py", "ping.txt", "scripts/notify.py", "scripts/send_alerts.py"]
+    paths: [".github/workflows/status.yml", "scripts/fetch_status.py", "ping.txt", "scripts/notify.py", "scripts/send_alerts.py", "services.json"]
 permissions:
   contents: write
   issues: write
