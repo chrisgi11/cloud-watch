@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T14:17:51Z",
+  "fetched_at": "2026-12-06T15:18:00Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Standard Chartered online banking hit by outage across six markets",
+      "source": "The Mt Kenya Times",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSb1F2aFprVWUzcnFkd1NhMmJ3b0ZNTk5ibFdkODNPTHRDS3BRbFpvRFVXSGE4dE1JTEhFSnBiSDZRY2dqN01jVnRrazJsNjlscmtudWVsZFRDZGFVQkxUOWcyRFJvTVZoX3cwbjRVR3YzUmlDcDd2VlRR?oc=5",
+      "published": "2026-12-06T15:08:06Z"
+    },
     {
       "title": "Transnet declares force majeure after outage disrupts five South African container terminals",
       "source": "Howl.Link",
@@ -86,16 +92,10 @@
       "source": "On3",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUoyanhDczNQTkM5dHI4NzlOckpHSEhXcnJXdHJDdWx0S0h5VnpNRXQ2YkFFWlM1Tkw1RE9PRUE3ZjJwUDdJc0JubDEwZGFyRUVWcWp4cEFrN3VwXzdDZDdJQXprS3p1MzAtUm9EbVlISDl4eFZoN2Zyd0U2bUQ5Q24tY3BaRGNiNVpPVEJqTmpaLWQ4RHNkcDRqV0Q3QWljb2dzQVkzak1PaVlSN2N6a0J4eGw1TW9m?oc=5",
       "published": "2026-12-06T04:07:13Z"
-    },
-    {
-      "title": "Instarem suspends all services, freezes Amaze cards after detecting 'irregular activity', Singapore News",
-      "source": "AsiaOne.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFkwWXZoaHZTM2dmS2FDUXlXazM4cWQ0RkNGbGU0VzVHMWpzUnFEQ1FLa2M2MS1zRXpXUnRJZi1ZcHNPMmw4TjkxOHhpZzBYRDQ0dDJBb0plNVFod3RhemxYNEgwcnQ5VmE3QW95SmZWQlZ3WjdQRk9GblN5MnZfaDZUekRvSkZTMjlFM3RXUUNyN3Rnb19VbV9qT2RRcDl1MWFrU0NhQnY5ckNrSnZfU09rYjl4aXI3SDFz?oc=5",
-      "published": "2026-12-06T03:23:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T14:17:51Z",
+    "fetched_at": "2026-12-06T15:18:00Z",
     "items": [],
     "debug": {
       "bytes": 498,
