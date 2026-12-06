@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-06T13:18:07Z",
+  "fetched_at": "2026-12-06T14:17:29Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Transnet declares force majeure after outage disrupts five South African container terminals",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xcGRpQk9XY2s5WERyYk1mMjJGM25XcjQ3ZEJmM0VZc1ZoLTNGM09hMUJOM1RhZWJIZU0w?oc=5",
+      "published": "2026-12-06T13:30:57Z"
+    },
     {
       "title": "Power Outage at Ujjain's Charak Hospital, Woman Treated Under Mobile Torchlight",
       "source": "Dainik Jagran MP CG",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkVORkl4bzBRbWIxX3JlZ0R2eGhQeW5HcGI3blhyN2xGMTl6aWdwQ21ac2tIck1mQ01wQzA2RzN4NHB0dGIwUUdBZWR6VHlRdVZYTW9jb1NQcGg0Zzlaa2N3UEVxUG44WF9wUlBSYnAxTzNsRUZISzZkN0NucUhYSW12bUdXMkhBaGUzOHZYbzZ6STlfc2hHdk1rRDR3TzZqb3NWUXBsNDZ4NUdnNHZJLWxQam1ZZS1YRzA3YWUzZUhCdk0zUm1PeFQ0Q3Y4dw?oc=5",
       "published": "2026-12-06T12:33:45Z"
+    },
+    {
+      "title": "Standard Chartered Service Outage Hits Digital Banking Across Multiple Markets",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGFQTl9zM1VGWktfa1piZVdDVmlfTGIteDZFOE5vb25RVGFhXy1YcHB0YUdXWFRpNWFUaUw0Ykp5LUZLb20yOEkxbEJLVXAzTmt0QnVrRnQyNHhUX1d4a0g4RUduTmxuajYwOVQ4Nmc5TDVReUpjdTV2SjV0X0FKZmMyRDVVbFpzbDF2dFhGeXJFdVRtdVFtcF85MGlRTFNtODU0VS1XenZYQlhUbWNz?oc=5",
+      "published": "2026-12-06T12:10:00Z"
     },
     {
       "title": "\"Fully restored\": MTN gives update on network services disruption in 11 states",
@@ -76,26 +88,14 @@
       "published": "2026-12-06T04:07:13Z"
     },
     {
-      "title": "The battle for the AI workspace that could redefine how we work",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdHNuSjdidmRCNVB4V0ZPOUZzTHM4b2lGRy1uVm1YSHpOcjlXWVA4dW0tVUt6OHA5YXplYUlPS005TzVWcTNTUDVSVm1nUHVTZDQteVhSN0VIWlFhaEdtalllTnBwUGZ0NE9lUzdvUWZ4Z3NyeFFsYngwdHNVSDNyNUpuYmFqY2t5Qk43dVhNYk95NGNOQzFXZmFybDNQeExpZUQ5OGJhb2pSZU16UnVkR1V0X2V4dVExYmxmQVBDZ000bWR3WlJneS1pRFdMdnBhTzZBOV92SDZEbHVINGhVN1hEONIB6AFBVV95cUxNT3hJTzBxZy1KREkwTk0wSWFvcW1KUGlUaHVVUzMxazI2T083ZndWOVRhZFpSb0VaZEtPUGNUbHJOc0RKaUljYzZNaHpUUF9TcHFBMHI0OVQzR1pHcWJwZmNDZUNWenhGZW1GWmNfMmVmbl9vYjdhUUlfelhUWTdUWnJHSUFrVzlZblNoQ0dCUEhaYUtxUTgtX2RTdU1oLWkzV0hkN0ZWREJwSWdtWGpxSWU0dWJCVXFpbkpyXzNsOXh2VnU0ZVZQZ2pWU3REQzk3S2ZYWnFCWUpORFFVVzdDZXFXeldROVJL?oc=5",
-      "published": "2026-12-06T02:20:29Z"
-    },
-    {
-      "title": "Wailoa fault causes widespread Western power outage",
-      "source": "FBC News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnlwdkp3dFpUbjdlM1R0U3RXZ2JWUFVtSEl2eExiamxSRlNUbEZOYktyeWU3czZrYkJoMDRSbWRDQXBERnRZOGI2Z2FLclh1eGs5X09OazZVRVlDNy04aEZSZEo1b3FoRm5ka3pnTEdja0hUcEJKZWttWUVoeGZzeWFFdlJoNEdSa2g0WQ?oc=5",
-      "published": "2026-12-06T01:41:46Z"
-    },
-    {
-      "title": "Standard Chartered Singapore's online, mobile banking services remain unavailable on Dec 6",
-      "source": "The Business Times",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOE5RS05wVmQxZUFGWTc0OXpZQVByQXF0SHF4NXNfTjg5a3hkV0FYOVdSMjQ2c3g2dDNLVy1JSVh1c2l0cGFFR1ZHRFlSM0tRcEFDdGFsYkVqazQwRDRldmg4SWozMlc3UzhyLWc3WFc3a1o5VmJmVVRIZF9qS1VVWXhSTlprdnB1TWxWbzR6RWdkaVBMRlR5MFk3eVZTamluTlAyMXd4N01CLURTazcwLVpvQks2Z09uWW91c1VuTXVESUh6bmcwTkhVbHFxcVRFX0h6bnFhSmtBTVI5R1FFSXpQTWhjMUk?oc=5",
-      "published": "2026-12-06T01:40:00Z"
+      "title": "Instarem suspends all services, freezes Amaze cards after detecting 'irregular activity', Singapore News",
+      "source": "AsiaOne.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFkwWXZoaHZTM2dmS2FDUXlXazM4cWQ0RkNGbGU0VzVHMWpzUnFEQ1FLa2M2MS1zRXpXUnRJZi1ZcHNPMmw4TjkxOHhpZzBYRDQ0dDJBb0plNVFod3RhemxYNEgwcnQ5VmE3QW95SmZWQlZ3WjdQRk9GblN5MnZfaDZUekRvSkZTMjlFM3RXUUNyN3Rnb19VbV9qT2RRcDl1MWFrU0NhQnY5ckNrSnZfU09rYjl4aXI3SDFz?oc=5",
+      "published": "2026-12-06T03:23:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T13:18:07Z",
+    "fetched_at": "2026-12-06T14:17:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
