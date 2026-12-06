@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T21:17:54Z",
+  "fetched_at": "2026-12-06T22:17:45Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Studs and duds from Commanders inexcusable loss to Titans",
+      "source": "Commanders Wire",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHp3MUVwQlQ3YVI0WFRPTXpVZlRTckRacUtFXzBSczFIMEZVdU1CTVJ4S2dEMnlYMlRSQk1oY1RsNWRqX3NRMXdrUW9jUGY4dkttQzIxVUNxcUJLeURPREdyamowa1BmUFhQRUl0RlF4QWRnZHdIZnZLeTAxWWFiVFlPcjQyc216Rk1NLTAxWVctbldtZ0VKcmZzUF9XRVRiU01BNWVsdUtYbzRmRFNQLXhycTZOSl9sRlB2Nk9YTEhEdTFtcV9KT2pXdkNkZw?oc=5",
+      "published": "2026-12-06T21:39:00Z"
+    },
     {
       "title": "US military says F-16 went down in the Mideast after \u2018incorrect targeting\u2019 by another US aircraft",
       "source": "KSAT",
@@ -86,16 +92,10 @@
       "source": "Ball State Daily News",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzF1Z05qaG9tdVhPUExMMFlOaXFXbl9wZlR3UTMwTkQ4WTNoT2M2TklCMmktbXZqeDV4UzBBaGRXX0wxcXpRUW43TC1fU1FKWEEwSHU1cWZVTHpzcU13eTFjNlp3T0REd1hDcDNyZ1lOM1VobkNTYWNBQVMtTzBBN3N3?oc=5",
       "published": "2026-12-06T07:24:42Z"
-    },
-    {
-      "title": "MuncieToySwap_Bright_Dec.5_2026_-11.jpg",
-      "source": "Ball State Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcE9PMGVWa01HS0F1X1VMUzRCYkhVeVl4bTRZWmYta0Z0aHhucG5FcDBvaHQ0eDhDd21DcGF5YkQ5REpscUxOaHpiUG1faHRfbTY4TlRtZWY3QWtCR3BPcXZvX29fLWxsaGQ3Y19sN21icU1qTjRfRWZ2YUp2T3dLVWNn?oc=5",
-      "published": "2026-12-06T07:24:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T21:17:54Z",
+    "fetched_at": "2026-12-06T22:17:45Z",
     "items": [],
     "debug": {
       "bytes": 498,
