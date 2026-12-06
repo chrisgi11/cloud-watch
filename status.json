@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:41:46Z",
+  "generated_at": "2026-12-06T18:45:24Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -10,7 +10,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "warn",
       "status_text": "Minor Microsoft Teams outage",
-      "sg_last_checked": "December 6, 2026 at 6:41 PM UTC",
+      "sg_last_checked": "December 6, 2026 at 6:45 PM UTC",
       "reports_24h": null,
       "active_incident": "Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods",
       "latest_incident": {
@@ -19,7 +19,7 @@
         "severity": "Warn",
         "duration": "1m"
       },
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -35,7 +35,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -51,7 +51,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -63,7 +63,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Microsoft 365 suite is up",
-      "sg_last_checked": "December 6, 2026 at 6:39 PM UTC",
+      "sg_last_checked": "December 6, 2026 at 6:43 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -72,7 +72,7 @@
         "severity": "Warn",
         "duration": "48m"
       },
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -88,7 +88,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -109,7 +109,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -125,7 +125,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -134,14 +134,14 @@
       "name": "Amazon Web Services",
       "covers": "AWS platform (all regions and services)",
       "url": "https://statusgator.com/services/amazon-web-services",
-      "group": "AWS and Google Cloud Platform",
+      "group": "Amazon Web Services",
       "status": "warn",
       "status_text": "Minor Amazon Web Services outage",
-      "sg_last_checked": "December 6, 2026 at 6:37 PM UTC",
+      "sg_last_checked": "December 6, 2026 at 6:42 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -150,14 +150,14 @@
       "name": "Google Cloud Platform",
       "covers": "Google Cloud services",
       "url": "https://statusgator.com/services/google-cloud",
-      "group": "AWS and Google Cloud Platform",
+      "group": "Google Cloud Platform",
       "status": "up",
       "status_text": "Google Cloud is up",
-      "sg_last_checked": "December 6, 2026 at 6:39 PM UTC",
+      "sg_last_checked": "December 6, 2026 at 6:44 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-06T18:41:46Z",
+      "fetched_at": "2026-12-06T18:45:24Z",
       "fetch_ok": true,
       "fetch_error": null
     }
