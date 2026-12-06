@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T04:17:58Z",
+  "fetched_at": "2026-12-06T05:17:58Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -60,8 +60,8 @@
     {
       "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
       "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaUFHcTkzdW10ak42dVppTlFoSFVSUVpTVUNmZlVaSmtPSVN4eV96QkQyZjk1NVlSOHphNFp6RUpXSWdUazFwODVaM1hkM0kzLTY4VGQtNmxRMmlrbWFEeXd3SENnaUItT2NzcjRyYml0Tm1uZS1PT3JhcnhaRGVpU0tqdW9JTXBjWlM3a3J6U1JEeXgtSE1VLXlxVjFjbkIyZGZ5b0piWHNtUUp3MVNnRVp4eUtZZWlmUkZTbWhXZV9nRFlPNV9WczJEMmtMand2X1VsdE1rRWtzNnBEOGNTbUxBZUpnOExMTVhHeUZKNFVsbEJ4UERSR0VEZjZHb3QyMXl6a3BnSE1heDU1?oc=5",
-      "published": "2026-12-05T20:20:22Z"
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMWRweERfUVZHRjBGcU01RnQ1YVVmWV82bElYdU53WGprbHVXRHdHempCZnZJRjR2aXFidDdJODZZNFlGN0VON2RzcVptTFplVDc3amVXOWR0bTZHRktaZ1ZHMVFqQ2IycDBDZjRmZmxGOGJFTEV6OHViVXBhdHBlSnFYZ2VKazRmTFNsWnVKWUM3SHBCXzNxUE1sZHJZbUFaeTJ4SzJFOHBfUnhaeFdfZ2lycmFpbnhqOVdrcWlNdXhNN1JDZ3cyWG9kRzNFQURDZEJCdDFLVWxELTNpbkt5UmJSTHRsTDRxMTJEdWlpLU51SGtLMUg5WWM2QVh6ZG9TNVFXZ3RaUUJrNDNvdHlV?oc=5",
+      "published": "2026-12-05T20:20:14Z"
     },
     {
       "title": "Microsoft Shares Fall 2%-4%, Erasing $320 Billion in Value",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T04:17:58Z",
+    "fetched_at": "2026-12-06T05:17:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
