@@ -1,5 +1,5 @@
 """Queue an email alert (alerts.json) when a service goes from 'up' to anything else.
-A Claude scheduled task sends queued alerts through Resend and marks them sent.
+scripts/send_alerts.py sends them when the RESEND_API_KEY secret is set; otherwise a Claude scheduled task does.
 Compares the committed status.json with the new one."""
 import json, os, subprocess, sys
 from datetime import datetime, timezone

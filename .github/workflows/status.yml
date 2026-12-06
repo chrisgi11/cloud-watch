@@ -4,7 +4,7 @@ on:
     - cron: "*/10 * * * *"   # frequent tries; the script refreshes only when the data is due
   workflow_dispatch:
   push:
-    paths: [".github/workflows/status.yml", "scripts/fetch_status.py", "ping.txt", "scripts/notify.py"]
+    paths: [".github/workflows/status.yml", "scripts/fetch_status.py", "ping.txt", "scripts/notify.py", "scripts/send_alerts.py"]
 permissions:
   contents: write
   issues: write
@@ -23,6 +23,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NOTIFY_TEST: ${{ startsWith(github.event.head_commit.message, 'notify-test') }}
         run: python3 scripts/notify.py
+      - name: Send queued alerts (only if RESEND_API_KEY secret is set)
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: python3 scripts/send_alerts.py
       - name: Commit
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
