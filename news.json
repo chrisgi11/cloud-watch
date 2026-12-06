@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T22:17:45Z",
+  "fetched_at": "2026-12-06T23:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Star RB Gibbs and All-Pro OT Sewell go down for Lions, Falcons QB Penix also injured",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZW9PRnRZWHRLWVRaZHNUU0NjTTZzTndrRy1DeFhiZExvSG1yLWd0QVZJeWtmaUVpalp0Y2JtUHhScU93eXIwbGJjWnNHTlRJSjAyQ2l0NkdCTUNKQXQ1cVhoSWVVc1FmT21XR0ZFaUk3X0E3SlJPWXJlQ2NBZnJ2R3pSd3E4dUk1NE00eVRJSU1qQdIBlwFBVV95cUxQcE1tdC1id3BnQWtBUHJwLWNNX0FUcVRiRXZlenpoS1RyeEVCd3ROeWxuMDAwR0REeWg0LTVhMmRWckpZc1ZYaVp2bHlnaFpvRmRJeTRZOXlNMDAwVXZ4cXU1VFBXcERyQW82WnRJYzI2LURPZ3dBbEl3cU1IUmw1eW9DaWpVcngzQW5naUR0NlRxQ3VobDVV?oc=5",
+      "published": "2026-12-06T22:37:44Z"
+    },
     {
       "title": "Studs and duds from Commanders inexcusable loss to Titans",
       "source": "Commanders Wire",
@@ -11,9 +17,9 @@
     },
     {
       "title": "US military says F-16 went down in the Mideast after \u2018incorrect targeting\u2019 by another US aircraft",
-      "source": "KSAT",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXRxQllJUmxva3hUSkl5SmhiUFJvMzVvZXJFZzNONTBtb2RzTmRub0hDMS04UzRIQXVkb0xsc1hHUUhsMFp5RWUwMVZiNmhjVHVfdTJfVF90SnM1T3QyUDFIdHF4bWxaQ1hTRVEyRzVfMVBFQnkzOVlsX3N6UXpRMTl4b2lZd19FR2szVkxXaEpfS04yUXRxU29HODgtX1kzRTJBMldLeVhnZW5rdHdkNmpObHJNLUR4d1ZGQmVDUG9uUUhlRmlxSUdEb2pORi1mVm5JSVJ6Z1NQZw?oc=5",
-      "published": "2026-12-06T20:44:15Z"
+      "source": "Upper Michigan's Source",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFlPQWZ3NjJ5ZU5ZWnhlODJ3eEd0bkY4dDEwdVVFcVItRGJXRzA5aDFwUFJmWlV6cTNuTnRyUllibHVCX0g0T25CbW8yWWF2MTdfemNETnlwUTY0Z2RNanlkRjdwSFdoTFhSRVFYRGFWS1BjTXBDUHJlZ19WQ3ByeVVKanNqWlVGLWdTUGlabUlXTmxfbGd3NlF1Y1JFN0VFWmRyOTlVczZTa2wxWENyNlQ2LXpNTy1GM2V6bjBHVDktMlJuSlNHaVkyQlBXS2hzdnNR0gHnAUFVX3lxTE9sdHQ1ajEweVdJbGF6a0stRFloVloxSGRRSnY0ZklzaVNVY2c3U0dJRVhsSkdKbzVqSjZrMkJwaEFmX0cwb1dETEViaVk3Y3p1dkw3SzB4bnN0cVhxSTdyZVZtaXBQQ3FoMTVfc3JUejhDX3cxQ2VfM0dhcFZfMWduR2otRTR0TkN2M0ZDUjQtRTdiVWVuczhiaU8zR1lfcUpRbTdvWDQ0TUpsRHBzU0ljLVNnQ1N6NWIyY0E0TzhJWmxaRy1iM0pSMXh4SUVjUEZNazlSQ3JhV1NtcXBneWtWYWEycm1hWQ?oc=5",
+      "published": "2026-12-06T21:05:00Z"
     },
     {
       "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here\u2019s Why COST Bulls Are Excited.",
@@ -86,16 +92,10 @@
       "source": "Ball State Daily News",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1h1Zm43NGlwcExEa0tvWFhMM09Mc0QyY09QSC1lOVlJU2RXVWt4UHo2ODJiWjUweG80cU5CV0M4SmtkUFpNcV8zTjJ4b3lhZ0pGbVpsNTlVQlUzY0EtcHV4R1RSWlBWVm1SQlR3cWhoNEJLaXdzdldrQzctYzI0YnlB?oc=5",
       "published": "2026-12-06T07:24:42Z"
-    },
-    {
-      "title": "MuncieToySwap_Bright_Dec.5_2026_-5.jpg",
-      "source": "Ball State Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzF1Z05qaG9tdVhPUExMMFlOaXFXbl9wZlR3UTMwTkQ4WTNoT2M2TklCMmktbXZqeDV4UzBBaGRXX0wxcXpRUW43TC1fU1FKWEEwSHU1cWZVTHpzcU13eTFjNlp3T0REd1hDcDNyZ1lOM1VobkNTYWNBQVMtTzBBN3N3?oc=5",
-      "published": "2026-12-06T07:24:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T22:17:45Z",
+    "fetched_at": "2026-12-06T23:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
