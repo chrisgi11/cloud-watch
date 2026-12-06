@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-06T00:17:39Z",
+  "fetched_at": "2026-12-06T01:17:55Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft shares fall 2\u20134% as OpenAI revenue stall and cloud outage weigh",
+      "source": "PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1FNc3hYRXJCcjNZb20zYnMzcktvMVU0eDlYZTdGSTdzZUZZWWpQcXV3Umhsbnp5eVp2SnZ6OEEzTHE4X2lOcFY5cG96OWxpeF9vcTN4Z20tbkxQOE1DMXpfUENwSXlMVHVvem1oNVN0WDgySkdjN09GODRaQUVTRVlvQ09KaG9fcl9iWm5HU2hISHhDY3B5QXNKQXZoMzBw?oc=5",
+      "published": "2026-12-05T21:02:08Z"
+    },
     {
       "title": "Microsoft Shares Fall as OpenAI Revenue Stalls",
       "source": "Wisevoter",
@@ -29,7 +35,7 @@
     },
     {
       "title": "Microsoft Shares Fall 2%-4%, Erasing $320 Billion in Value",
-      "source": "www.tokenpost.com",
+      "source": "TOKENPOST",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JMUlXb2d4bF9ON2hXVllCVGh0a2xjb2JUNU5sRVhESGNaV2JfNnJpUVJFcWdlbTdDUGNROERrdjJldXM1WlBmcXRKaW1YRXJsbk9Tbk9FeWQ?oc=5",
       "published": "2026-12-05T20:11:16Z"
     },
@@ -46,16 +52,16 @@
       "published": "2026-12-05T20:07:00Z"
     },
     {
-      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS1JyNURwUUJXVm1FTXE0NWpONDM0aTF2Y3NQZ056T3NCWFZHQTlRbWpxbWh2bXNXM25TWHhDd1A0VHZWRmhETWdmUklRZlJMYkhuWGs0MllCU012WWZHUUNkOXNTSHE5RGRoY3VHaDBVUTVSNS00X0xzNXBvcUMwem5wa1Q3LVlrRzJWQnBhWXk3UlFNUzI0azhTbjBPb2k0RkV5MGc5Vjh1VzI4NlB5WGVPVTlGYXRrMFU5Q0xVTTRJOEd4UDRxdG12ODVaeXM?oc=5",
-      "published": "2026-12-05T17:50:55Z"
-    },
-    {
       "title": "Microsoft's Azure Faces EU Gatekeeper Scrutiny as OpenAI Revenue Miss Weighs on Shares",
       "source": "AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeW1uS3VKMU1TcHdEQ2tXaHYyR21xZnJ2OHZiR2p2NldVQ0FPQm9nVWlvZUhLby1GdnI0WXROd3lMVU11Yy1UR2xmSEV4aEdrQ0FJMzRTcFVDWkJwWHltNURyY0pLeHNEQ0k4UHZqZGd0Uk9jMlpwQVZ6a2k4RDBrV1B3YU5mME91UmwxUG1zaDdkbUk3dTAyMkNBd3V4SjB1MlNWQ29fQ2Vqc3VHZVpiMUNmMTZqbGFFbmtzdTRxNXNVNlF4ME96MHlKWURmUVBGQXVlWklmSHNmZDVNU2VGZTdRMjloUnBPOUFsY21scw?oc=5",
       "published": "2026-12-05T17:23:01Z"
+    },
+    {
+      "title": "Nine-hour Second Link customs outage sparks five-hour jam",
+      "source": "Citizens Journal",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZkWENyRXBLQUo2ZkR5QUh5OXRuMlRadzA5dVdkOGg2UDVyT2JMUEE4c0o3eHE5QVV3bkktV3lvUm9hcVN1VXY1Z0NPREhQZ0Nrc0RCWThmZDZwT3FRSVo5VFRQd0pBT2Q2VlkydXo5dHhVMUJoTUhUSEFYNkMzOHluQi1YN3d4?oc=5",
+      "published": "2026-12-05T15:42:10Z"
     },
     {
       "title": "NERC warns Carolinas face elevated winter power outage risks",
@@ -82,20 +88,14 @@
       "published": "2026-12-05T14:12:45Z"
     },
     {
-      "title": "Microsoft\u2019s 60,000-Employee Buyout Deadline Nears - Find Details",
-      "source": "The Hans India",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnVZNkRnQ21vLWtVdVpIQVJTcU5GMG9PRzgwOFAzYWZWX0NJb1ZoM0V5TWN5cTRmMG1nR3ZqMDI2ZlVXY3NXX2xJaEtMMzl1cElreFBOYlN3cXVyVS1YZGl3U084THBxWF9JY0hzcDRuazByV0pyQW1HY3Z3SUpkOW1qS2NGRUJoWW1pVlhscmFOOVdoU041RHltcXRxaTlUTjNnM2xlbFBVd9IBqgFBVV95cUxNcnVZNkRnQ21vLWtVdVpIQVJTcU5GMG9PRzgwOFAzYWZWX0NJb1ZoM0V5TWN5cTRmMG1nR3ZqMDI2ZlVXY3NXX2xJaEtMMzl1cElreFBOYlN3cXVyVS1YZGl3U084THBxWF9JY0hzcDRuazByV0pyQW1HY3Z3SUpkOW1qS2NGRUJoWW1pVlhscmFOOVdoU041RHltcXRxaTlUTjNnM2xlbFBVdw?oc=5",
-      "published": "2026-12-05T12:24:19Z"
-    },
-    {
-      "title": "Outages show why artificial intelligence needs discernment | Opinion",
-      "source": "Milwaukee Journal Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2I5QzZIakhPYXhCUzRZMGQyZUpBeFdXcjJrSlk1N01penBrWlhXYjdCemFiNU1xYkRwZ192RE1udS1MaEt4emRNRXJwQjBKc3VDc1praWY4TTBCM0pWZ1RBc1ltWGdLd2FCOXUyNU5Id0liOTVwaEtOTlQ4bG9GTUo4ZWdGRzN5SG9uRE9TZDd1TVNNWWxSeDl4Umg1RzJwQUcw?oc=5",
-      "published": "2026-12-05T11:02:00Z"
+      "title": "Microsoft and FAA Outages Raise Cyber Preparedness Concerns Across the US",
+      "source": "Aktualita.co",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4QXR0WFNyWkxpUUFiY2NUSm1XX296SjNnYjJJLV9VRmNXOGpsX2J0bkIxYUhFMk44SDNjN081LXhIN1FGLXg4aUxGdjFxbnNXRm1kcFBPWF9YcHlOczdSclZpMHBvMUZsWjJXNlI5eDlfV3ZZTEZv?oc=5",
+      "published": "2026-12-05T13:25:30Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T00:17:39Z",
+    "fetched_at": "2026-12-06T01:17:55Z",
     "items": [],
     "debug": {
       "bytes": 498,
