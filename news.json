@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-06T05:17:58Z",
+  "fetched_at": "2026-12-06T06:17:41Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Google and Microsoft Outage: 74 Countries, $7B Hit",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFBuREM3SWctQnd4cmRkYWlwdW5oN0RCVW5mMDFJXzFjNGFTNlpxQ2ZaVll4bV9WYzBrNS1jakk1VjVyNUt2VFVxR0o1MVpENVV4MHpvd0xjQkRZcGsxY1JYN2NJTFBkWmg4RU1Ca3pET0JsaU1GOThwcUJWRW0ydWVmUlJLNmQxbnhpUGZ6NA?oc=5",
+      "published": "2026-12-06T05:04:23Z"
+    },
+    {
+      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
+      "published": "2026-12-06T04:07:30Z"
+    },
     {
       "title": "Wake Forest went down 11 in the ACC title game and never flinched",
       "source": "On3",
@@ -22,16 +34,16 @@
       "published": "2026-12-06T02:20:29Z"
     },
     {
+      "title": "Wailoa fault causes widespread Western power outage",
+      "source": "FBC News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnlwdkp3dFpUbjdlM1R0U3RXZ2JWUFVtSEl2eExiamxSRlNUbEZOYktyeWU3czZrYkJoMDRSbWRDQXBERnRZOGI2Z2FLclh1eGs5X09OazZVRVlDNy04aEZSZEo1b3FoRm5ka3pnTEdja0hUcEJKZWttWUVoeGZzeWFFdlJoNEdSa2g0WQ?oc=5",
+      "published": "2026-12-06T01:41:46Z"
+    },
+    {
       "title": "Standard Chartered Singapore's online, mobile banking services remain unavailable on Dec 6",
       "source": "The Business Times",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOE5RS05wVmQxZUFGWTc0OXpZQVByQXF0SHF4NXNfTjg5a3hkV0FYOVdSMjQ2c3g2dDNLVy1JSVh1c2l0cGFFR1ZHRFlSM0tRcEFDdGFsYkVqazQwRDRldmg4SWozMlc3UzhyLWc3WFc3a1o5VmJmVVRIZF9qS1VVWXhSTlprdnB1TWxWbzR6RWdkaVBMRlR5MFk3eVZTamluTlAyMXd4N01CLURTazcwLVpvQks2Z09uWW91c1VuTXVESUh6bmcwTkhVbHFxcVRFX0h6bnFhSmtBTVI5R1FFSXpQTWhjMUk?oc=5",
       "published": "2026-12-06T01:40:00Z"
-    },
-    {
-      "title": "Wailoa fault causes widespread Western power outage",
-      "source": "FBC News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnlwdkp3dFpUbjdlM1R0U3RXZ2JWUFVtSEl2eExiamxSRlNUbEZOYktyeWU3czZrYkJoMDRSbWRDQXBERnRZOGI2Z2FLclh1eGs5X09OazZVRVlDNy04aEZSZEo1b3FoRm5ka3pnTEdja0hUcEJKZWttWUVoeGZzeWFFdlJoNEdSa2g0WQ?oc=5",
-      "published": "2026-12-06T01:34:31Z"
     },
     {
       "title": "Microsoft shares fall 2\u20134% as OpenAI revenue stall and cloud outage weigh",
@@ -52,16 +64,16 @@
       "published": "2026-12-05T20:31:45Z"
     },
     {
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVUVkSWk3UVAtOUQ4OXhfUGNscU5kSmVQdmhVWmZGVjMxaVV1QmxiazJRZjlSZjFYYXFPNHVXVUdZd0VfTFdSS1Bjb0lwVE54LWd5NTlMMHFrSTc5X2czQUZudzhCZjBqR2RuNk5JZ2tVOS0yRDRuNnVYdWN3WDNmRjcwM011TUFqQlAzN0hMNDQ5REl2ZG5fMFVUdi01MkZkVS1HZ1ZSSTZKbWxSUElhYWZtLTJkcFQxb1p3Q0xFbC1faklXLUhHTlkwZklvSUw4OGU5cDhvM0Flek93UkdKWm5QVS0wQ1BKRXc3T1FlOHJkeWlIOGJLUHVCX2RjUmswZlZ3WHQ3M083NWNY?oc=5",
+      "published": "2026-12-05T20:28:26Z"
+    },
+    {
       "title": "Microsoft shares fell 8.7% this week after an o...",
       "source": "Pluang",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWF3Yl92aHpXNGhHWkNGVFBPbjlIbTJ3Y3NwV1VLUGt1RlV6RTQ3Y2R1QTNEa05RaG8tVlRsQkIyU0ZNTWRsVlVMNjk2TU55S3NOU19pQm5vS210eHFYd1RRdnRJQXBYTk9JcFE3ZXk4UnNlWWg5ODVXaHZuQmNMM0t4R1BGY1R1LXgyeA?oc=5",
       "published": "2026-12-05T20:24:23Z"
-    },
-    {
-      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMWRweERfUVZHRjBGcU01RnQ1YVVmWV82bElYdU53WGprbHVXRHdHempCZnZJRjR2aXFidDdJODZZNFlGN0VON2RzcVptTFplVDc3amVXOWR0bTZHRktaZ1ZHMVFqQ2IycDBDZjRmZmxGOGJFTEV6OHViVXBhdHBlSnFYZ2VKazRmTFNsWnVKWUM3SHBCXzNxUE1sZHJZbUFaeTJ4SzJFOHBfUnhaeFdfZ2lycmFpbnhqOVdrcWlNdXhNN1JDZ3cyWG9kRzNFQURDZEJCdDFLVWxELTNpbkt5UmJSTHRsTDRxMTJEdWlpLU51SGtLMUg5WWM2QVh6ZG9TNVFXZ3RaUUJrNDNvdHlV?oc=5",
-      "published": "2026-12-05T20:20:14Z"
     },
     {
       "title": "Microsoft Shares Fall 2%-4%, Erasing $320 Billion in Value",
@@ -80,22 +92,10 @@
       "source": "bsinews.id",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTVdXdlpUMHNOZ3BMVm96Y3dsY0FMOUppMldkeWt4WVc1RVBJbTEwRW9fc1c0SkpyZDAxS2pPSnVwanFDWmMyVnBIUGoxVWx4X25sLTRQblpqNlZSbkZVVGl6NnR1Q3pPSDFjLVY1eDE?oc=5",
       "published": "2026-12-05T20:07:00Z"
-    },
-    {
-      "title": "Microsoft's Azure Faces EU Gatekeeper Scrutiny as OpenAI Revenue Miss Weighs on Shares",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeW1uS3VKMU1TcHdEQ2tXaHYyR21xZnJ2OHZiR2p2NldVQ0FPQm9nVWlvZUhLby1GdnI0WXROd3lMVU11Yy1UR2xmSEV4aEdrQ0FJMzRTcFVDWkJwWHltNURyY0pLeHNEQ0k4UHZqZGd0Uk9jMlpwQVZ6a2k4RDBrV1B3YU5mME91UmwxUG1zaDdkbUk3dTAyMkNBd3V4SjB1MlNWQ29fQ2Vqc3VHZVpiMUNmMTZqbGFFbmtzdTRxNXNVNlF4ME96MHlKWURmUVBGQXVlWklmSHNmZDVNU2VGZTdRMjloUnBPOUFsY21scw?oc=5",
-      "published": "2026-12-05T17:23:01Z"
-    },
-    {
-      "title": "Nine-hour Second Link customs outage sparks five-hour jam",
-      "source": "Citizens Journal",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZkWENyRXBLQUo2ZkR5QUh5OXRuMlRadzA5dVdkOGg2UDVyT2JMUEE4c0o3eHE5QVV3bkktV3lvUm9hcVN1VXY1Z0NPREhQZ0Nrc0RCWThmZDZwT3FRSVo5VFRQd0pBT2Q2VlkydXo5dHhVMUJoTUhUSEFYNkMzOHluQi1YN3d4?oc=5",
-      "published": "2026-12-05T15:57:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-06T05:17:58Z",
+    "fetched_at": "2026-12-06T06:17:41Z",
     "items": [],
     "debug": {
       "bytes": 498,
