@@ -9,5 +9,16 @@
   "incident": "Some users may be intermittently unable to join Microsoft Teams meetings through specific connection methods",
   "url": "https://statusgator.com/services/microsoft-teams",
   "sent": true
+ },
+ {
+  "t": "2026-12-06T18:18:38+00:00",
+  "id": "keytest",
+  "name": "Cloud Service Watch test",
+  "from": "up",
+  "to": "test",
+  "text": "Test of the workflow email sender (RESEND_API_KEY).",
+  "incident": "",
+  "url": "https://cloudwatch.chrisgill.com/",
+  "sent": false
  }
 ]
