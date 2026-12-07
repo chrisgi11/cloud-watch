@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-07T20:17:43Z",
+  "fetched_at": "2026-12-07T21:17:51Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Washoe County Court Portal Stays Offline After Attack",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1psdFdXTy1FSEV2R2RuaGV4UThlZURQbkpzWkV4WnlobHItVExCOE41dEJaZzFZbjdpTWtzZmp5Zy16R0xhYl9pOWJrX2pzVzdONUQ5VUxHcEZwYmpfZ2J0cUtFVjJQLXFhUHg2UXdOdk5BWF9jRVE3aEU2N3VaYU5fbnlkMHc3NzNMRg?oc=5",
+      "published": "2026-12-07T20:25:00Z"
+    },
     {
       "title": "Vertech urges manual backups after Microsoft outage",
       "source": "IT Brief New Zealand",
@@ -10,14 +16,26 @@
       "published": "2026-12-07T20:00:00Z"
     },
     {
+      "title": "Dianna Russini says Jaguars beat out 2 other NFL teams to sign J.K. Dobbins",
+      "source": "Wichita Eagle",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aSW81LXJPMUlJSUZMcUVNMzVIakFWNGlqSDd3aDRkZjlzTFZDSmF0OXkxMzd2bENCLWVkaU8tSzdjckF6MExod0k0eldvVmVZd3NDUHViT3dlb2xzcXdBeg?oc=5",
+      "published": "2026-12-07T19:01:00Z"
+    },
+    {
       "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2pMa25IczBLSmZGR1Rmajk5di1GbTlWLVpsbXBPTm9HcFN1dXd0TmV1RE5kWlloQ3ZtbXIwcWpoRnlVLTlvaWlkZTc4bnIyclRrbng5aEhmRllUbVNRQnBpTVphVEZHSWxNSjBMRkNtNWdYX3hkOVN2czRIS1JuS1pCQWd3RGhvVDdhQUZTY0VaNnFoMFlZSXdmOA?oc=5",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVQ1MkhjZlQ2OG5LSzRxcWJtUHNvZmhqcUFZVWZoNkFSb1BQVHpudEdfanNJMUdFUEU0b1U0LUh1YUN1d1MxYXlkNG5VbmlNZjVkN1NHUV9HV3FOd1Y1QVRqc01lWFBGSXpDaVk4S0VkS21NZ3dmeWV5blo1UHN2dVNGbkFMS2lBdmJlX21ieEYzQlVvTHVZelNaUHZpaE9IN1lMNUlVS1hsZXh4LUhiNTFyblBjcmNDUE55YQ?oc=5",
       "published": "2026-12-07T18:05:57Z"
     },
     {
+      "title": "Is It a Cyberattack, or Is Everything Just Shitty?",
+      "source": "Schiff Sovereign",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXlKT3lUaHNpRUZvYnlxQlVSUmYxeEgwR0d1R00yYl91T183Y0V5OUxvaGZOeXF0Y1NyQ0NORUp3ZGI1M3pIN0d3RHJzV1hDVHNyenVkVUE2NkJGdVpsamRwbjh1V2NXMFZFQkJrLTVMVkZhVTF1MXJlZFRQYS1OSldGRTBKcGNacDZ5V2dyQTJ5V09NanRyTDVoYw?oc=5",
+      "published": "2026-12-07T18:03:27Z"
+    },
+    {
       "title": "From JPMorgan to LG: Tracking Global Cyberattacks and Outages",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
       "published": "2026-12-07T17:34:57Z"
     },
@@ -74,28 +92,10 @@
       "source": "Canadian Shield Institute",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXh1dDd2ZGlUSFJRQkFfSEpucjU3aXp3b1kxOC1sRl9aVDI5cHhVYVZuekJjdjYtNGplZUFoYVRoVHowU1haVWFJQ1otWkowVHhMMnRQbG84dTFSbm1yZnZFbjY4T3hxeGRwMUJKcEp6cVU5OGt4cWlQTGxtM3RkVVpGWTdkSWtkNUE?oc=5",
       "published": "2026-12-07T13:10:42Z"
-    },
-    {
-      "title": "Norfolk cat named Outlook after email outage joins '12 Strays of Christmas' campaign",
-      "source": "EDP24",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2J4UzlDRTRNeG5hX2RTaUhzUC0ybXRhMFU2RTFyeGU2VlY5VHYxVlJRQXI0MHZENk5abFpybFhFcjFveHZOWW54NWppcm1pNDJUY05SbXQtVjJJX3lLTXJnM3lIWUhRVDJWMmYydjhMWmVIcWlid2lNMFYxNzJoLTdSYV9sRlNEYndhUkRkNmo2aGtSX1pQMw?oc=5",
-      "published": "2026-12-07T12:45:00Z"
-    },
-    {
-      "title": "Microsoft Stock Falls 19% on OpenAI Growth Concerns",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVJkR0Q5MEQtRmZGN0pxdUIzYnhRNjhRUnplS2djc2ItZGUtaU55bkJPaDVtZDFTOC03RHdmVG83TjhiUmx5Zkk4bWE5ak5wUUhQX3VIS0xLQ1ItZ09vWC1vRUhGVmI0R2F3ZlFza2NXZ1dGRm8wOUI2QWtGcTJJV08xWDZPMVdHd0o1OHAybw?oc=5",
-      "published": "2026-12-07T11:56:00Z"
-    },
-    {
-      "title": "\u201cGET DEMECO RYANS OUT OF THE LOCKER ROOM\u201d: Texans Fans Demand Houston HC\u2019s Firing Following 13-10 Loss to Steelers",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnY0M09tVzZydndTanhBNFUyRWtaQWotZHBQS0JLVFNrakVfcV9JdVlIbm95d05wRmpwX3F2M21EczdTS0NiSkJSeDJPTTNFTFB6V0N0czN1U1Y2YkpyQkNsNXlBOWdqZFNmcnBDT3RLZDc0Mmo2MXd2LXg5Y3A2VEI1SGNYcjdmNUtiUQ?oc=5",
-      "published": "2026-12-07T11:29:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T20:17:43Z",
+    "fetched_at": "2026-12-07T21:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
