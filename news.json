@@ -1,13 +1,19 @@
 {
-  "fetched_at": "2026-12-07T21:17:51Z",
+  "fetched_at": "2026-12-07T22:17:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Washoe County Court Portal Stays Offline After Attack",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1psdFdXTy1FSEV2R2RuaGV4UThlZURQbkpzWkV4WnlobHItVExCOE41dEJaZzFZbjdpTWtzZmp5Zy16R0xhYl9pOWJrX2pzVzdONUQ5VUxHcEZwYmpfZ2J0cUtFVjJQLXFhUHg2UXdOdk5BWF9jRVE3aEU2N3VaYU5fbnlkMHc3NzNMRg?oc=5",
-      "published": "2026-12-07T20:25:00Z"
+      "title": "Principal Financial service disrupted due to 'suspicious activity'",
+      "source": "The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnBMTlpvMGs3cXU2UXZjekJxbVZOamkyNkM4YldrYldKS1NNTElyeGhfM2dGdUQtbHdpQnRjTWJLTHRlZE5DOHlZZzZtT1hzcTdZYWczZDFPc1lpWnplaVBLYkNGNWtKclROOGxyMmlweE1xLWE4enNlSUN6ZGRLTklNeVdQUl9EMGY2VkFaSUxxU19odTNjNzhoLVhkSnpkMjJKenJOSWFIeWxrMkhKZXZCMU41Znd6MGc4ZUxsQnhfbU5CRExz?oc=5",
+      "published": "2026-12-07T21:54:00Z"
+    },
+    {
+      "title": "When Email Goes Down: Webinar Recap and Your Questions Answered",
+      "source": "Proofpoint",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVLdHBOeG9rdTBtb1AwMXB6Mzdub2VVUHc1RWtBSWNjczlLZ2Y4c0wzSVU3cDhUdTYzT1luU3c0NXJXbE96bGU1alVjYWhJc3Y3SlhxdVB2UUIta1hUYV9RYjZXVFZGQUpYTFhxV1FzWFFEeE8wcEtneEJSb0NKRVBVbkd6LXdQclNyMUE1Y2dOTmJ6MTNiZ0EwZWtaSUY1ZFRtTVNXOVNqZFl3NlZQMGhwYkNKQQ?oc=5",
+      "published": "2026-12-07T20:41:49Z"
     },
     {
       "title": "Vertech urges manual backups after Microsoft outage",
@@ -86,16 +92,10 @@
       "source": "SQ Magazine",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PSm9UdHFGb3g0WThBS0k0bElQWVhBbjZSZUVCX2QwaEV4bXFNNU1xRVBjOW5kY0FKdy1BWl9JOVNLbEEyUXhBdVdETExqVUdvbkFmYjdfakRyMmt3MlhDRmZDZjJXd2oxbExpX2Z3N3owdVk3?oc=5",
       "published": "2026-12-07T13:18:36Z"
-    },
-    {
-      "title": "Should Canada Post Deliver the Digital Mail?",
-      "source": "Canadian Shield Institute",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXh1dDd2ZGlUSFJRQkFfSEpucjU3aXp3b1kxOC1sRl9aVDI5cHhVYVZuekJjdjYtNGplZUFoYVRoVHowU1haVWFJQ1otWkowVHhMMnRQbG84dTFSbm1yZnZFbjY4T3hxeGRwMUJKcEp6cVU5OGt4cWlQTGxtM3RkVVpGWTdkSWtkNUE?oc=5",
-      "published": "2026-12-07T13:10:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T21:17:52Z",
+    "fetched_at": "2026-12-07T22:17:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
