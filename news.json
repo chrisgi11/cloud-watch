@@ -1,13 +1,31 @@
 {
-  "fetched_at": "2026-12-07T12:18:16Z",
+  "fetched_at": "2026-12-07T13:18:09Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Should Canada Post Deliver the Digital Mail?",
+      "source": "Canadian Shield Institute",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXh1dDd2ZGlUSFJRQkFfSEpucjU3aXp3b1kxOC1sRl9aVDI5cHhVYVZuekJjdjYtNGplZUFoYVRoVHowU1haVWFJQ1otWkowVHhMMnRQbG84dTFSbm1yZnZFbjY4T3hxeGRwMUJKcEp6cVU5OGt4cWlQTGxtM3RkVVpGWTdkSWtkNUE?oc=5",
+      "published": "2026-12-07T13:10:42Z"
+    },
+    {
+      "title": "Norfolk cat named Outlook after email outage joins '12 Strays of Christmas' campaign",
+      "source": "EDP24",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2J4UzlDRTRNeG5hX2RTaUhzUC0ybXRhMFU2RTFyeGU2VlY5VHYxVlJRQXI0MHZENk5abFpybFhFcjFveHZOWW54NWppcm1pNDJUY05SbXQtVjJJX3lLTXJnM3lIWUhRVDJWMmYydjhMWmVIcWlid2lNMFYxNzJoLTdSYV9sRlNEYndhUkRkNmo2aGtSX1pQMw?oc=5",
+      "published": "2026-12-07T12:45:00Z"
+    },
     {
       "title": "Microsoft Stock Falls 19% on OpenAI Growth Concerns",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVJkR0Q5MEQtRmZGN0pxdUIzYnhRNjhRUnplS2djc2ItZGUtaU55bkJPaDVtZDFTOC03RHdmVG83TjhiUmx5Zkk4bWE5ak5wUUhQX3VIS0xLQ1ItZ09vWC1vRUhGVmI0R2F3ZlFza2NXZ1dGRm8wOUI2QWtGcTJJV08xWDZPMVdHd0o1OHAybw?oc=5",
       "published": "2026-12-07T11:56:00Z"
+    },
+    {
+      "title": "Stray cat is hoping for a brighter \u2018Outlook\u2019 after being taken in by centre",
+      "source": "Lynn News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQXRxb1AyZUZnZDNudGdKNkR6RDM5dmpGamxtX3RkajVGbThaVExqazFETG1aMjU5VGh0N3dFTXNHZktoQVlTT3BJd3ptcmxrV2FEWXh0YTduMlF5ZkFZTVZEckQxcDA5MjhsY3RWQzVJcE5zQ05sM0FGdTU3MmFxUlQ4RDFqSUhCV3Jz?oc=5",
+      "published": "2026-12-07T11:53:00Z"
     },
     {
       "title": "\u201cGET DEMECO RYANS OUT OF THE LOCKER ROOM\u201d: Texans Fans Demand Houston HC\u2019s Firing Following 13-10 Loss to Steelers",
@@ -20,6 +38,12 @@
       "source": "MakeUseOf",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aa2IzNWVqSHIwdnBmZG81VG9GS2VzVDhhSzgxOVNRMVBaYkZsNEJKbGVPeHkzN3ZWOTBLTGdqampSS3cwV3pvckpyQ09QelM3S29DdUE2YkNwOXVNLUxyVHdlU1V1amdubEl1cXJSYUJ3LThRUFBR?oc=5",
       "published": "2026-12-07T11:00:17Z"
+    },
+    {
+      "title": "Weekly Recap: Microsoft capex and leases and Burry's assessment",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzVJcU5TbjRBalNYb0E3UUNDSUJLSXl4aVBPem0wWElaSjNYZUNkTGtiR2Mtd09QOGxwMHRVRmxLTDFrWDROMVlIYmZTMUtJNnJlOU1VUEJDY1RYeGYyMFVRV20zMnVwSTUyN2kzWFFuNmt2VUVselhGNGpVWk90ek5UODZiNy1USGRaVC1mekZVaDVLRjNBdXlQU2NPRnlMcVZKZi0zaGlhV1FVZVlsTmNfZll6TDlLeXQtbkRJS3FsUQ?oc=5",
+      "published": "2026-12-07T11:00:00Z"
     },
     {
       "title": "Y'ello Save is back after weekend outage, but with GH\u00a2500 and GH\u00a25,000 limits",
@@ -68,34 +92,10 @@
       "source": "New Hampshire Union Leader",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0Y2NXNhRjNIazJXbTVCWVZCcTR4MEZWSVBLOVowMHV1X3ZGS0lVN2l6aWt0OXcwQ1pyUFJ1VFBKbU1GUXlMR3pZSlBEbmZSaFVLRVRQeWkxOUVhenpCdlpGY0d4aEZtWUVOc2lFdzFrSzVucHYtMGk0U21Kei1laXgyMzBfUzlRX2lKcDNDcS1HS1hIWTBVV2xDUkZ1WXUyckJYcF81LTVST01tRG5iaWdwLTIzczBhTktKZlFGRnBUcHNu?oc=5",
       "published": "2026-12-07T05:01:50Z"
-    },
-    {
-      "title": "Standard Chartered Hit by Digital Banking Outage Across Asia, Africa Amid Security Clampdown",
-      "source": "bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82VWMzbkp5enlfN2pCWnU2Z1JQZmJFdlpVSVlySTBDSzY2b0xTek1RbkFYUGxsZTBXVHJYZFlCLWFpZVczYk9PZC1nTmFFV3NwYnBWYQ?oc=5",
-      "published": "2026-12-07T04:09:13Z"
-    },
-    {
-      "title": "\"Not A Cyber Attack\" Western Leaders Says As Nearly All Critical Infrastructure Goes Offline At Some Point This Month",
-      "source": "The Betoota Advocate",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0NZWUpvMXRiQjV4bE5GSjNNcmJMc2w5WkxmN0stZlVDN2x4SXhpUHhGZVAteUc3eWJseWw1d0xJN3JOVmwyT0ZHR2hyQjhWZlI2TkJhUFN4LTVBSExRYi15MEhtQ0NPYTBsQ2Z1Mm9pY2F5T1N6VkJzdWdUcXBXdGpXS3JCOEp4SjJNZE1jbHNGT2N2RnZadkd2Z2xFVndRRWxOZ2JTX0sydEJ0ZTFhdnRObW1DUW9uMTNLd1VpcmVoVXJBV0tGZ0I3ZXlza09NME9LVkNjbC1pRE1iMWRGWU9B?oc=5",
-      "published": "2026-12-07T02:06:13Z"
-    },
-    {
-      "title": "US Command Confirms F-16 Was Hit By American Forces In \u2018Incorrect Targeting\u2019",
-      "source": "Outlook India",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSFlTSVgxcExhYWd5WlVsaFI4Y0U1Z29CNHRua2hkRFc0U1ozTnVUS1VCeVRWdGV2aGFXekZ5U0pvUnhuQjI4Q2d1QS1STnJjYjNoeWUzekZ1WXpKVHZIU2JzRHF6TWc4LUxzdzdvZmpIUlh4TV9hQ1NTaUZLbkozVWg2UmdndWNoQ0QyNHEwWkNiOG9yQ0o2Z1pFN0RkVTVMR2Roa0FaSTE0amE3VTNLSmYzT0JaTVly0gHGAUFVX3lxTE5laDNhcWwtVXpQYkg5U214S0NFYzRVS0ZhZjJHZGVjMDc5RlZJc0RFV1BfYUVKWTVId0I5Skc0N2l1b2Z1eVFYQXlvbXdERDFEZVhBbWdJRTROMS1pU0tieUhuZEZkdnBqZ1RxUHRiUXE3VlF1YWlPOUpvVVJaYnNTNXkyMEd1ZFdyWlQ4ZHJOeENac1BzX0VlbnFfeUlFMzZuR1JibXpfUmIzdUtqaVhvUlZ4Q2gwM3ZSbzhKRElGSTM5RzVnZw?oc=5",
-      "published": "2026-12-07T00:30:54Z"
-    },
-    {
-      "title": "Standard Chartered restores digital banking services in Singapore and most countries after outage",
-      "source": "AsiaOne",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVYtakhPZFBpZkhHNVZBMGY1ZG1GS2Exa3VkWUlBNWNnelhKeUZFNUhZWFlia1ZVRVo2bWI5YzNXVll5RDZSYkVBQTc0WEtwWnM2cXBEbGxVSHJla1hqZnZBZTB0Z0xoc0VlY0FEM2p0QWpPWk5KeXM1R1B5aTlMRkJmbFFxM1V3aktaTQ?oc=5",
-      "published": "2026-12-07T00:27:09Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T12:18:16Z",
+    "fetched_at": "2026-12-07T13:18:09Z",
     "items": [],
     "debug": {
       "bytes": 498,
