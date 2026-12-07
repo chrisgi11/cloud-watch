@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-07T10:18:04Z",
+  "fetched_at": "2026-12-07T11:18:05Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft's outage exposed how much I depend on its cloud, so I built offline backups with these tools",
+      "source": "MakeUseOf",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aa2IzNWVqSHIwdnBmZG81VG9GS2VzVDhhSzgxOVNRMVBaYkZsNEJKbGVPeHkzN3ZWOTBLTGdqampSS3cwV3pvckpyQ09QelM3S29DdUE2YkNwOXVNLUxyVHdlU1V1amdubEl1cXJSYUJ3LThRUFBR?oc=5",
+      "published": "2026-12-07T11:00:17Z"
+    },
     {
       "title": "Y'ello Save is back after weekend outage, but with GH\u00a2500 and GH\u00a25,000 limits",
       "source": "3News",
@@ -76,26 +82,20 @@
       "published": "2026-12-06T23:03:39Z"
     },
     {
+      "title": "Star RB Gibbs and All-Pro OT Sewell go down for Lions, Falcons QB Penix also injured",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZW9PRnRZWHRLWVRaZHNUU0NjTTZzTndrRy1DeFhiZExvSG1yLWd0QVZJeWtmaUVpalp0Y2JtUHhScU93eXIwbGJjWnNHTlRJSjAyQ2l0NkdCTUNKQXQ1cVhoSWVVc1FmT21XR0ZFaUk3X0E3SlJPWXJlQ2NBZnJ2R3pSd3E4dUk1NE00eVRJSU1qQdIBlwFBVV95cUxQcE1tdC1id3BnQWtBUHJwLWNNX0FUcVRiRXZlenpoS1RyeEVCd3ROeWxuMDAwR0REeWg0LTVhMmRWckpZc1ZYaVp2bHlnaFpvRmRJeTRZOXlNMDAwVXZ4cXU1VFBXcERyQW82WnRJYzI2LURPZ3dBbEl3cU1IUmw1eW9DaWpVcngzQW5naUR0NlRxQ3VobDVV?oc=5",
+      "published": "2026-12-06T22:37:44Z"
+    },
+    {
       "title": "Studs and duds from Commanders inexcusable loss to Titans",
       "source": "Commanders Wire",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHp3MUVwQlQ3YVI0WFRPTXpVZlRTckRacUtFXzBSczFIMEZVdU1CTVJ4S2dEMnlYMlRSQk1oY1RsNWRqX3NRMXdrUW9jUGY4dkttQzIxVUNxcUJLeURPREdyamowa1BmUFhQRUl0RlF4QWRnZHdIZnZLeTAxWWFiVFlPcjQyc216Rk1NLTAxWVctbldtZ0VKcmZzUF9XRVRiU01BNWVsdUtYbzRmRFNQLXhycTZOSl9sRlB2Nk9YTEhEdTFtcV9KT2pXdkNkZw?oc=5",
       "published": "2026-12-06T21:39:00Z"
-    },
-    {
-      "title": "US military says F-16 went down in the Mideast after \u2018incorrect targeting\u2019 by another US aircraft",
-      "source": "Upper Michigan's Source",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFlPQWZ3NjJ5ZU5ZWnhlODJ3eEd0bkY4dDEwdVVFcVItRGJXRzA5aDFwUFJmWlV6cTNuTnRyUllibHVCX0g0T25CbW8yWWF2MTdfemNETnlwUTY0Z2RNanlkRjdwSFdoTFhSRVFYRGFWS1BjTXBDUHJlZ19WQ3ByeVVKanNqWlVGLWdTUGlabUlXTmxfbGd3NlF1Y1JFN0VFWmRyOTlVczZTa2wxWENyNlQ2LXpNTy1GM2V6bjBHVDktMlJuSlNHaVkyQlBXS2hzdnNR0gHnAUFVX3lxTE9sdHQ1ajEweVdJbGF6a0stRFloVloxSGRRSnY0ZklzaVNVY2c3U0dJRVhsSkdKbzVqSjZrMkJwaEFmX0cwb1dETEViaVk3Y3p1dkw3SzB4bnN0cVhxSTdyZVZtaXBQQ3FoMTVfc3JUejhDX3cxQ2VfM0dhcFZfMWduR2otRTR0TkN2M0ZDUjQtRTdiVWVuczhiaU8zR1lfcUpRbTdvWDQ0TUpsRHBzU0ljLVNnQ1N6NWIyY0E0TzhJWmxaRy1iM0pSMXh4SUVjUEZNazlSQ3JhV1NtcXBneWtWYWEycm1hWQ?oc=5",
-      "published": "2026-12-06T21:05:00Z"
-    },
-    {
-      "title": "Principal Financial: All systems down after security incident",
-      "source": "SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnRxaWVBMlpCQ202bU5HUno0VFNSLXdQeG5MRVZYcE15dHNENnF3WGlMR0duLU9qaFNGNEUyQ2RBRkdiVzNYeVNrS0tyVkQ2U3lqcFdOVnF5cnU1bUFHUGsyZlZZRm9KNFZ3QVRudFRPSVdaejQ1QkdLWl9PQUh4Tg?oc=5",
-      "published": "2026-12-06T21:04:12Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T10:18:04Z",
+    "fetched_at": "2026-12-07T11:18:05Z",
     "items": [],
     "debug": {
       "bytes": 498,
