@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-07T06:17:53Z",
+  "fetched_at": "2026-12-07T08:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "\"Could Relying Only on Your Main Bank Spell Trouble?\"... UK Turns to 'Backup Accounts' Amid Cyberattack Fears",
+      "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cWVjVGdJc1l3ajdpcXVHUkU2SmJVdFZYUHV3bEhRUkNGVHVWb1JDczlkNkh5R21ZX0hNX1hxMnBRRm95VmpBUWxkaDBvbWZyTWxaUEJHQnVpSnQ4dmdBNWxTYVVJM1ZlNmJsaUdoUWdmX1BSOGZVanVpUQ?oc=5",
+      "published": "2026-12-07T06:49:04Z"
+    },
     {
       "title": "Microsoft outage shows perils of relying on overseas businesses, says Yorkshire expert",
       "source": "Yorkshire Post",
@@ -22,16 +28,16 @@
       "published": "2026-12-07T04:09:13Z"
     },
     {
-      "title": "Panthers lose ground to Bucs in NFC South race after Week 13 loss",
-      "source": "Hilton Head Island Packet",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZM29rRUZLQXBMdWljQXRlY3pPV0h6dVZ5WjZoRl9iaFpWdjhBWV9BTEhWdmkzUE5iQ2tqUEQzSUhaR2ZzeHJ2TDJDN0FCV0YyUGl6bG5nUXZYN1JqNkJrYzBZT2xBek5l?oc=5",
-      "published": "2026-12-07T02:10:00Z"
-    },
-    {
       "title": "\"Not A Cyber Attack\" Western Leaders Says As Nearly All Critical Infrastructure Goes Offline At Some Point This Month",
       "source": "The Betoota Advocate",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0NZWUpvMXRiQjV4bE5GSjNNcmJMc2w5WkxmN0stZlVDN2x4SXhpUHhGZVAteUc3eWJseWw1d0xJN3JOVmwyT0ZHR2hyQjhWZlI2TkJhUFN4LTVBSExRYi15MEhtQ0NPYTBsQ2Z1Mm9pY2F5T1N6VkJzdWdUcXBXdGpXS3JCOEp4SjJNZE1jbHNGT2N2RnZadkd2Z2xFVndRRWxOZ2JTX0sydEJ0ZTFhdnRObW1DUW9uMTNLd1VpcmVoVXJBV0tGZ0I3ZXlza09NME9LVkNjbC1pRE1iMWRGWU9B?oc=5",
       "published": "2026-12-07T02:06:13Z"
+    },
+    {
+      "title": "Xbox finds a way forward for its Blade game and Arkane",
+      "source": "GNN | Latest News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTAtNHFZSHRYZFFYeTVwc2lqNm1lanZvZUFzVUhXX3FhaWw5MUJIaUI4RGo1VVplZmJrZFlTQllDR0hVZTVSM2lEbk5rOW9ZVzVUZlNCeW52QWEzekp2c1hJS2ZjOTNwSGFTNzFPTlVvUllRZUIteTAzbHhSWkhuNmswUEotQVBta3c?oc=5",
+      "published": "2026-12-07T01:01:34Z"
     },
     {
       "title": "US Command Confirms F-16 Was Hit By American Forces In \u2018Incorrect Targeting\u2019",
@@ -70,6 +76,12 @@
       "published": "2026-12-06T21:05:00Z"
     },
     {
+      "title": "Principal Financial: All systems down after security incident",
+      "source": "SecNews.gr",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnRxaWVBMlpCQ202bU5HUno0VFNSLXdQeG5MRVZYcE15dHNENnF3WGlMR0duLU9qaFNGNEUyQ2RBRkdiVzNYeVNrS0tyVkQ2U3lqcFdOVnF5cnU1bUFHUGsyZlZZRm9KNFZ3QVRudFRPSVdaejQ1QkdLWl9PQUh4Tg?oc=5",
+      "published": "2026-12-06T21:04:12Z"
+    },
+    {
       "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here\u2019s Why COST Bulls Are Excited.",
       "source": "Barchart.com",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWROT1B4aFAzWmJEbXFfWmdCRWMxUmlxeFFyQ1VPcjFzbzg0aGhxNHVycmViODRkTFRuaGRyeW9uV0Y3MGlOSHd4eVE3U2V4R3N5bUNpejJMZUFub2dTZG4zckVVUFVDd2M5NDFySngxQjNhOGRpSU0wSFZXWVhJR005R29VRnlYT1ZpekRNSW5CYmFxakk1RXFYdUlkZWctN3R4ZC13WjBTSmw3dUJfM0RKUVZSLTVXY1c0dzFoeGxjWXlxYVd3V1BnNVVMYkE?oc=5",
@@ -80,22 +92,10 @@
       "source": "Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1drdWtNT1VoeUR1T2doS2had2VyeUFzeG82RWt2X0NiQUJYaGJCVVdyTnVwekpQa25nLWFJSmZ5RXdIeXd0NEZnb0N0bF9ZU3NCU19LenlYcjduNGtJdFJkLThZeE80emd6TlJQdkV3ZTNZZmhQc0pJbDNreUlFeTRpUFhwclF3UUtrNnRMWmdGZUt4a1YxMXBXZ2ZOMGFEcXdRYnMzZW1jSnFHYlE?oc=5",
       "published": "2026-12-06T19:29:36Z"
-    },
-    {
-      "title": "\"You have to get used to living with discomfort\": AWS executive on the AI revolution",
-      "source": "CTech",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFX2JuUWpicExOWGpFYVdWM0tEajlTMndBQWZlU19yWGxQenlCbmJmcnB4M2FLZmtVMF8zRmxMLU9NT2NzdlFuVHFwRTY1N0ZqU3FjMnNtOTBBM1V4VS1vVEp0ZEhaQlk?oc=5",
-      "published": "2026-12-06T16:32:00Z"
-    },
-    {
-      "title": "Standard Chartered online banking hit by outage across six markets",
-      "source": "The Mt Kenya Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSb1F2aFprVWUzcnFkd1NhMmJ3b0ZNTk5ibFdkODNPTHRDS3BRbFpvRFVXSGE4dE1JTEhFSnBiSDZRY2dqN01jVnRrazJsNjlscmtudWVsZFRDZGFVQkxUOWcyRFJvTVZoX3cwbjRVR3YzUmlDcDd2VlRR?oc=5",
-      "published": "2026-12-06T15:08:06Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T06:17:53Z",
+    "fetched_at": "2026-12-07T08:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
