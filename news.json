@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-07T05:17:38Z",
+  "fetched_at": "2026-12-07T06:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft outage shows perils of relying on overseas businesses, says Yorkshire expert",
+      "source": "Yorkshire Post",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUJ4UXJ5YXg1V3hsSEZsQXJUU0ExZU9EYmZENkxSS3I4Wlk2eXphbE80cjN1b1ktMmdtT3YtYmJzMjFSaUZETHZWRUR5OTFkWmNid1FCcWJSc1pJaFAzZ05rWHowZzB5Q1BuRENlYUNkVmEzdzNzeGxBR3AyNzhzRVdGeHpvSTBkSkhRaWl3YkNLbHIyN2NDTmw0V3RQOURDV280MDVsbG9yMXhndVo2VnJZSHRWNHZlNW85MjdWUGhDRXhCcjlJTUtsbnU3YXM?oc=5",
+      "published": "2026-12-07T06:00:00Z"
+    },
     {
       "title": "Nicholas P. Lorizio: New Hampshire is winning the move north. Now we have to secure it",
       "source": "New Hampshire Union Leader",
@@ -14,6 +20,12 @@
       "source": "bloomingbit",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82VWMzbkp5enlfN2pCWnU2Z1JQZmJFdlpVSVlySTBDSzY2b0xTek1RbkFYUGxsZTBXVHJYZFlCLWFpZVczYk9PZC1nTmFFV3NwYnBWYQ?oc=5",
       "published": "2026-12-07T04:09:13Z"
+    },
+    {
+      "title": "Panthers lose ground to Bucs in NFC South race after Week 13 loss",
+      "source": "Hilton Head Island Packet",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZM29rRUZLQXBMdWljQXRlY3pPV0h6dVZ5WjZoRl9iaFpWdjhBWV9BTEhWdmkzUE5iQ2tqUEQzSUhaR2ZzeHJ2TDJDN0FCV0YyUGl6bG5nUXZYN1JqNkJrYzBZT2xBek5l?oc=5",
+      "published": "2026-12-07T02:10:00Z"
     },
     {
       "title": "\"Not A Cyber Attack\" Western Leaders Says As Nearly All Critical Infrastructure Goes Offline At Some Point This Month",
@@ -58,12 +70,6 @@
       "published": "2026-12-06T21:05:00Z"
     },
     {
-      "title": "Principal Financial: All systems down after security incident",
-      "source": "SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnRxaWVBMlpCQ202bU5HUno0VFNSLXdQeG5MRVZYcE15dHNENnF3WGlMR0duLU9qaFNGNEUyQ2RBRkdiVzNYeVNrS0tyVkQ2U3lqcFdOVnF5cnU1bUFHUGsyZlZZRm9KNFZ3QVRudFRPSVdaejQ1QkdLWl9PQUh4Tg?oc=5",
-      "published": "2026-12-06T21:04:12Z"
-    },
-    {
       "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here\u2019s Why COST Bulls Are Excited.",
       "source": "Barchart.com",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWROT1B4aFAzWmJEbXFfWmdCRWMxUmlxeFFyQ1VPcjFzbzg0aGhxNHVycmViODRkTFRuaGRyeW9uV0Y3MGlOSHd4eVE3U2V4R3N5bUNpejJMZUFub2dTZG4zckVVUFVDd2M5NDFySngxQjNhOGRpSU0wSFZXWVhJR005R29VRnlYT1ZpekRNSW5CYmFxakk1RXFYdUlkZWctN3R4ZC13WjBTSmw3dUJfM0RKUVZSLTVXY1c0dzFoeGxjWXlxYVd3V1BnNVVMYkE?oc=5",
@@ -86,16 +92,10 @@
       "source": "The Mt Kenya Times",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSb1F2aFprVWUzcnFkd1NhMmJ3b0ZNTk5ibFdkODNPTHRDS3BRbFpvRFVXSGE4dE1JTEhFSnBiSDZRY2dqN01jVnRrazJsNjlscmtudWVsZFRDZGFVQkxUOWcyRFJvTVZoX3cwbjRVR3YzUmlDcDd2VlRR?oc=5",
       "published": "2026-12-06T15:08:06Z"
-    },
-    {
-      "title": "United Airlines reports major system outage as US air travel faces fresh disruption",
-      "source": "TRT World",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XeTlLa3BVTnRZZ01yWnk4SGNVZnpaRXk0dV9KQWpLUGVWX0JSOTgtYXF5eDlTN1VnLVlGQnJ0UzJLSmRDa0VMbFNWb2ZtMVgyUjdSNExFZEE?oc=5",
-      "published": "2026-12-06T14:30:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T05:17:38Z",
+    "fetched_at": "2026-12-07T06:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
