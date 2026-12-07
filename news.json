@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-07T03:17:42Z",
+  "fetched_at": "2026-12-07T04:17:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Standard Chartered Hit by Digital Banking Outage Across Asia, Africa Amid Security Clampdown",
+      "source": "bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82VWMzbkp5enlfN2pCWnU2Z1JQZmJFdlpVSVlySTBDSzY2b0xTek1RbkFYUGxsZTBXVHJYZFlCLWFpZVczYk9PZC1nTmFFV3NwYnBWYQ?oc=5",
+      "published": "2026-12-07T04:09:13Z"
+    },
+    {
+      "title": "\"Not A Cyber Attack\" Western Leaders Says As Nearly All Critical Infrastructure Goes Offline At Some Point This Month",
+      "source": "The Betoota Advocate",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0NZWUpvMXRiQjV4bE5GSjNNcmJMc2w5WkxmN0stZlVDN2x4SXhpUHhGZVAteUc3eWJseWw1d0xJN3JOVmwyT0ZHR2hyQjhWZlI2TkJhUFN4LTVBSExRYi15MEhtQ0NPYTBsQ2Z1Mm9pY2F5T1N6VkJzdWdUcXBXdGpXS3JCOEp4SjJNZE1jbHNGT2N2RnZadkd2Z2xFVndRRWxOZ2JTX0sydEJ0ZTFhdnRObW1DUW9uMTNLd1VpcmVoVXJBV0tGZ0I3ZXlza09NME9LVkNjbC1pRE1iMWRGWU9B?oc=5",
+      "published": "2026-12-07T02:06:13Z"
+    },
     {
       "title": "US Command Confirms F-16 Was Hit By American Forces In \u2018Incorrect Targeting\u2019",
       "source": "Outlook India",
@@ -80,22 +92,10 @@
       "source": "Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGFQTl9zM1VGWktfa1piZVdDVmlfTGIteDZFOE5vb25RVGFhXy1YcHB0YUdXWFRpNWFUaUw0Ykp5LUZLb20yOEkxbEJLVXAzTmt0QnVrRnQyNHhUX1d4a0g4RUduTmxuajYwOVQ4Nmc5TDVReUpjdTV2SjV0X0FKZmMyRDVVbFpzbDF2dFhGeXJFdVRtdVFtcF85MGlRTFNtODU0VS1XenZYQlhUbWNz?oc=5",
       "published": "2026-12-06T12:10:00Z"
-    },
-    {
-      "title": "\"Fully restored\": MTN releases new update on network services in 11 states",
-      "source": "Legit.ng",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXNRRUd4dGVZcnVVR0VPMjNnb2hoSElxX193QVNBQ3Z1bDlzZnVEb3d1LWJZVDJNNlZqM3lEQm40ZU16NnB3QVdoS3FOYVVqY2N4QjE1NDhQYi1FTXRlZ0d5bFhVd0lSckNoM3d0SFUtMzl4dUtocDlhSmdzTnZJVnYtbU9EcnE2bzBXVDZEbUswYUhw?oc=5",
-      "published": "2026-12-06T11:37:45Z"
-    },
-    {
-      "title": "MuncieToySwap_Bright_Dec.5_2026_-4.jpg",
-      "source": "Ball State Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUXcycWpjQ0NvMUFmQldKTVd4UDFVSXY3Qmt3SWZ5Vk1rUnpNN2FILUczczBDTkdhdUpZcFM2ZzBlV0RyVEdySTloaUpHaXlUcVl6QkFfU0VWYnY3SzJsbkNERXVnU2hoRWJfeW13VnZQcE1nYlYySi12S0hWQ1lUNHpB?oc=5",
-      "published": "2026-12-06T07:24:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T03:17:42Z",
+    "fetched_at": "2026-12-07T04:17:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
