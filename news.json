@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-07T17:17:43Z",
+  "fetched_at": "2026-12-07T18:18:09Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "From JPMorgan to LG: Tracking Global Cyberattacks and Outages",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
+      "published": "2026-12-07T17:34:57Z"
+    },
+    {
+      "title": "OECD warns AI security incidents could disrupt lending and growth",
+      "source": "PRESS Insider",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSVdLeGtRR2dOX0ZMbHJEdWtnelJtVE54RDlEV0dJN2YxSmduU1ZhMzVpaWRzbnNiSmlPVUNUX0F3aE53dkJzODk0US1lZHlhT3otbEhMUmRtUFVQNldsZXN3U0UweDJUZnRTd2s5ZG13TThqWXgyTmVjOXh1djhvWEJB?oc=5",
+      "published": "2026-12-07T17:30:00Z"
+    },
+    {
+      "title": "Microsoft uncovers \u2018zero-day\u2019 vulnerability in its Exchange Server",
+      "source": "Washington Times",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG9ieE8zSVltM3pEbFgwbU5ZZTU5VEpoaFBfdzEtdnp4LS1vOTdDbi1ELXBtRFdiOS04UjJvc3BYYkhqR2p0QTJZT1BFWTkwTW1icFNCZW9iS1MtNTM1U25selRBVm0zQkd4Q0dWMDRmbGhjV2RiVHlxcGZuaUJPYjBLVzhvUFZOWmF2NnFRanlpMU9fMWpTazctQUtDVm5pejYzelUxaU9hQQ?oc=5",
+      "published": "2026-12-07T16:53:49Z"
+    },
     {
       "title": "Microsoft Outage Affected Millions",
       "source": "coyotestudentnews.com",
@@ -20,6 +38,12 @@
       "source": "Insurance Business",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMVpsTmJEem13SG5UekhwVDkzRE9YTHdPTTBVdVVjQjNzZDE0LUN1a2xMOHhrNzJHR1pFNDNVLWUwQXJwUk9LeDR0dWRzcEVwVEhKQVZFWjRkY0VVcTdhWENteEwxRmlEN3k4Y3dWSXdfWjlrSEVGeEdxQzJEM2NVZ2dKc3dpRlhPQk13LXJqZjZkVVBaZWJDaFZ4QXFOWVBqOVAxcklqbFdXTUZvZ0lvVlBYMXRiRVFvaWJRRmxWd3EtRE9aVThZ?oc=5",
       "published": "2026-12-07T16:16:35Z"
+    },
+    {
+      "title": "Planned service disruption: power outage and internet resilience testing (4-6 January 2027)",
+      "source": "Loughborough University",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmRqODdDX2JMaEhJVlNmQVdJWmRZZmJjYUFLT3lOMVpFUTQ5M1h4Rmg4RElPX09fVVVGMkFael9jQzNVRkhZakFtazZ2REpzRFNaR0JXZ0xMNDluXzNaNEtoclNfc2VycWhCTDEtTTlXSGFwbXVBOHFfcFVYRkJNbXpDVEFLUFVzaFE?oc=5",
+      "published": "2026-12-07T15:11:13Z"
     },
     {
       "title": "Landslide, power outage reported in Highlands; residents asked to conserve water",
@@ -52,6 +76,12 @@
       "published": "2026-12-07T11:53:00Z"
     },
     {
+      "title": "Fidelity Bank restores Y'ello Save after outage, introduces new limits",
+      "source": "Graphic Online",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUU1Fdmxtb3JsckZvbTZSWnRFZzdUTjN0cm9QeFlDZG9iRTlYTFctLUs1TERJSmE1UmVfX2N5ZnY2ek53dy1Zck9jTTRGMVdDWkRVbDBzSnFtdXo5aDNxT09jSUVvYVJzUFVPa2wxUEEwOXhkUUd5akdIOFF4aHN6N1paRjVIWFROX2NsaTNFMERZNVFkb2FXSjhfZ2VTOGQyWDJrWXhHcmhaV3dhQUZENFFJLVJaX3ZHSkQ3MXVLRUM?oc=5",
+      "published": "2026-12-07T11:52:06Z"
+    },
+    {
       "title": "\u201cGET DEMECO RYANS OUT OF THE LOCKER ROOM\u201d: Texans Fans Demand Houston HC\u2019s Firing Following 13-10 Loss to Steelers",
       "source": "Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnY0M09tVzZydndTanhBNFUyRWtaQWotZHBQS0JLVFNrakVfcV9JdVlIbm95d05wRmpwX3F2M21EczdTS0NiSkJSeDJPTTNFTFB6V0N0czN1U1Y2YkpyQkNsNXlBOWdqZFNmcnBDT3RLZDc0Mmo2MXd2LXg5Y3A2VEI1SGNYcjdmNUtiUQ?oc=5",
@@ -62,40 +92,10 @@
       "source": "MakeUseOf",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aa2IzNWVqSHIwdnBmZG81VG9GS2VzVDhhSzgxOVNRMVBaYkZsNEJKbGVPeHkzN3ZWOTBLTGdqampSS3cwV3pvckpyQ09QelM3S29DdUE2YkNwOXVNLUxyVHdlU1V1amdubEl1cXJSYUJ3LThRUFBR?oc=5",
       "published": "2026-12-07T11:00:17Z"
-    },
-    {
-      "title": "Weekly Recap: Microsoft capex and leases and Burry's assessment",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzVJcU5TbjRBalNYb0E3UUNDSUJLSXl4aVBPem0wWElaSjNYZUNkTGtiR2Mtd09QOGxwMHRVRmxLTDFrWDROMVlIYmZTMUtJNnJlOU1VUEJDY1RYeGYyMFVRV20zMnVwSTUyN2kzWFFuNmt2VUVselhGNGpVWk90ek5UODZiNy1USGRaVC1mekZVaDVLRjNBdXlQU2NPRnlMcVZKZi0zaGlhV1FVZVlsTmNfZll6TDlLeXQtbkRJS3FsUQ?oc=5",
-      "published": "2026-12-07T11:00:00Z"
-    },
-    {
-      "title": "Y'ello Save is back after weekend outage, but with GH\u00a2500 and GH\u00a25,000 limits",
-      "source": "3News",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wbzhodGdLYnk5bkFKSTdSbUgya3FJamhPNDRYbDNMWTNoRlhwZGVwWWctcVpxYkVLT2NHemNRTFQ0cUtMV2pTRGRPNzY4VGdFVERYNVhCc254Tk4tdWlzZ2paRW5XbnhOU0UtTjlsMllnczg?oc=5",
-      "published": "2026-12-07T09:35:51Z"
-    },
-    {
-      "title": "What went down at the Legal Cheek-ULaw Winter Virtual Vacation Scheme 2026",
-      "source": "Legal Cheek",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2RkUWdob3NEdVozeVFFS2FIYkhxTWNEbV9kM25PZmNBNW50Qy1NSzNhcHJkaTZndjNoOHVfcjJ2MFFrLVBHMUY2Ync0RHF2OUJiOHdNOFlmMDB1TWtJSHZiay1vZURFWWktZC11ZkEydnRHQ2Z5aFhOYURHdktnU1d4dUlYRzJ0aTRfdVdobkhCNEtIYnNGanNGS1doRWhBb01hRG5sV0U4eWVtS2xaeGQ3SXVSb29obGVv?oc=5",
-      "published": "2026-12-07T09:12:55Z"
-    },
-    {
-      "title": "Microsoft outage shows perils of relying on overseas businesses, says Yorkshire expert",
-      "source": "https://www.facilitiesmanagement-now.com/",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPTDVLcHFEeFd4a1lLTEtrV29kN05EMjRwRVI4YWhxazBSTGdpS3hCdWdSSDdkSEF5VUVVWGUtQUhvOERPRVg1OHEyTng3Rlk0d2U3azJBQTV1em84dnZVbDNlSVdnOVZ3TEFqQkFXSWpkTktwZkFjb2hWUGtsdk4yaFpmQTBCMHhFc3R6R3VBRGF2WkVPQ3lydEk1NGdOaWhfY3kwZlgwNXJJNTdHdW1tQzFoamltUDNRa1ctUDhNVkhQeUpNVzJxVzlvcktRTWR1ODBiVGFHTU8tTDFhRmlvREZMVzVDdHFhWHhxNUE1NGp5d0dvY3YzQ01NeHRuVG1WQUswMUhLQ0tfekl1dmxoS1doZ0F3UGFfbUNvemN3bEItSWwyaWVRalFsaWpIQkczMkRXdDZmcTRzOFozWWlua2FlRWJXenhQSTBSa1M0dWVmWDl4ZEl4X3R4ZVdncDlCMUE?oc=5",
-      "published": "2026-12-07T08:56:13Z"
-    },
-    {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdxZFM0Vm9qV3N3ekhhOUpJTXFiaDN1bS1lVFFKazNLZ0kwWmdqSGJkRGVjYVA1TTlZZ0trWVFDVjRhSXZHRGVfeU5ia09XVmpMOEJIWFZiM0J1eEpyVkxGSXh2eTdjazdwYkdIR2pXTE5SV21SRlg3WXpQQ1JpVEE0RFZDeWhuNjdRZWI3WjdYWXpJdXE4cGNSSkNPU1F5SmlLY0ZfTnNGMVhkaVlUN0t30gG3AUFVX3lxTFBpQUJfTUNCUW9rNjNQdDJCSkJCU1pzUmczUFJXaHNYXzZibXZ6V2JRbDFYRmFFeXEzVFlfT0tHU1hHNjIwZnk4bExkRWJEM0dVUm41YzR0N05aYUotd0U3Q2UyczZCZUFtOU03Q3hpRVAyVldYVWFRTE10dzlRZDBGTnNjT0E4cEtwRUdhNFFuSV92alpWRlRJdVNkeThBX1VncnhfVzJsM2dfaE5HSXFnck8tOXdGdw?oc=5",
-      "published": "2026-12-07T08:30:41Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T17:17:43Z",
+    "fetched_at": "2026-12-07T18:18:09Z",
     "items": [],
     "debug": {
       "bytes": 498,
