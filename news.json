@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-07T18:18:09Z",
+  "fetched_at": "2026-12-07T20:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Vertech urges manual backups after Microsoft outage",
+      "source": "IT Brief New Zealand",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
+      "published": "2026-12-07T20:00:00Z"
+    },
+    {
+      "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2pMa25IczBLSmZGR1Rmajk5di1GbTlWLVpsbXBPTm9HcFN1dXd0TmV1RE5kWlloQ3ZtbXIwcWpoRnlVLTlvaWlkZTc4bnIyclRrbng5aEhmRllUbVNRQnBpTVphVEZHSWxNSjBMRkNtNWdYX3hkOVN2czRIS1JuS1pCQWd3RGhvVDdhQUZTY0VaNnFoMFlZSXdmOA?oc=5",
+      "published": "2026-12-07T18:05:57Z"
+    },
     {
       "title": "From JPMorgan to LG: Tracking Global Cyberattacks and Outages",
       "source": "Bloomberg",
@@ -40,16 +52,22 @@
       "published": "2026-12-07T16:16:35Z"
     },
     {
+      "title": "Microsoft Outlook is down and not working for some users",
+      "source": "Windows Report",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV21GM21CLWdRLS1Yc1BPampoajhfTFljUTRMOGxPOFItSFNfcnNydGREYnBqbmR6X2JQdnhDbmVsVTJydjllQlRxb041dDF2TGtiR0FTQ0tHWXplZ2xlQ2JTWU41NWlrT1RWamxSWG9Rb2IwclRwM2hlcUhRZnMxWnlvSEl2OWpNWjhr?oc=5",
+      "published": "2026-12-07T16:14:11Z"
+    },
+    {
       "title": "Planned service disruption: power outage and internet resilience testing (4-6 January 2027)",
       "source": "Loughborough University",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmRqODdDX2JMaEhJVlNmQVdJWmRZZmJjYUFLT3lOMVpFUTQ5M1h4Rmg4RElPX09fVVVGMkFael9jQzNVRkhZakFtazZ2REpzRFNaR0JXZ0xMNDluXzNaNEtoclNfc2VycWhCTDEtTTlXSGFwbXVBOHFfcFVYRkJNbXpDVEFLUFVzaFE?oc=5",
       "published": "2026-12-07T15:11:13Z"
     },
     {
-      "title": "Landslide, power outage reported in Highlands; residents asked to conserve water",
-      "source": "FOX Carolina News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTM2bnp0a2lIeE9seXF3ODEwakNxbndpbXVTVnlRaWJYMEZBdEhpN3BYNEFPRGRFQXFMVWVPZmZtNDlpVGRzcWNXVmcxcUR6NHBRa1dQVTFEUlFhOGpqaFRoTTlCajA4cVFPNEw0YzlRLW5Fd2JSWWNIZ0lpd3RhanVHc3Q0NEhDd2tKSzFRZ2pCQ1JPaFA0RWJrTWxJbzdUR2V6bVRva2FXNDE2dGh6OHJR?oc=5",
-      "published": "2026-12-07T14:25:00Z"
+      "title": "Standard Chartered Restores Mobile Banking, Internet Banking Still Down",
+      "source": "SQ Magazine",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PSm9UdHFGb3g0WThBS0k0bElQWVhBbjZSZUVCX2QwaEV4bXFNNU1xRVBjOW5kY0FKdy1BWl9JOVNLbEEyUXhBdVdETExqVUdvbkFmYjdfakRyMmt3MlhDRmZDZjJXd2oxbExpX2Z3N3owdVk3?oc=5",
+      "published": "2026-12-07T13:18:36Z"
     },
     {
       "title": "Should Canada Post Deliver the Digital Mail?",
@@ -70,32 +88,14 @@
       "published": "2026-12-07T11:56:00Z"
     },
     {
-      "title": "Stray cat is hoping for a brighter \u2018Outlook\u2019 after being taken in by centre",
-      "source": "Lynn News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQXRxb1AyZUZnZDNudGdKNkR6RDM5dmpGamxtX3RkajVGbThaVExqazFETG1aMjU5VGh0N3dFTXNHZktoQVlTT3BJd3ptcmxrV2FEWXh0YTduMlF5ZkFZTVZEckQxcDA5MjhsY3RWQzVJcE5zQ05sM0FGdTU3MmFxUlQ4RDFqSUhCV3Jz?oc=5",
-      "published": "2026-12-07T11:53:00Z"
-    },
-    {
-      "title": "Fidelity Bank restores Y'ello Save after outage, introduces new limits",
-      "source": "Graphic Online",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUU1Fdmxtb3JsckZvbTZSWnRFZzdUTjN0cm9QeFlDZG9iRTlYTFctLUs1TERJSmE1UmVfX2N5ZnY2ek53dy1Zck9jTTRGMVdDWkRVbDBzSnFtdXo5aDNxT09jSUVvYVJzUFVPa2wxUEEwOXhkUUd5akdIOFF4aHN6N1paRjVIWFROX2NsaTNFMERZNVFkb2FXSjhfZ2VTOGQyWDJrWXhHcmhaV3dhQUZENFFJLVJaX3ZHSkQ3MXVLRUM?oc=5",
-      "published": "2026-12-07T11:52:06Z"
-    },
-    {
       "title": "\u201cGET DEMECO RYANS OUT OF THE LOCKER ROOM\u201d: Texans Fans Demand Houston HC\u2019s Firing Following 13-10 Loss to Steelers",
       "source": "Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnY0M09tVzZydndTanhBNFUyRWtaQWotZHBQS0JLVFNrakVfcV9JdVlIbm95d05wRmpwX3F2M21EczdTS0NiSkJSeDJPTTNFTFB6V0N0czN1U1Y2YkpyQkNsNXlBOWdqZFNmcnBDT3RLZDc0Mmo2MXd2LXg5Y3A2VEI1SGNYcjdmNUtiUQ?oc=5",
       "published": "2026-12-07T11:29:47Z"
-    },
-    {
-      "title": "Microsoft's outage exposed how much I depend on its cloud, so I built offline backups with these tools",
-      "source": "MakeUseOf",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aa2IzNWVqSHIwdnBmZG81VG9GS2VzVDhhSzgxOVNRMVBaYkZsNEJKbGVPeHkzN3ZWOTBLTGdqampSS3cwV3pvckpyQ09QelM3S29DdUE2YkNwOXVNLUxyVHdlU1V1amdubEl1cXJSYUJ3LThRUFBR?oc=5",
-      "published": "2026-12-07T11:00:17Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T18:18:09Z",
+    "fetched_at": "2026-12-07T20:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
