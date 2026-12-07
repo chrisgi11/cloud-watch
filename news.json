@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-07T11:56:35Z",
+  "fetched_at": "2026-12-07T12:18:16Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Stock Falls 19% on OpenAI Growth Concerns",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVJkR0Q5MEQtRmZGN0pxdUIzYnhRNjhRUnplS2djc2ItZGUtaU55bkJPaDVtZDFTOC03RHdmVG83TjhiUmx5Zkk4bWE5ak5wUUhQX3VIS0xLQ1ItZ09vWC1vRUhGVmI0R2F3ZlFza2NXZ1dGRm8wOUI2QWtGcTJJV08xWDZPMVdHd0o1OHAybw?oc=5",
+      "published": "2026-12-07T11:56:00Z"
+    },
+    {
+      "title": "\u201cGET DEMECO RYANS OUT OF THE LOCKER ROOM\u201d: Texans Fans Demand Houston HC\u2019s Firing Following 13-10 Loss to Steelers",
+      "source": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnY0M09tVzZydndTanhBNFUyRWtaQWotZHBQS0JLVFNrakVfcV9JdVlIbm95d05wRmpwX3F2M21EczdTS0NiSkJSeDJPTTNFTFB6V0N0czN1U1Y2YkpyQkNsNXlBOWdqZFNmcnBDT3RLZDc0Mmo2MXd2LXg5Y3A2VEI1SGNYcjdmNUtiUQ?oc=5",
+      "published": "2026-12-07T11:29:47Z"
+    },
     {
       "title": "Microsoft's outage exposed how much I depend on its cloud, so I built offline backups with these tools",
       "source": "MakeUseOf",
@@ -19,7 +31,7 @@
       "title": "What went down at the Legal Cheek-ULaw Winter Virtual Vacation Scheme 2026",
       "source": "Legal Cheek",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2RkUWdob3NEdVozeVFFS2FIYkhxTWNEbV9kM25PZmNBNW50Qy1NSzNhcHJkaTZndjNoOHVfcjJ2MFFrLVBHMUY2Ync0RHF2OUJiOHdNOFlmMDB1TWtJSHZiay1vZURFWWktZC11ZkEydnRHQ2Z5aFhOYURHdktnU1d4dUlYRzJ0aTRfdVdobkhCNEtIYnNGanNGS1doRWhBb01hRG5sV0U4eWVtS2xaeGQ3SXVSb29obGVv?oc=5",
-      "published": "2026-12-07T09:13:14Z"
+      "published": "2026-12-07T09:12:55Z"
     },
     {
       "title": "Microsoft outage shows perils of relying on overseas businesses, says Yorkshire expert",
@@ -80,22 +92,10 @@
       "source": "AsiaOne",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVYtakhPZFBpZkhHNVZBMGY1ZG1GS2Exa3VkWUlBNWNnelhKeUZFNUhZWFlia1ZVRVo2bWI5YzNXVll5RDZSYkVBQTc0WEtwWnM2cXBEbGxVSHJla1hqZnZBZTB0Z0xoc0VlY0FEM2p0QWpPWk5KeXM1R1B5aTlMRkJmbFFxM1V3aktaTQ?oc=5",
       "published": "2026-12-07T00:27:09Z"
-    },
-    {
-      "title": "When the Cloud Fails, Who Governs?",
-      "source": "International Policy Digest",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfcVhiNFRyU3hoQlliV1BYeTREcnZKSWszeGR1QjlONkI3MzBTdENjeEk2THlrVlM0T0R1X3hrNWtrOW82YUJ3c0JJekxVMnNaUG5Ha1pQbzIyQldFYi00Y3VjaTcySjVaOTJfN2p3?oc=5",
-      "published": "2026-12-06T23:03:39Z"
-    },
-    {
-      "title": "Star RB Gibbs and All-Pro OT Sewell go down for Lions, Falcons QB Penix also injured",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZW9PRnRZWHRLWVRaZHNUU0NjTTZzTndrRy1DeFhiZExvSG1yLWd0QVZJeWtmaUVpalp0Y2JtUHhScU93eXIwbGJjWnNHTlRJSjAyQ2l0NkdCTUNKQXQ1cVhoSWVVc1FmT21XR0ZFaUk3X0E3SlJPWXJlQ2NBZnJ2R3pSd3E4dUk1NE00eVRJSU1qQdIBlwFBVV95cUxQcE1tdC1id3BnQWtBUHJwLWNNX0FUcVRiRXZlenpoS1RyeEVCd3ROeWxuMDAwR0REeWg0LTVhMmRWckpZc1ZYaVp2bHlnaFpvRmRJeTRZOXlNMDAwVXZ4cXU1VFBXcERyQW82WnRJYzI2LURPZ3dBbEl3cU1IUmw1eW9DaWpVcngzQW5naUR0NlRxQ3VobDVV?oc=5",
-      "published": "2026-12-06T22:37:44Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T11:56:35Z",
+    "fetched_at": "2026-12-07T12:18:16Z",
     "items": [],
     "debug": {
       "bytes": 498,
