@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-07T13:18:09Z",
+  "fetched_at": "2026-12-07T15:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Landslide, power outage reported in Highlands; residents asked to conserve water",
+      "source": "FOX Carolina News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTM2bnp0a2lIeE9seXF3ODEwakNxbndpbXVTVnlRaWJYMEZBdEhpN3BYNEFPRGRFQXFMVWVPZmZtNDlpVGRzcWNXVmcxcUR6NHBRa1dQVTFEUlFhOGpqaFRoTTlCajA4cVFPNEw0YzlRLW5Fd2JSWWNIZ0lpd3RhanVHc3Q0NEhDd2tKSzFRZ2pCQ1JPaFA0RWJrTWxJbzdUR2V6bVRva2FXNDE2dGh6OHJR?oc=5",
+      "published": "2026-12-07T14:25:00Z"
+    },
     {
       "title": "Should Canada Post Deliver the Digital Mail?",
       "source": "Canadian Shield Institute",
@@ -86,16 +92,10 @@
       "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cWVjVGdJc1l3ajdpcXVHUkU2SmJVdFZYUHV3bEhRUkNGVHVWb1JDczlkNkh5R21ZX0hNX1hxMnBRRm95VmpBUWxkaDBvbWZyTWxaUEJHQnVpSnQ4dmdBNWxTYVVJM1ZlNmJsaUdoUWdmX1BSOGZVanVpUQ?oc=5",
       "published": "2026-12-07T06:49:04Z"
-    },
-    {
-      "title": "Nicholas P. Lorizio: New Hampshire is winning the move north. Now we have to secure it",
-      "source": "New Hampshire Union Leader",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0Y2NXNhRjNIazJXbTVCWVZCcTR4MEZWSVBLOVowMHV1X3ZGS0lVN2l6aWt0OXcwQ1pyUFJ1VFBKbU1GUXlMR3pZSlBEbmZSaFVLRVRQeWkxOUVhenpCdlpGY0d4aEZtWUVOc2lFdzFrSzVucHYtMGk0U21Kei1laXgyMzBfUzlRX2lKcDNDcS1HS1hIWTBVV2xDUkZ1WXUyckJYcF81LTVST01tRG5iaWdwLTIzczBhTktKZlFGRnBUcHNu?oc=5",
-      "published": "2026-12-07T05:01:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T14:17:40Z",
+    "fetched_at": "2026-12-07T15:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
