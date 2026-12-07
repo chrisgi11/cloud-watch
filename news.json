@@ -1,19 +1,37 @@
 {
-  "fetched_at": "2026-12-07T08:17:53Z",
+  "fetched_at": "2026-12-07T09:17:54Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "What went down at the Legal Cheek-ULaw Winter Virtual Vacation Scheme 2026",
+      "source": "Legal Cheek",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2RkUWdob3NEdVozeVFFS2FIYkhxTWNEbV9kM25PZmNBNW50Qy1NSzNhcHJkaTZndjNoOHVfcjJ2MFFrLVBHMUY2Ync0RHF2OUJiOHdNOFlmMDB1TWtJSHZiay1vZURFWWktZC11ZkEydnRHQ2Z5aFhOYURHdktnU1d4dUlYRzJ0aTRfdVdobkhCNEtIYnNGanNGS1doRWhBb01hRG5sV0U4eWVtS2xaeGQ3SXVSb29obGVv?oc=5",
+      "published": "2026-12-07T09:13:14Z"
+    },
+    {
+      "title": "Microsoft outage shows perils of relying on overseas businesses, says Yorkshire expert",
+      "source": "https://www.facilitiesmanagement-now.com/",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPTDVLcHFEeFd4a1lLTEtrV29kN05EMjRwRVI4YWhxazBSTGdpS3hCdWdSSDdkSEF5VUVVWGUtQUhvOERPRVg1OHEyTng3Rlk0d2U3azJBQTV1em84dnZVbDNlSVdnOVZ3TEFqQkFXSWpkTktwZkFjb2hWUGtsdk4yaFpmQTBCMHhFc3R6R3VBRGF2WkVPQ3lydEk1NGdOaWhfY3kwZlgwNXJJNTdHdW1tQzFoamltUDNRa1ctUDhNVkhQeUpNVzJxVzlvcktRTWR1ODBiVGFHTU8tTDFhRmlvREZMVzVDdHFhWHhxNUE1NGp5d0dvY3YzQ01NeHRuVG1WQUswMUhLQ0tfekl1dmxoS1doZ0F3UGFfbUNvemN3bEItSWwyaWVRalFsaWpIQkczMkRXdDZmcTRzOFozWWlua2FlRWJXenhQSTBSa1M0dWVmWDl4ZEl4X3R4ZVdncDlCMUE?oc=5",
+      "published": "2026-12-07T08:56:13Z"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "source": "BleepingComputer",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdxZFM0Vm9qV3N3ekhhOUpJTXFiaDN1bS1lVFFKazNLZ0kwWmdqSGJkRGVjYVA1TTlZZ0trWVFDVjRhSXZHRGVfeU5ia09XVmpMOEJIWFZiM0J1eEpyVkxGSXh2eTdjazdwYkdIR2pXTE5SV21SRlg3WXpQQ1JpVEE0RFZDeWhuNjdRZWI3WjdYWXpJdXE4cGNSSkNPU1F5SmlLY0ZfTnNGMVhkaVlUN0t30gG3AUFVX3lxTFBpQUJfTUNCUW9rNjNQdDJCSkJCU1pzUmczUFJXaHNYXzZibXZ6V2JRbDFYRmFFeXEzVFlfT0tHU1hHNjIwZnk4bExkRWJEM0dVUm41YzR0N05aYUotd0U3Q2UyczZCZUFtOU03Q3hpRVAyVldYVWFRTE10dzlRZDBGTnNjT0E4cEtwRUdhNFFuSV92alpWRlRJdVNkeThBX1VncnhfVzJsM2dfaE5HSXFnck8tOXdGdw?oc=5",
+      "published": "2026-12-07T08:30:41Z"
+    },
+    {
+      "title": "Anthropic Investigates Major Outage Affecting Claude Services",
+      "source": "TOKENPOST",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZ3c2ZE1jNzl3c2pXbnpDRjVKT01XX2VwR2VvWHA1Z2lpOWg3X2NucTZKblJFYnhNTGpfMUxJWEZkMWNqZ19IU0k4cmNtZllFZGVNWU4xYlJwUlk?oc=5",
+      "published": "2026-12-07T07:48:25Z"
+    },
     {
       "title": "\"Could Relying Only on Your Main Bank Spell Trouble?\"... UK Turns to 'Backup Accounts' Amid Cyberattack Fears",
       "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cWVjVGdJc1l3ajdpcXVHUkU2SmJVdFZYUHV3bEhRUkNGVHVWb1JDczlkNkh5R21ZX0hNX1hxMnBRRm95VmpBUWxkaDBvbWZyTWxaUEJHQnVpSnQ4dmdBNWxTYVVJM1ZlNmJsaUdoUWdmX1BSOGZVanVpUQ?oc=5",
       "published": "2026-12-07T06:49:04Z"
-    },
-    {
-      "title": "Microsoft outage shows perils of relying on overseas businesses, says Yorkshire expert",
-      "source": "Yorkshire Post",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUJ4UXJ5YXg1V3hsSEZsQXJUU0ExZU9EYmZENkxSS3I4Wlk2eXphbE80cjN1b1ktMmdtT3YtYmJzMjFSaUZETHZWRUR5OTFkWmNid1FCcWJSc1pJaFAzZ05rWHowZzB5Q1BuRENlYUNkVmEzdzNzeGxBR3AyNzhzRVdGeHpvSTBkSkhRaWl3YkNLbHIyN2NDTmw0V3RQOURDV280MDVsbG9yMXhndVo2VnJZSHRWNHZlNW85MjdWUGhDRXhCcjlJTUtsbnU3YXM?oc=5",
-      "published": "2026-12-07T06:00:00Z"
     },
     {
       "title": "Nicholas P. Lorizio: New Hampshire is winning the move north. Now we have to secure it",
@@ -74,28 +92,10 @@
       "source": "Upper Michigan's Source",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFlPQWZ3NjJ5ZU5ZWnhlODJ3eEd0bkY4dDEwdVVFcVItRGJXRzA5aDFwUFJmWlV6cTNuTnRyUllibHVCX0g0T25CbW8yWWF2MTdfemNETnlwUTY0Z2RNanlkRjdwSFdoTFhSRVFYRGFWS1BjTXBDUHJlZ19WQ3ByeVVKanNqWlVGLWdTUGlabUlXTmxfbGd3NlF1Y1JFN0VFWmRyOTlVczZTa2wxWENyNlQ2LXpNTy1GM2V6bjBHVDktMlJuSlNHaVkyQlBXS2hzdnNR0gHnAUFVX3lxTE9sdHQ1ajEweVdJbGF6a0stRFloVloxSGRRSnY0ZklzaVNVY2c3U0dJRVhsSkdKbzVqSjZrMkJwaEFmX0cwb1dETEViaVk3Y3p1dkw3SzB4bnN0cVhxSTdyZVZtaXBQQ3FoMTVfc3JUejhDX3cxQ2VfM0dhcFZfMWduR2otRTR0TkN2M0ZDUjQtRTdiVWVuczhiaU8zR1lfcUpRbTdvWDQ0TUpsRHBzU0ljLVNnQ1N6NWIyY0E0TzhJWmxaRy1iM0pSMXh4SUVjUEZNazlSQ3JhV1NtcXBneWtWYWEycm1hWQ?oc=5",
       "published": "2026-12-06T21:05:00Z"
-    },
-    {
-      "title": "Principal Financial: All systems down after security incident",
-      "source": "SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnRxaWVBMlpCQ202bU5HUno0VFNSLXdQeG5MRVZYcE15dHNENnF3WGlMR0duLU9qaFNGNEUyQ2RBRkdiVzNYeVNrS0tyVkQ2U3lqcFdOVnF5cnU1bUFHUGsyZlZZRm9KNFZ3QVRudFRPSVdaejQ1QkdLWl9PQUh4Tg?oc=5",
-      "published": "2026-12-06T21:04:12Z"
-    },
-    {
-      "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here\u2019s Why COST Bulls Are Excited.",
-      "source": "Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWROT1B4aFAzWmJEbXFfWmdCRWMxUmlxeFFyQ1VPcjFzbzg0aGhxNHVycmViODRkTFRuaGRyeW9uV0Y3MGlOSHd4eVE3U2V4R3N5bUNpejJMZUFub2dTZG4zckVVUFVDd2M5NDFySngxQjNhOGRpSU0wSFZXWVhJR005R29VRnlYT1ZpekRNSW5CYmFxakk1RXFYdUlkZWctN3R4ZC13WjBTSmw3dUJfM0RKUVZSLTVXY1c0dzFoeGxjWXlxYVd3V1BnNVVMYkE?oc=5",
-      "published": "2026-12-06T19:30:02Z"
-    },
-    {
-      "title": "Iowa State University power outage delays Cyclone women's game",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1drdWtNT1VoeUR1T2doS2had2VyeUFzeG82RWt2X0NiQUJYaGJCVVdyTnVwekpQa25nLWFJSmZ5RXdIeXd0NEZnb0N0bF9ZU3NCU19LenlYcjduNGtJdFJkLThZeE80emd6TlJQdkV3ZTNZZmhQc0pJbDNreUlFeTRpUFhwclF3UUtrNnRMWmdGZUt4a1YxMXBXZ2ZOMGFEcXdRYnMzZW1jSnFHYlE?oc=5",
-      "published": "2026-12-06T19:29:36Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T08:17:53Z",
+    "fetched_at": "2026-12-07T09:17:55Z",
     "items": [],
     "debug": {
       "bytes": 498,
