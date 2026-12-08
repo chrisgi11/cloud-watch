@@ -1,19 +1,13 @@
 {
-  "fetched_at": "2026-12-08T01:43:59Z",
+  "fetched_at": "2026-12-08T02:17:42Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Lions RB Jahmyr Gibbs Headlines Week 13 Fantasy Football Injury Updates",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZk5iOHF5WGtLNEtDNS04clRscUc0azEyLUctWHlwLTF6dWhvam5peWdzQVBUcXNkdjB0dEJzVjBOOXVoX2tyUzlxRVFYUnlQRGNPRDlMem9DLVRBZGVmUW1BajNONDV4dVJINzJ4MnY3WHI2VkZZMEJ2bGtQdnNaam8zNmI5V0tMR3pSUUQ0TTR0WVFObEJLN29UdUlSaHliOTFpTjhEWnUybXpYVjhTS0l3?oc=5",
-      "published": "2026-12-08T00:36:48Z"
-    },
-    {
       "title": "Human Rights Groups Accuse Microsoft of Facilitating Israeli Apartheid",
       "source": "Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVVhZ1NCaS0tSTFWVXFDWm5wczd4X3hVNm5ocmlVbEJqb3NUS05FX0hwU1N1TnpyektUZUZXdHV6ekhLVmwxYkZZWVVncEpfTW5OUlY0NFdKNURGbG9GRTA0bE5zNTJ0TmNQVENZZlk3ZU1WdDRNa1hOV2VUNVRDbmUya1hlQU1kYTR4d2pvMjVfYmNUQm1sUDZoLUltZ3dZcDA3em13?oc=5",
-      "published": "2026-12-07T23:23:31Z"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFFqUEpKNlN5UVhFc2RhbURnTmZXTklRRGxSbXdYakJmdk5NUUhCbjU0R0VNOHRoal9NcldSdlhCajE1Rl9mRUVMS1d6eVZEX2tYX05yN2tBMmpyNy1DVWFheVBDd1lRbHFNLU4yb0traDNOempURlROUDhRV0RFdm5FWGVrVXVoT0VfU3ZGcWc2V1JRQ1hJaThJZlJMZExBVG1xaw?oc=5",
+      "published": "2026-12-07T23:28:33Z"
     },
     {
       "title": "Outage knocks out Legistar, the city of Oakland\u2019s online governance platform",
@@ -47,8 +41,8 @@
     },
     {
       "title": "Vertech urges manual backups after Microsoft outage",
-      "source": "SecurityBrief New Zealand",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2Zsd0x3YnRhYlBoRFNoMklGTU5uWmRUMFhQb2Fzb1NrR2Rzc19pUDV5QzBYY1VlTlAxSnd3TzB2REhWTVByNGRoRmxheWV5S3lFR3IzM2N4SDBpSVpOYl9rRDN2cGdKTzN1dUl5aU1uVjlYQ1d0clpob0lYLXlsQTBfWXlMTkd2WDNSTzdR?oc=5",
+      "source": "IT Brief New Zealand",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
       "published": "2026-12-07T20:00:00Z"
     },
     {
@@ -92,10 +86,16 @@
       "source": "Coyote Student News",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUV4R0JFWXFjVHVYSVktMm9Td0htX0tMRHY1WEwwT05TWkxRZHhmTUxOOUFhdFFlbGpkRjVGbm5WdGhNUGJrRy1mZW9MSkZ1OUZGTFQ0RnF3NURJRmFDSm5KekxHTHdWVl8xYkltb3FYNWpSOHhmc2lZV2RhNG9OODN3?oc=5",
       "published": "2026-12-07T16:40:25Z"
+    },
+    {
+      "title": "Cyber Policies May Leave Cloud Outage Losses Uncovered",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRG12akpvanVTQ29UVkFoeTN6NVdqa1pWS3VsLTVBbGZZeE4tMWN5TV82YUN1R2ZQS3VyZE1ZZlJ3QjB4NDEyVDFqaWNEZi1LcGdadm5xRXpmWVZZcVRTN0I1ZldVdHVVdmlfd0tLaEZ6akZoUExvMUFKQVdNcWZpYm5iUXFvM1df?oc=5",
+      "published": "2026-12-07T16:28:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T01:43:59Z",
+    "fetched_at": "2026-12-08T02:17:42Z",
     "items": [],
     "debug": {
       "bytes": 498,
