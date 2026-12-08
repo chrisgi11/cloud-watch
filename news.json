@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-08T18:18:02Z",
+  "fetched_at": "2026-12-08T19:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Lessons From the Outlook Outage & Beyond",
+      "source": "Dark Reading",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0Ffa2tQOUVuS0JEbWhFNnU5VGs5MnZEeHNZbFBQaHd4OGg2aFFYS2ZIdm9kd0JsUTVIaUVWNTJ1VFl1ei1hM29vZHRQWmtCZVZjNHdFcnlTd0hLdE5PNS1GSWR3YWIzNjFnb2o3WU44MENFTXU4WWd6MlBDeVUtc2poVnZKbl9rWElCMkNENlkxay1M?oc=5",
+      "published": "2026-12-08T18:39:24Z"
+    },
     {
       "title": "Microsoft To Do Shutdown: What Home Users Should Do Now",
       "source": "DigitBin",
@@ -10,10 +16,10 @@
       "published": "2026-12-08T17:56:18Z"
     },
     {
-      "title": "Microsoft President: AI 'Slipping Beyond Our Control'",
-      "source": "The Tech Buzz",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2VBMWdZWElMNnlpeGduZFQ2VmxZZGgyY3ppcThTYktOYk1SWXRuUGZKcnBMeHhZdUszdXY3bGxneWRXNC0wLTVkMlhCS19sRnhMYVhGc0NRd3dHaWxFb1J1YWVQbGRYTVgzdkg3SDhsbFRHRnJEREthZ0Rack5MeWtaeHV0dm5tcVc0?oc=5",
-      "published": "2026-12-08T16:02:50Z"
+      "title": "Amazon, Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules",
+      "source": "The Express Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnlkOVhLSGhMdzRyaWJ3eGYxVEJjTTBzQjZobVRWczdHbnlRU2R6TXFhdTRPNUFYVmtENFFHdFRYaFljS3VGd3R2UHhUd3RoSENUcjdmZmNoSTNPYTg5YWc3UmVadDR3ZzZxYzFuOUJqR0RHZ3RzdHM5M1dLeEVROU5BdFgxd1lFaU1qeWM2dmNJZlJUQkVRZWQ3S21TVkE4eUFuRGRqTkRMUdIBsgFBVV95cUxOc2x5WmY2MFdMUTBpUU9HX19YRVhkQkdpbWZVTkNIYXNGbFlZTXdUTGowNS1HZHBsUFRDR0x6bzVoZGo2Q05pT29sR0NOWXlxRzZGR1U2RkRkeW9KS0lnLWtyMktLc2FDcFR5MlJLbi03X25FQk5wZGpCaFRVSDYza1NrWnFTOFdPMkVuX3IxcVZJbWx6M0RReGw0aVFJQUktamo5RXl5aV9MdDlSbFNxUGVR?oc=5",
+      "published": "2026-12-08T15:42:10Z"
     },
     {
       "title": "Automation and Hardening Lead Five-Year Distribution Grid Investment Outlook, Survey Finds",
@@ -65,37 +71,31 @@
     },
     {
       "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
       "published": "2026-12-08T12:30:53Z"
     },
     {
+      "title": "Microsoft battling major Outlook outage",
+      "source": "www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
+      "published": "2026-12-08T12:29:27Z"
+    },
+    {
       "title": "Amazon and Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules",
-      "source": "Irish Examiner",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lVThwTlFid2QzWWstS2l3WFpEOEV5TEpWTy02RjJuanV6MWF4bzFhZnowWEZ6MVVfRVlKbFpJVDVodlhQb2YyeHlQSlN6Vm90aHZuaVRXT1RMQm1xaFB3M0NsdS0?oc=5",
-      "published": "2026-12-08T12:02:00Z"
+      "source": "BreakingNews.ie",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVNETHZNTFBFUWxyV0JHOEhqUjQ3S0wzSEdVMVhpejRFWGxFQTBGMGFmSmlLVWNkdk1jSV8ySXEwejhvT0ZIMmtwNDhreGxPXzk3Z3RqN3AzNFBJZmtVZDdYRXdyMm9LTEhzSi03bl9yS0RTYnVNUTVZeW5WRnFRdnRRT3B4bmlmNHNlRDB5Ujh2R2xJSGZ1UWJYNzlqWC1sZkdhaVFQajF6WTN5bmtHd19keV9xczRVRnNDbXd5LTc?oc=5",
+      "published": "2026-12-08T12:05:37Z"
     },
     {
       "title": "Video interview: LogicMonitor's John Grosshans on autonomous IT, outage blast radius and keeping a human in the loop",
       "source": "iTWire",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzc3WlNBU2hYYlhhVzhxLTVrUzJ0RmVTMnRUaFhSTlo1YnZsSkRZeG5fdFgtcHpQZ0ZPSDRWUXdtQ3kwdFpnOG1yb2w1TzdmeHMzbGg3anBwNGRHQkpCay1fYjBVTVJVLVFWNFlwQlYzcEloYTJjeV9GYUpxV0lyXzBYT1V6b3A3bzNsaldLVFhhSWtpTlUzcTZHcHM4aHRIYVJiWkY5UDZ2WG81Z0lwTEdUZ1VQUi13Yy03emhIdmFyMWdkODROSEY3ZkxWVmlpV3E1WV9FaHVtXzJ5aFo1eGdsMnZLUWxVanc?oc=5",
       "published": "2026-12-08T11:34:05Z"
-    },
-    {
-      "title": "After the Microsoft outage: Are you prepared for mortgage advice in 2027?",
-      "source": "Financial Reporter",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWIyT3FRZHFGY3N4QXZxZDc2eVhoenVndnp2Zm5uZnlxcm1aUmhCc2lCWEFJcV8xVUNCSEh1Q3hzSXYydWFvVFFLdU56cy1DYlBYbVhPNzdGbEJoTmVpWlJDOGFWWEtwempGS3JKVzItcVFfWC0xcjBaWTctSER3a0dTWno5R3hvMVRBbXVKX1gyY1N4VFJUWGRxN1pRWlkzSE11Q00zMGdYcmw3VlRtWnlXVmhwVW5BbVV0cw?oc=5",
-      "published": "2026-12-08T11:00:49Z"
-    },
-    {
-      "title": "AT&T Outage Today: 416 NC Outages, Cause Unconfirmed",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmpMX016YUxBa0ZfdDUwOVhZbG5ZWHhQOHJ5RHZCUHRXSDRjeS1USjdlUHFHLW9USVBQOFpZMmxxZlkyc3NVRHVLTTlSSGZOWUZVZHVCRmRHREZhU01xVmZaYTJjTlVva2RaSUoxSlhPbWt0d0sySUV6a2NqYnJ3WjlYUVlYMVZHSnJjd19yV3g?oc=5",
-      "published": "2026-12-08T09:47:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T18:18:02Z",
+    "fetched_at": "2026-12-08T19:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
