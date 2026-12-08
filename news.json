@@ -1,8 +1,32 @@
 {
-  "fetched_at": "2026-12-08T10:17:51Z",
+  "fetched_at": "2026-12-08T12:17:40Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Amazon and Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules",
+      "source": "Irish Examiner",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lVThwTlFid2QzWWstS2l3WFpEOEV5TEpWTy02RjJuanV6MWF4bzFhZnowWEZ6MVVfRVlKbFpJVDVodlhQb2YyeHlQSlN6Vm90aHZuaVRXT1RMQm1xaFB3M0NsdS0?oc=5",
+      "published": "2026-12-08T12:02:00Z"
+    },
+    {
+      "title": "Video interview: LogicMonitor's John Grosshans on autonomous IT, outage blast radius and keeping a human in the loop",
+      "source": "iTWire",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzc3WlNBU2hYYlhhVzhxLTVrUzJ0RmVTMnRUaFhSTlo1YnZsSkRZeG5fdFgtcHpQZ0ZPSDRWUXdtQ3kwdFpnOG1yb2w1TzdmeHMzbGg3anBwNGRHQkpCay1fYjBVTVJVLVFWNFlwQlYzcEloYTJjeV9GYUpxV0lyXzBYT1V6b3A3bzNsaldLVFhhSWtpTlUzcTZHcHM4aHRIYVJiWkY5UDZ2WG81Z0lwTEdUZ1VQUi13Yy03emhIdmFyMWdkODROSEY3ZkxWVmlpV3E1WV9FaHVtXzJ5aFo1eGdsMnZLUWxVanc?oc=5",
+      "published": "2026-12-08T11:34:05Z"
+    },
+    {
+      "title": "After the Microsoft outage: Are you prepared for mortgage advice in 2027?",
+      "source": "Financial Reporter",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWIyT3FRZHFGY3N4QXZxZDc2eVhoenVndnp2Zm5uZnlxcm1aUmhCc2lCWEFJcV8xVUNCSEh1Q3hzSXYydWFvVFFLdU56cy1DYlBYbVhPNzdGbEJoTmVpWlJDOGFWWEtwempGS3JKVzItcVFfWC0xcjBaWTctSER3a0dTWno5R3hvMVRBbXVKX1gyY1N4VFJUWGRxN1pRWlkzSE11Q00zMGdYcmw3VlRtWnlXVmhwVW5BbVV0cw?oc=5",
+      "published": "2026-12-08T11:00:49Z"
+    },
+    {
+      "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
+      "published": "2026-12-08T10:17:04Z"
+    },
     {
       "title": "AT&T Outage Today: 416 NC Outages, Cause Unconfirmed",
       "source": "shattered.io",
@@ -10,15 +34,27 @@
       "published": "2026-12-08T09:47:35Z"
     },
     {
-      "title": "From JPMorgan to LG: Tracking Cyberattacks and Outages",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
-      "published": "2026-12-08T08:47:47Z"
+      "title": "Equipment outage in Atlanta causes over 1,600 Delta flight delays",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWRfMUlqa2NON3pHbWVBT3NuRDBNajZQYklJRlBlNTdrT2J6cGpxWU5FODBmU29sSnJ5QlhpaVRJY3dpSFN6dEVCcVlVWTVkcWVfSU5XS1l2MWNfUXl0ckZObS11ckVhV0Rsb0ZGcXBHN0NmZ2MxbUxRNmlZRHNfbW9XYkJUZFpmaXMxbDBadWRFRnJHajNCc2hSSDZkaVnSAaQBQVVfeXFMTXVUSGQ5N2Q1MWRVdGRyLTdITHVfWlNtdzhWSWwzZ1dYVzJiTnJuRzlTOEY4MDNTM2p5MUlMcGZvZnVTU3FOV0RMTEpDcUFqbnVrbms5UXlwb2IzUEE4SXZJU0RQZEtjYUtnbGRUZjBjUkF5aS1yUXRBenZsR215WEJZWWZHRUI3NWdXZ1RqYmxEZEhGS3ZaZHQtTGdZUUtjSDdNczM?oc=5",
+      "published": "2026-12-08T09:39:05Z"
+    },
+    {
+      "title": "Reddit Bars Teens from Certain Platform Features",
+      "source": "Tempo.co English",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ016NFdzWjVDdWZyT2hpMmpJWFRYaGw3dy03NnhSU1pDc0lrejRPc01pb1FlRkFPY1BqZzlCbnVRdms1SGdIUk1sQ2UzT1ZNeUs4eVZXWnh1X05YcnFyRFJkR05HSHBaQ0JTZ1hVUkw5aTlQcGxQY0s4MUZ6QVpGZWhqSFlSVXlO?oc=5",
+      "published": "2026-12-08T08:16:36Z"
     },
     {
       "title": "Key facts: Microsoft AI Spending, Cloud Outage Impact, Agent Initiative",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObS1xM2VLSTIxWmJxU1J2UFcxTVdWQUUxR2M2S1h6WXV5RVRpYWFLQVVjbzZmZnFBNC1OX1hyVy1vYXZ1dXBWME9DZnpHS2NBdFpLdGpBQlp3YXFGVzR4ZnNMNnd5aVVPTzdqMTI2NkpkeU50czJGZW9BVHg3d0pEdXlJeHcybXd6Z1BDbTBiYnI4c1llZjNfVUNoeUNpUHduVmxzNUlUcS1mSGNmREZOb1FHcURoQlNwT3dLU1JTRko5UzUweTFoQmVB?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "title": "Microsoft, Amazon Cloud Units Hit by EU\u2019s Big Tech Rules",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjJsQXZKR3hQWHBIOXByRTgzMUpTbDA2Z2pTU3l3clVNaDBxX01ySmsyekMwUWVpcF9aN1gwSUsxTVF5c1lyUlByRDNSa0IwandIN0hqb3h3QTRkNDg4ejFUY0RxRmh3VjN4UHE4eEZuWDdqcU1vTkdOTnlyVXNGRUJpSVE1QXR1bE5uQ0lxSzVXNGVXTGxhOWhSdGNKcEZQRDM2b3RMRDRuQQ?oc=5",
       "published": "2026-12-08T08:00:00Z"
     },
     {
@@ -56,46 +92,10 @@
       "source": "thedigitalbriefnews.com",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40YlRVM3l2Nkd3YXhJbHI5LUpLNmFfX2VRbldrVXMwYkZKR0hQdUtFUUxrNEwzNGxiX0dUbHBVUG5oNC04MFlySGpqZTVEMWVncWZIbnc4cE44ZGNfVHBIZHhBV2VUS3Zuck5ERENBNEVYQXZ1c3c?oc=5",
       "published": "2026-12-08T03:18:43Z"
-    },
-    {
-      "title": "Lions RB Jahmyr Gibbs Headlines Week 13 Fantasy Football Injury Updates",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZk5iOHF5WGtLNEtDNS04clRscUc0azEyLUctWHlwLTF6dWhvam5peWdzQVBUcXNkdjB0dEJzVjBOOXVoX2tyUzlxRVFYUnlQRGNPRDlMem9DLVRBZGVmUW1BajNONDV4dVJINzJ4MnY3WHI2VkZZMEJ2bGtQdnNaam8zNmI5V0tMR3pSUUQ0TTR0WVFObEJLN29UdUlSaHliOTFpTjhEWnUybXpYVjhTS0l3?oc=5",
-      "published": "2026-12-08T00:36:48Z"
-    },
-    {
-      "title": "Human Rights Groups Accuse Microsoft of Facilitating Israeli Apartheid",
-      "source": "Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFFqUEpKNlN5UVhFc2RhbURnTmZXTklRRGxSbXdYakJmdk5NUUhCbjU0R0VNOHRoal9NcldSdlhCajE1Rl9mRUVMS1d6eVZEX2tYX05yN2tBMmpyNy1DVWFheVBDd1lRbHFNLU4yb0traDNOempURlROUDhRV0RFdm5FWGVrVXVoT0VfU3ZGcWc2V1JRQ1hJaThJZlJMZExBVG1xaw?oc=5",
-      "published": "2026-12-07T23:28:33Z"
-    },
-    {
-      "title": "Principal Outage Leaves 401(k) Customers Facing Multiday Service Disruptions",
-      "source": "www.tokenpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbEVBMG5XTlFkN3RGSHlqMTZhc3d0RkxpUlhQNXhrcHVOak1sUEtwYXJTekVwcTdBYmtVVmdnbzZwcnlGSVJDTWxITGVVLXNURVdjSkRpU1Y3QlU?oc=5",
-      "published": "2026-12-07T22:45:11Z"
-    },
-    {
-      "title": "Principal Working to Restore Systems After Detecting \u2018Suspicious Activity\u2019",
-      "source": "401k Specialist",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUZqbEtRRlJiQUNDZU8zcDRTZzVQdU5BOTFLWGVfT2lnUVJ2YlFraVR3SzVxU0hHTkdiQ1NGOWxVVWZEMkFyQjR6X2tMVzFBZm1wNnRJWjEwNnFQNkJ1Q2dUWXRyQVBjMHQ1Ukp0OHNFZllicUVBQ3ZzQ3dXclNEek9SQ0psd2ZNd0hRSkhBLWFkelpoQ1YwcEM4Q3ZQNmxuSEJqMF9n?oc=5",
-      "published": "2026-12-07T22:41:43Z"
-    },
-    {
-      "title": "Principal Financial service disrupted due to 'suspicious activity'",
-      "source": "The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnBMTlpvMGs3cXU2UXZjekJxbVZOamkyNkM4YldrYldKS1NNTElyeGhfM2dGdUQtbHdpQnRjTWJLTHRlZE5DOHlZZzZtT1hzcTdZYWczZDFPc1lpWnplaVBLYkNGNWtKclROOGxyMmlweE1xLWE4enNlSUN6ZGRLTklNeVdQUl9EMGY2VkFaSUxxU19odTNjNzhoLVhkSnpkMjJKenJOSWFIeWxrMkhKZXZCMU41Znd6MGc4ZUxsQnhfbU5CRExz?oc=5",
-      "published": "2026-12-07T21:54:00Z"
-    },
-    {
-      "title": "More Tech Outages Being Inevitable, Schools Should Start Planning Now",
-      "source": "GovTech",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzNRTmJfQjNsaXN1bHgtQzRsSlU2dWxwakRmUExPcTU0Wlk0Rkp3MlplVDZVOW84eEZkUWZVOUxZN1ZLREVwWVVxeHRmRXI4TWpqdzljbVY0M05HbWVmaVRzVVQ3SXhLd0stbDMxeGxpenpLN3gtU1ZDSU4xSjVzaDJkMGVZUHZMdURtcERjZEgwZWJUVWFZUjQ5N0ZBb1FxT2xYSkJEb2RRa1U?oc=5",
-      "published": "2026-12-07T21:53:55Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T11:18:02Z",
+    "fetched_at": "2026-12-08T12:17:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
