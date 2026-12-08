@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-08T07:17:57Z",
+  "fetched_at": "2026-12-08T08:17:51Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Key facts: Microsoft AI Spending, Cloud Outage Impact, Agent Initiative",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObS1xM2VLSTIxWmJxU1J2UFcxTVdWQUUxR2M2S1h6WXV5RVRpYWFLQVVjbzZmZnFBNC1OX1hyVy1vYXZ1dXBWME9DZnpHS2NBdFpLdGpBQlp3YXFGVzR4ZnNMNnd5aVVPTzdqMTI2NkpkeU50czJGZW9BVHg3d0pEdXlJeHcybXd6Z1BDbTBiYnI4c1llZjNfVUNoeUNpUHduVmxzNUlUcS1mSGNmREZOb1FHcURoQlNwT3dLU1JTRko5UzUweTFoQmVB?oc=5",
+      "published": "2026-12-08T08:00:00Z"
+    },
     {
       "title": "What health data resilience looks like when a vendor goes down",
       "source": "Help Net Security",
@@ -32,6 +38,12 @@
       "source": "HeraldLIVE",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjgta2tiUHgwSHlmMGhQUklFaGlnbUpTYjN4ekVGUXZwR1NTdVZmTW9QaUhPTkpVMXJrY25Lbm4tQmZwWGU1SEVjNUxBU1gtenpRMXRnMkhGLUllU2dQYmgyaGxEMVo1ZDcyckJJQWRmNVI0Y0lydTZMQWtCNGI4cWVBLXl2TERTRGExampXX2VXX2ZMMk1UUUFlY1lKWDhwZjg5OUFn?oc=5",
       "published": "2026-12-08T03:46:32Z"
+    },
+    {
+      "title": "Fire at Bangsar TNB substation triggers power outages, Mid Valley among affected areas",
+      "source": "scoop.my",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSkdfNm5uYmJaSzJvSnd4WTFGcHhwQTZtcW9CNkJQWkJ0V092UVRKejlldklyQmE5UEMtcFR1QmF4clZJcjhDUUpUREx6RkRaWGRZTVN0Sm9ydWtSMGthMHVkdU1WbU44MnpIeENiajBJR3VmbnZnNm9zV3NMS1JVaHdoRDFFdk9YNkR6RXpueHFYX25TYmdkWHVPRXJGZFVmaENmWU9KT0J1bkVkWXhNM2RQem0yWjV0eXN3?oc=5",
+      "published": "2026-12-08T03:28:14Z"
     },
     {
       "title": "Windows 11 Folder In Use Error: Microsoft Tests a Fix",
@@ -80,22 +92,10 @@
       "source": "Proofpoint",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVLdHBOeG9rdTBtb1AwMXB6Mzdub2VVUHc1RWtBSWNjczlLZ2Y4c0wzSVU3cDhUdTYzT1luU3c0NXJXbE96bGU1alVjYWhJc3Y3SlhxdVB2UUIta1hUYV9RYjZXVFZGQUpYTFhxV1FzWFFEeE8wcEtneEJSb0NKRVBVbkd6LXdQclNyMUE1Y2dOTmJ6MTNiZ0EwZWtaSUY1ZFRtTVNXOVNqZFl3NlZQMGhwYkNKQQ?oc=5",
       "published": "2026-12-07T20:41:49Z"
-    },
-    {
-      "title": "Vertech urges manual backups after Microsoft outage",
-      "source": "IT Brief New Zealand",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
-      "published": "2026-12-07T20:00:00Z"
-    },
-    {
-      "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVQ1MkhjZlQ2OG5LSzRxcWJtUHNvZmhqcUFZVWZoNkFSb1BQVHpudEdfanNJMUdFUEU0b1U0LUh1YUN1d1MxYXlkNG5VbmlNZjVkN1NHUV9HV3FOd1Y1QVRqc01lWFBGSXpDaVk4S0VkS21NZ3dmeWV5blo1UHN2dVNGbkFMS2lBdmJlX21ieEYzQlVvTHVZelNaUHZpaE9IN1lMNUlVS1hsZXh4LUhiNTFyblBjcmNDUE55YQ?oc=5",
-      "published": "2026-12-07T18:05:57Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T07:17:57Z",
+    "fetched_at": "2026-12-08T08:17:51Z",
     "items": [],
     "debug": {
       "bytes": 498,
