@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T23:17:41Z",
+  "fetched_at": "2026-12-08T23:43:08Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -64,6 +64,12 @@
       "published": "2026-12-08T17:16:05Z"
     },
     {
+      "title": "Microsoft Reveals Serious Windows Security Flaw Affecting Millions of Users",
+      "source": "Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazdmTlR1SUdUbDM0Qk45NjBEOEUtQ3hTaDlGVXhLVnVEVWVwakVxSlJMbWJlOURkQmlNWU1sUldUUkFkMWlVUWFFS3JJa2pxdnNua3EzNlE3dlZfTDBhZXFiMTZaeDFiSzlzcmZaSlFiSk1kVXo3RGpFV0tDdkYxUU91LV9sN2Y0?oc=5",
+      "published": "2026-12-08T16:05:00Z"
+    },
+    {
       "title": "Editor's comment for December 2026",
       "source": "Production Engineering Solutions",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fU3dOR25Ka2xXS1lfM1RNUkZVWFVuOEFnazV6aHV2b3E1NzFQa0hfUTg3QzVTQ1dyakdkSnBRNk5paE1fZVNZcU01ZDZ1N2M5OEtMT3JtaTNEUHJTWDdEQjBST3NSckpfQUE?oc=5",
@@ -86,16 +92,10 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHhLY1VvX1RTVHlVSW5DUnpwWS02STMybW54bmJPMXViTWVkNEEyU1dCQkF0R0pKRGl2SDZkd2FrdWdzZHFYWTlTbXhVLU1WUzRWbzYxeFp5bjhYaGhIbGRTNXE2LVp6TEdWNzNZd2pwZGpRRWdtZDB3WWR5SC1MS3hjbm1yUGxuZnpVdGZyOE9RYTA?oc=5",
       "published": "2026-12-08T13:44:55Z"
-    },
-    {
-      "title": "Amazon, Microsoft Designated Cloud Computing Gatekeepers Under EU's Digital Markets Act",
-      "source": "Forbes Middle East",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdndlRUhEcS1QX21DQWp3bTdWMkRJMnRpZVM3WHBKUm94M3lUYnpLTVN2a3FBbWxQZkQ1UEQtekFreG5PN01JU2UwYWJOcXFBQUtZS092MFExeWY2VTNRT3hEcEpnQm1GeU1LdXU3dm5XT0EyUXg5WVhqNjdpWjMyZ3FvZ0c0RDFzdzlwVUFhQXFQN1hVT2duQkJ6d3UzYUY1UWRRaG1VMjEyU1VldlhDX1dqc0Y3VEdFYThMXzBPWkUwb2NtR3FtdXFNSE1IZw?oc=5",
-      "published": "2026-12-08T13:31:31Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T23:17:41Z",
+    "fetched_at": "2026-12-08T23:43:09Z",
     "items": [],
     "debug": {
       "bytes": 498,
