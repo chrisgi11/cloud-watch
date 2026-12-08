@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-08T13:17:43Z",
+  "fetched_at": "2026-12-08T14:17:50Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Allstate Outage: CEO Says Shutdown Was Intentional",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHhLY1VvX1RTVHlVSW5DUnpwWS02STMybW54bmJPMXViTWVkNEEyU1dCQkF0R0pKRGl2SDZkd2FrdWdzZHFYWTlTbXhVLU1WUzRWbzYxeFp5bjhYaGhIbGRTNXE2LVp6TEdWNzNZd2pwZGpRRWdtZDB3WWR5SC1MS3hjbm1yUGxuZnpVdGZyOE9RYTA?oc=5",
+      "published": "2026-12-08T13:44:55Z"
+    },
+    {
+      "title": "EU Names Amazon, Microsoft As Cloud Computing Gatekeepers",
+      "source": "Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdndlRUhEcS1QX21DQWp3bTdWMkRJMnRpZVM3WHBKUm94M3lUYnpLTVN2a3FBbWxQZkQ1UEQtekFreG5PN01JU2UwYWJOcXFBQUtZS092MFExeWY2VTNRT3hEcEpnQm1GeU1LdXU3dm5XT0EyUXg5WVhqNjdpWjMyZ3FvZ0c0RDFzdzlwVUFhQXFQN1hVT2duQkJ6d3UzYUY1UWRRaG1VMjEyU1VldlhDX1dqc0Y3VEdFYThMXzBPWkUwb2NtR3FtdXFNSE1IZw?oc=5",
+      "published": "2026-12-08T13:30:00Z"
+    },
+    {
+      "title": "Are multi-day outages Microsoft\u2019s new normal?",
+      "source": "Computerworld",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVhyWjVyMlNLMXJoZDNBdnlVMW5JWGdYT3RoODNuMXV5U2VEdm9iZDhNcFBubnlxQ2tYZUtGVUVSVDFtdXdDOWRZMzRCMWlXajc4TnNYQ2ZwUG1KalFNeVFxVjhqa0VDNVNIODdXQ0RudmZzTmY2TFJVMl95OWhoRThITGZFNzM2aVZrdmU5RHVvYy03eS1QNUdn?oc=5",
+      "published": "2026-12-08T13:20:01Z"
+    },
     {
       "title": "Critical Microsoft Exchange Flaw Could Let Hackers Read and Send Emails, With No Patch Yet",
       "source": "www.techtimes.co.uk",
@@ -10,7 +28,13 @@
       "published": "2026-12-08T12:58:37Z"
     },
     {
-      "title": "From JPMorgan to LG: Tracking Cyberattacks and Outages",
+      "title": "Piezo Injector Testing",
+      "source": "Interesting Engineering",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83Mm1PdUVORUIzY3ZnWXJMZmxpS3lyUXdjMkowdUJnV3hCelZrcEJhQ3ZVVkFpQXc0ODZxNlJzQnQ3SmJuc2tnQTM1bEh5bWRlQldfcG96NkF5aTdIZDlNaW1YTTF1RXpvRHNPcGZwNUJOdw?oc=5",
+      "published": "2026-12-08T12:47:42Z"
+    },
+    {
+      "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
       "published": "2026-12-08T12:30:53Z"
@@ -68,34 +92,10 @@
       "source": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjJsQXZKR3hQWHBIOXByRTgzMUpTbDA2Z2pTU3l3clVNaDBxX01ySmsyekMwUWVpcF9aN1gwSUsxTVF5c1lyUlByRDNSa0IwandIN0hqb3h3QTRkNDg4ejFUY0RxRmh3VjN4UHE4eEZuWDdqcU1vTkdOTnlyVXNGRUJpSVE1QXR1bE5uQ0lxSzVXNGVXTGxhOWhSdGNKcEZQRDM2b3RMRDRuQQ?oc=5",
       "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "title": "What health data resilience looks like when a vendor goes down",
-      "source": "Help Net Security",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQckhPNVBzelJOOVUxZUtpbjJWc2ZUUHdUUUtwakNQSDRUZzF5Wm41UG1feEI0c29yeFNUTzRlQkFKaWJEWm5rTkg5dWlQbTBaSlpXRGhPMnRSNk9mRTNEbTFGZ1lPWVVsMW95Z0RhYnl3Tm9LWks3UTk2STA3Yzd6cWp5c3NtZkhfNmIwOHJR?oc=5",
-      "published": "2026-12-08T07:00:57Z"
-    },
-    {
-      "title": "From freezers shut down to crypto stolen: How AI is causing a cybersecurity crisis",
-      "source": "News24",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWndha0lqQXRDNFhGTTFpSjdlcTdBRnB4TU14Rm1EYkJ4Z3pjWEtMX3JLb3RBMWU4MnFVWllRWHZrc0NqQkdOX0R0aWFRZjIyZmRNVzhLU25YSkk4TjNrZHM1cGpPSG8xY3duelRIRkIzbkNmeVdNMkt2a3JOUFcwekljdHVlNmU3eGhMcXQ1b1kwYjIzQXlhakFINlFVcUVaNHNvbEE2bHllTlFuZ1cwRnhkWEV1RHFGRVM4a2N1N0V1dVBwVTBaT1pWaVM?oc=5",
-      "published": "2026-12-08T06:12:57Z"
-    },
-    {
-      "title": "Principal Financial Group Faces Extended Cybersecurity Outage",
-      "source": "SuaraGarut.ID",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53cnItMTNmTUduVW1VbWdpVWdFNU1rY0tKZ3dwcnJabTlsT1FxY29BcnFxWDVkNXhjOGtROFpZdWpJZFdWc3hRcDBqNzBqYlhsQ2ZyeWdzakR1R1g1MHVfX3poM21MRVlYbnA3SDc5Zw?oc=5",
-      "published": "2026-12-08T04:25:09Z"
-    },
-    {
-      "title": "US Launches Search For Pilot Who Dropped Anti-Cuban Leaflets Over Havana",
-      "source": "TVC News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFNDNWltdDlRUHRjVlpHdDNHbjZiRmw5ZnNmV0hRbFZFYm9SLU1meVJJek1pUXJrd1hRSlFHVW5MbnNQMHloSXZEdmxGZXhXeVYtSUxKNVdsUXY1OEhIeGJlVDVkTkx5Yl84bHB3UXl3aWdxalI1RDdScjZLODEzeU5xMmNRRjVtSzhydU1fYWxpbnhsMzA3WlZFWW8?oc=5",
-      "published": "2026-12-08T03:59:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T13:17:43Z",
+    "fetched_at": "2026-12-08T14:17:50Z",
     "items": [],
     "debug": {
       "bytes": 498,
