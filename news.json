@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-08T06:17:54Z",
+  "fetched_at": "2026-12-08T07:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "What health data resilience looks like when a vendor goes down",
+      "source": "Help Net Security",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQckhPNVBzelJOOVUxZUtpbjJWc2ZUUHdUUUtwakNQSDRUZzF5Wm41UG1feEI0c29yeFNUTzRlQkFKaWJEWm5rTkg5dWlQbTBaSlpXRGhPMnRSNk9mRTNEbTFGZ1lPWVVsMW95Z0RhYnl3Tm9LWks3UTk2STA3Yzd6cWp5c3NtZkhfNmIwOHJR?oc=5",
+      "published": "2026-12-08T07:00:57Z"
+    },
     {
       "title": "From JPMorgan to LG: Tracking Global Cyberattacks and Outages",
       "source": "Bloomberg.com",
@@ -86,16 +92,10 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVQ1MkhjZlQ2OG5LSzRxcWJtUHNvZmhqcUFZVWZoNkFSb1BQVHpudEdfanNJMUdFUEU0b1U0LUh1YUN1d1MxYXlkNG5VbmlNZjVkN1NHUV9HV3FOd1Y1QVRqc01lWFBGSXpDaVk4S0VkS21NZ3dmeWV5blo1UHN2dVNGbkFMS2lBdmJlX21ieEYzQlVvTHVZelNaUHZpaE9IN1lMNUlVS1hsZXh4LUhiNTFyblBjcmNDUE55YQ?oc=5",
       "published": "2026-12-07T18:05:57Z"
-    },
-    {
-      "title": "Is It a Cyberattack, or Is Everything Just Shitty?",
-      "source": "Schiff Sovereign",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXlKT3lUaHNpRUZvYnlxQlVSUmYxeEgwR0d1R00yYl91T183Y0V5OUxvaGZOeXF0Y1NyQ0NORUp3ZGI1M3pIN0d3RHJzV1hDVHNyenVkVUE2NkJGdVpsamRwbjh1V2NXMFZFQkJrLTVMVkZhVTF1MXJlZFRQYS1OSldGRTBKcGNacDZ5V2dyQTJ5V09NanRyTDVoYw?oc=5",
-      "published": "2026-12-07T18:03:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T06:17:54Z",
+    "fetched_at": "2026-12-08T07:17:57Z",
     "items": [],
     "debug": {
       "bytes": 498,
