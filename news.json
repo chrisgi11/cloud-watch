@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-08T12:25:33Z",
+  "fetched_at": "2026-12-08T13:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Critical Microsoft Exchange Flaw Could Let Hackers Read and Send Emails, With No Patch Yet",
+      "source": "www.techtimes.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkhVWElLYXhKWkRGYzdScU5OVFZ0NDBfMmJBZXZ1bVNXWUk3RzlfM0pJOFBSY1hFZ2h5elozR0lOR0I0SFU5Q2VfaGVLSFN5S1lkdnV6bXd3bnNLb1pQbW1ZTHZmN2s3bHBBa2xCNXQ2bDl1bVZkcTk4NmdjbDRDUWRCcmJQbWlFVGhSRU93OA?oc=5",
+      "published": "2026-12-08T12:58:37Z"
+    },
+    {
+      "title": "From JPMorgan to LG: Tracking Cyberattacks and Outages",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
+      "published": "2026-12-08T12:30:53Z"
+    },
+    {
+      "title": "Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0x3cy1Vb0I4RVFtM2JsbDh3WFZ3Q2FraUkwTl80TktXZ2ZjZGVSSklwOXJVeVE1SXczdEo2SmZWdkk1Y1FJZnBPRVNtbk9aejhyU09HZVFvbDJUeVo4REtwcnFTN2t0QzZSSXdZZTBlVldCSklrdWJVLWExT0VUakxXLWp1MllXNjZUT3EycGpBWHdZRW10b3RyU1lmby0xZ1JvOEZ6MXc0ZXdEeE9nTFVYaWlkZw?oc=5",
+      "published": "2026-12-08T12:22:23Z"
+    },
     {
       "title": "Amazon and Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules",
       "source": "Irish Examiner",
@@ -20,12 +38,6 @@
       "source": "Financial Reporter",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWIyT3FRZHFGY3N4QXZxZDc2eVhoenVndnp2Zm5uZnlxcm1aUmhCc2lCWEFJcV8xVUNCSEh1Q3hzSXYydWFvVFFLdU56cy1DYlBYbVhPNzdGbEJoTmVpWlJDOGFWWEtwempGS3JKVzItcVFfWC0xcjBaWTctSER3a0dTWno5R3hvMVRBbXVKX1gyY1N4VFJUWGRxN1pRWlkzSE11Q00zMGdYcmw3VlRtWnlXVmhwVW5BbVV0cw?oc=5",
       "published": "2026-12-08T11:00:49Z"
-    },
-    {
-      "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
-      "published": "2026-12-08T10:17:04Z"
     },
     {
       "title": "AT&T Outage Today: 416 NC Outages, Cause Unconfirmed",
@@ -64,6 +76,12 @@
       "published": "2026-12-08T07:00:57Z"
     },
     {
+      "title": "From freezers shut down to crypto stolen: How AI is causing a cybersecurity crisis",
+      "source": "News24",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWndha0lqQXRDNFhGTTFpSjdlcTdBRnB4TU14Rm1EYkJ4Z3pjWEtMX3JLb3RBMWU4MnFVWllRWHZrc0NqQkdOX0R0aWFRZjIyZmRNVzhLU25YSkk4TjNrZHM1cGpPSG8xY3duelRIRkIzbkNmeVdNMkt2a3JOUFcwekljdHVlNmU3eGhMcXQ1b1kwYjIzQXlhakFINlFVcUVaNHNvbEE2bHllTlFuZ1cwRnhkWEV1RHFGRVM4a2N1N0V1dVBwVTBaT1pWaVM?oc=5",
+      "published": "2026-12-08T06:12:57Z"
+    },
+    {
       "title": "Principal Financial Group Faces Extended Cybersecurity Outage",
       "source": "SuaraGarut.ID",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53cnItMTNmTUduVW1VbWdpVWdFNU1rY0tKZ3dwcnJabTlsT1FxY29BcnFxWDVkNXhjOGtROFpZdWpJZFdWc3hRcDBqNzBqYlhsQ2ZyeWdzakR1R1g1MHVfX3poM21MRVlYbnA3SDc5Zw?oc=5",
@@ -74,28 +92,10 @@
       "source": "TVC News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFNDNWltdDlRUHRjVlpHdDNHbjZiRmw5ZnNmV0hRbFZFYm9SLU1meVJJek1pUXJrd1hRSlFHVW5MbnNQMHloSXZEdmxGZXhXeVYtSUxKNVdsUXY1OEhIeGJlVDVkTkx5Yl84bHB3UXl3aWdxalI1RDdScjZLODEzeU5xMmNRRjVtSzhydU1fYWxpbnhsMzA3WlZFWW8?oc=5",
       "published": "2026-12-08T03:59:00Z"
-    },
-    {
-      "title": "How a Microsoft outage exposed our inability to embrace a moment of peace",
-      "source": "Daily Dispatch",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY245dFQ4WGhweVNVZGd2TjU4ZzRCdkdoeUhzWVJzVjJkQjh6d3ZjaUxwVUNzWXNhd3g1QU9BX2NDWVVtRFNZXy1LNWh4QmtJNE9Ja0I1SnltNHhxdmtLMGFlUHo3ZVVNbWJwSFp1ay0wQjg0VE9UQnNieXVwODRxT0FDaVoweGpPMTJYZXcyeE45WkRUalVhcU9qOUdEQlhLTWFLUy1uTDZpblFCUE9ubmM5d2h1NmNOSEE?oc=5",
-      "published": "2026-12-08T03:46:32Z"
-    },
-    {
-      "title": "Fire at Bangsar TNB substation triggers power outages, Mid Valley among affected areas",
-      "source": "scoop.my",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSkdfNm5uYmJaSzJvSnd4WTFGcHhwQTZtcW9CNkJQWkJ0V092UVRKejlldklyQmE5UEMtcFR1QmF4clZJcjhDUUpUREx6RkRaWGRZTVN0Sm9ydWtSMGthMHVkdU1WbU44MnpIeENiajBJR3VmbnZnNm9zV3NMS1JVaHdoRDFFdk9YNkR6RXpueHFYX25TYmdkWHVPRXJGZFVmaENmWU9KT0J1bkVkWXhNM2RQem0yWjV0eXN3?oc=5",
-      "published": "2026-12-08T03:28:14Z"
-    },
-    {
-      "title": "Windows 11 Folder In Use Error: Microsoft Tests a Fix",
-      "source": "thedigitalbriefnews.com",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40YlRVM3l2Nkd3YXhJbHI5LUpLNmFfX2VRbldrVXMwYkZKR0hQdUtFUUxrNEwzNGxiX0dUbHBVUG5oNC04MFlySGpqZTVEMWVncWZIbnc4cE44ZGNfVHBIZHhBV2VUS3Zuck5ERENBNEVYQXZ1c3c?oc=5",
-      "published": "2026-12-08T03:18:43Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T12:25:33Z",
+    "fetched_at": "2026-12-08T13:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
