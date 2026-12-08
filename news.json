@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T08:17:51Z",
+  "fetched_at": "2026-12-08T09:17:42Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -52,12 +52,6 @@
       "published": "2026-12-08T03:18:43Z"
     },
     {
-      "title": "Lions RB Jahmyr Gibbs Headlines Week 13 Fantasy Football Injury Updates",
-      "source": "Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZk5iOHF5WGtLNEtDNS04clRscUc0azEyLUctWHlwLTF6dWhvam5peWdzQVBUcXNkdjB0dEJzVjBOOXVoX2tyUzlxRVFYUnlQRGNPRDlMem9DLVRBZGVmUW1BajNONDV4dVJINzJ4MnY3WHI2VkZZMEJ2bGtQdnNaam8zNmI5V0tMR3pSUUQ0TTR0WVFObEJLN29UdUlSaHliOTFpTjhEWnUybXpYVjhTS0l3?oc=5",
-      "published": "2026-12-08T00:36:48Z"
-    },
-    {
       "title": "Human Rights Groups Accuse Microsoft of Facilitating Israeli Apartheid",
       "source": "Tempo.co English",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFFqUEpKNlN5UVhFc2RhbURnTmZXTklRRGxSbXdYakJmdk5NUUhCbjU0R0VNOHRoal9NcldSdlhCajE1Rl9mRUVMS1d6eVZEX2tYX05yN2tBMmpyNy1DVWFheVBDd1lRbHFNLU4yb0traDNOempURlROUDhRV0RFdm5FWGVrVXVoT0VfU3ZGcWc2V1JRQ1hJaThJZlJMZExBVG1xaw?oc=5",
@@ -92,10 +86,16 @@
       "source": "Proofpoint",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVLdHBOeG9rdTBtb1AwMXB6Mzdub2VVUHc1RWtBSWNjczlLZ2Y4c0wzSVU3cDhUdTYzT1luU3c0NXJXbE96bGU1alVjYWhJc3Y3SlhxdVB2UUIta1hUYV9RYjZXVFZGQUpYTFhxV1FzWFFEeE8wcEtneEJSb0NKRVBVbkd6LXdQclNyMUE1Y2dOTmJ6MTNiZ0EwZWtaSUY1ZFRtTVNXOVNqZFl3NlZQMGhwYkNKQQ?oc=5",
       "published": "2026-12-07T20:41:49Z"
+    },
+    {
+      "title": "Vertech urges manual backups after Microsoft outage",
+      "source": "IT Brief New Zealand",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
+      "published": "2026-12-07T20:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T08:17:51Z",
+    "fetched_at": "2026-12-08T09:17:42Z",
     "items": [],
     "debug": {
       "bytes": 498,
