@@ -1,10 +1,22 @@
 {
-  "fetched_at": "2026-12-07T23:17:50Z",
+  "fetched_at": "2026-12-08T00:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Principal Works to Restore Systems After Precautionary Shutdown",
+      "title": "Outage knocks out Legistar, the city of Oakland\u2019s online governance platform",
+      "source": "The Oaklandside",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZTM3MG1UaDBQX2IxWVBBS0hScXN5TkYyeTBSRmVBVFptakxzVTREYXhxaVlhQ05TeEViWEJGUmZxYjY1N3RiaFZCb0RwSUYzOGZ2V0tEWURNaTdlbFo1Q1VFcUhrelU0UEZfOTM3djhKOUxHM1ItU3JCSGpFZ19BY2ZjajhYdWV5dEhkcGl4U1J1OEd1RjhnSHZZLXF2S2tVbzNuQ0ZlbE9SN3pUWVZN?oc=5",
+      "published": "2026-12-07T23:17:51Z"
+    },
+    {
+      "title": "Principal Outage Leaves 401(k) Customers Facing Multiday Service Disruptions",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbEVBMG5XTlFkN3RGSHlqMTZhc3d0RkxpUlhQNXhrcHVOak1sUEtwYXJTekVwcTdBYmtVVmdnbzZwcnlGSVJDTWxITGVVLXNURVdjSkRpU1Y3QlU?oc=5",
+      "published": "2026-12-07T22:45:11Z"
+    },
+    {
+      "title": "Principal Working to Restore Systems After Detecting \u2018Suspicious Activity\u2019",
       "source": "401k Specialist",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUZqbEtRRlJiQUNDZU8zcDRTZzVQdU5BOTFLWGVfT2lnUVJ2YlFraVR3SzVxU0hHTkdiQ1NGOWxVVWZEMkFyQjR6X2tMVzFBZm1wNnRJWjEwNnFQNkJ1Q2dUWXRyQVBjMHQ1Ukp0OHNFZllicUVBQ3ZzQ3dXclNEek9SQ0psd2ZNd0hRSkhBLWFkelpoQ1YwcEM4Q3ZQNmxuSEJqMF9n?oc=5",
       "published": "2026-12-07T22:41:43Z"
@@ -22,9 +34,15 @@
       "published": "2026-12-07T20:41:49Z"
     },
     {
+      "title": "Allstate to Pay Agents $10 Million Over Outage",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVXclB2X3FQR0lvdW42NkxfdXA0cTk1OWZtM3JVUUtMb3RNQkRtMzVBZjJ4QWdzM00wWkNrS2oxTnRydjdreThVX2UwanhyYVp1OEJfR016YUh3aWdRaHZlNU1HamdnNUZpV0lOWmVVNW8xWGFCOWIyZjNvMlNfQkMzQzFDV0ZpTHJN?oc=5",
+      "published": "2026-12-07T20:35:00Z"
+    },
+    {
       "title": "Vertech urges manual backups after Microsoft outage",
-      "source": "SecurityBrief New Zealand",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2Zsd0x3YnRhYlBoRFNoMklGTU5uWmRUMFhQb2Fzb1NrR2Rzc19pUDV5QzBYY1VlTlAxSnd3TzB2REhWTVByNGRoRmxheWV5S3lFR3IzM2N4SDBpSVpOYl9rRDN2cGdKTzN1dUl5aU1uVjlYQ1d0clpob0lYLXlsQTBfWXlMTkd2WDNSTzdR?oc=5",
+      "source": "IT Brief New Zealand",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
       "published": "2026-12-07T20:00:00Z"
     },
     {
@@ -74,28 +92,10 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRG12akpvanVTQ29UVkFoeTN6NVdqa1pWS3VsLTVBbGZZeE4tMWN5TV82YUN1R2ZQS3VyZE1ZZlJ3QjB4NDEyVDFqaWNEZi1LcGdadm5xRXpmWVZZcVRTN0I1ZldVdHVVdmlfd0tLaEZ6akZoUExvMUFKQVdNcWZpYm5iUXFvM1df?oc=5",
       "published": "2026-12-07T16:28:00Z"
-    },
-    {
-      "title": "A cloud outage can stop business \u2013 but will it trigger cyber cover?",
-      "source": "Insurance Business",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMVpsTmJEem13SG5UekhwVDkzRE9YTHdPTTBVdVVjQjNzZDE0LUN1a2xMOHhrNzJHR1pFNDNVLWUwQXJwUk9LeDR0dWRzcEVwVEhKQVZFWjRkY0VVcTdhWENteEwxRmlEN3k4Y3dWSXdfWjlrSEVGeEdxQzJEM2NVZ2dKc3dpRlhPQk13LXJqZjZkVVBaZWJDaFZ4QXFOWVBqOVAxcklqbFdXTUZvZ0lvVlBYMXRiRVFvaWJRRmxWd3EtRE9aVThZ?oc=5",
-      "published": "2026-12-07T16:16:35Z"
-    },
-    {
-      "title": "Microsoft Outlook is down and not working for some users",
-      "source": "Windows Report",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV21GM21CLWdRLS1Yc1BPampoajhfTFljUTRMOGxPOFItSFNfcnNydGREYnBqbmR6X2JQdnhDbmVsVTJydjllQlRxb041dDF2TGtiR0FTQ0tHWXplZ2xlQ2JTWU41NWlrT1RWamxSWG9Rb2IwclRwM2hlcUhRZnMxWnlvSEl2OWpNWjhr?oc=5",
-      "published": "2026-12-07T16:14:11Z"
-    },
-    {
-      "title": "Planned service disruption: power outage and internet resilience testing (4-6 January 2027)",
-      "source": "Loughborough University",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmRqODdDX2JMaEhJVlNmQVdJWmRZZmJjYUFLT3lOMVpFUTQ5M1h4Rmg4RElPX09fVVVGMkFael9jQzNVRkhZakFtazZ2REpzRFNaR0JXZ0xMNDluXzNaNEtoclNfc2VycWhCTDEtTTlXSGFwbXVBOHFfcFVYRkJNbXpDVEFLUFVzaFE?oc=5",
-      "published": "2026-12-07T15:11:13Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-07T23:17:50Z",
+    "fetched_at": "2026-12-08T00:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
