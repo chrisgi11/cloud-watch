@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-08T15:17:43Z",
+  "fetched_at": "2026-12-08T16:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft President: AI 'Slipping Beyond Our Control'",
+      "source": "The Tech Buzz",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2VBMWdZWElMNnlpeGduZFQ2VmxZZGgyY3ppcThTYktOYk1SWXRuUGZKcnBMeHhZdUszdXY3bGxneWRXNC0wLTVkMlhCS19sRnhMYVhGc0NRd3dHaWxFb1J1YWVQbGRYTVgzdkg3SDhsbFRHRnJEREthZ0Rack5MeWtaeHV0dm5tcVc0?oc=5",
+      "published": "2026-12-08T16:02:50Z"
+    },
     {
       "title": "Automation and Hardening Lead Five-Year Distribution Grid Investment Outlook, Survey Finds",
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZkcyVEpLTGUzNFNvSktHQWZBQnNwNzhKR3RWYjZ6Ti0tczJuN2ZmczNabHNKaE84ZVdRUkZSNjJEYTNvV0lfRUluQnNpdDhJdHNCSG9ESkFhdG1yc2tFRDB6ZWhuMzVMZkE0NFVkYU1hYjNKYl9GWkdqcENRb1BzZHp1aFlKcWIxSmtyOWFQTzdOUnhJODFsN1FibWpKbUlLNldfczFmdUVjMTRpc1NNYlZaQlpDakRXRWVHNXBWUUM0dmRWblFZQkJESTdjRjE4RktZWUltQTgxazd3dDg2SA?oc=5",
       "published": "2026-12-08T15:10:17Z"
+    },
+    {
+      "title": "National outage affecting online meeting calendars, agendas for Ocala and Marion County",
+      "source": "Ocala-News.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzNRR05Palc3VWowTUVFcE9kM2tGRGNVbTR5OTNuYmVodFpMeUtMeV9QNjN6N1pKM191VVNWWDQtdVJVWkxsTHA4TEtHNnUyWmI4UWtxUTdrQWV3Z3JxUHE4NDE4bkNndndRa2RiaG9LNVNtRXJTV2VBYTJBVkdNRy0wU3FKWVE2dFlEcVcwVXMwZkJlaUJ3R1pVTDhCczg4anBoSDNxTE1uMzQxUTBVaGdzajR6LUNIMmVpQVg0bEE1Tk0?oc=5",
+      "published": "2026-12-08T14:55:00Z"
     },
     {
       "title": "Editor's comment for December 2026",
@@ -47,7 +59,7 @@
     },
     {
       "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
       "published": "2026-12-08T12:30:53Z"
     },
@@ -80,22 +92,10 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmpMX016YUxBa0ZfdDUwOVhZbG5ZWHhQOHJ5RHZCUHRXSDRjeS1USjdlUHFHLW9USVBQOFpZMmxxZlkyc3NVRHVLTTlSSGZOWUZVZHVCRmRHREZhU01xVmZaYTJjTlVva2RaSUoxSlhPbWt0d0sySUV6a2NqYnJ3WjlYUVlYMVZHSnJjd19yV3g?oc=5",
       "published": "2026-12-08T09:47:35Z"
-    },
-    {
-      "title": "Equipment outage in Atlanta causes over 1,600 Delta flight delays",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWRfMUlqa2NON3pHbWVBT3NuRDBNajZQYklJRlBlNTdrT2J6cGpxWU5FODBmU29sSnJ5QlhpaVRJY3dpSFN6dEVCcVlVWTVkcWVfSU5XS1l2MWNfUXl0ckZObS11ckVhV0Rsb0ZGcXBHN0NmZ2MxbUxRNmlZRHNfbW9XYkJUZFpmaXMxbDBadWRFRnJHajNCc2hSSDZkaVnSAaQBQVVfeXFMTXVUSGQ5N2Q1MWRVdGRyLTdITHVfWlNtdzhWSWwzZ1dYVzJiTnJuRzlTOEY4MDNTM2p5MUlMcGZvZnVTU3FOV0RMTEpDcUFqbnVrbms5UXlwb2IzUEE4SXZJU0RQZEtjYUtnbGRUZjBjUkF5aS1yUXRBenZsR215WEJZWWZHRUI3NWdXZ1RqYmxEZEhGS3ZaZHQtTGdZUUtjSDdNczM?oc=5",
-      "published": "2026-12-08T09:39:05Z"
-    },
-    {
-      "title": "Reddit Bars Teens from Certain Platform Features",
-      "source": "Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ016NFdzWjVDdWZyT2hpMmpJWFRYaGw3dy03NnhSU1pDc0lrejRPc01pb1FlRkFPY1BqZzlCbnVRdms1SGdIUk1sQ2UzT1ZNeUs4eVZXWnh1X05YcnFyRFJkR05HSHBaQ0JTZ1hVUkw5aTlQcGxQY0s4MUZ6QVpGZWhqSFlSVXlO?oc=5",
-      "published": "2026-12-08T08:16:36Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T15:17:43Z",
+    "fetched_at": "2026-12-08T16:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
