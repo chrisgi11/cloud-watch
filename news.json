@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-08T14:17:50Z",
+  "fetched_at": "2026-12-08T15:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Automation and Hardening Lead Five-Year Distribution Grid Investment Outlook, Survey Finds",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZkcyVEpLTGUzNFNvSktHQWZBQnNwNzhKR3RWYjZ6Ti0tczJuN2ZmczNabHNKaE84ZVdRUkZSNjJEYTNvV0lfRUluQnNpdDhJdHNCSG9ESkFhdG1yc2tFRDB6ZWhuMzVMZkE0NFVkYU1hYjNKYl9GWkdqcENRb1BzZHp1aFlKcWIxSmtyOWFQTzdOUnhJODFsN1FibWpKbUlLNldfczFmdUVjMTRpc1NNYlZaQlpDakRXRWVHNXBWUUM0dmRWblFZQkJESTdjRjE4RktZWUltQTgxazd3dDg2SA?oc=5",
+      "published": "2026-12-08T15:10:17Z"
+    },
+    {
+      "title": "Editor's comment for December 2026",
+      "source": "Production Engineering Solutions",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fU3dOR25Ka2xXS1lfM1RNUkZVWFVuOEFnazV6aHV2b3E1NzFQa0hfUTg3QzVTQ1dyakdkSnBRNk5paE1fZVNZcU01ZDZ1N2M5OEtMT3JtaTNEUHJTWDdEQjBST3NSckpfQUE?oc=5",
+      "published": "2026-12-08T14:22:48Z"
+    },
     {
       "title": "Allstate Outage: CEO Says Shutdown Was Intentional",
       "source": "shattered.io",
@@ -19,7 +31,7 @@
       "title": "Are multi-day outages Microsoft\u2019s new normal?",
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVhyWjVyMlNLMXJoZDNBdnlVMW5JWGdYT3RoODNuMXV5U2VEdm9iZDhNcFBubnlxQ2tYZUtGVUVSVDFtdXdDOWRZMzRCMWlXajc4TnNYQ2ZwUG1KalFNeVFxVjhqa0VDNVNIODdXQ0RudmZzTmY2TFJVMl95OWhoRThITGZFNzM2aVZrdmU5RHVvYy03eS1QNUdn?oc=5",
-      "published": "2026-12-08T13:20:01Z"
+      "published": "2026-12-08T13:20:07Z"
     },
     {
       "title": "Critical Microsoft Exchange Flaw Could Let Hackers Read and Send Emails, With No Patch Yet",
@@ -80,22 +92,10 @@
       "source": "Tempo.co English",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ016NFdzWjVDdWZyT2hpMmpJWFRYaGw3dy03NnhSU1pDc0lrejRPc01pb1FlRkFPY1BqZzlCbnVRdms1SGdIUk1sQ2UzT1ZNeUs4eVZXWnh1X05YcnFyRFJkR05HSHBaQ0JTZ1hVUkw5aTlQcGxQY0s4MUZ6QVpGZWhqSFlSVXlO?oc=5",
       "published": "2026-12-08T08:16:36Z"
-    },
-    {
-      "title": "Key facts: Microsoft AI Spending, Cloud Outage Impact, Agent Initiative",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObS1xM2VLSTIxWmJxU1J2UFcxTVdWQUUxR2M2S1h6WXV5RVRpYWFLQVVjbzZmZnFBNC1OX1hyVy1vYXZ1dXBWME9DZnpHS2NBdFpLdGpBQlp3YXFGVzR4ZnNMNnd5aVVPTzdqMTI2NkpkeU50czJGZW9BVHg3d0pEdXlJeHcybXd6Z1BDbTBiYnI4c1llZjNfVUNoeUNpUHduVmxzNUlUcS1mSGNmREZOb1FHcURoQlNwT3dLU1JTRko5UzUweTFoQmVB?oc=5",
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
-      "title": "Microsoft, Amazon Cloud Units Hit by EU\u2019s Big Tech Rules",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjJsQXZKR3hQWHBIOXByRTgzMUpTbDA2Z2pTU3l3clVNaDBxX01ySmsyekMwUWVpcF9aN1gwSUsxTVF5c1lyUlByRDNSa0IwandIN0hqb3h3QTRkNDg4ejFUY0RxRmh3VjN4UHE4eEZuWDdqcU1vTkdOTnlyVXNGRUJpSVE1QXR1bE5uQ0lxSzVXNGVXTGxhOWhSdGNKcEZQRDM2b3RMRDRuQQ?oc=5",
-      "published": "2026-12-08T08:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T14:17:50Z",
+    "fetched_at": "2026-12-08T15:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
