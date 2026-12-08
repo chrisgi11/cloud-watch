@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T16:17:43Z",
+  "fetched_at": "2026-12-08T17:17:52Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -20,12 +20,6 @@
       "source": "Ocala-News.com",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzNRR05Palc3VWowTUVFcE9kM2tGRGNVbTR5OTNuYmVodFpMeUtMeV9QNjN6N1pKM191VVNWWDQtdVJVWkxsTHA4TEtHNnUyWmI4UWtxUTdrQWV3Z3JxUHE4NDE4bkNndndRa2RiaG9LNVNtRXJTV2VBYTJBVkdNRy0wU3FKWVE2dFlEcVcwVXMwZkJlaUJ3R1pVTDhCczg4anBoSDNxTE1uMzQxUTBVaGdzajR6LUNIMmVpQVg0bEE1Tk0?oc=5",
       "published": "2026-12-08T14:55:00Z"
-    },
-    {
-      "title": "Editor's comment for December 2026",
-      "source": "Production Engineering Solutions",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fU3dOR25Ka2xXS1lfM1RNUkZVWFVuOEFnazV6aHV2b3E1NzFQa0hfUTg3QzVTQ1dyakdkSnBRNk5paE1fZVNZcU01ZDZ1N2M5OEtMT3JtaTNEUHJTWDdEQjBST3NSckpfQUE?oc=5",
-      "published": "2026-12-08T14:22:48Z"
     },
     {
       "title": "Allstate Outage: CEO Says Shutdown Was Intentional",
@@ -92,10 +86,16 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmpMX016YUxBa0ZfdDUwOVhZbG5ZWHhQOHJ5RHZCUHRXSDRjeS1USjdlUHFHLW9USVBQOFpZMmxxZlkyc3NVRHVLTTlSSGZOWUZVZHVCRmRHREZhU01xVmZaYTJjTlVva2RaSUoxSlhPbWt0d0sySUV6a2NqYnJ3WjlYUVlYMVZHSnJjd19yV3g?oc=5",
       "published": "2026-12-08T09:47:35Z"
+    },
+    {
+      "title": "Equipment outage in Atlanta causes over 1,600 Delta flight delays",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWRfMUlqa2NON3pHbWVBT3NuRDBNajZQYklJRlBlNTdrT2J6cGpxWU5FODBmU29sSnJ5QlhpaVRJY3dpSFN6dEVCcVlVWTVkcWVfSU5XS1l2MWNfUXl0ckZObS11ckVhV0Rsb0ZGcXBHN0NmZ2MxbUxRNmlZRHNfbW9XYkJUZFpmaXMxbDBadWRFRnJHajNCc2hSSDZkaVnSAaQBQVVfeXFMTXVUSGQ5N2Q1MWRVdGRyLTdITHVfWlNtdzhWSWwzZ1dYVzJiTnJuRzlTOEY4MDNTM2p5MUlMcGZvZnVTU3FOV0RMTEpDcUFqbnVrbms5UXlwb2IzUEE4SXZJU0RQZEtjYUtnbGRUZjBjUkF5aS1yUXRBenZsR215WEJZWWZHRUI3NWdXZ1RqYmxEZEhGS3ZaZHQtTGdZUUtjSDdNczM?oc=5",
+      "published": "2026-12-08T09:39:05Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T16:17:43Z",
+    "fetched_at": "2026-12-08T17:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
