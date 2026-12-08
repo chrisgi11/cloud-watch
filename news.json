@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-08T22:17:45Z",
+  "fetched_at": "2026-12-08T23:17:41Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft president urges action on AI safety: 4 key takeaways",
+      "source": "PRWeek",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFZ1cHRldERaV0pzVG45bjdVVzMwbVppRE1GMXU0Y0FESUxKeDN0Q3RnR1pnYTdqZTZRQjBGNG04S3hQd1M1blFCQzNwa182NS16T0FJVElXeWY5R181anphNmZYRGJMQXl5VVNHa2NuUzFNRWhkaEFlMm5uZVc2TnRVWGZPRTR1czhyeGNfTFlHWUxJY2pBT3hsMEQwQQ?oc=5",
+      "published": "2026-12-08T21:38:30Z"
+    },
     {
       "title": "When Court Notices Fail: Why Docket Monitoring Matters",
       "source": "BNO News",
@@ -76,7 +82,7 @@
       "published": "2026-12-08T14:55:00Z"
     },
     {
-      "title": "Allstate Outage: CEO Says Shutdown Was Intentional",
+      "title": "Allstate CEO: 1+ Week Outage Was Intentional, Not a Glitch",
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHhLY1VvX1RTVHlVSW5DUnpwWS02STMybW54bmJPMXViTWVkNEEyU1dCQkF0R0pKRGl2SDZkd2FrdWdzZHFYWTlTbXhVLU1WUzRWbzYxeFp5bjhYaGhIbGRTNXE2LVp6TEdWNzNZd2pwZGpRRWdtZDB3WWR5SC1MS3hjbm1yUGxuZnpVdGZyOE9RYTA?oc=5",
       "published": "2026-12-08T13:44:55Z"
@@ -86,16 +92,10 @@
       "source": "Forbes Middle East",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdndlRUhEcS1QX21DQWp3bTdWMkRJMnRpZVM3WHBKUm94M3lUYnpLTVN2a3FBbWxQZkQ1UEQtekFreG5PN01JU2UwYWJOcXFBQUtZS092MFExeWY2VTNRT3hEcEpnQm1GeU1LdXU3dm5XT0EyUXg5WVhqNjdpWjMyZ3FvZ0c0RDFzdzlwVUFhQXFQN1hVT2duQkJ6d3UzYUY1UWRRaG1VMjEyU1VldlhDX1dqc0Y3VEdFYThMXzBPWkUwb2NtR3FtdXFNSE1IZw?oc=5",
       "published": "2026-12-08T13:31:31Z"
-    },
-    {
-      "title": "Are multi-day outages Microsoft\u2019s new normal?",
-      "source": "Computerworld",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVhyWjVyMlNLMXJoZDNBdnlVMW5JWGdYT3RoODNuMXV5U2VEdm9iZDhNcFBubnlxQ2tYZUtGVUVSVDFtdXdDOWRZMzRCMWlXajc4TnNYQ2ZwUG1KalFNeVFxVjhqa0VDNVNIODdXQ0RudmZzTmY2TFJVMl95OWhoRThITGZFNzM2aVZrdmU5RHVvYy03eS1QNUdn?oc=5",
-      "published": "2026-12-08T13:20:07Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T22:17:45Z",
+    "fetched_at": "2026-12-08T23:17:41Z",
     "items": [],
     "debug": {
       "bytes": 498,
