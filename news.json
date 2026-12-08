@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-08T20:17:51Z",
+  "fetched_at": "2026-12-08T21:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "When Court Notices Fail: Why Docket Monitoring Matters",
+      "source": "BNO News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUTRDRHBsZHJtV3lvLUk0SUdmdkp5MmFKN09hSzVtQ3dUck5SQk4tdWU4MkpPVEh5RlhSXzhBYlN5NDJzb0xlY2laMGZ5VjF5aVlWb3BpR2M0X2tUTGdYT21iUE1VMVF0eXJtdnNHeGRneE9WQ1MwRWtiNVZaOFo0TTZTWktIV3plZUJjM09YVV9IQnRGS29v?oc=5",
+      "published": "2026-12-08T20:56:05Z"
+    },
+    {
+      "title": "Principal Financial system problem locks 401(k) users out of their accounts",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMG9YbU1wNWVFUVY4NWFEZHNiaC1VWjFNYkZOZEZCRjJHY3Vhb1UyMlB5UmdNQllsbWozbWpuOEJxLTF6WnIyLU9wb2xMVFRqQVBlM2lQZkdwNFNYT0lmTHQwNFVmSVM5SExMLVFaamF2Z3ZvR252ZDlKMXFGRk44V2FPQnRrWXN3YTdvTw?oc=5",
+      "published": "2026-12-08T20:40:45Z"
+    },
+    {
+      "title": "Your Outage Plan Probably Lives on the Platform That Just Went Down",
+      "source": "Dark Reading",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObzNPMkVJNFg2bl82ZHNPcG12QWFFR3k3UC1RbEg2X3VWUWNNSTVoemwtRG12MTJ4cm5xQVJqTkoxZmdDd1pvRHJXMzcwYXlyVVNCaFVpekswblExbkxWdFNEYXNsRnNJX0RRYVNFTFB4UExIMk5YMFZsSnJPLThqbVlQbDJDaGczZ042a3g2cEQycWhMb25kNXNiRl94cnZrdHlHb3I1T1N0NXlDNHU1Z0JkajZoc0ZBN2F2OFJ6TQ?oc=5",
+      "published": "2026-12-08T20:38:49Z"
+    },
     {
       "title": "Ellie-Vated Conversations: From FAA Ground stop to Chase Bank, a month of closures",
       "source": "KGNS",
@@ -28,10 +46,22 @@
       "published": "2026-12-08T17:51:37Z"
     },
     {
+      "title": "Ivana Delevska\u2019s Market Outlook: Technology Stocks",
+      "source": "BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDR0aDU5dXRwZ3hGcXdxYzdXTURHcExsYlhlakVGdDlUc1cyMVMtdXpBZFJCeDNETHRKaXZleXR2UVRtbnJ2VXljczVkQVg0LTY3NGx1OHVXbEtHRmVhS0t6QzJTU0ZqRkphTXo4c0NlTFc4QzJJemlWdUoyWTZxT1Awd3QwSHMwcEhuUlYzLU95Wld4VGdqSXcySnNvdnhGT0xCVTRMS3J3NGNMNDJVeHBR?oc=5",
+      "published": "2026-12-08T17:29:36Z"
+    },
+    {
       "title": "Black Friday, engineered scarcity push Groupe Dynamite to raise outlook, dividend",
       "source": "BNN Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbXktdmF1VXpGVVY2eGUzbEpobExqUjREYmFZTUtZS3M4bXo3cE9XSEloemxaWmd3Nk04aG5PWmhGUGFqZHZhV2RJalpzcVNfRWlvRlY3QXA4ZnNYVm95ZDhVcUZSVkJ0NDBvYlNmVUtGOXMySTdUcDZmX21rdXR2WmtXSkZ3b3E1WGUtcHRUTGQ5UWZUYXhsNEtFdWk5YmJCMkNRbWdpdFZFSWdFMVVwMTNVQXZoVnZBSzVLUmVCQVpRdkM4ZWt6SEI2NFViVUgt?oc=5",
       "published": "2026-12-08T17:16:05Z"
+    },
+    {
+      "title": "Editor's comment for December 2026",
+      "source": "Production Engineering Solutions",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fU3dOR25Ka2xXS1lfM1RNUkZVWFVuOEFnazV6aHV2b3E1NzFQa0hfUTg3QzVTQ1dyakdkSnBRNk5paE1fZVNZcU01ZDZ1N2M5OEtMT3JtaTNEUHJTWDdEQjBST3NSckpfQUE?oc=5",
+      "published": "2026-12-08T15:44:14Z"
     },
     {
       "title": "Automation and Hardening Lead Five-Year Distribution Grid Investment Outlook, Survey Finds",
@@ -44,12 +74,6 @@
       "source": "Ocala-News.com",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzNRR05Palc3VWowTUVFcE9kM2tGRGNVbTR5OTNuYmVodFpMeUtMeV9QNjN6N1pKM191VVNWWDQtdVJVWkxsTHA4TEtHNnUyWmI4UWtxUTdrQWV3Z3JxUHE4NDE4bkNndndRa2RiaG9LNVNtRXJTV2VBYTJBVkdNRy0wU3FKWVE2dFlEcVcwVXMwZkJlaUJ3R1pVTDhCczg4anBoSDNxTE1uMzQxUTBVaGdzajR6LUNIMmVpQVg0bEE1Tk0?oc=5",
       "published": "2026-12-08T14:55:00Z"
-    },
-    {
-      "title": "Editor's comment for December 2026",
-      "source": "Production Engineering Solutions",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fU3dOR25Ka2xXS1lfM1RNUkZVWFVuOEFnazV6aHV2b3E1NzFQa0hfUTg3QzVTQ1dyakdkSnBRNk5paE1fZVNZcU01ZDZ1N2M5OEtMT3JtaTNEUHJTWDdEQjBST3NSckpfQUE?oc=5",
-      "published": "2026-12-08T14:22:48Z"
     },
     {
       "title": "Allstate Outage: CEO Says Shutdown Was Intentional",
@@ -68,34 +92,10 @@
       "source": "Computerworld",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVhyWjVyMlNLMXJoZDNBdnlVMW5JWGdYT3RoODNuMXV5U2VEdm9iZDhNcFBubnlxQ2tYZUtGVUVSVDFtdXdDOWRZMzRCMWlXajc4TnNYQ2ZwUG1KalFNeVFxVjhqa0VDNVNIODdXQ0RudmZzTmY2TFJVMl95OWhoRThITGZFNzM2aVZrdmU5RHVvYy03eS1QNUdn?oc=5",
       "published": "2026-12-08T13:20:07Z"
-    },
-    {
-      "title": "Critical Microsoft Exchange Flaw Could Let Hackers Read and Send Emails, With No Patch Yet",
-      "source": "www.techtimes.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkhVWElLYXhKWkRGYzdScU5OVFZ0NDBfMmJBZXZ1bVNXWUk3RzlfM0pJOFBSY1hFZ2h5elozR0lOR0I0SFU5Q2VfaGVLSFN5S1lkdnV6bXd3bnNLb1pQbW1ZTHZmN2s3bHBBa2xCNXQ2bDl1bVZkcTk4NmdjbDRDUWRCcmJQbWlFVGhSRU93OA?oc=5",
-      "published": "2026-12-08T12:58:37Z"
-    },
-    {
-      "title": "Piezo Injector Testing",
-      "source": "Interesting Engineering",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83Mm1PdUVORUIzY3ZnWXJMZmxpS3lyUXdjMkowdUJnV3hCelZrcEJhQ3ZVVkFpQXc0ODZxNlJzQnQ3SmJuc2tnQTM1bEh5bWRlQldfcG96NkF5aTdIZDlNaW1YTTF1RXpvRHNPcGZwNUJOdw?oc=5",
-      "published": "2026-12-08T12:47:42Z"
-    },
-    {
-      "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
-      "published": "2026-12-08T12:30:53Z"
-    },
-    {
-      "title": "Amazon and Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules",
-      "source": "Irish Examiner",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lVThwTlFid2QzWWstS2l3WFpEOEV5TEpWTy02RjJuanV6MWF4bzFhZnowWEZ6MVVfRVlKbFpJVDVodlhQb2YyeHlQSlN6Vm90aHZuaVRXT1RMQm1xaFB3M0NsdS0?oc=5",
-      "published": "2026-12-08T12:02:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T20:17:52Z",
+    "fetched_at": "2026-12-08T21:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
