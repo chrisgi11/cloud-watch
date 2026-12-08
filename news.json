@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-08T19:17:46Z",
+  "fetched_at": "2026-12-08T20:17:51Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Ellie-Vated Conversations: From FAA Ground stop to Chase Bank, a month of closures",
+      "source": "KGNS",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzBfZURwSVF5LWgzZWEyMnUwdml2R01QaWhCaTJZRzN1UGZLSllHV0ctWFJUUTg4bVlSNzRCS1FPS0Z2MUtwZ3Fvck9BUWpvTERHc0loNnhIUkdHajNNWW42N1pHNUwtNlVaME5NbmpJVUZEVkt1ZjBYeFZuckRibjB1Qkh2Rm02TDhFd3RpOGxtU194ajQxcDhWeWcyUHpE0gG0AUFVX3lxTE9wekNoMkpPRG1nc01oUndheVVNSEVaSUcwX2FNZjlNQU0zeXBmcnE3WVowU0M4RlF1ZG9VR0VXWlJqTUtpZXNQT2pxQ053VTRtZTctb2tKMzhETENSX2lrV3lBN0Y0amVsYWtGTWgyN0ZTWXJ5SndyX1hERHprYkpvZGsxbjhpbUxZMDRiZk0wX2NLV1RJUmRDaVBUYnRBWERIbEE0VXdPb1NHM0hwcTN5cFlYTg?oc=5",
+      "published": "2026-12-08T19:55:00Z"
+    },
     {
       "title": "Lessons From the Outlook Outage & Beyond",
       "source": "Dark Reading",
@@ -16,10 +22,16 @@
       "published": "2026-12-08T17:56:18Z"
     },
     {
-      "title": "Amazon, Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules",
-      "source": "The Express Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnlkOVhLSGhMdzRyaWJ3eGYxVEJjTTBzQjZobVRWczdHbnlRU2R6TXFhdTRPNUFYVmtENFFHdFRYaFljS3VGd3R2UHhUd3RoSENUcjdmZmNoSTNPYTg5YWc3UmVadDR3ZzZxYzFuOUJqR0RHZ3RzdHM5M1dLeEVROU5BdFgxd1lFaU1qeWM2dmNJZlJUQkVRZWQ3S21TVkE4eUFuRGRqTkRMUdIBsgFBVV95cUxOc2x5WmY2MFdMUTBpUU9HX19YRVhkQkdpbWZVTkNIYXNGbFlZTXdUTGowNS1HZHBsUFRDR0x6bzVoZGo2Q05pT29sR0NOWXlxRzZGR1U2RkRkeW9KS0lnLWtyMktLc2FDcFR5MlJLbi03X25FQk5wZGpCaFRVSDYza1NrWnFTOFdPMkVuX3IxcVZJbWx6M0RReGw0aVFJQUktamo5RXl5aV9MdDlSbFNxUGVR?oc=5",
-      "published": "2026-12-08T15:42:10Z"
+      "title": "Bell customers experiencing service outage in Ontario and Manitoba",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJVVcycGEwRWY2eXU3cnFKaVZxVGNla0tCZ3B3WXBKeWhKeVZQeEsxLW5EU3YwSi1jdmkw?oc=5",
+      "published": "2026-12-08T17:51:37Z"
+    },
+    {
+      "title": "Black Friday, engineered scarcity push Groupe Dynamite to raise outlook, dividend",
+      "source": "BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbXktdmF1VXpGVVY2eGUzbEpobExqUjREYmFZTUtZS3M4bXo3cE9XSEloemxaWmd3Nk04aG5PWmhGUGFqZHZhV2RJalpzcVNfRWlvRlY3QXA4ZnNYVm95ZDhVcUZSVkJ0NDBvYlNmVUtGOXMySTdUcDZmX21rdXR2WmtXSkZ3b3E1WGUtcHRUTGQ5UWZUYXhsNEtFdWk5YmJCMkNRbWdpdFZFSWdFMVVwMTNVQXZoVnZBSzVLUmVCQVpRdkM4ZWt6SEI2NFViVUgt?oc=5",
+      "published": "2026-12-08T17:16:05Z"
     },
     {
       "title": "Automation and Hardening Lead Five-Year Distribution Grid Investment Outlook, Survey Finds",
@@ -76,26 +88,14 @@
       "published": "2026-12-08T12:30:53Z"
     },
     {
-      "title": "Microsoft battling major Outlook outage",
-      "source": "www.standardmedia.co.ke",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
-      "published": "2026-12-08T12:29:27Z"
-    },
-    {
       "title": "Amazon and Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules",
-      "source": "BreakingNews.ie",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVNETHZNTFBFUWxyV0JHOEhqUjQ3S0wzSEdVMVhpejRFWGxFQTBGMGFmSmlLVWNkdk1jSV8ySXEwejhvT0ZIMmtwNDhreGxPXzk3Z3RqN3AzNFBJZmtVZDdYRXdyMm9LTEhzSi03bl9yS0RTYnVNUTVZeW5WRnFRdnRRT3B4bmlmNHNlRDB5Ujh2R2xJSGZ1UWJYNzlqWC1sZkdhaVFQajF6WTN5bmtHd19keV9xczRVRnNDbXd5LTc?oc=5",
-      "published": "2026-12-08T12:05:37Z"
-    },
-    {
-      "title": "Video interview: LogicMonitor's John Grosshans on autonomous IT, outage blast radius and keeping a human in the loop",
-      "source": "iTWire",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzc3WlNBU2hYYlhhVzhxLTVrUzJ0RmVTMnRUaFhSTlo1YnZsSkRZeG5fdFgtcHpQZ0ZPSDRWUXdtQ3kwdFpnOG1yb2w1TzdmeHMzbGg3anBwNGRHQkpCay1fYjBVTVJVLVFWNFlwQlYzcEloYTJjeV9GYUpxV0lyXzBYT1V6b3A3bzNsaldLVFhhSWtpTlUzcTZHcHM4aHRIYVJiWkY5UDZ2WG81Z0lwTEdUZ1VQUi13Yy03emhIdmFyMWdkODROSEY3ZkxWVmlpV3E1WV9FaHVtXzJ5aFo1eGdsMnZLUWxVanc?oc=5",
-      "published": "2026-12-08T11:34:05Z"
+      "source": "Irish Examiner",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lVThwTlFid2QzWWstS2l3WFpEOEV5TEpWTy02RjJuanV6MWF4bzFhZnowWEZ6MVVfRVlKbFpJVDVodlhQb2YyeHlQSlN6Vm90aHZuaVRXT1RMQm1xaFB3M0NsdS0?oc=5",
+      "published": "2026-12-08T12:02:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T19:17:46Z",
+    "fetched_at": "2026-12-08T20:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
