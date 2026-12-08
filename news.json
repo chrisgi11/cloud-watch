@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T00:17:44Z",
+  "fetched_at": "2026-12-08T01:17:52Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,15 +34,9 @@
       "published": "2026-12-07T20:41:49Z"
     },
     {
-      "title": "Allstate to Pay Agents $10 Million Over Outage",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVXclB2X3FQR0lvdW42NkxfdXA0cTk1OWZtM3JVUUtMb3RNQkRtMzVBZjJ4QWdzM00wWkNrS2oxTnRydjdreThVX2UwanhyYVp1OEJfR016YUh3aWdRaHZlNU1HamdnNUZpV0lOWmVVNW8xWGFCOWIyZjNvMlNfQkMzQzFDV0ZpTHJN?oc=5",
-      "published": "2026-12-07T20:35:00Z"
-    },
-    {
       "title": "Vertech urges manual backups after Microsoft outage",
-      "source": "IT Brief New Zealand",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
+      "source": "SecurityBrief New Zealand",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2Zsd0x3YnRhYlBoRFNoMklGTU5uWmRUMFhQb2Fzb1NrR2Rzc19pUDV5QzBYY1VlTlAxSnd3TzB2REhWTVByNGRoRmxheWV5S3lFR3IzM2N4SDBpSVpOYl9rRDN2cGdKTzN1dUl5aU1uVjlYQ1d0clpob0lYLXlsQTBfWXlMTkd2WDNSTzdR?oc=5",
       "published": "2026-12-07T20:00:00Z"
     },
     {
@@ -92,10 +86,16 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRG12akpvanVTQ29UVkFoeTN6NVdqa1pWS3VsLTVBbGZZeE4tMWN5TV82YUN1R2ZQS3VyZE1ZZlJ3QjB4NDEyVDFqaWNEZi1LcGdadm5xRXpmWVZZcVRTN0I1ZldVdHVVdmlfd0tLaEZ6akZoUExvMUFKQVdNcWZpYm5iUXFvM1df?oc=5",
       "published": "2026-12-07T16:28:00Z"
+    },
+    {
+      "title": "A cloud outage can stop business \u2013 but will it trigger cyber cover?",
+      "source": "Insurance Business",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMVpsTmJEem13SG5UekhwVDkzRE9YTHdPTTBVdVVjQjNzZDE0LUN1a2xMOHhrNzJHR1pFNDNVLWUwQXJwUk9LeDR0dWRzcEVwVEhKQVZFWjRkY0VVcTdhWENteEwxRmlEN3k4Y3dWSXdfWjlrSEVGeEdxQzJEM2NVZ2dKc3dpRlhPQk13LXJqZjZkVVBaZWJDaFZ4QXFOWVBqOVAxcklqbFdXTUZvZ0lvVlBYMXRiRVFvaWJRRmxWd3EtRE9aVThZ?oc=5",
+      "published": "2026-12-07T16:16:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T00:17:44Z",
+    "fetched_at": "2026-12-08T01:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
