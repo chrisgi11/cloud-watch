@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T12:17:40Z",
+  "fetched_at": "2026-12-08T12:25:33Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -77,8 +77,8 @@
     },
     {
       "title": "How a Microsoft outage exposed our inability to embrace a moment of peace",
-      "source": "HeraldLIVE",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjgta2tiUHgwSHlmMGhQUklFaGlnbUpTYjN4ekVGUXZwR1NTdVZmTW9QaUhPTkpVMXJrY25Lbm4tQmZwWGU1SEVjNUxBU1gtenpRMXRnMkhGLUllU2dQYmgyaGxEMVo1ZDcyckJJQWRmNVI0Y0lydTZMQWtCNGI4cWVBLXl2TERTRGExampXX2VXX2ZMMk1UUUFlY1lKWDhwZjg5OUFn?oc=5",
+      "source": "Daily Dispatch",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY245dFQ4WGhweVNVZGd2TjU4ZzRCdkdoeUhzWVJzVjJkQjh6d3ZjaUxwVUNzWXNhd3g1QU9BX2NDWVVtRFNZXy1LNWh4QmtJNE9Ja0I1SnltNHhxdmtLMGFlUHo3ZVVNbWJwSFp1ay0wQjg0VE9UQnNieXVwODRxT0FDaVoweGpPMTJYZXcyeE45WkRUalVhcU9qOUdEQlhLTWFLUy1uTDZpblFCUE9ubmM5d2h1NmNOSEE?oc=5",
       "published": "2026-12-08T03:46:32Z"
     },
     {
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T12:17:40Z",
+    "fetched_at": "2026-12-08T12:25:33Z",
     "items": [],
     "debug": {
       "bytes": 498,
