@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-08T03:17:43Z",
+  "fetched_at": "2026-12-08T04:17:42Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "US Launches Search For Pilot Who Dropped Anti-Cuban Leaflets Over Havana",
+      "source": "TVC News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFNDNWltdDlRUHRjVlpHdDNHbjZiRmw5ZnNmV0hRbFZFYm9SLU1meVJJek1pUXJrd1hRSlFHVW5MbnNQMHloSXZEdmxGZXhXeVYtSUxKNVdsUXY1OEhIeGJlVDVkTkx5Yl84bHB3UXl3aWdxalI1RDdScjZLODEzeU5xMmNRRjVtSzhydU1fYWxpbnhsMzA3WlZFWW8?oc=5",
+      "published": "2026-12-08T03:59:00Z"
+    },
+    {
+      "title": "How a Microsoft outage exposed our inability to embrace a moment of peace",
+      "source": "HeraldLIVE",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjgta2tiUHgwSHlmMGhQUklFaGlnbUpTYjN4ekVGUXZwR1NTdVZmTW9QaUhPTkpVMXJrY25Lbm4tQmZwWGU1SEVjNUxBU1gtenpRMXRnMkhGLUllU2dQYmgyaGxEMVo1ZDcyckJJQWRmNVI0Y0lydTZMQWtCNGI4cWVBLXl2TERTRGExampXX2VXX2ZMMk1UUUFlY1lKWDhwZjg5OUFn?oc=5",
+      "published": "2026-12-08T03:46:32Z"
+    },
+    {
+      "title": "Windows 11 Folder In Use Error: Microsoft Tests a Fix",
+      "source": "thedigitalbriefnews.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40YlRVM3l2Nkd3YXhJbHI5LUpLNmFfX2VRbldrVXMwYkZKR0hQdUtFUUxrNEwzNGxiX0dUbHBVUG5oNC04MFlySGpqZTVEMWVncWZIbnc4cE44ZGNfVHBIZHhBV2VUS3Zuck5ERENBNEVYQXZ1c3c?oc=5",
+      "published": "2026-12-08T03:18:43Z"
+    },
     {
       "title": "Lions RB Jahmyr Gibbs Headlines Week 13 Fantasy Football Injury Updates",
       "source": "Sports Illustrated",
@@ -14,12 +32,6 @@
       "source": "Tempo.co English",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFFqUEpKNlN5UVhFc2RhbURnTmZXTklRRGxSbXdYakJmdk5NUUhCbjU0R0VNOHRoal9NcldSdlhCajE1Rl9mRUVMS1d6eVZEX2tYX05yN2tBMmpyNy1DVWFheVBDd1lRbHFNLU4yb0traDNOempURlROUDhRV0RFdm5FWGVrVXVoT0VfU3ZGcWc2V1JRQ1hJaThJZlJMZExBVG1xaw?oc=5",
       "published": "2026-12-07T23:28:33Z"
-    },
-    {
-      "title": "Outage knocks out Legistar, the city of Oakland\u2019s online governance platform",
-      "source": "The Oaklandside",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZTM3MG1UaDBQX2IxWVBBS0hScXN5TkYyeTBSRmVBVFptakxzVTREYXhxaVlhQ05TeEViWEJGUmZxYjY1N3RiaFZCb0RwSUYzOGZ2V0tEWURNaTdlbFo1Q1VFcUhrelU0UEZfOTM3djhKOUxHM1ItU3JCSGpFZ19BY2ZjajhYdWV5dEhkcGl4U1J1OEd1RjhnSHZZLXF2S2tVbzNuQ0ZlbE9SN3pUWVZN?oc=5",
-      "published": "2026-12-07T23:17:51Z"
     },
     {
       "title": "Principal Outage Leaves 401(k) Customers Facing Multiday Service Disruptions",
@@ -40,6 +52,12 @@
       "published": "2026-12-07T21:54:00Z"
     },
     {
+      "title": "More Tech Outages Being Inevitable, Schools Should Start Planning Now",
+      "source": "GovTech",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzNRTmJfQjNsaXN1bHgtQzRsSlU2dWxwakRmUExPcTU0Wlk0Rkp3MlplVDZVOW84eEZkUWZVOUxZN1ZLREVwWVVxeHRmRXI4TWpqdzljbVY0M05HbWVmaVRzVVQ3SXhLd0stbDMxeGxpenpLN3gtU1ZDSU4xSjVzaDJkMGVZUHZMdURtcERjZEgwZWJUVWFZUjQ5N0ZBb1FxT2xYSkJEb2RRa1U?oc=5",
+      "published": "2026-12-07T21:53:55Z"
+    },
+    {
       "title": "When Email Goes Down: Webinar Recap and Your Questions Answered",
       "source": "Proofpoint",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVLdHBOeG9rdTBtb1AwMXB6Mzdub2VVUHc1RWtBSWNjczlLZ2Y4c0wzSVU3cDhUdTYzT1luU3c0NXJXbE96bGU1alVjYWhJc3Y3SlhxdVB2UUIta1hUYV9RYjZXVFZGQUpYTFhxV1FzWFFEeE8wcEtneEJSb0NKRVBVbkd6LXdQclNyMUE1Y2dOTmJ6MTNiZ0EwZWtaSUY1ZFRtTVNXOVNqZFl3NlZQMGhwYkNKQQ?oc=5",
@@ -50,12 +68,6 @@
       "source": "IT Brief New Zealand",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
       "published": "2026-12-07T20:00:00Z"
-    },
-    {
-      "title": "Dianna Russini says Jaguars beat out 2 other NFL teams to sign J.K. Dobbins",
-      "source": "Wichita Eagle",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aSW81LXJPMUlJSUZMcUVNMzVIakFWNGlqSDd3aDRkZjlzTFZDSmF0OXkxMzd2bENCLWVkaU8tSzdjckF6MExod0k0eldvVmVZd3NDUHViT3dlb2xzcXdBeg?oc=5",
-      "published": "2026-12-07T19:01:00Z"
     },
     {
       "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
@@ -80,22 +92,10 @@
       "source": "PRESS Insider",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSVdLeGtRR2dOX0ZMbHJEdWtnelJtVE54RDlEV0dJN2YxSmduU1ZhMzVpaWRzbnNiSmlPVUNUX0F3aE53dkJzODk0US1lZHlhT3otbEhMUmRtUFVQNldsZXN3U0UweDJUZnRTd2s5ZG13TThqWXgyTmVjOXh1djhvWEJB?oc=5",
       "published": "2026-12-07T17:30:00Z"
-    },
-    {
-      "title": "Microsoft uncovers \u2018zero-day\u2019 vulnerability in its Exchange Server",
-      "source": "Washington Times",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG9ieE8zSVltM3pEbFgwbU5ZZTU5VEpoaFBfdzEtdnp4LS1vOTdDbi1ELXBtRFdiOS04UjJvc3BYYkhqR2p0QTJZT1BFWTkwTW1icFNCZW9iS1MtNTM1U25selRBVm0zQkd4Q0dWMDRmbGhjV2RiVHlxcGZuaUJPYjBLVzhvUFZOWmF2NnFRanlpMU9fMWpTazctQUtDVm5pejYzelUxaU9hQQ?oc=5",
-      "published": "2026-12-07T16:53:49Z"
-    },
-    {
-      "title": "Microsoft Outage Affected Millions",
-      "source": "Coyote Student News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUV4R0JFWXFjVHVYSVktMm9Td0htX0tMRHY1WEwwT05TWkxRZHhmTUxOOUFhdFFlbGpkRjVGbm5WdGhNUGJrRy1mZW9MSkZ1OUZGTFQ0RnF3NURJRmFDSm5KekxHTHdWVl8xYkltb3FYNWpSOHhmc2lZV2RhNG9OODN3?oc=5",
-      "published": "2026-12-07T16:40:25Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T03:17:43Z",
+    "fetched_at": "2026-12-08T04:17:42Z",
     "items": [],
     "debug": {
       "bytes": 498,
