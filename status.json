@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:17:54Z",
+  "generated_at": "2026-12-09T18:17:47Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -10,7 +10,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Microsoft Teams is up",
-      "sg_last_checked": "December 9, 2026 at 5:16 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:16 PM UTC",
       "reports_24h": 11,
       "active_incident": null,
       "latest_incident": {
@@ -19,7 +19,7 @@
         "severity": "Warn",
         "duration": "3d 18h 57m"
       },
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -31,11 +31,11 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Exchange Online is up",
-      "sg_last_checked": "December 9, 2026 at 5:13 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:13 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -47,11 +47,11 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Microsoft 365 apps is up",
-      "sg_last_checked": "December 9, 2026 at 5:17 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:17 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -63,7 +63,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Microsoft 365 suite is up",
-      "sg_last_checked": "December 9, 2026 at 5:13 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:13 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -72,7 +72,7 @@
         "severity": "Warn",
         "duration": "48m"
       },
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -84,11 +84,11 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Azure is up",
-      "sg_last_checked": "December 9, 2026 at 5:15 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:15 PM UTC",
       "reports_24h": 6,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -100,7 +100,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Microsoft Entra is up",
-      "sg_last_checked": "December 9, 2026 at 5:13 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:13 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -109,7 +109,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -121,7 +121,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Power Platform is up",
-      "sg_last_checked": "December 9, 2026 at 5:16 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:15 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -130,7 +130,7 @@
         "severity": "Unconfirmed",
         "duration": "43m"
       },
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -142,11 +142,11 @@
       "group": "Amazon Web Services",
       "status": "warn",
       "status_text": "Minor Amazon Web Services outage",
-      "sg_last_checked": "December 9, 2026 at 5:17 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:17 PM UTC",
       "reports_24h": 5,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -158,11 +158,11 @@
       "group": "Google Cloud Platform",
       "status": "up",
       "status_text": "Google Cloud is up",
-      "sg_last_checked": "December 9, 2026 at 5:14 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 6:14 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T17:17:54Z",
+      "fetched_at": "2026-12-09T18:17:47Z",
       "fetch_ok": true,
       "fetch_error": null
     }
