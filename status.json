@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:16:57Z",
+  "generated_at": "2026-12-09T13:17:51Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -19,7 +19,7 @@
         "severity": "Warn",
         "duration": "3d 18h 57m"
       },
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -35,7 +35,7 @@
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -51,7 +51,7 @@
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -72,7 +72,7 @@
         "severity": "Warn",
         "duration": "48m"
       },
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -88,7 +88,7 @@
       "reports_24h": 7,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -109,7 +109,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -130,7 +130,7 @@
         "severity": "Unconfirmed",
         "duration": "43m"
       },
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -142,11 +142,11 @@
       "group": "Amazon Web Services",
       "status": "warn",
       "status_text": "Minor Amazon Web Services outage",
-      "sg_last_checked": "December 9, 2026 at 1:12 PM UTC",
+      "sg_last_checked": "December 9, 2026 at 1:17 PM UTC",
       "reports_24h": 6,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -162,7 +162,7 @@
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-09T13:16:57Z",
+      "fetched_at": "2026-12-09T13:17:51Z",
       "fetch_ok": true,
       "fetch_error": null
     }
