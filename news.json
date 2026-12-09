@@ -1,13 +1,37 @@
 {
-  "fetched_at": "2026-12-09T07:17:49Z",
+  "fetched_at": "2026-12-09T08:00:05Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Cloudflare Outage December 2026: What Failed and NET Stock Outlook",
+      "source": "JournalArta",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tZUxfbkNQWmpiN0E0UWptNlk0WTM5TWVGX2xSSzNPTktZamktX2Q4Y2tnVm5fbkpneWJhWTBOSVdTajc1SjlNdFF5WGVQRTFOOWp3QVpTdjhWUXNvcTlSeGhvbGlBQjV1Q19RUUZ1WTVSX3pqeWp2XzVB?oc=5",
+      "published": "2026-12-09T07:44:36Z"
+    },
+    {
+      "title": "Cloudflare Outage: Apple Users Face Trouble Worldwide- App Store, Apple Music And Apple TV Services Disrupt",
+      "source": "News18",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYU0tWEdrMk1HNldwX0tiejdMOGlCRUpSVHJZaExsdzZnWDVwRnpKU3NuYjhWYkFvRElqcDMyS0RzUW0wRHE5azNkWHkxUExfS2RMYTZUbENxT2h5ekJkUjlSZ1Nob21Dd2pBMzIzY0hvY2dueGhoR1VyMkhfYUROeDBmRE1fRzBOb3dfNjF3NEY5cDFQTVk1TVI1aDBvZ2RvSmtZRkMta0QxM1ZRUU1RRFNodmVyV01Kd185RjJ4Y043UGJkLTdHaFJMbW9zMzNJTnlGNXpSalpkQTVTRFY4eXNR0gHnAUFVX3lxTE1DTXZubmwtbF96YTY0NE1xa2pieUhxRFh0MTVESHBPWVd4QUw3Qmdza3drak92dkFvYWdaNW5LNlMxM0djUFcySlo4cXRUaUhmYkszT2tNU0hCOHdrQzFjSEMtbzNnUnJYUXhEVkE3RkUzVy1mRzhJQzB4cnlrVW82UGhqWEZMV0k2UkFKYmxTZkdfUzl4QW8wcHlqcG9yZURqRi0wYXRuSnFYcFJVRHI2VWt6WEl5bWFyNzhTdVlIZzJZV1lVQUEzZmk0ZWx4cS1FY0RoMFlHeGRjQWg3SUdCR29xU255TQ?oc=5",
+      "published": "2026-12-09T07:18:30Z"
+    },
+    {
+      "title": "Apple Outage Today: App Store, Apple Music, Apple TV Users Face Access Issues What We Know",
+      "source": "ABP Live English",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1VKd1VIZG1YX2t0QlVFb3J3NmstbzRXLWgyMXJaTFJKUUdoMFozc0ZveFlHSUlwUnFqVEJHczd5U1ZDSVB0LVJOOVpHZ2Rrdy1mWlhxY3dQa2Vidk9TUkQ2cnRkSjVWYkE5M0ZtLVlQYUZmaDkxbXFDRnRJa1dfTkJOSzdSQUdjbllBOG01TElncjJiQWFTMDJ6aFdreG1vb2d5M2JYVXXSAa4BQVVfeXFMTklPNG5KbjY2a0ZUU3pza0ZMbkxqYmdjbHNKek1CMDc5cVpQQS1CdExfbThTUUZtUGgyb0lUb1FYdjRfeTFTRUNlRzI5TWVENWZXRDJjbHhodWJIMDdURmFhS0d6SU5fQjVjZWNuODBwYmlIeV9FTnZISnJHSkZ3WHdQd2VRdmhFVUhFMmhFQzBWOEY1WEZZVVN1aU9saUUxbmd2R3dfM2w2dWQwLXZR?oc=5",
+      "published": "2026-12-09T07:13:33Z"
+    },
     {
       "title": "Cloudflare Hack Rumor Targets Prince\u2019s Bitcoin Warnings",
       "source": "Coindoo",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjhneU91aGJIWkw5YVB5VnpDRlVacVE5WUlWSEFyUUZhTnk3QTZNdEtFdU40cnpRRVF5ZVdSc2JzZWEweUdWYzljbm5aNVRKWDh2WHBMdVFUUm9tVnBWWVBsYTVwWDJyTG9GRWVrMGVzLW5pczhtejIzOFpfOWtaLQ?oc=5",
       "published": "2026-12-09T07:00:32Z"
+    },
+    {
+      "title": "NAB online banking hit by outage",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT21wc1pBNVBXRVhNSlVpMHBXTTRlb2tuVXZNTmJLZHU5c2U3Y1NteUVJT2hoeG5VZ3FzNG1zOC1mdHRaOWV6cjFUaWhaVDdMaXBmZzdPSjhTT0t6VG1IcG9BR2VHZEdPRG1ENmp4SFNzb1RBaUJTZlRMOHVrbFU1TWZobEM?oc=5",
+      "published": "2026-12-09T06:51:00Z"
     },
     {
       "title": "Microsoft Outlook.com Suffers Outage, Users Unable to Send Emails",
@@ -20,12 +44,6 @@
       "source": "Coinpedia",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTG1WMU9DNTZ0QmViYmx1VUV5U3JUZmNDUmdHaVpLLWxqdGFxeTA4TGUyZ01YTWprTWZjNlJuU04zM1VudEVWMnNRQzBwTDdYdUl5MnNYVEhoSGFyTzRKeDRqRnhlLXlPWE5OTHVJR1N0bjdUUXJ3QmxYbmxuZ1RVLU1tUU9lWDdJX3JqTXpETktTRnJ1dm9COXowTUlxMERoZDJpRDJ0NNIBrAFBVV95cUxNTkRkRjRuY05xcmhIZWpEWGtJWS1HXzNqWVAycUZ3UEpTbGRQZU5Mbk1wVExFY0NHRWZYbXpINXBRMnNmLXFXZ05MRTMtbzI1RWM5MXlUaTFCOFRXTElES0dpUFFFN0lscGRZOGt0akpTZ3QyRjMxeGF0MWtETU5YRFh5Wm1waXJNWUxIUEtPRm9xSmVaanE1OS1Oc2lrNERFMklmdmtuLUpSQ2xm?oc=5",
       "published": "2026-12-09T05:45:15Z"
-    },
-    {
-      "title": "apple app store outage hits music and other services",
-      "source": "NewzTodays",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBRk1ISVVUdFBaWWJHQWZaSDVWQ3l5dHFtRVgxSk1JUkZmVExRWEE4a0dVMS1jcU93bUJ3LXdaTDVLN0FuY0RSR09XbDR2Zno5V0dSdEV3Z0pvcFNWY3BlcHBmSmlKNkVIWG9OcjJxMVRMTDVGUDdmR3RR?oc=5",
-      "published": "2026-12-09T05:39:15Z"
     },
     {
       "title": "Apple Outage Leaves App Store Down After Music and TV Recover",
@@ -74,28 +92,10 @@
       "source": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BOEtKSlBSaEhCSFA0ZTJpcXp1THlGa1M5dlZUd0wxcUR5ZUd3S1NqRHh6dVR3eFpwNFVBNExIbUNFZGRDbTYtMkR5Sk40N2JsbjJOZWdGcUhLV0hTZngyS2JVTnQ1Z3R0bUlfeDBockxtTmM0OGc?oc=5",
       "published": "2026-12-09T03:55:00Z"
-    },
-    {
-      "title": "Apple outage affects TV, Music and App Store users: Tech giant confirms that all services are operating nor...",
-      "source": "Bhaskar English",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkZnY2g5RXFSQ1FFeU4xMHZzcEdhNnkxdXlVOHJCZ1JJNGFaeFlfSWVCeFBnSFppQnVobE16ekdsRmhtb0dtTGJmRlhMVjRTM0s5ZzQ1T2dxbTlEQ25TbGQyTF9qMTR6QWpyLU1EdHFhQXRYemM0VjdLTThiRVlpRUxoWEFFcHUwNE8wYjVvRkNjU1JiTTIxTDE2SlJTM1Nia0wxM0dmTUsybkd2TmJSU1ZtaVgtSnPSAbwBQVVfeXFMTm03ZXdNa1NNbUcyTXhOcjRlRDVQVWs0ZVdmdFN1czZOazZxWVFaRkxxY3JkVEtDb1hZSnZyQzFGMHNkOUJseFB0dXpEaHloVWsxMnlXLXFJak92X1ppUWVIN1pWeHlIend3Ql83MURYZk85cEc3THc0ODNZUkIxOVR4Vzdscm1pN2o0TndBS1pHSDlSUVhCdHNfWmxBZFFnQVFtOWNuWTNiWFA4bHNuaHJNVUN2cU5lX0tQVWQ?oc=5",
-      "published": "2026-12-09T03:52:28Z"
-    },
-    {
-      "title": "Apple services down: App Store, Music and TV face disruption",
-      "source": "Gulf News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGVrNG0wdW00WVl2a3dLYXpYRU83RHZKTUFDd3R2RjdXSE5TWnBGMkhHTWlhRm9kX2VoOGd2WkN0c1JhMUJhZGdGX2RIWkEyZ0NjUDhRdEF4NnRzYzE0MnNsUFBDVFBLemNDMWdMX1d4SXJ5ejJValRTSWF6QmZEM2gxMV80TENIQTVBdTNlQ3RLeWxpdk5IM2hfSDVWUm9yYjhueNIBtAFBVV95cUxNeWl5RVY1Qm1XczVETUNMNXZoZjdkRjREYmdsVXd1VHlXb0dpaHVkQWJTUUU4TmpWTUo3QW1KdVJGd1VCRFBWSFVxTFVybEctNE5leWZEOG1QQ0FTUmNDdGFUNzR4UGdQMVdfVnV4SF9aa2FlMlRPeHl3NGdNanpUQmpYeldSQTVRS1FBSWVPS3BxcG80NkRrS0ZOanlZMmZWbmhUb2tYNlJNWTlqazFYcF9KRFY?oc=5",
-      "published": "2026-12-09T03:51:43Z"
-    },
-    {
-      "title": "Cloudflare outage reports surge as Apple services fail and NET stock drops",
-      "source": "Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE4tM3IwUmhoZTcyTEU3VnkyeGxIUG5qaHFzVXQyS29kUnk1eDQ2NEQzRnJrdnNTYzRwMUU5d1AtQWVUN1U0WTNDY2tQUjFtVzBVUkl2a2JVcVJNdm4tWVRSeUdUdE5NVm9PT0pBTkpaVHJQVWVSNlR1Z0lZY0RxLU43VkdJaE1oajdGdXlyZnloc0dWZGxzVm9zZW03MV85N0Jj?oc=5",
-      "published": "2026-12-09T03:49:49Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T07:17:49Z",
+    "fetched_at": "2026-12-09T08:00:05Z",
     "items": [],
     "debug": {
       "bytes": 498,
