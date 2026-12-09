@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-09T21:17:39Z",
+  "fetched_at": "2026-12-09T22:17:45Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Microsoft Reports Outlook Email Delivery Problems After November Outage",
+      "source": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VZmZiajhfZ085ZS1XVFNUa01HLVBtUFpBcTZNQ2R2N1laenZxcDdTa1JBUThXdWRVcnF2UWJWeWc4NFAzVUF6MnlRQUtmZzJVaXFMeFJiNi13Nk5fbDhNMTdmNA?oc=5",
+      "published": "2026-12-09T22:12:00Z"
+    },
+    {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-09T20:13:36Z"
+      "published": "2026-12-09T21:45:00Z"
+    },
+    {
+      "title": "Microsoft Outlook Restricts Email Sending for Some Users",
+      "source": "Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OWGdRU21JSmtfOGF1ZFZfY1pXZkFUYUxnMmV6OG52M3JJOUZ1Mmx6UXd2Zk5yRjRnNkhRTVNnSFNDR1NxVERoOGN3V3hFS0RkNmxRYnBPd1NTNnhOdTRIN3l0RWVTRTRZeWZv?oc=5",
+      "published": "2026-12-09T21:37:00Z"
     },
     {
       "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
@@ -28,6 +40,12 @@
       "published": "2026-12-09T18:08:00Z"
     },
     {
+      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
+      "source": "Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeElJdTZ5cGl6bEwwNVhkZW9CbkNPVVA0M29yRWR4ZWFjRUs1SnUwWW5md0F0OXNZTUpvRHdyTEkyR05OdC1GRTZiWmtlZ3VKYTVkazZyOHd6TG1DN0RwVEpDclZqR1l0RzhlX1ltWmxBLU5mN0llMG85RTluZ1hVX0VZQnd3dDBlSExRZHdpQ1JBWHByWkNZenoxdUp6aGlsQjJFakYwbGxxVjVHU3V2QU1URDc4eVphQnZjY0F5QTVkb3djVXZrXzlveUhmVUdQSmZqT1BLVnpQUVk2Sk13OTJvNGMxU0drbXJN?oc=5",
+      "published": "2026-12-09T18:01:21Z"
+    },
+    {
       "title": "Microsoft Confirms Degraded Outlook Service as Email Sending Fails With Non-Delivery Reports",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFVzOHFMNXNFZ1g4NlJqSjE5SmtQR3V2eDVOb0YyTmtsQXFweUppcVVRVnVHdUFkaUdTNVBHaWVsVGNEajJtSy0yejV3SmF0V1ZNazdlQ3lkS1d3Q1dtaVNkX29Ud21yUUU1ZDJ0TW5lZFp2eHkwdDhuTEwyamZOUTdrUG5QRHM?oc=5",
@@ -44,12 +62,6 @@
       "source": "SuaraGarut.ID",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQWNldk9obWoxeExYWFZfYnpBVkgzVlJBTXRramJvNXhMYkswNURROW92aEp3RE1PX2VHY3ZqNC00YkFSc3RaZVZlOWxLckJKNTQteDhDcno3Q3VHRl8tVnhLaVBJQQ?oc=5",
       "published": "2026-12-09T17:10:00Z"
-    },
-    {
-      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
-      "source": "Mashable SEA",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlc3ZWFTZExXZXBKcEw3OFVZZmpUQ0FwajJiVVVRZVlWczhQTHo1Zk1rSzlXeGlnSl9KSE1lUzhtNDVIblFOY3llUGU4WmNETndWaFlpd3BZZFg3QkdsbV8tSGtCcDJYYXkwcHF2NHVUY3ctSmZwSkxXOU9zcGhtb28zcU5sQjYzVmNlYTYyaEd5cVJSU2xEV05KSlFpQW5BZGxBQXZ5bGpPRUR1amc?oc=5",
-      "published": "2026-12-09T17:00:59Z"
     },
     {
       "title": "App Store And Apple Music Face Sudden User Disruptions",
@@ -80,22 +92,10 @@
       "source": "VnExpress International",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
       "published": "2026-12-09T13:53:51Z"
-    },
-    {
-      "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
-      "source": "CUToday",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5",
-      "published": "2026-12-09T13:12:33Z"
-    },
-    {
-      "title": "Fake Cloudflare outage goes viral, sends shares lower",
-      "source": "Protos | Informed crypto news",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51MEFfQURvLVFIdVJMekMxSmtHSWJockJMVVZnaDlmSWZTU1hxaVlxbkM3ZURUT3FCUUhyVk1GX2Vua2JiZFJNVUlhNXRTR19lZW9TT3YzWHhnSGl4N2h3WHlsYkZheENVUDFrUTA3V2RYeW42S09RVmx6eXU?oc=5",
-      "published": "2026-12-09T11:51:39Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T21:17:39Z",
+    "fetched_at": "2026-12-09T22:17:45Z",
     "items": [],
     "debug": {
       "bytes": 498,
