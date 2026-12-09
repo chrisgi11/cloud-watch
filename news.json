@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-09T00:17:35Z",
+  "fetched_at": "2026-12-09T01:17:34Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Cloudflare\u2019s Dec. 9 outage disrupted internet s...",
+      "source": "Pluang",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkVVa3QyM2dWXzk1YUhhT0Y4MmVxMGtiV0YxaXlONTA5ZHM3QVhSQjBGZ1pxTW1tS3FQU1pBVHR5TlhnMEJLalhLWF85R0E3QTZoRHc1LWJ6YUlKYzd1QTRoRkFfeXhrX210THZqOHExNktGYXltT3lzNVBqU1Y4MDJCY3o4NkdPenNnTllCMEJ4Qy1rZmRNMXZ1eXotQQ?oc=5",
+      "published": "2026-12-09T00:55:00Z"
+    },
+    {
+      "title": "Cloudflare Suffers Major Service Outage Disrupting Internet Services",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHA3N2lMZXlCRTBvYkdRQmdweFEtNU9SLVdPRUFkY0h3dkxfYl9YNzVST2NIM3Z2VUROVm0xaS1PNjlNWVpGcjNxdG1qZnFkMTRVUk9Ud0pCSzdCMG81VkhrNnVPOVJzQUgzckl2ekUyQjRrUnBZUDdxb3NLNk45TWZYRDNlbnZSUDZzdkpDeTlEZw?oc=5",
+      "published": "2026-12-09T00:55:00Z"
+    },
+    {
+      "title": "Cloudflare Outage Draws CZ Response to CEO\u2019s Bitcoin Concerns",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vcHExRUxoQW5oa1AwSXByZXM4LTdMR0JEV1czUkl2Ym14S1hZaTdiUFlsd1Myb0x3YkJFNmZlMmQwVlZtS0hYNTYxLVdqN29IeUh6OTQ3LWpKdjQ?oc=5",
+      "published": "2026-12-09T00:42:00Z"
+    },
     {
       "title": "Is Cloudflare Down? Users Report Problems, According to Downdetector",
       "source": "\uc7ac\uacbd\uc77c\ubcf4",
@@ -19,7 +37,13 @@
       "title": "Microsoft president urges action on AI safety: 4 key takeaways",
       "source": "PRWeek",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFZ1cHRldERaV0pzVG45bjdVVzMwbVppRE1GMXU0Y0FESUxKeDN0Q3RnR1pnYTdqZTZRQjBGNG04S3hQd1M1blFCQzNwa182NS16T0FJVElXeWY5R181anphNmZYRGJMQXl5VVNHa2NuUzFNRWhkaEFlMm5uZVc2TnRVWGZPRTR1czhyeGNfTFlHWUxJY2pBT3hsMEQwQQ?oc=5",
-      "published": "2026-12-08T21:38:30Z"
+      "published": "2026-12-08T22:01:22Z"
+    },
+    {
+      "title": "Principal Financial Group Outage After Dec. 2 Suspicious Activity Leaves Some Customers Offline",
+      "source": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2U2Z0Q5OFRFSDFZOUY5dDEwSVZ3RWR0WThNQXJjNHBaNkpyaG5wb3ZDbDFhUzJLdHVZbnZJVWZMNXFsUTdMSGVfREw3SG9tbjNQV3hndFdWN0VidHM4QW94bWZFc194NF9lVnhvUEVfeXhjN1ZJZGlHaWZMazZBQjk5RXUtQ1gwSlBZM1g0ZzFWZw?oc=5",
+      "published": "2026-12-08T21:45:00Z"
     },
     {
       "title": "When Court Notices Fail: Why Docket Monitoring Matters",
@@ -46,16 +70,16 @@
       "published": "2026-12-08T19:55:00Z"
     },
     {
+      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
+      "published": "2026-12-08T19:09:58Z"
+    },
+    {
       "title": "Lessons From the Outlook Outage & Beyond",
       "source": "Dark Reading",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0Ffa2tQOUVuS0JEbWhFNnU5VGs5MnZEeHNZbFBQaHd4OGg2aFFYS2ZIdm9kd0JsUTVIaUVWNTJ1VFl1ei1hM29vZHRQWmtCZVZjNHdFcnlTd0hLdE5PNS1GSWR3YWIzNjFnb2o3WU44MENFTXU4WWd6MlBDeVUtc2poVnZKbl9rWElCMkNENlkxay1M?oc=5",
       "published": "2026-12-08T18:39:24Z"
-    },
-    {
-      "title": "Microsoft To Do Shutdown: What Home Users Should Do Now",
-      "source": "DigitBin",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nUVItTmo5LXhsLVNxdmhNdnpyWnVCTGptMUF1QXg3cC1EeHRlRmNDd3Z4MVB6LVNBYWJSVmJLSzNvbldXVGs1M2M2Uk9saDNzWDFGTTZ4VE1idFFiSXpsakljdThJS3c3WXVQbnVB?oc=5",
-      "published": "2026-12-08T17:56:18Z"
     },
     {
       "title": "Bell customers experiencing service outage in Ontario and Manitoba",
@@ -68,34 +92,10 @@
       "source": "BNN Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDR0aDU5dXRwZ3hGcXdxYzdXTURHcExsYlhlakVGdDlUc1cyMVMtdXpBZFJCeDNETHRKaXZleXR2UVRtbnJ2VXljczVkQVg0LTY3NGx1OHVXbEtHRmVhS0t6QzJTU0ZqRkphTXo4c0NlTFc4QzJJemlWdUoyWTZxT1Awd3QwSHMwcEhuUlYzLU95Wld4VGdqSXcySnNvdnhGT0xCVTRMS3J3NGNMNDJVeHBR?oc=5",
       "published": "2026-12-08T17:29:36Z"
-    },
-    {
-      "title": "Black Friday, engineered scarcity push Groupe Dynamite to raise outlook, dividend",
-      "source": "BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbXktdmF1VXpGVVY2eGUzbEpobExqUjREYmFZTUtZS3M4bXo3cE9XSEloemxaWmd3Nk04aG5PWmhGUGFqZHZhV2RJalpzcVNfRWlvRlY3QXA4ZnNYVm95ZDhVcUZSVkJ0NDBvYlNmVUtGOXMySTdUcDZmX21rdXR2WmtXSkZ3b3E1WGUtcHRUTGQ5UWZUYXhsNEtFdWk5YmJCMkNRbWdpdFZFSWdFMVVwMTNVQXZoVnZBSzVLUmVCQVpRdkM4ZWt6SEI2NFViVUgt?oc=5",
-      "published": "2026-12-08T17:16:05Z"
-    },
-    {
-      "title": "Editor's comment for December 2026",
-      "source": "Production Engineering Solutions",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fU3dOR25Ka2xXS1lfM1RNUkZVWFVuOEFnazV6aHV2b3E1NzFQa0hfUTg3QzVTQ1dyakdkSnBRNk5paE1fZVNZcU01ZDZ1N2M5OEtMT3JtaTNEUHJTWDdEQjBST3NSckpfQUE?oc=5",
-      "published": "2026-12-08T15:44:14Z"
-    },
-    {
-      "title": "National outage affecting online meeting calendars, agendas for Ocala and Marion County",
-      "source": "Ocala-News.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzNRR05Palc3VWowTUVFcE9kM2tGRGNVbTR5OTNuYmVodFpMeUtMeV9QNjN6N1pKM191VVNWWDQtdVJVWkxsTHA4TEtHNnUyWmI4UWtxUTdrQWV3Z3JxUHE4NDE4bkNndndRa2RiaG9LNVNtRXJTV2VBYTJBVkdNRy0wU3FKWVE2dFlEcVcwVXMwZkJlaUJ3R1pVTDhCczg4anBoSDNxTE1uMzQxUTBVaGdzajR6LUNIMmVpQVg0bEE1Tk0?oc=5",
-      "published": "2026-12-08T14:55:00Z"
-    },
-    {
-      "title": "Allstate CEO: 1+ Week Outage Was Intentional, Not a Glitch",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHhLY1VvX1RTVHlVSW5DUnpwWS02STMybW54bmJPMXViTWVkNEEyU1dCQkF0R0pKRGl2SDZkd2FrdWdzZHFYWTlTbXhVLU1WUzRWbzYxeFp5bjhYaGhIbGRTNXE2LVp6TEdWNzNZd2pwZGpRRWdtZDB3WWR5SC1MS3hjbm1yUGxuZnpVdGZyOE9RYTA?oc=5",
-      "published": "2026-12-08T13:44:55Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T00:17:35Z",
+    "fetched_at": "2026-12-09T01:17:35Z",
     "items": [],
     "debug": {
       "bytes": 498,
