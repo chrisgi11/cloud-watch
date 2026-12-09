@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-09T04:17:41Z",
+  "fetched_at": "2026-12-09T05:17:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Apple, Cloudflare face widespread outage; Apple Pay, Music, App Store among services affected",
+      "source": "ET Now",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdTdtSGRTY0tMekh6WUFCMFk1YkJ6WERCY0JzbXpNYVRNSDFaM210aks3RWJ1dTJfbG5tMUxOTmhiN1h3Z3FPSm42NUNhOTh1UlprZFI4MWFtUEU3Tjk5TGFKV0wzWFFjclNlbzhxSWYyU3VJY1NZOS1HYmdMcnVXd1haZ3AwblRhWXpPdWY1b1JZcEdPaU5FS3JNbXlEbTctTUlUc21DOGJUWWRObFlmN0xkV2F3UDI5dTk5dEtjQVdBRkE1eTZ5dmhQX05PWldhTjRjWE9rVlZyUUFV0gHiAUFVX3lxTFBfLVppOGltckQxQ1NEQjBCOHFXanQxR2trTVBLMURzaXFiaXI1dDZYWTdfbzZ6bGcwMzhMZ0Y0bzdIRmduMjdtMGl4N1dZV1NYakJPeGxibmNrb3dTeUVzajdVN0RfUUdxY25abTRycXRuYmZVdUF3OUR6TEw3akhuMHRHVVhBRmwzcWx1MEhfeEJpNnlaSnNWR3prTDNWUmZZNW1PZDc4VFRoZVZZUjlJZlJNRnRnMDhxelJ5UVNSWnlDWjdLN3Z1aXFhZ3YyUS1vZjZTaTlJSERGaGYtSXR3N1E?oc=5",
+      "published": "2026-12-09T05:03:45Z"
+    },
+    {
+      "title": "Apple outage affects App Store, Apple Music and Apple TV; Cloudflare reports disruption",
+      "source": "Telangana Today",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGRxS2g1RjhLQnIyckxhV0FsaG03ajA4RW9MSTQzUUFPRTRnT1RSNnN3TzhlVDdtQ1VOalZmVGZHSU5uMHl1RHJKNU1ERFE4eGdZT0tNbmliR01YaVYzUHI4cF9jOVoxa0dmVjlPWFdwMkhLQkphNmpackNReFpGcEhkZGxBelFFOTZWbDhNNGg1MEVXNDlPanhQMmx3QkVEM3lrS0YyV0RRODFzOWdrZDhB?oc=5",
+      "published": "2026-12-09T04:45:19Z"
+    },
     {
       "title": "Apple outage: App Store, Apple Music, Apple TV and more services down",
       "source": "The Statesman",
@@ -40,12 +52,6 @@
       "published": "2026-12-09T03:49:49Z"
     },
     {
-      "title": "Apple outage: iPhone maker faces disruption as users report service issues",
-      "source": "IANS LIVE",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWgwVXpUQUQxMEFKUEZwQWNBRmhQUmNGaGkwaHBFRFVxekQzN0JnMml6YlFCSEZIQUJnRGpPM2ozV2dKTU5OeVdMeW1hVmU5NDBMeGYyWG1hX0Jlb3F1aHRlSzdjQm5MMjluMWJZWC02Z194d1o4OVlibGVRME5oMl9IV0RfdU8xSU1KVmJoT09Nc2xwbEdhSUk2OHM4VmxnSjE0bmx0WTgyMFNYTXc?oc=5",
-      "published": "2026-12-09T03:49:00Z"
-    },
-    {
       "title": "Why would a Cloudflare hack matter? About a fifth of the web runs through its servers",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLU1ZdWlxVzk3eEZwVHFZM0FnU1NyN2VKenpvTXdsaUdzdm43UEJGOTE0c1dnSFZPallXa0FtNVU5S0dsSXpoa0RZdDd1ZmwzNFpyZ0JGeHRRSkg5QkplMnd4cnNwblhpLXVXME5JWlllakdzOXBpM0dxQ1p6TDYzdXlyZDJxUHBXQmI4LUptQ0FWb2ZGV2VfSHZfY2RpRVp5TzhBUS1qcWtxY3ROMEhyZzNoZlpYYTQ?oc=5",
@@ -70,9 +76,15 @@
       "published": "2026-12-09T03:19:34Z"
     },
     {
+      "title": "Cloudflare Outage Today: Is Cloudflare Down in the US? Users Report Blocked WARP Errors, Failed Security Verification, API Problems as Apple Services Face Disruptions | Check Latest Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOLW5ORTR3TzJiTmI1N0pOMVRUQUVqMExZbkZ6dEJtNjAxSElVMG9CVG5URXFkeVJoM1l3V0lTaWVVTFhZT0l4XzlZdlJrNHJIZ0VVNFI5Yk5BRW5vMDJoaVlzRUxuSTUyYlI2anlPM2lubHpacjU3Rk84UklhWlVTTmtwaVpOTnhTQmRiSXZkYzROUjIzZldZRFJvd1Q3SUI1elB0Z25ySjZPZ1lUWFkyRU80MlV0ckM2YTUtTXZNUUxGYzJweTB0TUlOdTlxWjRmd3JvUnVPcnJhYlVzYUlObTlKYjVPUW9pWHdhbHJLam1sSDctSG9YYVdyQkJuZzcxZkZmSWdjN1M1dWlhTmc3eVVLZW1Zc1ZEUklsNnNhSzV3V1VIbEZ1QTdsenBWcFJGNDVJT0JSempuRGpxcG5JTlJHX1NmRkU1V3N30gHQAkFVX3lxTE96dUJmUzNOMlJGenREaDNJaVdQdFpkcUh2b0sxQzFXcWdGYURRQnBlYWIzakxhTVp5cGZ0OGVvb0M1aFc5NDlCb1plWFhZWVZuV3loSmk0Q1FFSUVoV3liZ0VvbDFTTWhCLXFZUWhVWXNzcklfY2VFVmZFQ3owbm1saFd3RGdrbWVEQWI0dmRjQlRDT2U0UW1KWkZwY3NfWTNSUkhkNXV0QnNudjhYbFJrMkM4Q2RVVmR6aXV2d1FDUEZuX0pVWmNYNTNrZG45cmcwVjcxQ3c5VV9MVXZib0RqMGVCWWZvekZKbFVEYTZWVnVCekZuNzFIVkNtRXcwV3psQXdkNk1lbWFXc2p5d280M0JvelFlTDRvSllzamZCV0RnVGZMbklXdjg4RE1HdjUySGNVUmFXRGRuMHVqUXJUZGQ2RnpWMjlybGZvbUlBYw?oc=5",
+      "published": "2026-12-09T03:16:50Z"
+    },
+    {
       "title": "Apple outage hits App Store, Apple Music and Apple TV; Cloudflare also faces disruption",
       "source": "Storyboard18",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmgwOWNFdkNjTWlTeGdVbER4anI0eXBKX21EQlhNRDQ4QWxyV19tazQtQXZPZF9sd2tKQjZNd0dXaEd2WkxCZEtySGtuWmRwSHRwSjVDeWdCTVh5b25wdU5HbG5XUk1uQ1M2cndvOTdlOEtTR1F6ZC1Kb2NwYldBcmthZDNtcmc4ck1KbXoxYVljTloxdndYYW0yVDlIYV9fVkVxekFGZTJid0dEWmJxR19JUkdzb1BGNjFVcC1QWGNXSnptVUFFNWVGaDJMclBxUFVz0gHTAUFVX3lxTFBaaDA5Y0V2Q2NNaVN4Z1VsRHhqcjR5cEpfbURCWE1ENDhBbHJXX21rNC1Bdk9kX2x3a0pCNk13R1doR3ZaTEJkS3JIa25aZHBIdHBKNUN5Z0JNWHlvbnB1TkdsbldSTW5DUzZyd285N2U4S1NHUXpkLUpvY3BiV0Fya2FkM21yZzhyTUptejFhWWNOWjF2d1hhbTJUOUhhX19WRXF6QUZlMmJ3R0RaYnFHX0lSR3NvUEY2MVVwLVBYY1dKem1VQUU1ZUZoMkxyUHFQVXM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaVRvM2RyUGpReURpcGJqT01DWTc3MzlUUzRmV1R3Q1JjRHFRbkp0czd2TXBvTHNYcXJLUV9aVkVtazA3TmdGQVJ5cVB6Y2ZEeS1oMEwwTG5tMk1BakxMMUxkaFFfOVlIdE81djFJYk12aWJCdkNFZzlwRld1MElWT1RHaGJmYWFHTG9HU3FQMVFpd3U3WEpFbExjdUhvZ1JwVUV2a0loSnNsWUd5UC04ZWpQekdTel96ZUxHTmVhYlJzQ1Z3YVQxd19xclhOd9IB0wFBVV95cUxQWmgwOWNFdkNjTWlTeGdVbER4anI0eXBKX21EQlhNRDQ4QWxyV19tazQtQXZPZF9sd2tKQjZNd0dXaEd2WkxCZEtySGtuWmRwSHRwSjVDeWdCTVh5b25wdU5HbG5XUk1uQ1M2cndvOTdlOEtTR1F6ZC1Kb2NwYldBcmthZDNtcmc4ck1KbXoxYVljTloxdndYYW0yVDlIYV9fVkVxekFGZTJid0dEWmJxR19JUkdzb1BGNjFVcC1QWGNXSnptVUFFNWVGaDJMclBxUFVz?oc=5",
       "published": "2026-12-09T03:06:02Z"
     },
     {
@@ -80,22 +92,10 @@
       "source": "CNBC TV18",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlY2S1FEbVZZTWoxajVxMjM4U2ZKSm41VFdqaEl6dWg5QzRKLVphNTJnUi0ybTNSb0hjYVNwOEliNU53eURsM1VyRVNzT0k3b2NlZHRtTjNoVm1YajMwUXV0Nmo0clc0VXZ5ZE5YRk02VlYwUHRldkwxOXBYaGtPcGdvT0ZLZExqbjltTHZnZzg1R3FoRTBwVE9PVE94VXNOZXVBclg0VENYdE43ZzFsUE1GR2llaUgza1p1QXJTZlZ6a2pHY2Y3UWlGTHNNTkM00gHWAUFVX3lxTFB3QVc1WmZ3SE1WOU9MQ0tvUEF3N010SXJuYkVZZmtiRmRxWmMyakZVenFVZDJoWGNWdmNieHZHbW9RcFQ2VW9NcDF2MTNNRnBPSEpyY0tfMWthdldmc09Vc0hrajAwX0RINXNuc0NQVXpsYXJPYklBdkxoZGktVENmZFBKMXFLUjl0anROU2NuRlFxUHV6SzBTZlVkWXp4NGpvbnVjTDdKYjMyTklvTllaUm5lbU4xS19Qd1B4aWMtQTZna2c1OEdCcXhMMVdLczJ3eTdFa2c?oc=5",
       "published": "2026-12-09T02:34:40Z"
-    },
-    {
-      "title": "Was Cloudflare hacked? There is no confirmed breach, despite claims spreading online",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHZadnRWY0ZYRFVKWGZJWk5jcXVBMGJhSWF5eWk1LVkzUE9SOTVLTk5idkxGLVRsZ1RnQ0psVFFHc0tmSGxVSUVDUHNFOTZ1RHdMYWFDczUwT3dqc2lTR2syUEVpVzFwWTZJYkpZdE5VYWV0YkE0WnBoWnZ1ejVERUJzTVMwcEp0cFZIbW1tbEc2d2FQOUE3QzJUdHpyZU53MzhmYw?oc=5",
-      "published": "2026-12-09T02:28:34Z"
-    },
-    {
-      "title": "App Store, Apple Music and Apple TV are down for some users",
-      "source": "Techish Kenya",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakxGV1lRelpPVGl3U0V2dTJkb0JxV3VmTXpTU1JLVU1aWEpOQ1FLbUN6V2tCdDVuUXRlLS0yeUpGbUlaREpielI5SFd5WDMybDBvU202bUpibHc5MklKZWdpaVdTVU04TkNiMUpwOHZCQlcyWGxmNlY0Z3lPVUxjTA?oc=5",
-      "published": "2026-12-09T02:25:17Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T04:17:41Z",
+    "fetched_at": "2026-12-09T05:17:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
