@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-09T20:17:54Z",
+  "fetched_at": "2026-12-09T21:17:39Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "published": "2026-12-09T20:13:36Z"
+    },
     {
       "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
       "source": "Yahoo Finance",
@@ -14,12 +20,6 @@
       "source": "The Canberra Times",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXhVSVdPMm9iV29HUkd0V0FncjNOR01fRGZKVzg3X21ycEsyVXdZTHZxUU5UMkdnZ1luMGJHcU9HSmtzOFlDZFZhSnhXZXQzdjlYVVM2LWowWkt3dTl1RC1WU1VmMXFMX25KdG1WSzFWeUhDUzkyeXZpTDBtakt0aTR5eWt0dG0zbHpsUU5lMmVuX2tpWDNBLVdBUzFrV3VTeTlkUjhjMDY?oc=5",
       "published": "2026-12-09T18:50:46Z"
-    },
-    {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-09T18:45:00Z"
     },
     {
       "title": "Cloudflare Shares Fall 5.72% to $354.50 in Premarket Trading Amid Outage Reports",
@@ -46,10 +46,22 @@
       "published": "2026-12-09T17:10:00Z"
     },
     {
+      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
+      "source": "Mashable SEA",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlc3ZWFTZExXZXBKcEw3OFVZZmpUQ0FwajJiVVVRZVlWczhQTHo1Zk1rSzlXeGlnSl9KSE1lUzhtNDVIblFOY3llUGU4WmNETndWaFlpd3BZZFg3QkdsbV8tSGtCcDJYYXkwcHF2NHVUY3ctSmZwSkxXOU9zcGhtb28zcU5sQjYzVmNlYTYyaEd5cVJSU2xEV05KSlFpQW5BZGxBQXZ5bGpPRUR1amc?oc=5",
+      "published": "2026-12-09T17:00:59Z"
+    },
+    {
       "title": "App Store And Apple Music Face Sudden User Disruptions",
       "source": "The Avenue Mail",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pTV2VTSE84aU90dl8zWnZSaVJZWWxINk1Kejg4M3h5bHhCcUMwVlR0QzdqT3V2ZnVRZXp6TlYtekU3ckdoLWRQamU1RlJ0NEJxY01nUm40WWU3TFZwbGxMU3kxM2Voc3ZlSGJQeV9GaHUtYzZWdzE3YmVvcktDa2pwSQ?oc=5",
       "published": "2026-12-09T16:21:28Z"
+    },
+    {
+      "title": "Microsoft battling major Outlook outage",
+      "source": "www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
+      "published": "2026-12-09T16:08:48Z"
     },
     {
       "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
@@ -80,22 +92,10 @@
       "source": "Protos | Informed crypto news",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51MEFfQURvLVFIdVJMekMxSmtHSWJockJMVVZnaDlmSWZTU1hxaVlxbkM3ZURUT3FCUUhyVk1GX2Vua2JiZFJNVUlhNXRTR19lZW9TT3YzWHhnSGl4N2h3WHlsYkZheENVUDFrUTA3V2RYeW42S09RVmx6eXU?oc=5",
       "published": "2026-12-09T11:51:39Z"
-    },
-    {
-      "title": "Apple Hit by Multi-Service Outage: App Store, Apple Music, Apple TV and Developer Platforms Affected",
-      "source": "CXO Digitalpulse",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUhGLXF6SjA5cERFaURMcUdLRVVVUUdtTWVxQTlDNWtuVl9ENVpOdkpGal9mbWVSdGlBMGJsX2xXb0hrbXo0bVZteWpLdDJIYTFtYTJkaml0THVhRHRMVC1kU0MzTG5DTmRYenNVWjFGbFZYdVJ0aS12OG9FUkNJRUQ4V1JfZzNsd2I3dDlhUjRzLTlJVmg3UDZOSHItZWc2b2d5eGlJNHBnRlphdFk0S004UWUwTjZySzFGbE9wUGtFU0V3R1R5UEx3?oc=5",
-      "published": "2026-12-09T11:50:48Z"
-    },
-    {
-      "title": "Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORE04WUFUYmg5d2NSRHZYZmhURkpoVUxUVDRBYkhLRGVnRXBSNGREQlUtTzB0ME9SWHRGYVZmWDNyY2ZUZmhSQ2dfWS1NblNINjRWa19FQW1UdDRqU1lYem5ZX0g0cHRISnY1OVVLUm1KVHdLaFcyTGNMeTdiSFhSZGtnaDNkLWc?oc=5",
-      "published": "2026-12-09T11:27:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T20:17:54Z",
+    "fetched_at": "2026-12-09T21:17:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
