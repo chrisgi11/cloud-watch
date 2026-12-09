@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-09T08:17:50Z",
+  "fetched_at": "2026-12-09T09:17:55Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Cloudflare Denies Outage, NET Slides 4% Amid Apple Glitches",
+      "source": "DailyCoin",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYXRoTE00bzVZZ0hCQ2hpNzJqYnJjUk92eGRGNVRsNHdIY05ZdmFVd2tycDdQQkFCLWFLaHp2RjlhRlR2V1RNemxQTVdnSnM4Z3JQX0djTTVqc0NBWUZBRHVYbEo4Y05KYVFHN25VNVowbERiOGNybUpldG1RWFdVYmlqZXA?oc=5",
+      "published": "2026-12-09T08:49:29Z"
+    },
     {
       "title": "Binance\u2019s CZ Mocks Cloudflare CEO After Outage Reports Amid Quantum Fears",
       "source": "The Crypto Times",
@@ -58,6 +64,12 @@
       "published": "2026-12-09T06:25:00Z"
     },
     {
+      "title": "Is Cloudflare down? Tech giant denies disruption amid Apple service outage",
+      "source": "Jang",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTJsb3Q1YVl0Wk42OHlKMnFJXzkyeU04Q1FtS05qWWhPUVVIWk1MY2ZDUmNfOTJsbnZiX0NKbEw4a0swZFhUS3NXSGdQVVpUZE1DV1VaVko3MklaR19oTG96czVTeHpGUXhkUWc2SlNsWGdvQU80RzJDQmtvZkJJbGRxN0RzMDNqSXdPc2lkSkY3RDNQYTl3cGpzZzRoUkJXWjc1cW9EeHhmZjg?oc=5",
+      "published": "2026-12-09T06:20:09Z"
+    },
+    {
       "title": "Cloudflare Outage Disrupts Apple Services and Websites Worldwide",
       "source": "Coinpedia",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTG1WMU9DNTZ0QmViYmx1VUV5U3JUZmNDUmdHaVpLLWxqdGFxeTA4TGUyZ01YTWprTWZjNlJuU04zM1VudEVWMnNRQzBwTDdYdUl5MnNYVEhoSGFyTzRKeDRqRnhlLXlPWE5OTHVJR1N0bjdUUXJ3QmxYbmxuZ1RVLU1tUU9lWDdJX3JqTXpETktTRnJ1dm9COXowTUlxMERoZDJpRDJ0NNIBrAFBVV95cUxNTkRkRjRuY05xcmhIZWpEWGtJWS1HXzNqWVAycUZ3UEpTbGRQZU5Mbk1wVExFY0NHRWZYbXpINXBRMnNmLXFXZ05MRTMtbzI1RWM5MXlUaTFCOFRXTElES0dpUFFFN0lscGRZOGt0akpTZ3QyRjMxeGF0MWtETU5YRFh5Wm1waXJNWUxIUEtPRm9xSmVaanE1OS1Oc2lrNERFMklmdmtuLUpSQ2xm?oc=5",
@@ -80,22 +92,10 @@
       "source": "ET Now",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdTdtSGRTY0tMekh6WUFCMFk1YkJ6WERCY0JzbXpNYVRNSDFaM210aks3RWJ1dTJfbG5tMUxOTmhiN1h3Z3FPSm42NUNhOTh1UlprZFI4MWFtUEU3Tjk5TGFKV0wzWFFjclNlbzhxSWYyU3VJY1NZOS1HYmdMcnVXd1haZ3AwblRhWXpPdWY1b1JZcEdPaU5FS3JNbXlEbTctTUlUc21DOGJUWWRObFlmN0xkV2F3UDI5dTk5dEtjQVdBRkE1eTZ5dmhQX05PWldhTjRjWE9rVlZyUUFV0gHiAUFVX3lxTFBfLVppOGltckQxQ1NEQjBCOHFXanQxR2trTVBLMURzaXFiaXI1dDZYWTdfbzZ6bGcwMzhMZ0Y0bzdIRmduMjdtMGl4N1dZV1NYakJPeGxibmNrb3dTeUVzajdVN0RfUUdxY25abTRycXRuYmZVdUF3OUR6TEw3akhuMHRHVVhBRmwzcWx1MEhfeEJpNnlaSnNWR3prTDNWUmZZNW1PZDc4VFRoZVZZUjlJZlJNRnRnMDhxelJ5UVNSWnlDWjdLN3Z1aXFhZ3YyUS1vZjZTaTlJSERGaGYtSXR3N1E?oc=5",
       "published": "2026-12-09T05:03:45Z"
-    },
-    {
-      "title": "Apple outage affects App Store, Apple Music and Apple TV; Cloudflare reports disruption",
-      "source": "Telangana Today",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGRxS2g1RjhLQnIyckxhV0FsaG03ajA4RW9MSTQzUUFPRTRnT1RSNnN3TzhlVDdtQ1VOalZmVGZHSU5uMHl1RHJKNU1ERFE4eGdZT0tNbmliR01YaVYzUHI4cF9jOVoxa0dmVjlPWFdwMkhLQkphNmpackNReFpGcEhkZGxBelFFOTZWbDhNNGg1MEVXNDlPanhQMmx3QkVEM3lrS0YyV0RRODFzOWdrZDhB?oc=5",
-      "published": "2026-12-09T04:45:19Z"
-    },
-    {
-      "title": "Apple outage: App Store, Apple Music, Apple TV and more services down",
-      "source": "The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNnV1T25qMjR5d2NEaEp3UFQydV83dmZFQ3U2R1VZMXJHQm9Td3FQeU1TQW1SdnFybWpXbUZmMmNtLWFDTG9XZmJmTjcwaHhOdXRScTVITUd2NkdpZHdxX1lVX3ZJeDY1QVZWRm51bEtNSjJaT3R5ZG9TVElQUDNiOEs2MmtQUEFLTXZ3cDFhWkJGcjE3cDB6OC12VDN2cWRDSzhKZ3B1azlfVGJQUUgxWWEySTc5QnRzZlY0d3ZYSdIBxAFBVV95cUxPSnVBTTNGZjBKeHFlVjNuc1BsNlRZSGZqWXdVRUJNLWRCcnRXT2syOVZKa2lJdnowOF9zLWFtbUoyZml1dlYtbnZTU2drczlwUTdUTGZGS3h5aENlSVJDbnRkZmsxWmlWUTU3b19peXRUQkZtUXBRWGkwemtKRUw1cDZJaS03RXZnM1lNeGU4b2hpYUdHUmw1ZmtaSnhZei1YNlZWZzJUS2tYZzZSQ2tLVy1YUUxOQlMyc3UxRlItdEx4eDdR?oc=5",
-      "published": "2026-12-09T04:10:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T08:17:50Z",
+    "fetched_at": "2026-12-09T09:17:55Z",
     "items": [],
     "debug": {
       "bytes": 498,
