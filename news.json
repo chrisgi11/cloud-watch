@@ -1,13 +1,31 @@
 {
-  "fetched_at": "2026-12-09T15:17:42Z",
+  "fetched_at": "2026-12-09T16:17:52Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
+      "source": "Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEV0UUxlNVEzQUxqYlpQNF9zOU9TT2xUcHZXeXlDZXR3eWlGSWxJMDZDVDBpUDh3a3h3Z0ExNGhuTnZDbUg2cDM3elUwdTZRRGJIam5ZOVBJU01MWWV6V2l2bXRWd2NkMDBKVmpjdGUybGp4U1VudzlIOHZlYmFnRGVubWVnMTZvUXhHN2t5MEwybjROTWNfT1ljUFRybmJnT3BiQnlJM25EajhURzRxVzNkc1Q1TFHSAcQBQVVfeXFMUHlmbmtIY1NZbEdKOGZTSTluUTVhQk0tektRdTZNVmFreDh0V1FNSDJlS0lTeUtmblFuM2MtSDgtQ0NlV1dURE80VTliWkU0UEtQTWFRZ1lXQU9ZY3owTVZ3QXc0QXJ3alI2WGlDUG4zV01wMVVNTWZFSU42YTRwbkZUejFvUEUtTUhiTk4zQ3FkNVRGY3Iwa2ZSOVBpTnVYYXozS0dNMk9KY1RKMk9DQTc0N3pVNVVMMFZfbTRwYkdfcmZpdw?oc=5",
+      "published": "2026-12-09T15:19:13Z"
+    },
     {
       "title": "Cloudflare shares drop amid outage reports and short bet",
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaTZvNkMxTXZuRXlZdWFGOXBDVTJUZHZEX2R0cFdEWk5GeXJ3VWl5VklCWjZXQlZDZ3VMejlIdmtVZmlLZnpPOXRSQnNOeU1BZ2ZwYnNrcjBsdTN6UHdJbFZKZVgtSWJQMW02VHpHM2lQUUhWVVlNQW9mci1CUVhUYnhkQkQ5dDkzYjdnbHZOUXA1c1NtX3pQOHQ0dThaT1d5VXVseFd4Rk5xYm81MnFJ?oc=5",
       "published": "2026-12-09T15:00:22Z"
+    },
+    {
+      "title": "Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands",
+      "source": "VnExpress International",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
+      "published": "2026-12-09T13:53:51Z"
+    },
+    {
+      "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
+      "source": "CUToday",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5",
+      "published": "2026-12-09T13:12:33Z"
     },
     {
       "title": "Fake Cloudflare outage goes viral, sends shares lower",
@@ -74,28 +92,10 @@
       "source": "DailyCoin",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYXRoTE00bzVZZ0hCQ2hpNzJqYnJjUk92eGRGNVRsNHdIY05ZdmFVd2tycDdQQkFCLWFLaHp2RjlhRlR2V1RNemxQTVdnSnM4Z3JQX0djTTVqc0NBWUZBRHVYbEo4Y05KYVFHN25VNVowbERiOGNybUpldG1RWFdVYmlqZXA?oc=5",
       "published": "2026-12-09T08:49:29Z"
-    },
-    {
-      "title": "Binance\u2019s CZ Mocks Cloudflare CEO After Outage Reports Amid Quantum Fears",
-      "source": "The Crypto Times",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2l5RlJqenFtei0zc25VQ3ptU2RuOEotNlU0TUhSbnhFcUlJZjRRZ3F5YlBzTHQ4V0lsUEFnV3dtTXlKaDRhWWxlLW9VTFFTclUxLUY0elVGbVpSbDdvZExQMG5NUk5pMFJlUTZfZDNUVTh3Z21QcURXTXpRYmFEQXdrQWlDNXJCT1EtZzJWOEszOWFUNkxtMnVvd3BpX2NTMXZ4OUJnQm9WSVRsS3otRg?oc=5",
-      "published": "2026-12-09T08:07:14Z"
-    },
-    {
-      "title": "Apple Restores App Store After 5-Hour Outage as Cloudflare Logs Separate Glitches",
-      "source": "Techweez",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVNMY0taM2QxbE1HVDlTR0U1d1ZvcTFLNVhLUWlvZ0E2emljeVAxdnVraEc0ZWhGdnk0WmctV2dtTE1hNnFVUjFCY01GZnllSUZCWEg2aktOekFKSlptdWVYcXdEYWRzcVA3WUFwdnpIazJMUDFRRVlyZmNVVEhhNVh6aw?oc=5",
-      "published": "2026-12-09T08:03:13Z"
-    },
-    {
-      "title": "Cloudflare Outage December 2026: What Failed and NET Stock Outlook",
-      "source": "JournalArta",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tZUxfbkNQWmpiN0E0UWptNlk0WTM5TWVGX2xSSzNPTktZamktX2Q4Y2tnVm5fbkpneWJhWTBOSVdTajc1SjlNdFF5WGVQRTFOOWp3QVpTdjhWUXNvcTlSeGhvbGlBQjV1Q19RUUZ1WTVSX3pqeWp2XzVB?oc=5",
-      "published": "2026-12-09T07:44:36Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T15:17:42Z",
+    "fetched_at": "2026-12-09T16:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
