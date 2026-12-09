@@ -1,8 +1,32 @@
 {
-  "fetched_at": "2026-12-09T02:17:42Z",
+  "fetched_at": "2026-12-09T03:17:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Apple outage hits App Store, Music and TV as Downdetector logs over 2,000 complaints",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlY2S1FEbVZZTWoxajVxMjM4U2ZKSm41VFdqaEl6dWg5QzRKLVphNTJnUi0ybTNSb0hjYVNwOEliNU53eURsM1VyRVNzT0k3b2NlZHRtTjNoVm1YajMwUXV0Nmo0clc0VXZ5ZE5YRk02VlYwUHRldkwxOXBYaGtPcGdvT0ZLZExqbjltTHZnZzg1R3FoRTBwVE9PVE94VXNOZXVBclg0VENYdE43ZzFsUE1GR2llaUgza1p1QXJTZlZ6a2pHY2Y3UWlGTHNNTkM00gHWAUFVX3lxTFB3QVc1WmZ3SE1WOU9MQ0tvUEF3N010SXJuYkVZZmtiRmRxWmMyakZVenFVZDJoWGNWdmNieHZHbW9RcFQ2VW9NcDF2MTNNRnBPSEpyY0tfMWthdldmc09Vc0hrajAwX0RINXNuc0NQVXpsYXJPYklBdkxoZGktVENmZFBKMXFLUjl0anROU2NuRlFxUHV6SzBTZlVkWXp4NGpvbnVjTDdKYjMyTklvTllaUm5lbU4xS19Qd1B4aWMtQTZna2c1OEdCcXhMMVdLczJ3eTdFa2c?oc=5",
+      "published": "2026-12-09T02:34:40Z"
+    },
+    {
+      "title": "Was Cloudflare hacked? There is no confirmed breach, despite claims spreading online",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHZadnRWY0ZYRFVKWGZJWk5jcXVBMGJhSWF5eWk1LVkzUE9SOTVLTk5idkxGLVRsZ1RnQ0psVFFHc0tmSGxVSUVDUHNFOTZ1RHdMYWFDczUwT3dqc2lTR2syUEVpVzFwWTZJYkpZdE5VYWV0YkE0WnBoWnZ1ejVERUJzTVMwcEp0cFZIbW1tbEc2d2FQOUE3QzJUdHpyZU53MzhmYw?oc=5",
+      "published": "2026-12-09T02:28:34Z"
+    },
+    {
+      "title": "App Store, Apple Music and Apple TV are down for some users",
+      "source": "Techish Kenya",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakxGV1lRelpPVGl3U0V2dTJkb0JxV3VmTXpTU1JLVU1aWEpOQ1FLbUN6V2tCdDVuUXRlLS0yeUpGbUlaREpielI5SFd5WDMybDBvU202bUpibHc5MklKZWdpaVdTVU04TkNiMUpwOHZCQlcyWGxmNlY0Z3lPVUxjTA?oc=5",
+      "published": "2026-12-09T02:25:17Z"
+    },
+    {
+      "title": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkFqRDNMcmF4NFVZa1Z5bTRwTThqRUZxWnpfVEFWNlpiTjRyY0dNNFdDNW5GZW9rMi12TFhBcmVtZ0NOLUZ5eWs3ZVdlNXd4RnJxWVRIVGNRTV9Ga1BLYmVXR2lPUjBqRi0zdlFXcFdyMGNOUkVTWFhTdGtaWE16aTBsRDlWcEdtMmFFTVFMVk9KV084RHRXNXdyR2tXVTJjWTVwZWxJRQ?oc=5",
+      "published": "2026-12-09T02:23:00Z"
+    },
     {
       "title": "Washington Residents Step Up Emergency Preparedness After November Tech Outages",
       "source": "Wisevoter",
@@ -68,34 +92,10 @@
       "source": "CBS News",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMG9YbU1wNWVFUVY4NWFEZHNiaC1VWjFNYkZOZEZCRjJHY3Vhb1UyMlB5UmdNQllsbWozbWpuOEJxLTF6WnIyLU9wb2xMVFRqQVBlM2lQZkdwNFNYT0lmTHQwNFVmSVM5SExMLVFaamF2Z3ZvR252ZDlKMXFGRk44V2FPQnRrWXN3YTdvTw?oc=5",
       "published": "2026-12-08T20:40:45Z"
-    },
-    {
-      "title": "Your Outage Plan Probably Lives on the Platform That Just Went Down",
-      "source": "Dark Reading",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObzNPMkVJNFg2bl82ZHNPcG12QWFFR3k3UC1RbEg2X3VWUWNNSTVoemwtRG12MTJ4cm5xQVJqTkoxZmdDd1pvRHJXMzcwYXlyVVNCaFVpekswblExbkxWdFNEYXNsRnNJX0RRYVNFTFB4UExIMk5YMFZsSnJPLThqbVlQbDJDaGczZ042a3g2cEQycWhMb25kNXNiRl94cnZrdHlHb3I1T1N0NXlDNHU1Z0JkajZoc0ZBN2F2OFJ6TQ?oc=5",
-      "published": "2026-12-08T20:38:49Z"
-    },
-    {
-      "title": "Ellie-Vated Conversations: From FAA Ground stop to Chase Bank, a month of closures",
-      "source": "KGNS",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzBfZURwSVF5LWgzZWEyMnUwdml2R01QaWhCaTJZRzN1UGZLSllHV0ctWFJUUTg4bVlSNzRCS1FPS0Z2MUtwZ3Fvck9BUWpvTERHc0loNnhIUkdHajNNWW42N1pHNUwtNlVaME5NbmpJVUZEVkt1ZjBYeFZuckRibjB1Qkh2Rm02TDhFd3RpOGxtU194ajQxcDhWeWcyUHpE0gG0AUFVX3lxTE9wekNoMkpPRG1nc01oUndheVVNSEVaSUcwX2FNZjlNQU0zeXBmcnE3WVowU0M4RlF1ZG9VR0VXWlJqTUtpZXNQT2pxQ053VTRtZTctb2tKMzhETENSX2lrV3lBN0Y0amVsYWtGTWgyN0ZTWXJ5SndyX1hERHprYkpvZGsxbjhpbUxZMDRiZk0wX2NLV1RJUmRDaVBUYnRBWERIbEE0VXdPb1NHM0hwcTN5cFlYTg?oc=5",
-      "published": "2026-12-08T19:55:00Z"
-    },
-    {
-      "title": "Will Bell give a credit for the outage? Nothing promised yet, but here is what it did before",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkV4R3BZU09lby02ZXctMDZSZkNIUUIzN0dNcHBsenVnWlBpVjl4d2N2VlU0c0JldDg3eE4td3ZMOEN1Zm9ta2hBRFVhaTU5VXRwbjZpWUwyMV93Rk00OTlDRS1MVWYxSGZvZEgtSmtjVFRWZ0ZfOXQ4bWl4LUtXSGplVzUwem5yYWs2bTFmenhVcUtlRG1SWWtKcnFjTGYzZkF5RG9oMmJER0pZZGJz?oc=5",
-      "published": "2026-12-08T19:41:35Z"
-    },
-    {
-      "title": "Lessons From the Outlook Outage & Beyond",
-      "source": "Dark Reading",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0Ffa2tQOUVuS0JEbWhFNnU5VGs5MnZEeHNZbFBQaHd4OGg2aFFYS2ZIdm9kd0JsUTVIaUVWNTJ1VFl1ei1hM29vZHRQWmtCZVZjNHdFcnlTd0hLdE5PNS1GSWR3YWIzNjFnb2o3WU44MENFTXU4WWd6MlBDeVUtc2poVnZKbl9rWElCMkNENlkxay1M?oc=5",
-      "published": "2026-12-08T18:39:24Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T02:17:42Z",
+    "fetched_at": "2026-12-09T03:17:50Z",
     "items": [],
     "debug": {
       "bytes": 498,
