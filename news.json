@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T12:18:06Z",
+  "fetched_at": "2026-12-09T14:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -28,6 +28,12 @@
       "published": "2026-12-09T11:05:42Z"
     },
     {
+      "title": "NAB online banking hit by outage",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT21wc1pBNVBXRVhNSlVpMHBXTTRlb2tuVXZNTmJLZHU5c2U3Y1NteUVJT2hoeG5VZ3FzNG1zOC1mdHRaOWV6cjFUaWhaVDdMaXBmZzdPSjhTT0t6VG1IcG9BR2VHZEdPRG1ENmp4SFNzb1RBaUJTZlRMOHVrbFU1TWZobEM?oc=5",
+      "published": "2026-12-09T11:02:19Z"
+    },
+    {
       "title": "Cloudflare outage status: network now operating normally as Apple services fail",
       "source": "Beinsure",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE4tM3IwUmhoZTcyTEU3VnkyeGxIUG5qaHFzVXQyS29kUnk1eDQ2NEQzRnJrdnNTYzRwMUU5d1AtQWVUN1U0WTNDY2tQUjFtVzBVUkl2a2JVcVJNdm4tWVRSeUdUdE5NVm9PT0pBTkpaVHJQVWVSNlR1Z0lZY0RxLU43VkdJaE1oajdGdXlyZnloc0dWZGxzVm9zZW03MV85N0Jj?oc=5",
@@ -38,12 +44,6 @@
       "source": "GuruFocus",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFNtMVQxb0otY040dWlocFhtR3pQcmlBMVdnRVBXTmRRem5tSlYxblk2RGRSSmV2eEYta09wdE5ma2ZpZ2hPMWp4YlF0NVl3VHVPZi1HQ0o0R0tTd3FvYnhnZFg3R0oydk9uVXFNQ2RjX3oyMEZPUXlIVU1rS1lQVTBrQ2wzMlVra3dyNnJFZFllQXRibHV4V2xLeU80MHV6M0NrbnRHTWpIeGpCVUo3Ml9CVmI?oc=5",
       "published": "2026-12-09T10:49:32Z"
-    },
-    {
-      "title": "Microsoft, YouTube, Meta lead largest outages of 2026: Ookla",
-      "source": "FoneArena.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMm1OY2NmQ3JyNlRBQmlyT2lybE1GbktXQjZpVWNYUU1BMmttLXlnY2psS1oyb1JzazdmaUpyRTJheExCZC0wV05vRzV2dkY1QkoyRlVRUFJxVEhmY19ucm5pZ1MtcVZKaHUtYmk1cl9RZGxfbi1sUXotQURVWWZVbWlEN19lWk1xQnBORW5ydU9zNW1QQ1ctQXE5Z294d1l2Y3fSAacBQVVfeXFMTVNzYmotVHEyaHBnR3F4c2hnWUwycjREdE9wSWdKREh1SWRIYzdUQTkzTXowOEl1Z3J1Nm1ILXdjV3FBQmxHVGZoazlpREhueWg5QThOMXZSelhRN2tHTlpWY004V29mRGE2WXdTeHRTUVlUb1RtRm5UQlBnMVBycEE1cU13VXAwbllDY1ZOaWRsVHNzYXNuT0llUm9aaWNSZ2w3aTVPeFU?oc=5",
-      "published": "2026-12-09T10:37:33Z"
     },
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the UK? Users Report Email Access, Login, Sending, Receiving and Calendar Issues | Check Latest Downdetector Status",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T13:17:47Z",
+    "fetched_at": "2026-12-09T14:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
