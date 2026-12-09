@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-09T08:00:05Z",
+  "fetched_at": "2026-12-09T08:17:50Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Binance\u2019s CZ Mocks Cloudflare CEO After Outage Reports Amid Quantum Fears",
+      "source": "The Crypto Times",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2l5RlJqenFtei0zc25VQ3ptU2RuOEotNlU0TUhSbnhFcUlJZjRRZ3F5YlBzTHQ4V0lsUEFnV3dtTXlKaDRhWWxlLW9VTFFTclUxLUY0elVGbVpSbDdvZExQMG5NUk5pMFJlUTZfZDNUVTh3Z21QcURXTXpRYmFEQXdrQWlDNXJCT1EtZzJWOEszOWFUNkxtMnVvd3BpX2NTMXZ4OUJnQm9WSVRsS3otRg?oc=5",
+      "published": "2026-12-09T08:07:14Z"
+    },
+    {
+      "title": "Apple Restores App Store After 5-Hour Outage as Cloudflare Logs Separate Glitches",
+      "source": "Techweez",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVNMY0taM2QxbE1HVDlTR0U1d1ZvcTFLNVhLUWlvZ0E2emljeVAxdnVraEc0ZWhGdnk0WmctV2dtTE1hNnFVUjFCY01GZnllSUZCWEg2aktOekFKSlptdWVYcXdEYWRzcVA3WUFwdnpIazJMUDFRRVlyZmNVVEhhNVh6aw?oc=5",
+      "published": "2026-12-09T08:03:26Z"
+    },
     {
       "title": "Cloudflare Outage December 2026: What Failed and NET Stock Outlook",
       "source": "JournalArta",
@@ -32,6 +44,12 @@
       "source": "Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT21wc1pBNVBXRVhNSlVpMHBXTTRlb2tuVXZNTmJLZHU5c2U3Y1NteUVJT2hoeG5VZ3FzNG1zOC1mdHRaOWV6cjFUaWhaVDdMaXBmZzdPSjhTT0t6VG1IcG9BR2VHZEdPRG1ENmp4SFNzb1RBaUJTZlRMOHVrbFU1TWZobEM?oc=5",
       "published": "2026-12-09T06:51:00Z"
+    },
+    {
+      "title": "Apple Confirms Outage Affecting App Store, Apple Music, Apple TV, iTunes Store And Podcasts; Users Report",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWE4tWldOdWI5cnVHNzNfTWZTaW11cFlRNF9EUlRHRjJhNUJud24ySi15MWx3QWN0MkJzU0d1NjFBbTBGblY3OUlMMmUyRnFHaGdqbFFqUl9zQUFwbW53OWJHblV5Y2xVMXR1OGFXcE4yaHBoSnBQbjRxalRrOGI3UnlqNUVUNFQzaC1UekxUZ3dseFl4QXRiTHEyVzFaRG8xNFdBMUVwQ0RNSkhUZHhTb2J0RGFwaVpIa245N3NrSDVOS1lMbXliUHhiRkxkWktwNWhmekQ2TDVuZEdkQlk4ODI2QjhROGIweUtzNGxRMFdzOHZZ0gH0AUFVX3lxTE9YTi1aV051YjlydUc3M19NZlNpbXVwWVE0X0RSVEdGMmE1Qm53bjJKLXkxbHdBY3QyQnNTR3U2MUFtMEZuVjc5SUwyZTJGcUdoZ2psUWpSX3NBQXBtbnc5YkduVXljbFUxdHU4YVdwTjJocGhKcFBuNHFqVGs4YjdSeWo1RVQ0VDNoLVR6TFRnd2x4WXhBdGJMcTJXMVpEbzE0V0ExRXBDRE1KSFRkeFNvYnREYXBpWkhrbjk3c2tINU5LWUxteWJQeGJGTGRaS3A1aGZ6RDZMNW5kR2RCWTg4MjZCOFE4YjB5S3M0bFEwV3M4dlk?oc=5",
+      "published": "2026-12-09T06:38:30Z"
     },
     {
       "title": "Microsoft Outlook.com Suffers Outage, Users Unable to Send Emails",
@@ -74,28 +92,10 @@
       "source": "The Statesman",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNnV1T25qMjR5d2NEaEp3UFQydV83dmZFQ3U2R1VZMXJHQm9Td3FQeU1TQW1SdnFybWpXbUZmMmNtLWFDTG9XZmJmTjcwaHhOdXRScTVITUd2NkdpZHdxX1lVX3ZJeDY1QVZWRm51bEtNSjJaT3R5ZG9TVElQUDNiOEs2MmtQUEFLTXZ3cDFhWkJGcjE3cDB6OC12VDN2cWRDSzhKZ3B1azlfVGJQUUgxWWEySTc5QnRzZlY0d3ZYSdIBxAFBVV95cUxPSnVBTTNGZjBKeHFlVjNuc1BsNlRZSGZqWXdVRUJNLWRCcnRXT2syOVZKa2lJdnowOF9zLWFtbUoyZml1dlYtbnZTU2drczlwUTdUTGZGS3h5aENlSVJDbnRkZmsxWmlWUTU3b19peXRUQkZtUXBRWGkwemtKRUw1cDZJaS03RXZnM1lNeGU4b2hpYUdHUmw1ZmtaSnhZei1YNlZWZzJUS2tYZzZSQ2tLVy1YUUxOQlMyc3UxRlItdEx4eDdR?oc=5",
       "published": "2026-12-09T04:10:00Z"
-    },
-    {
-      "title": "Their CEO Was \u2018Worried\u2019 About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Inter",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2FJSnRpanFKWDNLOGxMQ0tOdFoxaENYZ1ZPOTVGN1RiS0tVc1BvcFRFSmY1U0JhQ25xMUwzaDB3dFFkc0ktVC1XMU5TakFBdGVpbTk1d01RdVkwY1pBck12d2hlTmpaSldVcExqbjRRZ1ktcnR0WXZhQnFpUldSdGJ1RHFpanJf?oc=5",
-      "published": "2026-12-09T04:00:26Z"
-    },
-    {
-      "title": "Their CEO Was \u2018Worried\u2019 About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Internet Services",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPaEZiWG43OW5oZEtvMkk4b05EZnY5MTRoa09sQ0ZsUUdqaDQ5Q3NrbDEwQlZPUDNHT3NERGhLNC1mQXRpVk80Z3YxR20wSkYyS3d2ME1NdTc0dS1Pcjk3eUdwTlFaeG1XUTlzNTROSTdNRVRzMFZjUFhubTJ0dUM5bmI3V1dheW5JRDhwcnpRenVndHNCTE1RZzdLNUkxYlVxSTIxRURMQUw5czRNNldsamZ5aHhkc0J1Q0NlM05fYXExcHNWZkh3eThOLUw5cEF3NGpFbl8yUEZRRXJDR08xT2FmTDVrU090WDNDejVFUWpnTHpBNUxuOGZ6MmN3cHJXQ2Fz?oc=5",
-      "published": "2026-12-09T04:00:00Z"
-    },
-    {
-      "title": "Cloudflare Denies Widespread Outage as Apple Services Briefly Falter, NET Stock Slides 4%",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BOEtKSlBSaEhCSFA0ZTJpcXp1THlGa1M5dlZUd0wxcUR5ZUd3S1NqRHh6dVR3eFpwNFVBNExIbUNFZGRDbTYtMkR5Sk40N2JsbjJOZWdGcUhLV0hTZngyS2JVTnQ1Z3R0bUlfeDBockxtTmM0OGc?oc=5",
-      "published": "2026-12-09T03:55:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T08:00:05Z",
+    "fetched_at": "2026-12-09T08:17:50Z",
     "items": [],
     "debug": {
       "bytes": 498,
