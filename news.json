@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-08T23:43:08Z",
+  "fetched_at": "2026-12-09T00:17:35Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Is Cloudflare Down? Users Report Problems, According to Downdetector",
+      "source": "\uc7ac\uacbd\uc77c\ubcf4",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrUTA1cTJuZFRGa0hDa09SbHBvaGs5WUIxcWs1V0FsZXZxWTZfa2RoVzdxbjJfTTNNRDdWclNtYmZKQ3pxYm9Xdmo0cUU1THQwY0xKTjNVLXJOVlcyVG1vTW13?oc=5",
+      "published": "2026-12-09T00:07:39Z"
+    },
+    {
+      "title": "Allstate CEO Says Multiweek Tech Outage Was Intentional Shutdown",
+      "source": "Dosya Haber",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDFvbnVGSmdWb0JaWHpfaE5wQWdiTm0xdUtXamNQTEpKR0VWS3RhNTNHV1lQcXV6SDhhbVBxV1BPTTFZMXFfLWNRWGVtaGhHVS02aUowR2poUi04VjZCMUlxcVd0X04xb1kwU2FpMXJ0Z2dFZTAxWUFTZDdVb0lhdnhKMDJhaW5OaV9iOGIxYzJBYks0aGxuaGlDS2hITlZ6aDhLZ1ppclVfYTQ?oc=5",
+      "published": "2026-12-08T22:13:57Z"
+    },
     {
       "title": "Microsoft president urges action on AI safety: 4 key takeaways",
       "source": "PRWeek",
@@ -64,22 +76,10 @@
       "published": "2026-12-08T17:16:05Z"
     },
     {
-      "title": "Microsoft Reveals Serious Windows Security Flaw Affecting Millions of Users",
-      "source": "Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazdmTlR1SUdUbDM0Qk45NjBEOEUtQ3hTaDlGVXhLVnVEVWVwakVxSlJMbWJlOURkQmlNWU1sUldUUkFkMWlVUWFFS3JJa2pxdnNua3EzNlE3dlZfTDBhZXFiMTZaeDFiSzlzcmZaSlFiSk1kVXo3RGpFV0tDdkYxUU91LV9sN2Y0?oc=5",
-      "published": "2026-12-08T16:05:00Z"
-    },
-    {
       "title": "Editor's comment for December 2026",
       "source": "Production Engineering Solutions",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fU3dOR25Ka2xXS1lfM1RNUkZVWFVuOEFnazV6aHV2b3E1NzFQa0hfUTg3QzVTQ1dyakdkSnBRNk5paE1fZVNZcU01ZDZ1N2M5OEtMT3JtaTNEUHJTWDdEQjBST3NSckpfQUE?oc=5",
       "published": "2026-12-08T15:44:14Z"
-    },
-    {
-      "title": "Automation and Hardening Lead Five-Year Distribution Grid Investment Outlook, Survey Finds",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZkcyVEpLTGUzNFNvSktHQWZBQnNwNzhKR3RWYjZ6Ti0tczJuN2ZmczNabHNKaE84ZVdRUkZSNjJEYTNvV0lfRUluQnNpdDhJdHNCSG9ESkFhdG1yc2tFRDB6ZWhuMzVMZkE0NFVkYU1hYjNKYl9GWkdqcENRb1BzZHp1aFlKcWIxSmtyOWFQTzdOUnhJODFsN1FibWpKbUlLNldfczFmdUVjMTRpc1NNYlZaQlpDakRXRWVHNXBWUUM0dmRWblFZQkJESTdjRjE4RktZWUltQTgxazd3dDg2SA?oc=5",
-      "published": "2026-12-08T15:10:17Z"
     },
     {
       "title": "National outage affecting online meeting calendars, agendas for Ocala and Marion County",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-08T23:43:09Z",
+    "fetched_at": "2026-12-09T00:17:35Z",
     "items": [],
     "debug": {
       "bytes": 498,
