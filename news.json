@@ -1,19 +1,25 @@
 {
-  "fetched_at": "2026-12-09T06:17:48Z",
+  "fetched_at": "2026-12-09T07:17:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Apple outage hits iPhone users in India: App Store, Apple Music face disruptions; what went wrong?",
-      "source": "IBTimes India",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEhLZ1ZPVHJ1dFdoQXJseXZSUVJ5bVhPTmMtWVdBZ1ZTeXVQTlJRRDYzU2ZwTlZFb1hDUGlxVmMwT0NILVJNeE1mWEdDTzlzQnVCWXY1OFMzaEVSQmNmZWprdHVwVmtOSkpGNmc4V0lkaXRPblhPT2s5VnZ6aDFBUll6UXJmX1ZvTlhmNlhmWS0wMGJuWWw2YkV2ZHlxOEhpbEhaazVRYU9kOFFCWVcxQ21GUzdLdV9iS2RORUJpbW9MZw?oc=5",
-      "published": "2026-12-09T05:59:10Z"
+      "title": "Cloudflare Hack Rumor Targets Prince\u2019s Bitcoin Warnings",
+      "source": "Coindoo",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjhneU91aGJIWkw5YVB5VnpDRlVacVE5WUlWSEFyUUZhTnk3QTZNdEtFdU40cnpRRVF5ZVdSc2JzZWEweUdWYzljbm5aNVRKWDh2WHBMdVFUUm9tVnBWWVBsYTVwWDJyTG9GRWVrMGVzLW5pczhtejIzOFpfOWtaLQ?oc=5",
+      "published": "2026-12-09T07:00:32Z"
+    },
+    {
+      "title": "Microsoft Outlook.com Suffers Outage, Users Unable to Send Emails",
+      "source": "ASCII.jp",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5heXMzemxkdDh4VkN4V1ROUzZ4V1NYU1I4N0xaMnFkSXJzVDg4SVhtQXVXdTFkamtsRVltVUx5Ny1zOG5PaUlTQ01ST1l0RkJ1VXVwdE5SQnA?oc=5",
+      "published": "2026-12-09T06:25:00Z"
     },
     {
       "title": "Cloudflare Outage Disrupts Apple Services and Websites Worldwide",
-      "source": "www.tokenpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWkViWTRLR0pSbmMzSmxka3BZWVRDbEd0R0w3NEtHZkM0SXFzaEZwbWIzSmRmNHFNQXNMcmxiMlpvcE9vUng4ZjBkcmhJUVhwWVh6QVFJeHZGNFU?oc=5",
-      "published": "2026-12-09T05:54:54Z"
+      "source": "Coinpedia",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTG1WMU9DNTZ0QmViYmx1VUV5U3JUZmNDUmdHaVpLLWxqdGFxeTA4TGUyZ01YTWprTWZjNlJuU04zM1VudEVWMnNRQzBwTDdYdUl5MnNYVEhoSGFyTzRKeDRqRnhlLXlPWE5OTHVJR1N0bjdUUXJ3QmxYbmxuZ1RVLU1tUU9lWDdJX3JqTXpETktTRnJ1dm9COXowTUlxMERoZDJpRDJ0NNIBrAFBVV95cUxNTkRkRjRuY05xcmhIZWpEWGtJWS1HXzNqWVAycUZ3UEpTbGRQZU5Mbk1wVExFY0NHRWZYbXpINXBRMnNmLXFXZ05MRTMtbzI1RWM5MXlUaTFCOFRXTElES0dpUFFFN0lscGRZOGt0akpTZ3QyRjMxeGF0MWtETU5YRFh5Wm1waXJNWUxIUEtPRm9xSmVaanE1OS1Oc2lrNERFMklmdmtuLUpSQ2xm?oc=5",
+      "published": "2026-12-09T05:45:15Z"
     },
     {
       "title": "apple app store outage hits music and other services",
@@ -26,12 +32,6 @@
       "source": "SQ Magazine",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2SmxRaEJ2bHFZa1o2LU93cmoxSFRtdHpCNHVZSXJZRTlpUFRacWxNWm5ZVkR1WEpiUVowcnA5UFRPTE82NzJaVUMzbXBHQXpPMFdaV2MxU2tvQnRCVkJjOXM2clBja0R1bkRldENBOE1IaUozcm9RNFRn?oc=5",
       "published": "2026-12-09T05:36:06Z"
-    },
-    {
-      "title": "What Went Down in 2026: The Biggest Outages of the Year, According to Downdetector",
-      "source": "www.ookla.com",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5b0Y2eFV2eHhPMjdOR1pJYS1aNU9XS1ZLZlBTSldSQXctN1FWSFlYZ29zODNPRmR2d2FueW5vYmZhb0x5anhObzZyal9PWlFBWlE0cmViaUtYUU1kQVVQY2JQT0o?oc=5",
-      "published": "2026-12-09T05:35:20Z"
     },
     {
       "title": "Can't Download Apps or Stream Music? Apple Services Face Outage as Cloudflare Users Report Problems",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T06:17:48Z",
+    "fetched_at": "2026-12-09T07:17:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
