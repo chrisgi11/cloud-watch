@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-09T01:17:34Z",
+  "fetched_at": "2026-12-09T02:17:42Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Washington Residents Step Up Emergency Preparedness After November Tech Outages",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmlBTUxWLTBhWkFyTGhLc3FPU2tmd19KZVRVdFp4TXNKN1phSVRvT0dKWV9CemZjeEhkbDhSbk03QmdIQkQtem5SWmt4a3lsQ0lGeDNjaENaanRtdjcyUWU3WUZaRDQtMXh5LVd5QzdsVE41dzZTaWlLazBKOGxPMmZPa25taTB0UUM2aDhhcVpuY1pSQ0h5TkVmcTNORFFEODln?oc=5",
+      "published": "2026-12-09T01:54:00Z"
+    },
+    {
+      "title": "Apple Store down; several services hit as users complain of outage | Hindustan Times",
+      "source": "Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQdDdNWGFsNGhkQmhMd3MwV1kxbWNBMnpxZVlvUHQ3cGROMzc1VXlmNjR5RHdEcDFjSFNSUlBoR1BOSTEzUExsclBkUDhNeG1GOTNZQXhGNjdYWElaMks0b01CQVRhcUxDa1VpVl84N1ZtT1BGTHZDbWJxLXpxbVRXYkVKZnlpR2xXb21LT2FaRTBqeEJSYk41Y0UyVnpQSjJfWmR1YjNuUllyUHZEWXRfLTNoRlZ3NEYxYXVzOXloSDJPMmk3OEh5bkMydUxQWGRFaENxY2dUYWpERUo0NDFpQVkwR1RybHlOQmxGZzltVF9zTGFNUzFhZURZTTQ4ZkRDWHNZRGJFNmdtazBhVzJKTWMtMFFBV2F6a1BsZDlSdFFaSUFTaU5pYkF6TjN3dktVcURwcHB4R1R3d9IBvwJBVV95cUxQTlRYOEJsNDFJQWF4Z29kR2xQY0ZQR2d5cEpNdUQzaG40ejVHTnBtanNkbWowUVdINmpydG82aHgxSHVVeFFnRm9vdlVIT0JqYXFaaVE4dTBrdVcyMGFjbHh4MDg1S3dyQ2VlRHRJMXFiOXhZcFpSU2txOUY1ak41d2JReUhKcGIwbHBwdmhUWmstUDR5aWdPa0hpQ1ByNnNHVzhob0ozSUVhOWtaVjRSM05CZFV2MkJka09zdVVPNFV3bmgyeDA3ZERXaV9oMWR2YU1xZnFxZUtUUkVhVC1yYWM5X3VCUlFDYmxZcVp4dlpYRzF0U2l2TjF0WGhEeVk5UFVLTVlod3BVNTd4d2wxQmd2eGlfYi05STVDZGgwMnRyM1pNUkhWQWNOcmtBaU5PU1JxY19PRUNMeE1uY2N3?oc=5",
+      "published": "2026-12-09T01:32:41Z"
+    },
+    {
+      "title": "App Store Down: Apple Confirms Outage Hitting App Store and iTunes Store",
+      "source": "Technobezz",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZTdWSHFkWGFTOV81czZUMDRYRm00U0dUcjd0eE91TkNwT2JEdUhzbDJQcnAxb0tjRmdzZkMyUUJvQ3JBM29ndkRrNHVGamtDYXJxQ2NxUXNaTlo4VDY1MEtGNjh2aVVYZHpr?oc=5",
+      "published": "2026-12-09T01:19:42Z"
+    },
     {
       "title": "Cloudflare\u2019s Dec. 9 outage disrupted internet s...",
       "source": "Pluang",
@@ -40,12 +58,6 @@
       "published": "2026-12-08T22:01:22Z"
     },
     {
-      "title": "Principal Financial Group Outage After Dec. 2 Suspicious Activity Leaves Some Customers Offline",
-      "source": "Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2U2Z0Q5OFRFSDFZOUY5dDEwSVZ3RWR0WThNQXJjNHBaNkpyaG5wb3ZDbDFhUzJLdHVZbnZJVWZMNXFsUTdMSGVfREw3SG9tbjNQV3hndFdWN0VidHM4QW94bWZFc194NF9lVnhvUEVfeXhjN1ZJZGlHaWZMazZBQjk5RXUtQ1gwSlBZM1g0ZzFWZw?oc=5",
-      "published": "2026-12-08T21:45:00Z"
-    },
-    {
       "title": "When Court Notices Fail: Why Docket Monitoring Matters",
       "source": "BNO News",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUTRDRHBsZHJtV3lvLUk0SUdmdkp5MmFKN09hSzVtQ3dUck5SQk4tdWU4MkpPVEh5RlhSXzhBYlN5NDJzb0xlY2laMGZ5VjF5aVlWb3BpR2M0X2tUTGdYT21iUE1VMVF0eXJtdnNHeGRneE9WQ1MwRWtiNVZaOFo0TTZTWktIV3plZUJjM09YVV9IQnRGS29v?oc=5",
@@ -70,32 +82,20 @@
       "published": "2026-12-08T19:55:00Z"
     },
     {
-      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "published": "2026-12-08T19:09:58Z"
+      "title": "Will Bell give a credit for the outage? Nothing promised yet, but here is what it did before",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkV4R3BZU09lby02ZXctMDZSZkNIUUIzN0dNcHBsenVnWlBpVjl4d2N2VlU0c0JldDg3eE4td3ZMOEN1Zm9ta2hBRFVhaTU5VXRwbjZpWUwyMV93Rk00OTlDRS1MVWYxSGZvZEgtSmtjVFRWZ0ZfOXQ4bWl4LUtXSGplVzUwem5yYWs2bTFmenhVcUtlRG1SWWtKcnFjTGYzZkF5RG9oMmJER0pZZGJz?oc=5",
+      "published": "2026-12-08T19:41:35Z"
     },
     {
       "title": "Lessons From the Outlook Outage & Beyond",
       "source": "Dark Reading",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0Ffa2tQOUVuS0JEbWhFNnU5VGs5MnZEeHNZbFBQaHd4OGg2aFFYS2ZIdm9kd0JsUTVIaUVWNTJ1VFl1ei1hM29vZHRQWmtCZVZjNHdFcnlTd0hLdE5PNS1GSWR3YWIzNjFnb2o3WU44MENFTXU4WWd6MlBDeVUtc2poVnZKbl9rWElCMkNENlkxay1M?oc=5",
       "published": "2026-12-08T18:39:24Z"
-    },
-    {
-      "title": "Bell customers experiencing service outage in Ontario and Manitoba",
-      "source": "Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJVVcycGEwRWY2eXU3cnFKaVZxVGNla0tCZ3B3WXBKeWhKeVZQeEsxLW5EU3YwSi1jdmkw?oc=5",
-      "published": "2026-12-08T17:51:37Z"
-    },
-    {
-      "title": "Ivana Delevska\u2019s Market Outlook: Technology Stocks",
-      "source": "BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDR0aDU5dXRwZ3hGcXdxYzdXTURHcExsYlhlakVGdDlUc1cyMVMtdXpBZFJCeDNETHRKaXZleXR2UVRtbnJ2VXljczVkQVg0LTY3NGx1OHVXbEtHRmVhS0t6QzJTU0ZqRkphTXo4c0NlTFc4QzJJemlWdUoyWTZxT1Awd3QwSHMwcEhuUlYzLU95Wld4VGdqSXcySnNvdnhGT0xCVTRMS3J3NGNMNDJVeHBR?oc=5",
-      "published": "2026-12-08T17:29:36Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T01:17:35Z",
+    "fetched_at": "2026-12-09T02:17:42Z",
     "items": [],
     "debug": {
       "bytes": 498,
