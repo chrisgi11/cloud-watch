@@ -1,12 +1,30 @@
 {
-  "fetched_at": "2026-12-09T16:17:52Z",
+  "fetched_at": "2026-12-09T17:17:51Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Microsoft Reports Outlook Email Delivery Outage",
+      "source": "SuaraGarut.ID",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQWNldk9obWoxeExYWFZfYnpBVkgzVlJBTXRramJvNXhMYkswNURROW92aEp3RE1PX2VHY3ZqNC00YkFSc3RaZVZlOWxLckJKNTQteDhDcno3Q3VHRl8tVnhLaVBJQQ?oc=5",
+      "published": "2026-12-09T17:10:00Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage: Users hit with NDR email errors",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "published": "2026-12-09T17:08:40Z"
+    },
+    {
+      "title": "App Store And Apple Music Face Sudden User Disruptions",
+      "source": "The Avenue Mail",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pTV2VTSE84aU90dl8zWnZSaVJZWWxINk1Kejg4M3h5bHhCcUMwVlR0QzdqT3V2ZnVRZXp6TlYtekU3ckdoLWRQamU1RlJ0NEJxY01nUm40WWU3TFZwbGxMU3kxM2Voc3ZlSGJQeV9GaHUtYzZWdzE3YmVvcktDa2pwSQ?oc=5",
+      "published": "2026-12-09T16:21:28Z"
+    },
+    {
       "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
       "source": "Outlook India",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEV0UUxlNVEzQUxqYlpQNF9zOU9TT2xUcHZXeXlDZXR3eWlGSWxJMDZDVDBpUDh3a3h3Z0ExNGhuTnZDbUg2cDM3elUwdTZRRGJIam5ZOVBJU01MWWV6V2l2bXRWd2NkMDBKVmpjdGUybGp4U1VudzlIOHZlYmFnRGVubWVnMTZvUXhHN2t5MEwybjROTWNfT1ljUFRybmJnT3BiQnlJM25EajhURzRxVzNkc1Q1TFHSAcQBQVVfeXFMUHlmbmtIY1NZbEdKOGZTSTluUTVhQk0tektRdTZNVmFreDh0V1FNSDJlS0lTeUtmblFuM2MtSDgtQ0NlV1dURE80VTliWkU0UEtQTWFRZ1lXQU9ZY3owTVZ3QXc0QXJ3alI2WGlDUG4zV01wMVVNTWZFSU42YTRwbkZUejFvUEUtTUhiTk4zQ3FkNVRGY3Iwa2ZSOVBpTnVYYXozS0dNMk9KY1RKMk9DQTc0N3pVNVVMMFZfbTRwYkdfcmZpdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaElLekFJWkpQbTIyMTFxVWRGcG9MNFQxcnI5TlRXd3hkN3JhRUQwdVlHNGpwX0E4RTlWMzYwQVRCbWVySnVzc05hOE9lN1RZMWJKY29yWEsyMUFSQTA3Q2NuaTNSVC04QW1PbTZ1NExnUUVsZ2NJaTlnVzl4Y0w2NEkwQkpXZk9IcjMtMTZRaHAyRTViWWl2SWJQYlloZkMtVFNhYmFKSmxfM3NvMU91QmV5X2xPQUIxTElLc1Nn0gHLAUFVX3lxTFA1S01Kc2VYbEJJelBpSGFQLTR6aDlIT2pZZk41VTNDREJvMW1EaGF3YV9obENfVEYyUjVsZ2k0VE9TN2dIdDY3MWZLQ01Vbm5rcFpUdTZzRmxNSmc2MkZ2bERwQ0FfMGNqZU51dW5mNUVYM1A4bm9pdC1qQ0ljUzJ2UWNVYmRGTWVWQWRCbWxtZDNQTUdQcUV6dUxxTld0TFJIbTdWV3lZX0Q2NzlUbEhsUkRacFlkTzkwX3oxQ3NkUDczR0ZSekdnMGxV?oc=5",
       "published": "2026-12-09T15:19:13Z"
     },
     {
@@ -74,28 +92,10 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPV3JiWWlTUWdmcXhYcjJjMmRYSE92OWRlLUVKSElka2VhNGprN3FEM2x0WDBFUHBSMFFFR2l6Vkh3WkpIdXF1Zko1SF8wbFdseWgxXzFaNUg2TUswdGVjNGFzRURWQjhkMmVyZ0hiNWdBbGNwTzZIWC14SUF2NTN2VEtRRnRZOVJrbjVWejR1elA1aVZpaThIRHlfcGNSUkZReFpSRy1kVk5UTnp6dDRSSzJFcDY2aWRTSnE4ZzA1T2t5TzJScXRTVVh1ZWRNVkIteHBWUlh6VFhNcmdEcV9jczladHJJOG5MT3Z5Z0Zlc2RYNkFtaVZhbXpTeUVCM0x3WXFCcThwQW1lU0RJakpBbUhaa3NkXzRBdUVrTm5VOFRyQlJKLWMtek44eVlubFdFUy1RdW530gG2AkFVX3lxTE9XcmJZaVNRZ2ZxeFhyMmMyZFhIT3Y5ZGUtRUpISWRrZWE0ams3cUQzbHRYMEVQcFIwUUVHaXpWSHdaSkh1cXVmSjVIXzBsV2x5aDFfMVo1SDZNSzB0ZWM0YXNFRFZCOGQyZXJnSGI1Z0FsY3BPNkhYLXhJQXY1M3ZUS1FGdFk5UmtuNVZ6NHV6UDVpVmlpOEhEeV9wY1JSRlF4WlJHLWRWTlROenp0NFJLMkVwNjZpZFNKcThnMDVPa3lPMlJxdFNVWHVlZE1WQi14cFZSWHpUWE1yZ0RxX2NzOVp0ckk4bkxPdnlnRmVzZFg2QW1pVmFtelN5RUIzTHdZcUJxOHBBbWVTRElqSkFtSFprc2RfNEF1RWtOblU4VHJCUkotYy16Tjh5WW5sV0VTLVF1bnc?oc=5",
       "published": "2026-12-09T10:25:26Z"
-    },
-    {
-      "title": "Bitcoin\u2019s Zero-Downtime Record Meets Cloudflare Outage Reports as CEO Faces Criticism",
-      "source": "Coin Edition",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1ZBU1UxS1VDWkN1T2R0bGxKZmRsclJoMWJhaWhoS254aXVjV19LM2pFZ2NoMHRHYU95UV9EWWlNLTF6a1RrYkJ2X09NTk9NY21RMTVERHJ0NFh5Yk9JbWtoakFxSFNPdDNwN0V5STJZVzFZY2JwemhKMFhTS1FPQ3dabEdCbmhpZlhRY2ZVRk5xSGc3LUtkVG5QaEw0Nl80ZnE4eHZTQXY0cThlNnc?oc=5",
-      "published": "2026-12-09T09:49:50Z"
-    },
-    {
-      "title": "Apple recovering from major outage as Cloudflare suffers brief system failure",
-      "source": "Technext24.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1dFZFUk9FbWV5dHNtakJEU2JGZW40Y2hKR2k4ZmszMVVsZ0lqNEl2N1phTDNiSkpMM1hpeHVSRGI0QWpPS2dJcVpwTVlscmhIZU41cW5iN05EYi1SN0JVOHJwdzVLUGpXXzdzWFYxMmhXa2dOYTB6MmZDSTVtS3M?oc=5",
-      "published": "2026-12-09T09:20:06Z"
-    },
-    {
-      "title": "Cloudflare Denies Outage, NET Slides 4% Amid Apple Glitches",
-      "source": "DailyCoin",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYXRoTE00bzVZZ0hCQ2hpNzJqYnJjUk92eGRGNVRsNHdIY05ZdmFVd2tycDdQQkFCLWFLaHp2RjlhRlR2V1RNemxQTVdnSnM4Z3JQX0djTTVqc0NBWUZBRHVYbEo4Y05KYVFHN25VNVowbERiOGNybUpldG1RWFdVYmlqZXA?oc=5",
-      "published": "2026-12-09T08:49:29Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T16:17:52Z",
+    "fetched_at": "2026-12-09T17:17:51Z",
     "items": [],
     "debug": {
       "bytes": 498,
