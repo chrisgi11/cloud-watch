@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-09T11:17:39Z",
+  "fetched_at": "2026-12-09T12:18:06Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Fake Cloudflare outage goes viral, sends shares lower",
+      "source": "Protos | Informed crypto news",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51MEFfQURvLVFIdVJMekMxSmtHSWJockJMVVZnaDlmSWZTU1hxaVlxbkM3ZURUT3FCUUhyVk1GX2Vua2JiZFJNVUlhNXRTR19lZW9TT3YzWHhnSGl4N2h3WHlsYkZheENVUDFrUTA3V2RYeW42S09RVmx6eXU?oc=5",
+      "published": "2026-12-09T11:51:39Z"
+    },
+    {
+      "title": "Apple Hit by Multi-Service Outage: App Store, Apple Music, Apple TV and Developer Platforms Affected",
+      "source": "CXO Digitalpulse",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUhGLXF6SjA5cERFaURMcUdLRVVVUUdtTWVxQTlDNWtuVl9ENVpOdkpGal9mbWVSdGlBMGJsX2xXb0hrbXo0bVZteWpLdDJIYTFtYTJkaml0THVhRHRMVC1kU0MzTG5DTmRYenNVWjFGbFZYdVJ0aS12OG9FUkNJRUQ4V1JfZzNsd2I3dDlhUjRzLTlJVmg3UDZOSHItZWc2b2d5eGlJNHBnRlphdFk0S004UWUwTjZySzFGbE9wUGtFU0V3R1R5UEx3?oc=5",
+      "published": "2026-12-09T11:50:48Z"
+    },
+    {
+      "title": "Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORE04WUFUYmg5d2NSRHZYZmhURkpoVUxUVDRBYkhLRGVnRXBSNGREQlUtTzB0ME9SWHRGYVZmWDNyY2ZUZmhSQ2dfWS1NblNINjRWa19FQW1UdDRqU1lYem5ZX0g0cHRISnY1OVVLUm1KVHdLaFcyTGNMeTdiSFhSZGtnaDNkLWc?oc=5",
+      "published": "2026-12-09T11:27:00Z"
+    },
     {
       "title": "Cloudflare Outage Disrupts Apple Services Worldwide",
       "source": "Dataconomy",
@@ -26,6 +44,12 @@
       "source": "FoneArena.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMm1OY2NmQ3JyNlRBQmlyT2lybE1GbktXQjZpVWNYUU1BMmttLXlnY2psS1oyb1JzazdmaUpyRTJheExCZC0wV05vRzV2dkY1QkoyRlVRUFJxVEhmY19ucm5pZ1MtcVZKaHUtYmk1cl9RZGxfbi1sUXotQURVWWZVbWlEN19lWk1xQnBORW5ydU9zNW1QQ1ctQXE5Z294d1l2Y3fSAacBQVVfeXFMTVNzYmotVHEyaHBnR3F4c2hnWUwycjREdE9wSWdKREh1SWRIYzdUQTkzTXowOEl1Z3J1Nm1ILXdjV3FBQmxHVGZoazlpREhueWg5QThOMXZSelhRN2tHTlpWY004V29mRGE2WXdTeHRTUVlUb1RtRm5UQlBnMVBycEE1cU13VXAwbllDY1ZOaWRsVHNzYXNuT0llUm9aaWNSZ2w3aTVPeFU?oc=5",
       "published": "2026-12-09T10:37:33Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the UK? Users Report Email Access, Login, Sending, Receiving and Calendar Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPV3JiWWlTUWdmcXhYcjJjMmRYSE92OWRlLUVKSElka2VhNGprN3FEM2x0WDBFUHBSMFFFR2l6Vkh3WkpIdXF1Zko1SF8wbFdseWgxXzFaNUg2TUswdGVjNGFzRURWQjhkMmVyZ0hiNWdBbGNwTzZIWC14SUF2NTN2VEtRRnRZOVJrbjVWejR1elA1aVZpaThIRHlfcGNSUkZReFpSRy1kVk5UTnp6dDRSSzJFcDY2aWRTSnE4ZzA1T2t5TzJScXRTVVh1ZWRNVkIteHBWUlh6VFhNcmdEcV9jczladHJJOG5MT3Z5Z0Zlc2RYNkFtaVZhbXpTeUVCM0x3WXFCcThwQW1lU0RJakpBbUhaa3NkXzRBdUVrTm5VOFRyQlJKLWMtek44eVlubFdFUy1RdW530gG2AkFVX3lxTE9XcmJZaVNRZ2ZxeFhyMmMyZFhIT3Y5ZGUtRUpISWRrZWE0ams3cUQzbHRYMEVQcFIwUUVHaXpWSHdaSkh1cXVmSjVIXzBsV2x5aDFfMVo1SDZNSzB0ZWM0YXNFRFZCOGQyZXJnSGI1Z0FsY3BPNkhYLXhJQXY1M3ZUS1FGdFk5UmtuNVZ6NHV6UDVpVmlpOEhEeV9wY1JSRlF4WlJHLWRWTlROenp0NFJLMkVwNjZpZFNKcThnMDVPa3lPMlJxdFNVWHVlZE1WQi14cFZSWHpUWE1yZ0RxX2NzOVp0ckk4bkxPdnlnRmVzZFg2QW1pVmFtelN5RUIzTHdZcUJxOHBBbWVTRElqSkFtSFprc2RfNEF1RWtOblU4VHJCUkotYy16Tjh5WW5sV0VTLVF1bnc?oc=5",
+      "published": "2026-12-09T10:25:26Z"
     },
     {
       "title": "Bitcoin\u2019s Zero-Downtime Record Meets Cloudflare Outage Reports as CEO Faces Criticism",
@@ -68,34 +92,10 @@
       "source": "News18",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYU0tWEdrMk1HNldwX0tiejdMOGlCRUpSVHJZaExsdzZnWDVwRnpKU3NuYjhWYkFvRElqcDMyS0RzUW0wRHE5azNkWHkxUExfS2RMYTZUbENxT2h5ekJkUjlSZ1Nob21Dd2pBMzIzY0hvY2dueGhoR1VyMkhfYUROeDBmRE1fRzBOb3dfNjF3NEY5cDFQTVk1TVI1aDBvZ2RvSmtZRkMta0QxM1ZRUU1RRFNodmVyV01Kd185RjJ4Y043UGJkLTdHaFJMbW9zMzNJTnlGNXpSalpkQTVTRFY4eXNR0gHnAUFVX3lxTE1DTXZubmwtbF96YTY0NE1xa2pieUhxRFh0MTVESHBPWVd4QUw3Qmdza3drak92dkFvYWdaNW5LNlMxM0djUFcySlo4cXRUaUhmYkszT2tNU0hCOHdrQzFjSEMtbzNnUnJYUXhEVkE3RkUzVy1mRzhJQzB4cnlrVW82UGhqWEZMV0k2UkFKYmxTZkdfUzl4QW8wcHlqcG9yZURqRi0wYXRuSnFYcFJVRHI2VWt6WEl5bWFyNzhTdVlIZzJZV1lVQUEzZmk0ZWx4cS1FY0RoMFlHeGRjQWg3SUdCR29xU255TQ?oc=5",
       "published": "2026-12-09T07:18:30Z"
-    },
-    {
-      "title": "Apple Outage Today: App Store, Apple Music, Apple TV Users Face Access Issues What We Know",
-      "source": "ABP Live English",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1VKd1VIZG1YX2t0QlVFb3J3NmstbzRXLWgyMXJaTFJKUUdoMFozc0ZveFlHSUlwUnFqVEJHczd5U1ZDSVB0LVJOOVpHZ2Rrdy1mWlhxY3dQa2Vidk9TUkQ2cnRkSjVWYkE5M0ZtLVlQYUZmaDkxbXFDRnRJa1dfTkJOSzdSQUdjbllBOG01TElncjJiQWFTMDJ6aFdreG1vb2d5M2JYVXXSAa4BQVVfeXFMTklPNG5KbjY2a0ZUU3pza0ZMbkxqYmdjbHNKek1CMDc5cVpQQS1CdExfbThTUUZtUGgyb0lUb1FYdjRfeTFTRUNlRzI5TWVENWZXRDJjbHhodWJIMDdURmFhS0d6SU5fQjVjZWNuODBwYmlIeV9FTnZISnJHSkZ3WHdQd2VRdmhFVUhFMmhFQzBWOEY1WEZZVVN1aU9saUUxbmd2R3dfM2w2dWQwLXZR?oc=5",
-      "published": "2026-12-09T07:13:33Z"
-    },
-    {
-      "title": "Cloudflare Hack Rumor Targets Prince\u2019s Bitcoin Warnings",
-      "source": "Coindoo",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjhneU91aGJIWkw5YVB5VnpDRlVacVE5WUlWSEFyUUZhTnk3QTZNdEtFdU40cnpRRVF5ZVdSc2JzZWEweUdWYzljbm5aNVRKWDh2WHBMdVFUUm9tVnBWWVBsYTVwWDJyTG9GRWVrMGVzLW5pczhtejIzOFpfOWtaLQ?oc=5",
-      "published": "2026-12-09T07:00:32Z"
-    },
-    {
-      "title": "Apple Confirms Outage Affecting App Store, Apple Music, Apple TV, iTunes Store And Podcasts; Users Report",
-      "source": "Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWE4tWldOdWI5cnVHNzNfTWZTaW11cFlRNF9EUlRHRjJhNUJud24ySi15MWx3QWN0MkJzU0d1NjFBbTBGblY3OUlMMmUyRnFHaGdqbFFqUl9zQUFwbW53OWJHblV5Y2xVMXR1OGFXcE4yaHBoSnBQbjRxalRrOGI3UnlqNUVUNFQzaC1UekxUZ3dseFl4QXRiTHEyVzFaRG8xNFdBMUVwQ0RNSkhUZHhTb2J0RGFwaVpIa245N3NrSDVOS1lMbXliUHhiRkxkWktwNWhmekQ2TDVuZEdkQlk4ODI2QjhROGIweUtzNGxRMFdzOHZZ0gH0AUFVX3lxTE9YTi1aV051YjlydUc3M19NZlNpbXVwWVE0X0RSVEdGMmE1Qm53bjJKLXkxbHdBY3QyQnNTR3U2MUFtMEZuVjc5SUwyZTJGcUdoZ2psUWpSX3NBQXBtbnc5YkduVXljbFUxdHU4YVdwTjJocGhKcFBuNHFqVGs4YjdSeWo1RVQ0VDNoLVR6TFRnd2x4WXhBdGJMcTJXMVpEbzE0V0ExRXBDRE1KSFRkeFNvYnREYXBpWkhrbjk3c2tINU5LWUxteWJQeGJGTGRaS3A1aGZ6RDZMNW5kR2RCWTg4MjZCOFE4YjB5S3M0bFEwV3M4dlk?oc=5",
-      "published": "2026-12-09T06:38:30Z"
-    },
-    {
-      "title": "Microsoft Outlook.com Suffers Outage, Users Unable to Send Emails",
-      "source": "ASCII.jp",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5heXMzemxkdDh4VkN4V1ROUzZ4V1NYU1I4N0xaMnFkSXJzVDg4SVhtQXVXdTFkamtsRVltVUx5Ny1zOG5PaUlTQ01ST1l0RkJ1VXVwdE5SQnA?oc=5",
-      "published": "2026-12-09T06:25:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T11:17:39Z",
+    "fetched_at": "2026-12-09T12:18:06Z",
     "items": [],
     "debug": {
       "bytes": 498,
