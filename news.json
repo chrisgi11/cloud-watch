@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-09T22:17:45Z",
+  "fetched_at": "2026-12-09T23:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft outage tops Middle East, Africa\u2019s biggest digital disruptions in 2026",
+      "source": "Nigerian NewsDirect",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb1ZjUDUya3RkNUxfejZsczZxZFRmWXlJcm5yT1JDZzFvSFRoNnBvSEtuOU4yRGZZX0VGRHhqTDFnMnBZdW96enRoM1FHUHJSU091MzVGQ3NObWppN0lJeGlrdzhRVWFvWk9mdi1ZazFXdnl4Z1loN19KcVZ3Z2VTOUEyTjhJWXdPdlVXbllOSXBZTXE2RlBxMmR6aTRMT0VNZ1I1UGk0ejFaZmVQVGc?oc=5",
+      "published": "2026-12-09T23:15:28Z"
+    },
     {
       "title": "Microsoft Reports Outlook Email Delivery Problems After November Outage",
       "source": "cwibc.co.id",
@@ -26,12 +32,6 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVpxblFWZDJSUTFNWm1BaHhMYldjOUN3aElIT2FEcDdUMHRuQTg4WWREbXFpdzZEUC1KNms1Y0g5dEhyc0syZlFKbnhieDFkZDVCbUROV1BNZzVoam0wZnlwcmJ4MEJmZkNrTnhJUWMzNjlyNndTVDBTOFlheXhIVVBES0JnWVVsUm9EbQ?oc=5",
       "published": "2026-12-09T19:30:00Z"
-    },
-    {
-      "title": "'Stupid for an enemy not to try': a single software bug left Defence's cyber command scrambling",
-      "source": "The Canberra Times",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXhVSVdPMm9iV29HUkd0V0FncjNOR01fRGZKVzg3X21ycEsyVXdZTHZxUU5UMkdnZ1luMGJHcU9HSmtzOFlDZFZhSnhXZXQzdjlYVVM2LWowWkt3dTl1RC1WU1VmMXFMX25KdG1WSzFWeUhDUzkyeXZpTDBtakt0aTR5eWt0dG0zbHpsUU5lMmVuX2tpWDNBLVdBUzFrV3VTeTlkUjhjMDY?oc=5",
-      "published": "2026-12-09T18:50:46Z"
     },
     {
       "title": "Cloudflare Shares Fall 5.72% to $354.50 in Premarket Trading Amid Outage Reports",
@@ -70,12 +70,6 @@
       "published": "2026-12-09T16:21:28Z"
     },
     {
-      "title": "Microsoft battling major Outlook outage",
-      "source": "www.standardmedia.co.ke",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
-      "published": "2026-12-09T16:08:48Z"
-    },
-    {
       "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
       "source": "Outlook India",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaElLekFJWkpQbTIyMTFxVWRGcG9MNFQxcnI5TlRXd3hkN3JhRUQwdVlHNGpwX0E4RTlWMzYwQVRCbWVySnVzc05hOE9lN1RZMWJKY29yWEsyMUFSQTA3Q2NuaTNSVC04QW1PbTZ1NExnUUVsZ2NJaTlnVzl4Y0w2NEkwQkpXZk9IcjMtMTZRaHAyRTViWWl2SWJQYlloZkMtVFNhYmFKSmxfM3NvMU91QmV5X2xPQUIxTElLc1Nn0gHLAUFVX3lxTFA1S01Kc2VYbEJJelBpSGFQLTR6aDlIT2pZZk41VTNDREJvMW1EaGF3YV9obENfVEYyUjVsZ2k0VE9TN2dIdDY3MWZLQ01Vbm5rcFpUdTZzRmxNSmc2MkZ2bERwQ0FfMGNqZU51dW5mNUVYM1A4bm9pdC1qQ0ljUzJ2UWNVYmRGTWVWQWRCbWxtZDNQTUdQcUV6dUxxTld0TFJIbTdWV3lZX0Q2NzlUbEhsUkRacFlkTzkwX3oxQ3NkUDczR0ZSekdnMGxV?oc=5",
@@ -92,10 +86,16 @@
       "source": "VnExpress International",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
       "published": "2026-12-09T13:53:51Z"
+    },
+    {
+      "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
+      "source": "CUToday",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5",
+      "published": "2026-12-09T13:12:33Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T22:17:45Z",
+    "fetched_at": "2026-12-09T23:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
