@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T06:17:57Z",
+  "fetched_at": "2026-12-10T07:17:48Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,10 +10,10 @@
       "published": "2026-12-10T05:44:48Z"
     },
     {
-      "title": "Chained to a US tech giant for 'decades': Defence's $1.7 billion gamble after a major blackout",
-      "source": "The Canberra Times",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXhVSVdPMm9iV29HUkd0V0FncjNOR01fRGZKVzg3X21ycEsyVXdZTHZxUU5UMkdnZ1luMGJHcU9HSmtzOFlDZFZhSnhXZXQzdjlYVVM2LWowWkt3dTl1RC1WU1VmMXFMX25KdG1WSzFWeUhDUzkyeXZpTDBtakt0aTR5eWt0dG0zbHpsUU5lMmVuX2tpWDNBLVdBUzFrV3VTeTlkUjhjMDY?oc=5",
-      "published": "2026-12-10T00:01:58Z"
+      "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUE5LeFNsX1l0ME1rdWRHUnRwbm83M24yZUlOQ1A2VUVJS0ZtdGpDVmZ4T0FmQ25ucnp1S2M5bHRhTkZ3dFNtaEhMVkR0Y3RYZ0FtQk5GVWRJNi1pc2NrUTlKZGduM3hHU2Y2VnFHeEFGdjMtN2ZRMzI5WmtrSHNQcmVkdWphdmg4ZmZlekx1dUYyQzBmeFNnWXJtOXJOTWlUT2s3TVdocGlYLUoyM0NHeXBGRFpSNF9pTlBXWExTdnhCdXJqLUsyYmk3ajZCaWlhN01WRjBVazBGV1NRcHhhWHliQ3JaNE9tRTE3OUZiQVo4ZWpHVS1pUDNIRE9yX25QV3BzT0s3bjdjallWNTdsNTIxSUlyaUhIVmZzU3ZpSE5UN3dYTVhLbXVEelZrYUtpRkFhbjQyRkdXLTlxejNCeVB3WFhXeHMzckFXdFhLSzE2Mlhh0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
+      "published": "2026-12-10T05:38:15Z"
     },
     {
       "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T06:17:57Z",
+    "fetched_at": "2026-12-10T07:17:48Z",
     "items": [],
     "debug": {
       "bytes": 498,
