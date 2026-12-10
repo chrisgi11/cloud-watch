@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-10T22:17:34Z",
+  "fetched_at": "2026-12-10T23:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "UAE\u2019s 55th Eid Al Etihad: Ajman announces holiday dates",
+      "source": "Gulf Business",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUhDY2w1TkpENy1Rb3NBc1E0Zy11UzgyWWNjNUZXdHl2amlEWVpNNFRNU2VoUmhyVkdmVnNya0JDdlVKMEFkaGcxcDI3WGNQS1VianI3RlFFekpTV1ROeWY1WVE4cFlXRGNuWTMtcHEwRkkwalhneWF4bTAwNTd1aUMwTlA1SDNFaGx5Snk3bVFkdw?oc=5",
+      "published": "2026-12-10T21:02:34Z"
+    },
     {
       "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
       "source": "StreetInsider",
@@ -86,16 +92,10 @@
       "source": "Digg",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1OUGZRdjU5OWk2N2Rlc092SHNFcHJNNUdIazQzUDBTOVk0VFZLU1lTRzVzay1yZV85NlBaSENWMWdHenQt?oc=5",
       "published": "2026-12-10T07:43:50Z"
-    },
-    {
-      "title": "Microsoft battling major Outlook outage",
-      "source": "www.standardmedia.co.ke",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
-      "published": "2026-12-10T07:21:09Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T22:17:35Z",
+    "fetched_at": "2026-12-10T23:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
