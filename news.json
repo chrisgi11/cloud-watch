@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-10T19:17:53Z",
+  "fetched_at": "2026-12-10T20:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZkZMcUJfckxRX2JSUFdoV2xpaFNHQWN1a0x6WXpfRWpKLVlsTmZra1NKMWRGbVA5c3RwMGxxNWdXb0NzSHZ5UV82cndhUmxlODdHRTFWTGlReFhDSkZjTTAzNnVhZHIwUTRYS1pnOGN3ZUY4VUk2OW1MbjdHQ2ZBOUdISWtHOFh1VUpPbEdyV1dtdm5iODM0aEZnQTlpMDdwckFFLU1JZkZaOHNBdXprV0Z1aWN5NkwxSU5kak83TkVvVWF4RjQ4M0dKWFVnUi1XaHc0MFc1d2tQb0lVa1dYek9yenNNaW05S3g0ZkpzQjVNdlo2MFVsN2ZrWmlhMFZsa1lVR0dR?oc=5",
+      "published": "2026-12-10T20:13:05Z"
+    },
+    {
+      "title": "Microsoft Outlook Down for Thousands Thursday, Downdetector Shows",
+      "source": "GV Wire",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWFTNUpocjJQQkFRWVJUQ01fdmRQZDNGWGZxRXJnMllaUzFqWmNSMFZJWC0wT00yZ3lqX2dIUWdzS3c1V0lpQmVVLWR2WUFpWnZxZnk5cTJPZXhBdzVNNWtTdDRUUDk3ZmhzSENRVUEzNWFRQVhETHFLZVVEYm93NGYzQ3lVVnVVZkR0ZURGYWpuWHNYeFdOWFBDTQ?oc=5",
+      "published": "2026-12-10T19:13:27Z"
+    },
     {
       "title": "The first 15 minutes of a production outage: an incident response playbook for backend teams",
       "source": "news.lavx.hu",
@@ -16,22 +28,10 @@
       "published": "2026-12-10T18:37:24Z"
     },
     {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-10T17:58:06Z"
-    },
-    {
       "title": "UK Businesses Lost an Average of \u00a342,000 Each in Microsoft 365 Outage",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREVLWkt6NlVaem4xOC1DcWFzSk9qcWFUeGNJOFB1TlRKYk1HUUY2ekFNc1hfRjlLaXp4NmhkbFZEc2U1TE01NzFjSk1iUGxBR09hYlRBSFNLWXFPbTJJVExKV3ZQNnBsclN0RDJwTDQySGFoR1ZhNmhySU1sSFg1VGlFUEtrZEphRmo0?oc=5",
       "published": "2026-12-10T17:06:00Z"
-    },
-    {
-      "title": "Microsoft Outlook Down for Thousands Thursday, Downdetector Shows",
-      "source": "GV Wire",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWFTNUpocjJQQkFRWVJUQ01fdmRQZDNGWGZxRXJnMllaUzFqWmNSMFZJWC0wT00yZ3lqX2dIUWdzS3c1V0lpQmVVLWR2WUFpWnZxZnk5cTJPZXhBdzVNNWtTdDRUUDk3ZmhzSENRVUEzNWFRQVhETHFLZVVEYm93NGYzQ3lVVnVVZkR0ZURGYWpuWHNYeFdOWFBDTQ?oc=5",
-      "published": "2026-12-10T16:33:41Z"
     },
     {
       "title": "\u2018This sort of event is an eye-opener\u2019: Cost of Microsoft 365 outage laid bare as UK firms report lost revenue, productivity dips, and reputational damage",
@@ -40,16 +40,10 @@
       "published": "2026-12-10T16:25:27Z"
     },
     {
-      "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
-      "source": "USA Today",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWnYtZEtGbUVUZWxIUjlmQS1FMmFXdS1NMnlWc3JtNlZ2UXdUZ0tFUzJtbmFROU1iUUhDUk0zUE1LOW5iTXVJUEYtT3V5emJPdGRYNGMtaXdXNjlNNElpa1RVMk9sUFJodTJ2azA5Y0hVbW00ZHM4ZWpiNHJOQzJzMEYwZFF1QTBKMEtBeDFLd05zWDVpdE1wc3BWNFBwallzYUNoSmhERkd1UEZMNkZTOGtEVUFodGNoQmNPVmd5VmRYU0Q2WnVDRWw2MmY4bHdjdTNkeFc1OFN1SmpYOFJBbGkzTWhJRVVBM0hFVEYxTWRIejA1b0JudzQzeEl2aHhkUlItaGZB?oc=5",
-      "published": "2026-12-10T14:19:42Z"
-    },
-    {
       "title": "Apple Outage Explained: What Went Wrong and Which Services Were Affected?",
       "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTTFkX01XQjMwMHZfSUQ4Um41anNBdnJJTVEzc0ZLeHF2N1FDUkhGMDBibDBQSGJRdG5YdnpRLXNGNzIwWThsZndXeWxXYTBnUF9EME8xaTI2Szgwak5YSHJfZ0tqTlhNclFBR05JR3c5OVZLbDRhc1pDc3pwUzNUQllESms5eWQzS0lQZnVEemhfZ2VTaXJsSHBjZFZXOXFZeG9zTE14OUZPZFduZzNwTWU4VTFZMUZnd29POWJnNnV6WmlHTV9KMTAyTmtmNGp0NnNLM0Z0aWJ5VTVKSC1acDlZLW02Q3hobXFhanRzM2VvQlhtSDFXcQ?oc=5",
-      "published": "2026-12-10T11:36:41Z"
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTg5WVlwYkdKVWJaYXl0YkQ5cUhCZ3JUZE1TNXVGWU1Vajd3RHRsMWNEaFNvZ2p2bllqXzZCTnFTOW1nRy1sb3RuOTF0U3hVcWZFY2N1dU8tZXgzQ2xSQ0JNcDY3bllEVGVlOTM4RjdOSDN2LU1IODlBNWNmcXNNTi1NY3MzcjB4TndjZDE2NEtWUzZaYThVT1JNXzkwUkxVZlpVM1JjVHlzV0dKM0FLcjJyMmxsUmRsSHdVcXM1Yk03Z0txV2tfNGhRUVRFZHNDYk9RN3FfSGYwdkdaVVlwTWxWT0hMREs2ZEtvN183cDZ2T1lwTDFz?oc=5",
+      "published": "2026-12-10T10:36:41Z"
     },
     {
       "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
@@ -92,10 +86,16 @@
       "source": "CryptoSlate",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
       "published": "2026-12-09T23:50:41Z"
+    },
+    {
+      "title": "Cloudflare Stock Falls After Claims of Service Failures. CFO Says They Have \u2018No Merit.\u2019",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vdFRnYmJfcHJoRUFXWWpGRS1aNldVRmhpMjhHd3VyMXhDM3M5UXhuUTdzbFpFeWlBN2sxcTlxNjRkMDlGQ0MySFhVbzE1ZW85TFFNYkpWWXJMdFptalJyalZ1N2tzUlVMOGdOVlhZeHprNlh4Uk5mMHY3UHU?oc=5",
+      "published": "2026-12-09T23:43:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T19:17:53Z",
+    "fetched_at": "2026-12-10T20:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
