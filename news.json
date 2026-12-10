@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-10T13:18:04Z",
+  "fetched_at": "2026-12-10T14:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times",
+      "source": "openPR.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmg3MmNKTzVSQlo4QmRFOUg4U1cxUVNqWVRibUxOX3pNV3p1RU9KMVZXYkhYVmhSQ3l3N182Rl9kelVrMl9VdFVWb2lWUnpKdHRFR2stWnBjeVMyaHJnSnY5WnpRMGhGazQwZzZCVEV4VTNVV2kySzRMYUdyMC0zZkFjeS1kU1U5RVRfU3dyaTNXcnB3eHJ1ZlhR?oc=5",
+      "published": "2026-12-10T13:30:04Z"
+    },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
       "source": "Mashable",
@@ -76,26 +82,20 @@
       "published": "2026-12-09T22:12:00Z"
     },
     {
+      "title": "Microsoft battling major Outlook outage",
+      "source": "www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
+      "published": "2026-12-09T21:47:48Z"
+    },
+    {
       "title": "Microsoft Outlook Restricts Email Sending for Some Users",
       "source": "Limapagi",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OWGdRU21JSmtfOGF1ZFZfY1pXZkFUYUxnMmV6OG52M3JJOUZ1Mmx6UXd2Zk5yRjRnNkhRTVNnSFNDR1NxVERoOGN3V3hFS0RkNmxRYnBPd1NTNnhOdTRIN3l0RWVTRTRZeWZv?oc=5",
       "published": "2026-12-09T21:37:00Z"
-    },
-    {
-      "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVpxblFWZDJSUTFNWm1BaHhMYldjOUN3aElIT2FEcDdUMHRuQTg4WWREbXFpdzZEUC1KNms1Y0g5dEhyc0syZlFKbnhieDFkZDVCbUROV1BNZzVoam0wZnlwcmJ4MEJmZkNrTnhJUWMzNjlyNndTVDBTOFlheXhIVVBES0JnWVVsUm9EbQ?oc=5",
-      "published": "2026-12-09T19:30:00Z"
-    },
-    {
-      "title": "Recent Major Tech Outages Drive Preparedness Surge",
-      "source": "GovTech",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzNoaTlHVHlReTlaTXhQVjBkU2lzTHdON3lyTDUtSGluUDNJM3dzUXEzZ0VpWVBYYThJUXA0bTFza0twV1BVR0x6QS0tRjFKOTZ0NUktNTZ5b0ZqUTE0cy1PWk8xQlhEOXV5ZURwU3BqZklkeXpqakFCb0Zzcm9EaDdkMkV5azQtRWhsbXBVZUhaZUFQ?oc=5",
-      "published": "2026-12-09T18:34:17Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T13:18:04Z",
+    "fetched_at": "2026-12-10T14:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
