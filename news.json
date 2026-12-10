@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T09:18:04Z",
+  "fetched_at": "2026-12-10T10:17:55Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T09:18:04Z",
+    "fetched_at": "2026-12-10T10:17:55Z",
     "items": [],
     "debug": {
       "bytes": 498,
