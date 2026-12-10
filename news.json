@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-10T11:27:26Z",
+  "fetched_at": "2026-12-10T12:17:51Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "published": "2026-12-10T11:40:26Z"
+    },
     {
       "title": "Apple Outage Explained: What Went Wrong and Which Services Were Affected?",
       "source": "Dailyhunt",
@@ -28,19 +34,13 @@
       "published": "2026-12-10T07:48:30Z"
     },
     {
-      "title": "Microsoft says some consumer emails hit a dead end in November\u2019s Outlook outage",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1OUGZRdjU5OWk2N2Rlc092SHNFcHJNNUdIazQzUDBTOVk0VFZLU1lTRzVzay1yZV85NlBaSENWMWdHenQt?oc=5",
-      "published": "2026-12-10T07:43:50Z"
-    },
-    {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSWRZdmlGN0xDLWpLb0t6YnpERjd2STFpZm5xb2JtYWRMWFJOdmU5QXRRaVJ4Q193TGFLZ2l6bDV6WmMwd2hPckk5N3ZRbDJocm9seUdFZ2dhX05lc1Bkb1BrRzN5YkN4T1pPN01tRUdxU3A4RzFHY3pDajNBYU1pQ3lKWXFFUUNJR1dCRUQ2azBvREVyNVJkenFyYmhaMGJSV0JIUmlfc3FlYW1yUFRINnYxWGVFUmdDQWxDX083NFR4ekdRMWJpV3J0UWtxUVZVQ1FsTWwycl9xZFhKNjZOYWtLRkRoWk1HeHJ1Z19lSG9TRlNWNE9pcU11eEZtU0p2a3pLRktmdmFBNEtRV284NHhzZXI1OFNOaFB5MElBSzF0V2F2SF91SUo1WGVNY05WMWkxcU96ak5BSS03eWNCNnZwRWdnM2VTSEM3dlBYeVZSLVVMa1JMLVBB0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
       "published": "2026-12-10T06:24:43Z"
     },
     {
-      "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+      "title": "Targeted Cloudflare \"hack\" rumours swamp social media after CEO Matthew Prince's crypto posts",
       "source": "CryptoSlate",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
       "published": "2026-12-09T23:50:41Z"
@@ -62,12 +62,6 @@
       "source": "cwibc.co.id",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VZmZiajhfZ085ZS1XVFNUa01HLVBtUFpBcTZNQ2R2N1laenZxcDdTa1JBUThXdWRVcnF2UWJWeWc4NFAzVUF6MnlRQUtmZzJVaXFMeFJiNi13Nk5fbDhNMTdmNA?oc=5",
       "published": "2026-12-09T22:12:00Z"
-    },
-    {
-      "title": "Microsoft battling major Outlook outage",
-      "source": "www.standardmedia.co.ke",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
-      "published": "2026-12-09T21:47:48Z"
     },
     {
       "title": "Microsoft Outlook Restricts Email Sending for Some Users",
@@ -92,10 +86,16 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZld5eEFEZlc5S2w4Y0hyXzZOS1BpMWNhMnFMVzUtM1AtX0JZV0FjbmU5UGRiTjJ4ZmxmVTlFWmMtT2lVUGdGdkNIVkZBMTEwQklkRkNkSGxZQ2FxNTBEY0E5ZDBiUjVRdXNlckJRbGVHVlhVVjdtYnY1ek5wcExFZGdEZ05MRTl4OGdqQVhqeVRKLTA?oc=5",
       "published": "2026-12-09T18:08:00Z"
+    },
+    {
+      "title": "Microsoft Confirms Degraded Outlook Service as Email Sending Fails With Non-Delivery Reports",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFVzOHFMNXNFZ1g4NlJqSjE5SmtQR3V2eDVOb0YyTmtsQXFweUppcVVRVnVHdUFkaUdTNVBHaWVsVGNEajJtSy0yejV3SmF0V1ZNazdlQ3lkS1d3Q1dtaVNkX29Ud21yUUU1ZDJ0TW5lZFp2eHkwdDhuTEwyamZOUTdrUG5QRHM?oc=5",
+      "published": "2026-12-09T17:49:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T11:27:26Z",
+    "fetched_at": "2026-12-10T12:17:51Z",
     "items": [],
     "debug": {
       "bytes": 498,
