@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-10T18:18:00Z",
+  "fetched_at": "2026-12-10T19:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "The first 15 minutes of a production outage: an incident response playbook for backend teams",
+      "source": "news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU05HSUplUEo2eUI0SzZrS01TMEtmX25weWhfTVgwc0w2WF9RbHpMWXJGb1Rxd3VZUWllQXFvYW85aUtsQlVCUWJwemZ1Q1JnUXBRXzRXZ0hscjdwQ29xdEdUbkx0NXh3LW9BNV9SMkZydFBrSVMwM0kyQjBOM21xZU1GNzdMTWNjdENvOGRNLTBUOU03Ti1EYWp0Yk8xYV9qMWd2X21oUHNVQTV1UXo1U21QaWZNOHdNSlY5cw?oc=5",
+      "published": "2026-12-10T18:50:37Z"
+    },
+    {
+      "title": "Why does GitHub keep going down? 12 incidents in December so far, during its move to Azure",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxVS04yVXg3dUk5MHRGeVR4c0ZjZmVlaGgtb2tQRUxVNTV1WjZmZjlTa0lXdmkyOS10YTJZb2ZaUHZobi1kNGx5SjNuUG00dEhuTy03VldObzlJc1pFSHhVY3hKVG13S3VyWHlMZE1WajZTVmNtNm5JOFFmZFpOcUM3MmMwY0FWX3NZM296N2FtajRpUzUwTjZSWHh0S09DbTlEeg?oc=5",
+      "published": "2026-12-10T18:37:24Z"
+    },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
       "source": "Mashable",
@@ -80,22 +92,10 @@
       "source": "CryptoSlate",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
       "published": "2026-12-09T23:50:41Z"
-    },
-    {
-      "title": "Cloudflare Stock Falls After Claims of Service Failures. CFO Says They Have \u2018No Merit.\u2019",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vdFRnYmJfcHJoRUFXWWpGRS1aNldVRmhpMjhHd3VyMXhDM3M5UXhuUTdzbFpFeWlBN2sxcTlxNjRkMDlGQ0MySFhVbzE1ZW85TFFNYkpWWXJMdFptalJyalZ1N2tzUlVMOGdOVlhZeHprNlh4Uk5mMHY3UHU?oc=5",
-      "published": "2026-12-09T23:43:00Z"
-    },
-    {
-      "title": "Microsoft outage tops Middle East, Africa\u2019s biggest digital disruptions in 2026",
-      "source": "Nigerian NewsDirect",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb1ZjUDUya3RkNUxfejZsczZxZFRmWXlJcm5yT1JDZzFvSFRoNnBvSEtuOU4yRGZZX0VGRHhqTDFnMnBZdW96enRoM1FHUHJSU091MzVGQ3NObWppN0lJeGlrdzhRVWFvWk9mdi1ZazFXdnl4Z1loN19KcVZ3Z2VTOUEyTjhJWXdPdlVXbllOSXBZTXE2RlBxMmR6aTRMT0VNZ1I1UGk0ejFaZmVQVGc?oc=5",
-      "published": "2026-12-09T23:15:28Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T18:18:00Z",
+    "fetched_at": "2026-12-10T19:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
