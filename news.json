@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T20:17:43Z",
+  "fetched_at": "2026-12-10T21:17:48Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -16,6 +16,12 @@
       "published": "2026-12-10T19:13:27Z"
     },
     {
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "published": "2026-12-10T19:13:25Z"
+    },
+    {
       "title": "The first 15 minutes of a production outage: an incident response playbook for backend teams",
       "source": "news.lavx.hu",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU05HSUplUEo2eUI0SzZrS01TMEtmX25weWhfTVgwc0w2WF9RbHpMWXJGb1Rxd3VZUWllQXFvYW85aUtsQlVCUWJwemZ1Q1JnUXBRXzRXZ0hscjdwQ29xdEdUbkx0NXh3LW9BNV9SMkZydFBrSVMwM0kyQjBOM21xZU1GNzdMTWNjdENvOGRNLTBUOU03Ti1EYWp0Yk8xYV9qMWd2X21oUHNVQTV1UXo1U21QaWZNOHdNSlY5cw?oc=5",
@@ -26,6 +32,12 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxVS04yVXg3dUk5MHRGeVR4c0ZjZmVlaGgtb2tQRUxVNTV1WjZmZjlTa0lXdmkyOS10YTJZb2ZaUHZobi1kNGx5SjNuUG00dEhuTy03VldObzlJc1pFSHhVY3hKVG13S3VyWHlMZE1WajZTVmNtNm5JOFFmZFpOcUM3MmMwY0FWX3NZM296N2FtajRpUzUwTjZSWHh0S09DbTlEeg?oc=5",
       "published": "2026-12-10T18:37:24Z"
+    },
+    {
+      "title": "Microsoft Outlook Crash Was the Biggest Tech Outage of 2026. What Else Made the List?",
+      "source": "CNET",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY09ON2lCa1Y2VG9OWTFZSDNSWHRGUkJkdmFXZGRicG9QcVJPUVRsLV9xclROQThYMTAwZEEtVlhKQURFMGJJN2dmWGRHYjVOWGZNdU5GeC1JdmZHMHF0LWlPNTJJalU4bW9DRWtLbkxrWWZta1BXR3NqaUVuTHJLQldTLU1FWl8tdHZ4SnlEcmhUY3pKUFRseTE2cmFYbVVnVjM3VXM3azN5VFRUMWFj?oc=5",
+      "published": "2026-12-10T18:11:24Z"
     },
     {
       "title": "UK Businesses Lost an Average of \u00a342,000 Each in Microsoft 365 Outage",
@@ -44,12 +56,6 @@
       "source": "Dailyhunt",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTg5WVlwYkdKVWJaYXl0YkQ5cUhCZ3JUZE1TNXVGWU1Vajd3RHRsMWNEaFNvZ2p2bllqXzZCTnFTOW1nRy1sb3RuOTF0U3hVcWZFY2N1dU8tZXgzQ2xSQ0JNcDY3bllEVGVlOTM4RjdOSDN2LU1IODlBNWNmcXNNTi1NY3MzcjB4TndjZDE2NEtWUzZaYThVT1JNXzkwUkxVZlpVM1JjVHlzV0dKM0FLcjJyMmxsUmRsSHdVcXM1Yk03Z0txV2tfNGhRUVRFZHNDYk9RN3FfSGYwdkdaVVlwTWxWT0hMREs2ZEtvN183cDZ2T1lwTDFz?oc=5",
       "published": "2026-12-10T10:36:41Z"
-    },
-    {
-      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
-      "published": "2026-12-10T09:52:03Z"
     },
     {
       "title": "Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands",
@@ -76,26 +82,20 @@
       "published": "2026-12-10T07:48:30Z"
     },
     {
+      "title": "Microsoft says some consumer emails hit a dead end in November\u2019s Outlook outage",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1OUGZRdjU5OWk2N2Rlc092SHNFcHJNNUdIazQzUDBTOVk0VFZLU1lTRzVzay1yZV85NlBaSENWMWdHenQt?oc=5",
+      "published": "2026-12-10T07:43:50Z"
+    },
+    {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSWRZdmlGN0xDLWpLb0t6YnpERjd2STFpZm5xb2JtYWRMWFJOdmU5QXRRaVJ4Q193TGFLZ2l6bDV6WmMwd2hPckk5N3ZRbDJocm9seUdFZ2dhX05lc1Bkb1BrRzN5YkN4T1pPN01tRUdxU3A4RzFHY3pDajNBYU1pQ3lKWXFFUUNJR1dCRUQ2azBvREVyNVJkenFyYmhaMGJSV0JIUmlfc3FlYW1yUFRINnYxWGVFUmdDQWxDX083NFR4ekdRMWJpV3J0UWtxUVZVQ1FsTWwycl9xZFhKNjZOYWtLRkRoWk1HeHJ1Z19lSG9TRlNWNE9pcU11eEZtU0p2a3pLRktmdmFBNEtRV284NHhzZXI1OFNOaFB5MElBSzF0V2F2SF91SUo1WGVNY05WMWkxcU96ak5BSS03eWNCNnZwRWdnM2VTSEM3dlBYeVZSLVVMa1JMLVBB0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
       "published": "2026-12-10T06:24:43Z"
-    },
-    {
-      "title": "Targeted Cloudflare \"hack\" rumours swamp social media after CEO Matthew Prince's crypto posts",
-      "source": "CryptoSlate",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
-      "published": "2026-12-09T23:50:41Z"
-    },
-    {
-      "title": "Cloudflare Stock Falls After Claims of Service Failures. CFO Says They Have \u2018No Merit.\u2019",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vdFRnYmJfcHJoRUFXWWpGRS1aNldVRmhpMjhHd3VyMXhDM3M5UXhuUTdzbFpFeWlBN2sxcTlxNjRkMDlGQ0MySFhVbzE1ZW85TFFNYkpWWXJMdFptalJyalZ1N2tzUlVMOGdOVlhZeHprNlh4Uk5mMHY3UHU?oc=5",
-      "published": "2026-12-09T23:43:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T20:17:44Z",
+    "fetched_at": "2026-12-10T21:17:48Z",
     "items": [],
     "debug": {
       "bytes": 498,
