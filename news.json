@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T00:17:44Z",
+  "fetched_at": "2026-12-10T01:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -82,20 +82,20 @@
       "published": "2026-12-09T16:21:28Z"
     },
     {
+      "title": "Microsoft battling major Outlook outage",
+      "source": "www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
+      "published": "2026-12-09T16:08:48Z"
+    },
+    {
       "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
       "source": "Outlook India",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaElLekFJWkpQbTIyMTFxVWRGcG9MNFQxcnI5TlRXd3hkN3JhRUQwdVlHNGpwX0E4RTlWMzYwQVRCbWVySnVzc05hOE9lN1RZMWJKY29yWEsyMUFSQTA3Q2NuaTNSVC04QW1PbTZ1NExnUUVsZ2NJaTlnVzl4Y0w2NEkwQkpXZk9IcjMtMTZRaHAyRTViWWl2SWJQYlloZkMtVFNhYmFKSmxfM3NvMU91QmV5X2xPQUIxTElLc1Nn0gHLAUFVX3lxTFA1S01Kc2VYbEJJelBpSGFQLTR6aDlIT2pZZk41VTNDREJvMW1EaGF3YV9obENfVEYyUjVsZ2k0VE9TN2dIdDY3MWZLQ01Vbm5rcFpUdTZzRmxNSmc2MkZ2bERwQ0FfMGNqZU51dW5mNUVYM1A4bm9pdC1qQ0ljUzJ2UWNVYmRGTWVWQWRCbWxtZDNQTUdQcUV6dUxxTld0TFJIbTdWV3lZX0Q2NzlUbEhsUkRacFlkTzkwX3oxQ3NkUDczR0ZSekdnMGxV?oc=5",
       "published": "2026-12-09T15:19:13Z"
-    },
-    {
-      "title": "Cloudflare shares drop amid outage reports and short bet",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaTZvNkMxTXZuRXlZdWFGOXBDVTJUZHZEX2R0cFdEWk5GeXJ3VWl5VklCWjZXQlZDZ3VMejlIdmtVZmlLZnpPOXRSQnNOeU1BZ2ZwYnNrcjBsdTN6UHdJbFZKZVgtSWJQMW02VHpHM2lQUUhWVVlNQW9mci1CUVhUYnhkQkQ5dDkzYjdnbHZOUXA1c1NtX3pQOHQ0dThaT1d5VXVseFd4Rk5xYm81MnFJ?oc=5",
-      "published": "2026-12-09T15:00:22Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T00:17:45Z",
+    "fetched_at": "2026-12-10T01:17:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
