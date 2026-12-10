@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T05:17:37Z",
+  "fetched_at": "2026-12-10T06:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -7,7 +7,13 @@
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-10T03:44:35Z"
+      "published": "2026-12-10T05:44:48Z"
+    },
+    {
+      "title": "Chained to a US tech giant for 'decades': Defence's $1.7 billion gamble after a major blackout",
+      "source": "The Canberra Times",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXhVSVdPMm9iV29HUkd0V0FncjNOR01fRGZKVzg3X21ycEsyVXdZTHZxUU5UMkdnZ1luMGJHcU9HSmtzOFlDZFZhSnhXZXQzdjlYVVM2LWowWkt3dTl1RC1WU1VmMXFMX25KdG1WSzFWeUhDUzkyeXZpTDBtakt0aTR5eWt0dG0zbHpsUU5lMmVuX2tpWDNBLVdBUzFrV3VTeTlkUjhjMDY?oc=5",
+      "published": "2026-12-10T00:01:58Z"
     },
     {
       "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
@@ -46,16 +52,16 @@
       "published": "2026-12-09T19:30:00Z"
     },
     {
+      "title": "Recent Major Tech Outages Drive Preparedness Surge",
+      "source": "GovTech",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzNoaTlHVHlReTlaTXhQVjBkU2lzTHdON3lyTDUtSGluUDNJM3dzUXEzZ0VpWVBYYThJUXA0bTFza0twV1BVR0x6QS0tRjFKOTZ0NUktNTZ5b0ZqUTE0cy1PWk8xQlhEOXV5ZURwU3BqZklkeXpqakFCb0Zzcm9EaDdkMkV5azQtRWhsbXBVZUhaZUFQ?oc=5",
+      "published": "2026-12-09T18:34:17Z"
+    },
+    {
       "title": "Cloudflare Shares Fall 5.72% to $354.50 in Premarket Trading Amid Outage Reports",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZld5eEFEZlc5S2w4Y0hyXzZOS1BpMWNhMnFMVzUtM1AtX0JZV0FjbmU5UGRiTjJ4ZmxmVTlFWmMtT2lVUGdGdkNIVkZBMTEwQklkRkNkSGxZQ2FxNTBEY0E5ZDBiUjVRdXNlckJRbGVHVlhVVjdtYnY1ek5wcExFZGdEZ05MRTl4OGdqQVhqeVRKLTA?oc=5",
       "published": "2026-12-09T18:08:00Z"
-    },
-    {
-      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
-      "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeElJdTZ5cGl6bEwwNVhkZW9CbkNPVVA0M29yRWR4ZWFjRUs1SnUwWW5md0F0OXNZTUpvRHdyTEkyR05OdC1GRTZiWmtlZ3VKYTVkazZyOHd6TG1DN0RwVEpDclZqR1l0RzhlX1ltWmxBLU5mN0llMG85RTluZ1hVX0VZQnd3dDBlSExRZHdpQ1JBWHByWkNZenoxdUp6aGlsQjJFakYwbGxxVjVHU3V2QU1URDc4eVphQnZjY0F5QTVkb3djVXZrXzlveUhmVUdQSmZqT1BLVnpQUVk2Sk13OTJvNGMxU0drbXJN?oc=5",
-      "published": "2026-12-09T18:01:21Z"
     },
     {
       "title": "Microsoft Confirms Degraded Outlook Service as Email Sending Fails With Non-Delivery Reports",
@@ -82,20 +88,14 @@
       "published": "2026-12-09T17:10:00Z"
     },
     {
-      "title": "App Store And Apple Music Face Sudden User Disruptions",
-      "source": "The Avenue Mail",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pTV2VTSE84aU90dl8zWnZSaVJZWWxINk1Kejg4M3h5bHhCcUMwVlR0QzdqT3V2ZnVRZXp6TlYtekU3ckdoLWRQamU1RlJ0NEJxY01nUm40WWU3TFZwbGxMU3kxM2Voc3ZlSGJQeV9GaHUtYzZWdzE3YmVvcktDa2pwSQ?oc=5",
-      "published": "2026-12-09T16:21:28Z"
-    },
-    {
-      "title": "System Outage Hits Japan And Hong Kong: 116 Flights Cancelled, Check-Ins Delayed",
-      "source": "Outlook India",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaElLekFJWkpQbTIyMTFxVWRGcG9MNFQxcnI5TlRXd3hkN3JhRUQwdVlHNGpwX0E4RTlWMzYwQVRCbWVySnVzc05hOE9lN1RZMWJKY29yWEsyMUFSQTA3Q2NuaTNSVC04QW1PbTZ1NExnUUVsZ2NJaTlnVzl4Y0w2NEkwQkpXZk9IcjMtMTZRaHAyRTViWWl2SWJQYlloZkMtVFNhYmFKSmxfM3NvMU91QmV5X2xPQUIxTElLc1Nn0gHLAUFVX3lxTFA1S01Kc2VYbEJJelBpSGFQLTR6aDlIT2pZZk41VTNDREJvMW1EaGF3YV9obENfVEYyUjVsZ2k0VE9TN2dIdDY3MWZLQ01Vbm5rcFpUdTZzRmxNSmc2MkZ2bERwQ0FfMGNqZU51dW5mNUVYM1A4bm9pdC1qQ0ljUzJ2UWNVYmRGTWVWQWRCbWxtZDNQTUdQcUV6dUxxTld0TFJIbTdWV3lZX0Q2NzlUbEhsUkRacFlkTzkwX3oxQ3NkUDczR0ZSekdnMGxV?oc=5",
-      "published": "2026-12-09T15:19:13Z"
+      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
+      "source": "Mashable SEA",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlc3ZWFTZExXZXBKcEw3OFVZZmpUQ0FwajJiVVVRZVlWczhQTHo1Zk1rSzlXeGlnSl9KSE1lUzhtNDVIblFOY3llUGU4WmNETndWaFlpd3BZZFg3QkdsbV8tSGtCcDJYYXkwcHF2NHVUY3ctSmZwSkxXOU9zcGhtb28zcU5sQjYzVmNlYTYyaEd5cVJSU2xEV05KSlFpQW5BZGxBQXZ5bGpPRUR1amc?oc=5",
+      "published": "2026-12-09T17:00:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T05:17:37Z",
+    "fetched_at": "2026-12-10T06:17:57Z",
     "items": [],
     "debug": {
       "bytes": 498,
