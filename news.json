@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-10T07:17:48Z",
+  "fetched_at": "2026-12-10T08:17:52Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft outage was the biggest in Asia Pacific in 2026",
+      "source": "CRN Asia",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUFwVGYtXzZNYm9vMEZFYjVhaUxUVnpkbm4tU1pPOXZaa3JMNzRXTlM4RjZOVEQ5ZXhwTHRiSUlzN0x1M0dqWnIzNFJwWTJPSnp0QzlvcGEwV3dnSE1EWjJEZlFSLUdBaTNuRGlkdWhJNU52NjRSeE85ci10c2JnVnhoUnNrcWVGTE5jQkZXdlJjcmViVzUxSHI5RE1VbmhJOXlTYWo1WQ?oc=5",
+      "published": "2026-12-10T07:48:30Z"
+    },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
       "source": "Mashable",
@@ -86,16 +92,10 @@
       "source": "SuaraGarut.ID",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQWNldk9obWoxeExYWFZfYnpBVkgzVlJBTXRramJvNXhMYkswNURROW92aEp3RE1PX2VHY3ZqNC00YkFSc3RaZVZlOWxLckJKNTQteDhDcno3Q3VHRl8tVnhLaVBJQQ?oc=5",
       "published": "2026-12-09T17:10:00Z"
-    },
-    {
-      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
-      "source": "Mashable SEA",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlc3ZWFTZExXZXBKcEw3OFVZZmpUQ0FwajJiVVVRZVlWczhQTHo1Zk1rSzlXeGlnSl9KSE1lUzhtNDVIblFOY3llUGU4WmNETndWaFlpd3BZZFg3QkdsbV8tSGtCcDJYYXkwcHF2NHVUY3ctSmZwSkxXOU9zcGhtb28zcU5sQjYzVmNlYTYyaEd5cVJSU2xEV05KSlFpQW5BZGxBQXZ5bGpPRUR1amc?oc=5",
-      "published": "2026-12-09T17:00:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T07:17:48Z",
+    "fetched_at": "2026-12-10T08:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
