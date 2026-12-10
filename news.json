@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-10T08:17:52Z",
+  "fetched_at": "2026-12-10T09:18:04Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "The week email failed: Why the Microsoft outage strengthens the business case for frontline communications",
+      "source": "PR Daily",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmdzOFhpOUtiVUNjZURQczlSTG96Q2RVT2FMTElwdm9pbXFxVVVXcElPdndXdmx6R0pEVXJaUlVab1FSYzhnaFg1WDRrdzI1eGpRV0loM0dQQzdfRnpyZDNBV3h2RmNBWWhVelFWRFd0OVlHZExKWlZDMW9RUUpnY1NoMkl0ZEZabXdraU5tZ3B0ei1EMTk1dXp3Rkhkel8yX0JWWG1vRHlXTE5uZmRqYkF2SHZtNXdWeDBKUUlmZXE1Wi1lTkRvMzNB?oc=5",
+      "published": "2026-12-10T09:00:23Z"
+    },
+    {
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "published": "2026-12-10T08:49:21Z"
+    },
+    {
+      "title": "Key facts: Cloudflare 2027 Quantum Security; Nebius Deal; Outage Reports",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMmxzR2Jnc0JveDdaeDlzVEtxWmJkTG4xNDd4dEg4d29aS3RJQ09jM0hRaEgxR0pQTEg3ZTF5N0NEcmQzT3h4aTFnbFdsRF9ZWktQejZzNDJHVGUxYWZOQTJyYUx4aHRXeEl1X3hTMmJ5T1JHN0NsejJ4M3lyVWhTNUFWSEZRNnRfMXJoTDlLSk9OQVpKYWl3VnVvb29id25xY2NPbFV4c2xUUlQzb0o2UUpvNGxmTW9kTXFUb0pMMTdDNnB3blNXS0hWQQ?oc=5",
+      "published": "2026-12-10T08:00:00Z"
+    },
     {
       "title": "Microsoft outage was the biggest in Asia Pacific in 2026",
       "source": "CRN Asia",
@@ -10,16 +28,10 @@
       "published": "2026-12-10T07:48:30Z"
     },
     {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-10T05:44:48Z"
-    },
-    {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUE5LeFNsX1l0ME1rdWRHUnRwbm83M24yZUlOQ1A2VUVJS0ZtdGpDVmZ4T0FmQ25ucnp1S2M5bHRhTkZ3dFNtaEhMVkR0Y3RYZ0FtQk5GVWRJNi1pc2NrUTlKZGduM3hHU2Y2VnFHeEFGdjMtN2ZRMzI5WmtrSHNQcmVkdWphdmg4ZmZlekx1dUYyQzBmeFNnWXJtOXJOTWlUT2s3TVdocGlYLUoyM0NHeXBGRFpSNF9pTlBXWExTdnhCdXJqLUsyYmk3ajZCaWlhN01WRjBVazBGV1NRcHhhWHliQ3JaNE9tRTE3OUZiQVo4ZWpHVS1pUDNIRE9yX25QV3BzT0s3bjdjallWNTdsNTIxSUlyaUhIVmZzU3ZpSE5UN3dYTVhLbXVEelZrYUtpRkFhbjQyRkdXLTlxejNCeVB3WFhXeHMzckFXdFhLSzE2Mlhh0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
-      "published": "2026-12-10T05:38:15Z"
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSWRZdmlGN0xDLWpLb0t6YnpERjd2STFpZm5xb2JtYWRMWFJOdmU5QXRRaVJ4Q193TGFLZ2l6bDV6WmMwd2hPckk5N3ZRbDJocm9seUdFZ2dhX05lc1Bkb1BrRzN5YkN4T1pPN01tRUdxU3A4RzFHY3pDajNBYU1pQ3lKWXFFUUNJR1dCRUQ2azBvREVyNVJkenFyYmhaMGJSV0JIUmlfc3FlYW1yUFRINnYxWGVFUmdDQWxDX083NFR4ekdRMWJpV3J0UWtxUVZVQ1FsTWwycl9xZFhKNjZOYWtLRkRoWk1HeHJ1Z19lSG9TRlNWNE9pcU11eEZtU0p2a3pLRktmdmFBNEtRV284NHhzZXI1OFNOaFB5MElBSzF0V2F2SF91SUo1WGVNY05WMWkxcU96ak5BSS03eWNCNnZwRWdnM2VTSEM3dlBYeVZSLVVMa1JMLVBB0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
+      "published": "2026-12-10T06:24:43Z"
     },
     {
       "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
@@ -80,22 +92,10 @@
       "source": "International Business Times Australia",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdlZDd1VzSENYQnc3VHV5SXQ3WXp0ek83ZTJLSnhmQldPWVlkSl94cGJQNGFQZUZBMFRtRUdCNEctLWI2TUUtUklXbmprTlVTM3RqOVAzMS15YUJ2SlJlblRVRFlvb1RwSHVWbG9nS3M4cWZySXk4Ukl4Zl9CQkxrejM2M1VwdlFobXYwNDlFU3hyaDNx?oc=5",
       "published": "2026-12-09T17:33:16Z"
-    },
-    {
-      "title": "Microsoft Outlook isn\u2019t letting users send emails right now (Update: Fixed)",
-      "source": "Android Authority",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEozdW1FVmVrbmswRE5mY3VJQXlRS2k4REdZZzJRb1VqVXdGVkNYaHdNY0ZxYmp3Vkk5TWl3bUhyUDE3QS1BdzBuZndYNjd1NFctRzlUX2c3MXFrVUZiOU5TZDdqeEFoRFNVSUR3SmtwUHp5WXRsZUJiWWdYeUhqbA?oc=5",
-      "published": "2026-12-09T17:27:00Z"
-    },
-    {
-      "title": "Microsoft Reports Outlook Email Delivery Outage",
-      "source": "SuaraGarut.ID",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQWNldk9obWoxeExYWFZfYnpBVkgzVlJBTXRramJvNXhMYkswNURROW92aEp3RE1PX2VHY3ZqNC00YkFSc3RaZVZlOWxLckJKNTQteDhDcno3Q3VHRl8tVnhLaVBJQQ?oc=5",
-      "published": "2026-12-09T17:10:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T08:17:52Z",
+    "fetched_at": "2026-12-10T09:18:04Z",
     "items": [],
     "debug": {
       "bytes": 498,
