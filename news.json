@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T21:17:48Z",
+  "fetched_at": "2026-12-10T22:17:34Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -65,9 +65,9 @@
     },
     {
       "title": "The week email failed: Why the Microsoft outage strengthens the business case for frontline communications",
-      "source": "PR Daily",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmdzOFhpOUtiVUNjZURQczlSTG96Q2RVT2FMTElwdm9pbXFxVVVXcElPdndXdmx6R0pEVXJaUlVab1FSYzhnaFg1WDRrdzI1eGpRV0loM0dQQzdfRnpyZDNBV3h2RmNBWWhVelFWRFd0OVlHZExKWlZDMW9RUUpnY1NoMkl0ZEZabXdraU5tZ3B0ei1EMTk1dXp3Rkhkel8yX0JWWG1vRHlXTE5uZmRqYkF2SHZtNXdWeDBKUUlmZXE1Wi1lTkRvMzNB?oc=5",
-      "published": "2026-12-10T09:00:23Z"
+      "source": "Ragan Communications",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTAyM21xX0hXcW13Uk8tWF9yRFlvZ2NiZHlxTzNhbnJSZFpEZzY1ZUpWODh3aWVqbF9yUG9NY3JMT0xybVRsUXdFcHlRMXBmbzZGM2oyam53d1NVTW16NGRIU2dwbmxiOTdTUGtXLVFCemRiZHJRVEZOX0VoVTYwaHpQbFlWX1RCQzQxdV9Cd1BJYV9yOVR3SENOMzU4ZU14a2JFdjh6X3NCV0ZCQTZfMkloVnZHTFlKRDNNSkdsWngzWWptMlo0?oc=5",
+      "published": "2026-12-10T09:05:37Z"
     },
     {
       "title": "Key facts: Cloudflare 2027 Quantum Security; Nebius Deal; Outage Reports",
@@ -88,14 +88,14 @@
       "published": "2026-12-10T07:43:50Z"
     },
     {
-      "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSWRZdmlGN0xDLWpLb0t6YnpERjd2STFpZm5xb2JtYWRMWFJOdmU5QXRRaVJ4Q193TGFLZ2l6bDV6WmMwd2hPckk5N3ZRbDJocm9seUdFZ2dhX05lc1Bkb1BrRzN5YkN4T1pPN01tRUdxU3A4RzFHY3pDajNBYU1pQ3lKWXFFUUNJR1dCRUQ2azBvREVyNVJkenFyYmhaMGJSV0JIUmlfc3FlYW1yUFRINnYxWGVFUmdDQWxDX083NFR4ekdRMWJpV3J0UWtxUVZVQ1FsTWwycl9xZFhKNjZOYWtLRkRoWk1HeHJ1Z19lSG9TRlNWNE9pcU11eEZtU0p2a3pLRktmdmFBNEtRV284NHhzZXI1OFNOaFB5MElBSzF0V2F2SF91SUo1WGVNY05WMWkxcU96ak5BSS03eWNCNnZwRWdnM2VTSEM3dlBYeVZSLVVMa1JMLVBB0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
-      "published": "2026-12-10T06:24:43Z"
+      "title": "Microsoft battling major Outlook outage",
+      "source": "www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
+      "published": "2026-12-10T07:21:09Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T21:17:48Z",
+    "fetched_at": "2026-12-10T22:17:35Z",
     "items": [],
     "debug": {
       "bytes": 498,
