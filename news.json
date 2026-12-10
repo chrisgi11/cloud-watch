@@ -1,19 +1,31 @@
 {
-  "fetched_at": "2026-12-10T10:17:55Z",
+  "fetched_at": "2026-12-10T11:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Apple Outage Explained: What Went Wrong and Which Services Were Affected?",
+      "source": "Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTg5WVlwYkdKVWJaYXl0YkQ5cUhCZ3JUZE1TNXVGWU1Vajd3RHRsMWNEaFNvZ2p2bllqXzZCTnFTOW1nRy1sb3RuOTF0U3hVcWZFY2N1dU8tZXgzQ2xSQ0JNcDY3bllEVGVlOTM4RjdOSDN2LU1IODlBNWNmcXNNTi1NY3MzcjB4TndjZDE2NEtWUzZaYThVT1JNXzkwUkxVZlpVM1JjVHlzV0dKM0FLcjJyMmxsUmRsSHdVcXM1Yk03Z0txV2tfNGhRUVRFZHNDYk9RN3FfSGYwdkdaVVlwTWxWT0hMREs2ZEtvN183cDZ2T1lwTDFz?oc=5",
+      "published": "2026-12-10T10:36:41Z"
+    },
+    {
+      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
+      "published": "2026-12-10T09:52:03Z"
+    },
+    {
+      "title": "Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands",
+      "source": "VnExpress International",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
+      "published": "2026-12-10T09:35:55Z"
+    },
     {
       "title": "The week email failed: Why the Microsoft outage strengthens the business case for frontline communications",
       "source": "PR Daily",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmdzOFhpOUtiVUNjZURQczlSTG96Q2RVT2FMTElwdm9pbXFxVVVXcElPdndXdmx6R0pEVXJaUlVab1FSYzhnaFg1WDRrdzI1eGpRV0loM0dQQzdfRnpyZDNBV3h2RmNBWWhVelFWRFd0OVlHZExKWlZDMW9RUUpnY1NoMkl0ZEZabXdraU5tZ3B0ei1EMTk1dXp3Rkhkel8yX0JWWG1vRHlXTE5uZmRqYkF2SHZtNXdWeDBKUUlmZXE1Wi1lTkRvMzNB?oc=5",
       "published": "2026-12-10T09:00:23Z"
-    },
-    {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-10T08:49:21Z"
     },
     {
       "title": "Key facts: Cloudflare 2027 Quantum Security; Nebius Deal; Outage Reports",
@@ -80,22 +92,10 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZld5eEFEZlc5S2w4Y0hyXzZOS1BpMWNhMnFMVzUtM1AtX0JZV0FjbmU5UGRiTjJ4ZmxmVTlFWmMtT2lVUGdGdkNIVkZBMTEwQklkRkNkSGxZQ2FxNTBEY0E5ZDBiUjVRdXNlckJRbGVHVlhVVjdtYnY1ek5wcExFZGdEZ05MRTl4OGdqQVhqeVRKLTA?oc=5",
       "published": "2026-12-09T18:08:00Z"
-    },
-    {
-      "title": "Microsoft Confirms Degraded Outlook Service as Email Sending Fails With Non-Delivery Reports",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFVzOHFMNXNFZ1g4NlJqSjE5SmtQR3V2eDVOb0YyTmtsQXFweUppcVVRVnVHdUFkaUdTNVBHaWVsVGNEajJtSy0yejV3SmF0V1ZNazdlQ3lkS1d3Q1dtaVNkX29Ud21yUUU1ZDJ0TW5lZFp2eHkwdDhuTEwyamZOUTdrUG5QRHM?oc=5",
-      "published": "2026-12-09T17:49:00Z"
-    },
-    {
-      "title": "Zillow Down? Users Report Login Problems Days After Company Disabled 300,000 Accounts Over Unusual Activity",
-      "source": "International Business Times Australia",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdlZDd1VzSENYQnc3VHV5SXQ3WXp0ek83ZTJLSnhmQldPWVlkSl94cGJQNGFQZUZBMFRtRUdCNEctLWI2TUUtUklXbmprTlVTM3RqOVAzMS15YUJ2SlJlblRVRFlvb1RwSHVWbG9nS3M4cWZySXk4Ukl4Zl9CQkxrejM2M1VwdlFobXYwNDlFU3hyaDNx?oc=5",
-      "published": "2026-12-09T17:33:16Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T10:17:55Z",
+    "fetched_at": "2026-12-10T11:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
