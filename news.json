@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-09T23:21:33Z",
+  "fetched_at": "2026-12-10T00:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+      "source": "CryptoSlate",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
+      "published": "2026-12-09T23:50:41Z"
+    },
     {
       "title": "Microsoft outage tops Middle East, Africa\u2019s biggest digital disruptions in 2026",
       "source": "Nigerian NewsDirect",
@@ -40,19 +46,19 @@
       "published": "2026-12-09T18:08:00Z"
     },
     {
-      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
-      "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeElJdTZ5cGl6bEwwNVhkZW9CbkNPVVA0M29yRWR4ZWFjRUs1SnUwWW5md0F0OXNZTUpvRHdyTEkyR05OdC1GRTZiWmtlZ3VKYTVkazZyOHd6TG1DN0RwVEpDclZqR1l0RzhlX1ltWmxBLU5mN0llMG85RTluZ1hVX0VZQnd3dDBlSExRZHdpQ1JBWHByWkNZenoxdUp6aGlsQjJFakYwbGxxVjVHU3V2QU1URDc4eVphQnZjY0F5QTVkb3djVXZrXzlveUhmVUdQSmZqT1BLVnpQUVk2Sk13OTJvNGMxU0drbXJN?oc=5",
-      "published": "2026-12-09T18:01:21Z"
-    },
-    {
       "title": "Microsoft Confirms Degraded Outlook Service as Email Sending Fails With Non-Delivery Reports",
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFVzOHFMNXNFZ1g4NlJqSjE5SmtQR3V2eDVOb0YyTmtsQXFweUppcVVRVnVHdUFkaUdTNVBHaWVsVGNEajJtSy0yejV3SmF0V1ZNazdlQ3lkS1d3Q1dtaVNkX29Ud21yUUU1ZDJ0TW5lZFp2eHkwdDhuTEwyamZOUTdrUG5QRHM?oc=5",
       "published": "2026-12-09T17:49:00Z"
     },
     {
-      "title": "Microsoft Outlook isn\u2019t letting users send emails right now",
+      "title": "Zillow Down? Users Report Login Problems Days After Company Disabled 300,000 Accounts Over Unusual Activity",
+      "source": "International Business Times Australia",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdlZDd1VzSENYQnc3VHV5SXQ3WXp0ek83ZTJLSnhmQldPWVlkSl94cGJQNGFQZUZBMFRtRUdCNEctLWI2TUUtUklXbmprTlVTM3RqOVAzMS15YUJ2SlJlblRVRFlvb1RwSHVWbG9nS3M4cWZySXk4Ukl4Zl9CQkxrejM2M1VwdlFobXYwNDlFU3hyaDNx?oc=5",
+      "published": "2026-12-09T17:33:16Z"
+    },
+    {
+      "title": "Microsoft Outlook isn\u2019t letting users send emails right now (Update: Fixed)",
       "source": "Android Authority",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEozdW1FVmVrbmswRE5mY3VJQXlRS2k4REdZZzJRb1VqVXdGVkNYaHdNY0ZxYmp3Vkk5TWl3bUhyUDE3QS1BdzBuZndYNjd1NFctRzlUX2c3MXFrVUZiOU5TZDdqeEFoRFNVSUR3SmtwUHp5WXRsZUJiWWdYeUhqbA?oc=5",
       "published": "2026-12-09T17:27:00Z"
@@ -62,6 +68,12 @@
       "source": "SuaraGarut.ID",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQWNldk9obWoxeExYWFZfYnpBVkgzVlJBTXRramJvNXhMYkswNURROW92aEp3RE1PX2VHY3ZqNC00YkFSc3RaZVZlOWxLckJKNTQteDhDcno3Q3VHRl8tVnhLaVBJQQ?oc=5",
       "published": "2026-12-09T17:10:00Z"
+    },
+    {
+      "title": "Uh-oh: Microsoft reports Outlook outage and Non-Delivery Report (NDR) errors",
+      "source": "Mashable SEA",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlc3ZWFTZExXZXBKcEw3OFVZZmpUQ0FwajJiVVVRZVlWczhQTHo1Zk1rSzlXeGlnSl9KSE1lUzhtNDVIblFOY3llUGU4WmNETndWaFlpd3BZZFg3QkdsbV8tSGtCcDJYYXkwcHF2NHVUY3ctSmZwSkxXOU9zcGhtb28zcU5sQjYzVmNlYTYyaEd5cVJSU2xEV05KSlFpQW5BZGxBQXZ5bGpPRUR1amc?oc=5",
+      "published": "2026-12-09T17:00:59Z"
     },
     {
       "title": "App Store And Apple Music Face Sudden User Disruptions",
@@ -80,22 +92,10 @@
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaTZvNkMxTXZuRXlZdWFGOXBDVTJUZHZEX2R0cFdEWk5GeXJ3VWl5VklCWjZXQlZDZ3VMejlIdmtVZmlLZnpPOXRSQnNOeU1BZ2ZwYnNrcjBsdTN6UHdJbFZKZVgtSWJQMW02VHpHM2lQUUhWVVlNQW9mci1CUVhUYnhkQkQ5dDkzYjdnbHZOUXA1c1NtX3pQOHQ0dThaT1d5VXVseFd4Rk5xYm81MnFJ?oc=5",
       "published": "2026-12-09T15:00:22Z"
-    },
-    {
-      "title": "Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands",
-      "source": "VnExpress International",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
-      "published": "2026-12-09T13:53:51Z"
-    },
-    {
-      "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
-      "source": "CUToday",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5",
-      "published": "2026-12-09T13:12:33Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-09T23:21:33Z",
+    "fetched_at": "2026-12-10T00:17:45Z",
     "items": [],
     "debug": {
       "bytes": 498,
