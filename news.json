@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-10T17:18:01Z",
+  "fetched_at": "2026-12-10T18:18:00Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "published": "2026-12-10T17:58:06Z"
+    },
     {
       "title": "UK Businesses Lost an Average of \u00a342,000 Each in Microsoft 365 Outage",
       "source": "Wisevoter",
@@ -20,12 +26,6 @@
       "source": "IT Pro",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZmJHRHR6WnJ3Tm9tUWtBOFhlak1iZ2lWS0Fpa25vV0t5WklscENNOFVrWDNRdmVUeWFqX2dJVGJEVzkxNjhPRWNldlJrdndmclZLMGVlV2VSMFlTNlhYdkVSMXkxRDFPaE1CV3dlR0dYX0dreHVQSlpPeERPQ0hDdXFQQkZfbUh3TVliajlScWVHUl84NXE0NUdILTdnNTRWSFlzMWlwamRXM2poZHZDS3o0RjBkbVdvZnZDWkJ5dzZtdGhQU0pvOHZoTFFzUnJIRGx0X2FBc3hOWUJIT1R4Unk2WENrSWFEQTA5YUw1cXU2UXgtWWM0Nm13T01RbllHUl8yaFVoSnJQWmhUcWRSMmI1VGZQUC1UWElNZ0hMNnpqS09aS0M2Vw?oc=5",
       "published": "2026-12-10T16:25:27Z"
-    },
-    {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-10T14:48:45Z"
     },
     {
       "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T17:18:01Z",
+    "fetched_at": "2026-12-10T18:18:00Z",
     "items": [],
     "debug": {
       "bytes": 498,
