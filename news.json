@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T11:17:44Z",
+  "fetched_at": "2026-12-10T11:27:26Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,18 +8,6 @@
       "source": "Dailyhunt",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTg5WVlwYkdKVWJaYXl0YkQ5cUhCZ3JUZE1TNXVGWU1Vajd3RHRsMWNEaFNvZ2p2bllqXzZCTnFTOW1nRy1sb3RuOTF0U3hVcWZFY2N1dU8tZXgzQ2xSQ0JNcDY3bllEVGVlOTM4RjdOSDN2LU1IODlBNWNmcXNNTi1NY3MzcjB4TndjZDE2NEtWUzZaYThVT1JNXzkwUkxVZlpVM1JjVHlzV0dKM0FLcjJyMmxsUmRsSHdVcXM1Yk03Z0txV2tfNGhRUVRFZHNDYk9RN3FfSGYwdkdaVVlwTWxWT0hMREs2ZEtvN183cDZ2T1lwTDFz?oc=5",
       "published": "2026-12-10T10:36:41Z"
-    },
-    {
-      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
-      "published": "2026-12-10T09:52:03Z"
-    },
-    {
-      "title": "Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands",
-      "source": "VnExpress International",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
-      "published": "2026-12-10T09:35:55Z"
     },
     {
       "title": "The week email failed: Why the Microsoft outage strengthens the business case for frontline communications",
@@ -38,6 +26,12 @@
       "source": "CRN Asia",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUFwVGYtXzZNYm9vMEZFYjVhaUxUVnpkbm4tU1pPOXZaa3JMNzRXTlM4RjZOVEQ5ZXhwTHRiSUlzN0x1M0dqWnIzNFJwWTJPSnp0QzlvcGEwV3dnSE1EWjJEZlFSLUdBaTNuRGlkdWhJNU52NjRSeE85ci10c2JnVnhoUnNrcWVGTE5jQkZXdlJjcmViVzUxSHI5RE1VbmhJOXlTYWo1WQ?oc=5",
       "published": "2026-12-10T07:48:30Z"
+    },
+    {
+      "title": "Microsoft says some consumer emails hit a dead end in November\u2019s Outlook outage",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1OUGZRdjU5OWk2N2Rlc092SHNFcHJNNUdIazQzUDBTOVk0VFZLU1lTRzVzay1yZV85NlBaSENWMWdHenQt?oc=5",
+      "published": "2026-12-10T07:43:50Z"
     },
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
@@ -70,6 +64,12 @@
       "published": "2026-12-09T22:12:00Z"
     },
     {
+      "title": "Microsoft battling major Outlook outage",
+      "source": "www.standardmedia.co.ke",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEpMR0phUmhGRkJEZmIxRW1LNmE0U281M0xuTmFObEtLYS1Cd25zanNJXzlWV1Q0Z3Bmb2VoM3p2Wk9lSV9uY0dBbUd1QThFQ2czMC0wWEs5ek9sZUNjYTNFNGFzQXVUMk95MURrVVNleUQ2WXZtQXA2ck96MjVpRHZQalItNzQzY0hpTk1BeHBLTENXazdmNVlEdWtWV1lXMjN0aENlRlY?oc=5",
+      "published": "2026-12-09T21:47:48Z"
+    },
+    {
       "title": "Microsoft Outlook Restricts Email Sending for Some Users",
       "source": "Limapagi",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OWGdRU21JSmtfOGF1ZFZfY1pXZkFUYUxnMmV6OG52M3JJOUZ1Mmx6UXd2Zk5yRjRnNkhRTVNnSFNDR1NxVERoOGN3V3hFS0RkNmxRYnBPd1NTNnhOdTRIN3l0RWVTRTRZeWZv?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-10T11:17:44Z",
+    "fetched_at": "2026-12-10T11:27:26Z",
     "items": [],
     "debug": {
       "bytes": 498,
