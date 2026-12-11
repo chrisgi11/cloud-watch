@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T07:17:56Z",
+  "fetched_at": "2026-12-11T08:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -32,12 +32,6 @@
       "source": "GV Wire",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWFTNUpocjJQQkFRWVJUQ01fdmRQZDNGWGZxRXJnMllaUzFqWmNSMFZJWC0wT00yZ3lqX2dIUWdzS3c1V0lpQmVVLWR2WUFpWnZxZnk5cTJPZXhBdzVNNWtTdDRUUDk3ZmhzSENRVUEzNWFRQVhETHFLZVVEYm93NGYzQ3lVVnVVZkR0ZURGYWpuWHNYeFdOWFBDTQ?oc=5",
       "published": "2026-12-10T20:46:49Z"
-    },
-    {
-      "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZkZMcUJfckxRX2JSUFdoV2xpaFNHQWN1a0x6WXpfRWpKLVlsTmZra1NKMWRGbVA5c3RwMGxxNWdXb0NzSHZ5UV82cndhUmxlODdHRTFWTGlReFhDSkZjTTAzNnVhZHIwUTRYS1pnOGN3ZUY4VUk2OW1MbjdHQ2ZBOUdISWtHOFh1VUpPbEdyV1dtdm5iODM0aEZnQTlpMDdwckFFLU1JZkZaOHNBdXprV0Z1aWN5NkwxSU5kak83TkVvVWF4RjQ4M0dKWFVnUi1XaHc0MFc1d2tQb0lVa1dYek9yenNNaW05S3g0ZkpzQjVNdlo2MFVsN2ZrWmlhMFZsa1lVR0dR?oc=5",
-      "published": "2026-12-10T20:13:05Z"
     },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
@@ -76,6 +70,12 @@
       "published": "2026-12-10T16:25:27Z"
     },
     {
+      "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
+      "source": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWnYtZEtGbUVUZWxIUjlmQS1FMmFXdS1NMnlWc3JtNlZ2UXdUZ0tFUzJtbmFROU1iUUhDUk0zUE1LOW5iTXVJUEYtT3V5emJPdGRYNGMtaXdXNjlNNElpa1RVMk9sUFJodTJ2azA5Y0hVbW00ZHM4ZWpiNHJOQzJzMEYwZFF1QTBKMEtBeDFLd05zWDVpdE1wc3BWNFBwallzYUNoSmhERkd1UEZMNkZTOGtEVUFodGNoQmNPVmd5VmRYU0Q2WnVDRWw2MmY4bHdjdTNkeFc1OFN1SmpYOFJBbGkzTWhJRVVBM0hFVEYxTWRIejA1b0JudzQzeEl2aHhkUlItaGZB?oc=5",
+      "published": "2026-12-10T14:19:42Z"
+    },
+    {
       "title": "Apple Outage Explained: What Went Wrong and Which Services Were Affected?",
       "source": "Dailyhunt",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTTFkX01XQjMwMHZfSUQ4Um41anNBdnJJTVEzc0ZLeHF2N1FDUkhGMDBibDBQSGJRdG5YdnpRLXNGNzIwWThsZndXeWxXYTBnUF9EME8xaTI2Szgwak5YSHJfZ0tqTlhNclFBR05JR3c5OVZLbDRhc1pDc3pwUzNUQllESms5eWQzS0lQZnVEemhfZ2VTaXJsSHBjZFZXOXFZeG9zTE14OUZPZFduZzNwTWU4VTFZMUZnd29POWJnNnV6WmlHTV9KMTAyTmtmNGp0NnNLM0Z0aWJ5VTVKSC1acDlZLW02Q3hobXFhanRzM2VvQlhtSDFXcQ?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T07:17:56Z",
+    "fetched_at": "2026-12-11T08:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
