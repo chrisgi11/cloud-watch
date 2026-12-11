@@ -1,19 +1,25 @@
 {
-  "fetched_at": "2026-12-11T17:17:57Z",
+  "fetched_at": "2026-12-11T18:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Thermo International Highlights Five Equipment Checks to Help Avoid Outage Delays",
-      "source": "azcentral.com and The Arizona Republic",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemlDbDlBcGRMNnZONVBRakUtVkZwcFZneUlwM0o0SVYxbUpVTTdqRlFqSDJ5QV9ZQS1TWkZmM25zQzBzd3cyLTlBMDJFcG9wUXRGanZxeXczVVZTOTNCdjFOUm95dmpDeDBKWngtMnpCWjIyUExGaW1WWW1nLVJudWVhQTlFek5fY0ZkRzJzT1dlODRyQjdGMjlQbWNjNkEtWHlLRTdRWXNjakNkTmxrVmhucDdodnRXR2cyLUpNcy12YzRZSEpmZGZQY0VtOWN5?oc=5",
-      "published": "2026-12-11T16:11:28Z"
+      "title": "Costco CEO says panic buying wave drives sales higher",
+      "source": "The American Bazaar",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczRHNUp0S3I3V1Z4aWR3WFVjT0ZYNmtJQmQxSXd0amJQenhCRkhPVGpSM3dtZ3FSaGhUQXZrc3ZtMERMN3pta05rLWJrSW1zZ1pybElzSTRxczNabXptRWJWNkVuWjJOOU5WWEcxb3pFRWZCbWt1QTFEaGNCM2pqU2M1eUkyck5HVm92dFNXNHlLVnFidlp2eVIyckVOVWRwUnJqWWdKNEI?oc=5",
+      "published": "2026-12-11T17:49:53Z"
     },
     {
       "title": "Iowa says state payroll processed on time after payment system outage",
       "source": "KGAN",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdURGNDZiX0ZKVkp0MFQ1S2EzM3BpejMtdnRLOGtSTGtvRnhLaUZKakNIV1UzQlVKY2lmZFVlWXBQbkVGWEhJM0owdFhKQWNVUVVrSnJOWHBLcV9Ka0NLU3VYM0xORm5jUjNsS0hyMWFCMUVGNHV3M1hEMTE0QmVlVE8yVGRFb2lBT3JfRjlnXzJ6NEFVMU5lenBOZkRBV19VbU1z?oc=5",
       "published": "2026-12-11T15:58:14Z"
+    },
+    {
+      "title": "Thermo International Highlights Five Equipment Checks to Help Avoid Outage Delays",
+      "source": "The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNTdfNl9mX2lDYTNWVDYzbTlBQnlkYnYzWlY1bXYyelp6Unl2c0RfY0dUcEZUZjd1cWl4Y2ROOVlFOE5WTkVRMzBmT0JFR19xbTFyZEZQZElDY3dadVVpVHFOMDVoTTdwcmZtc2RKVTZMTno3emZMMWlJa09NakVxclZqRk8wSXNCLUR3dDA5d1hYcVIzcnNqZDNoTEx5Rm1zMGthXzVzQW80YVp6Tm00UHNCQ21fR3hleloxcTRJV1BoVjRqQjloU2xPLUxDQmFlOGZoUkMtaGpJSDA?oc=5",
+      "published": "2026-12-11T15:54:29Z"
     },
     {
       "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
@@ -52,6 +58,12 @@
       "published": "2026-12-11T05:43:58Z"
     },
     {
+      "title": "Tshwane taps run dry after power outage at Roodeplaat water treatment plant",
+      "source": "eNCA",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkR0a2sxSG9aZnBMU1VZNGJZa1BSdGdjdFNLZnQ1Wkd1NXoyVzFUZXNqMW9Wbk94bF9RWWUySGdXODZUcGhCem4zQ2RHc3g2QkhvNzN1em0zczNpNEFvdmJjaDFqdjU1SlVQMnFVWWczVDBTdjlaQUdEbVlDNXBXb1U3aC1rMmZiWGs3UU45QzdKRmtGVzhMaTlZTXJxVWRmMlFOWXhDVEtoNUlyUVVz?oc=5",
+      "published": "2026-12-11T04:56:24Z"
+    },
+    {
       "title": "\u20181,000 per cent all in\u2019: Microsoft Copilot chief's message amid voluntary buyout offer",
       "source": "Mathrubhumi English",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDhVZUlxRkpBZGl4S2JHSUtNaVB5Y1VqSjZtb1BZRUx3VW5oUVU5V1BnWkN4OElLbnFxRl9PN1M5Yk1EYUxrQW5hTG9BWjRjU01vY0Y2ZGhseDZjTGlhWnhqV1NYU3oyOUtUZ0xWVEY3Ynh6bDBqelpERXBvem1yTDIwQU0waXJ0U24wUjF1N2llNlZOVHRld19BWG9Qa25ETi1Rb3Nn0gGrAUFVX3lxTFB0RnBaSTFKZEJzZ0ltMGlhZEN1LVhSVFJMcUVHajFFbTczTnR3VFQ3Tl9QQjRGRTdqREJDeWV2U0QwSzdOYU5uMksxTjRaWDg0T2RiY2ZrQm1VcmN0NFcyUElobDlxN3I5UDBJRHRlRHpYRGFkVnNENVZBQTBZdzZUSFZCdkxtSno4UV9rVVJKU0NCcXRaZjdyal9MNEhOVmNrUHlXMWJ2bnljOA?oc=5",
@@ -80,22 +92,10 @@
       "source": "Gulf Business",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUhDY2w1TkpENy1Rb3NBc1E0Zy11UzgyWWNjNUZXdHl2amlEWVpNNFRNU2VoUmhyVkdmVnNya0JDdlVKMEFkaGcxcDI3WGNQS1VianI3RlFFekpTV1ROeWY1WVE4cFlXRGNuWTMtcHEwRkkwalhneWF4bTAwNTd1aUMwTlA1SDNFaGx5Snk3bVFkdw?oc=5",
       "published": "2026-12-10T21:02:34Z"
-    },
-    {
-      "title": "Microsoft Outlook Down for Thousands Thursday, Downdetector Shows",
-      "source": "GV Wire",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWFTNUpocjJQQkFRWVJUQ01fdmRQZDNGWGZxRXJnMllaUzFqWmNSMFZJWC0wT00yZ3lqX2dIUWdzS3c1V0lpQmVVLWR2WUFpWnZxZnk5cTJPZXhBdzVNNWtTdDRUUDk3ZmhzSENRVUEzNWFRQVhETHFLZVVEYm93NGYzQ3lVVnVVZkR0ZURGYWpuWHNYeFdOWFBDTQ?oc=5",
-      "published": "2026-12-10T20:46:49Z"
-    },
-    {
-      "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpGUlJfVEZrZ2ZrZFN0ZUJOR1dsT0pCRzVPcG5IMXRnTl9wbjd3QndHazllN05tRlNVQ3VRZnZMSUpod3V1UFhpZW5FVkpWRXY3N3pjZVY4Z2ZJc19NbGRQRUdkS1hCeHIwZGZSREpZbWZvZzQydTJrU2hKaXF1NThzTDJFOXZlSFZHaER3NnE3aVZLVzBtVHpyMVhTdlVmdkswd2ozbTdiRzBDZEp0T2gwc2tkMkXSAbwBQVVfeXFMUDByTzZDQjVZQ1BSV0ZjNWtsQXg3TVJEVm1ZRnFFdkhxZE5aZEFQdmZEb1VSMy1QbTdtR09UVGJmcEtWYXNaRnZTVjVvS3dJVjc1RzVjd19ZTlA0VUFOQ2xOMDI2Rlc4LWNjdmRTNHRlaVJWc0FfNTVWYkhpbC05dmczSWlJNi14VHAyT3N0TXduSzlTQnV0c2NFbU9VZVZhMVV3dW5RZnJxNWdmOGphNVV6c19vcVpOOXFQaFE?oc=5",
-      "published": "2026-12-10T20:13:40Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T17:17:57Z",
+    "fetched_at": "2026-12-11T18:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
