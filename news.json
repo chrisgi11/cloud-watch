@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T18:17:44Z",
+  "fetched_at": "2026-12-11T19:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -88,14 +88,14 @@
       "published": "2026-12-10T23:00:07Z"
     },
     {
-      "title": "UAE\u2019s 55th Eid Al Etihad: Ajman announces holiday dates",
-      "source": "Gulf Business",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUhDY2w1TkpENy1Rb3NBc1E0Zy11UzgyWWNjNUZXdHl2amlEWVpNNFRNU2VoUmhyVkdmVnNya0JDdlVKMEFkaGcxcDI3WGNQS1VianI3RlFFekpTV1ROeWY1WVE4cFlXRGNuWTMtcHEwRkkwalhneWF4bTAwNTd1aUMwTlA1SDNFaGx5Snk3bVFkdw?oc=5",
-      "published": "2026-12-10T21:02:34Z"
+      "title": "Microsoft (MSFT) Slides to $457.89 on EU Gatekeeper and China Cloud Probe; 48% Azure Growth Puts $490 in Reach",
+      "source": "TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZU91d0J3YlJNZDdOSElMWkRMNjdZOW1TRU1sREJfS181NXk4OXBlQUdId0tQLUJrZzE5aEpnNC1aUG1hVmluS0tQbUFyN1JPZi1Yc3E1aWlKaHMzYzJEeDFncGUtaFl3MmFFUzlnTndYSnRCeXBHdUcybGlIdGJTNVVUZDRWRy16YnlvQTZ3cFJ4Q1I2YnBDRjJkVzRSRDltdlo4OU5waC1raXQ1MWpHRWk3dC1PdGx4ckZxaEtOZ1hkVTE3TzZPTnBBdkxueDFCYzZmN3Q2dFVaSW15VjVQbkZOOA?oc=5",
+      "published": "2026-12-10T21:15:54Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T18:17:44Z",
+    "fetched_at": "2026-12-11T19:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
