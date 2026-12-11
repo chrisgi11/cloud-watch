@@ -20,5 +20,16 @@
   "incident": "",
   "url": "https://cloudwatch.chrisgill.com/",
   "sent": true
+ },
+ {
+  "t": "2026-12-11T05:17:49+00:00",
+  "id": "m365-suite",
+  "name": "Microsoft 365 suite",
+  "from": "up",
+  "to": "warn",
+  "text": "Minor Microsoft 365 suite outage",
+  "incident": "Some users may be unable to sign in using Windows Hello after installing a December Windows update",
+  "url": "https://statusgator.com/services/microsoft-365-suite",
+  "sent": true
  }
 ]
