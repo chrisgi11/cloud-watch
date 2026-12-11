@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-11T21:17:53Z",
+  "fetched_at": "2026-12-11T21:29:18Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Iowa's payment system back online and processing payroll after outage",
+      "source": "The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVTczRnozUFFFckxmTzJiUGQ0Z04zWXF2Sk51VmdLTC1NdEtRRmR1MmR5ekRVV1B2TzMzU1hTS2JmdVlvLW94c1VySmFqNVhtRU5WbXUzaTJEZjZMNkJLd185YTVvUDZRaHpyZnI1X2t2TTNiQUhYNklPRkNRYnJTeTJ5YmNhNFZlVjZXLUVLOGk1U2k0d3F2NU95Z0YzLXFMU1FkaUtRbTNHVjN3cVRDYVdDb3QtazlPekFkT0hDMm96ZS12OUN5Zm5FME9nTTRDMGtxVHlMeVdWbkd3eXQwVQ?oc=5",
+      "published": "2026-12-11T21:04:00Z"
+    },
     {
       "title": "Costco CEO says panic buying wave drives sales higher",
       "source": "The American Bazaar",
@@ -26,12 +32,6 @@
       "source": "CU Today",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5",
       "published": "2026-12-11T15:43:57Z"
-    },
-    {
-      "title": "Iowa's payment system back online and processing payroll after outage",
-      "source": "The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVTczRnozUFFFckxmTzJiUGQ0Z04zWXF2Sk51VmdLTC1NdEtRRmR1MmR5ekRVV1B2TzMzU1hTS2JmdVlvLW94c1VySmFqNVhtRU5WbXUzaTJEZjZMNkJLd185YTVvUDZRaHpyZnI1X2t2TTNiQUhYNklPRkNRYnJTeTJ5YmNhNFZlVjZXLUVLOGk1U2k0d3F2NU95Z0YzLXFMU1FkaUtRbTNHVjN3cVRDYVdDb3QtazlPekFkT0hDMm96ZS12OUN5Zm5FME9nTTRDMGtxVHlMeVdWbkd3eXQwVQ?oc=5",
-      "published": "2026-12-11T15:15:00Z"
     },
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in UK? Users Report Email Sending, Receiving, Login, Inbox Access and Calendar Issues | Check Latest Downdetector Status",
@@ -88,14 +88,14 @@
       "published": "2026-12-10T23:00:07Z"
     },
     {
-      "title": "UAE\u2019s 55th Eid Al Etihad: Ajman announces holiday dates",
-      "source": "Gulf Business",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUhDY2w1TkpENy1Rb3NBc1E0Zy11UzgyWWNjNUZXdHl2amlEWVpNNFRNU2VoUmhyVkdmVnNya0JDdlVKMEFkaGcxcDI3WGNQS1VianI3RlFFekpTV1ROeWY1WVE4cFlXRGNuWTMtcHEwRkkwalhneWF4bTAwNTd1aUMwTlA1SDNFaGx5Snk3bVFkdw?oc=5",
-      "published": "2026-12-10T21:02:34Z"
+      "title": "Microsoft (MSFT) Slides to $457.89 on EU Gatekeeper and China Cloud Probe; 48% Azure Growth Puts $490 in Reach",
+      "source": "TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZU91d0J3YlJNZDdOSElMWkRMNjdZOW1TRU1sREJfS181NXk4OXBlQUdId0tQLUJrZzE5aEpnNC1aUG1hVmluS0tQbUFyN1JPZi1Yc3E1aWlKaHMzYzJEeDFncGUtaFl3MmFFUzlnTndYSnRCeXBHdUcybGlIdGJTNVVUZDRWRy16YnlvQTZ3cFJ4Q1I2YnBDRjJkVzRSRDltdlo4OU5waC1raXQ1MWpHRWk3dC1PdGx4ckZxaEtOZ1hkVTE3TzZPTnBBdkxueDFCYzZmN3Q2dFVaSW15VjVQbkZOOA?oc=5",
+      "published": "2026-12-10T21:15:54Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T21:17:53Z",
+    "fetched_at": "2026-12-11T21:29:18Z",
     "items": [],
     "debug": {
       "bytes": 498,
