@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-11T06:17:45Z",
+  "fetched_at": "2026-12-11T07:17:56Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
+      "source": "ET Telecom",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMi16VGozSnliVEtjVjVFRnJmSlp1SUpiVHp1OVFjTnd5V0ktSmFUbHNCNHk0d1pjVWF5Ym9xUEN5WmVsYW9oWTRvM3lVWUZKajBvcmpJbmVOUFZaazhGVmRWOTVwZlF3WUVudm1FVTI3VmtiekdLMmozX0c3ZGFFMzZjVUZSaGpBanFkRks3eEJreUJsV1FPNkdwdkgybTV0blhDbmdsNHV4TVhJUmRjRWZJaW1wczFYZDF0SXM2bnVZN1NVa3ZseVkyWlhSclNPQWo0aVYwajQ2ZkRURXdzOEZvaHh4T2JCbXpv0gHwAUFVX3lxTE1heXRuQlZReUJIeVBxWDJjbmw5R1lxTnQ5ZHc4VjU3dTFtdWFSaldUVjBVcU1JTkFDMzRYSnJFZGt0VkRKbjZSd3dwbUVXTW51Z2I0T3dNTHBqenJuTGVUcml3SHYyLVFKdEdjdzBnZmd3WEhmTl9CUFpObkdaOURFTi16UjlwdG5saFhTSm9pY1BJV2ZQdXdZX1BNWDFULUJYOWc0SWpzOXVPbkhKRS1JTkhyRkpPZWI2aEo5RmJhbDlXRHZuVVZfWTBtRDREVUhtWkl4Y3d4OG9pNmxHSi1nV2ZUeVF2NzB5cjJYRHd1OA?oc=5",
+      "published": "2026-12-11T05:43:58Z"
+    },
     {
       "title": "Microsoft Outlook Outage Cripples Email for 365 Users",
       "source": "The Tech Buzz",
@@ -86,16 +92,10 @@
       "source": "VnExpress International",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
       "published": "2026-12-10T09:35:55Z"
-    },
-    {
-      "title": "The week email failed: Why the Microsoft outage strengthens the business case for frontline communications",
-      "source": "Ragan Communications",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTAyM21xX0hXcW13Uk8tWF9yRFlvZ2NiZHlxTzNhbnJSZFpEZzY1ZUpWODh3aWVqbF9yUG9NY3JMT0xybVRsUXdFcHlRMXBmbzZGM2oyam53d1NVTW16NGRIU2dwbmxiOTdTUGtXLVFCemRiZHJRVEZOX0VoVTYwaHpQbFlWX1RCQzQxdV9Cd1BJYV9yOVR3SENOMzU4ZU14a2JFdjh6X3NCV0ZCQTZfMkloVnZHTFlKRDNNSkdsWngzWWptMlo0?oc=5",
-      "published": "2026-12-10T09:05:37Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T06:17:45Z",
+    "fetched_at": "2026-12-11T07:17:56Z",
     "items": [],
     "debug": {
       "bytes": 498,
