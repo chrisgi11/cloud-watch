@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-11T16:17:56Z",
+  "fetched_at": "2026-12-11T17:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Thermo International Highlights Five Equipment Checks to Help Avoid Outage Delays",
+      "source": "azcentral.com and The Arizona Republic",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemlDbDlBcGRMNnZONVBRakUtVkZwcFZneUlwM0o0SVYxbUpVTTdqRlFqSDJ5QV9ZQS1TWkZmM25zQzBzd3cyLTlBMDJFcG9wUXRGanZxeXczVVZTOTNCdjFOUm95dmpDeDBKWngtMnpCWjIyUExGaW1WWW1nLVJudWVhQTlFek5fY0ZkRzJzT1dlODRyQjdGMjlQbWNjNkEtWHlLRTdRWXNjakNkTmxrVmhucDdodnRXR2cyLUpNcy12YzRZSEpmZGZQY0VtOWN5?oc=5",
+      "published": "2026-12-11T16:11:28Z"
+    },
     {
       "title": "Iowa says state payroll processed on time after payment system outage",
       "source": "KGAN",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdURGNDZiX0ZKVkp0MFQ1S2EzM3BpejMtdnRLOGtSTGtvRnhLaUZKakNIV1UzQlVKY2lmZFVlWXBQbkVGWEhJM0owdFhKQWNVUVVrSnJOWHBLcV9Ka0NLU3VYM0xORm5jUjNsS0hyMWFCMUVGNHV3M1hEMTE0QmVlVE8yVGRFb2lBT3JfRjlnXzJ6NEFVMU5lenBOZkRBV19VbU1z?oc=5",
       "published": "2026-12-11T15:58:14Z"
+    },
+    {
+      "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
+      "source": "CU Today",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5",
+      "published": "2026-12-11T15:43:57Z"
     },
     {
       "title": "Iowa's payment system back online and processing payroll after outage",
@@ -20,6 +32,12 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVFNaRDZabVhUWG1DQW5rTFRIVXN5YV9sTW54bkJNYnppVTJuUkIzVTR2T1ZCbFhQeDVkcmVuZEFIMXpEWXBHU1ZfWklVVDl6cUszc3lBYkFYWDFCSG9kdFRZZWhvSzJ2Q3lYTmRHeHE3dzFDeEdpSUhVZVhDQm9ONFZwR0NjczBacGdiUlllSE0tbnJEaW92QzJrRHI5MF9jWXVsNHBLTW85MmVGWVF5SVFhVnVRckpGZktLZGMzeHh6RWw1R2RwbHpUdWhfUXZnYjhNNDZDZER2UVFxeEUxQkc4YUZ6T2JVX1FkRlR3a21YZkdpSU1QYUpJUS1nUWhQQ09qcjF0bkEwSGI0RmdxVzZDTnduUmxDX25HbWNVbDNSeC1VUWZ0UF81MkhwWTNWVXJjd1hrWjHSAbgCQVVfeXFMUFRTWkQ2Wm1YVFhtQ0Fua0xUSFVzeWFfbE1ueG5CTWJ6aVUyblJCM1U0dk9WQmxYUHg1ZHJlbmRBSDF6RFlwR1NWX1pJVVQ5enFLM3N5QWJBWFgxQkhvZHRUWWVob0sydkN5WE5kR3hxN3cxQ3hHaUlIVWVYQ0JvTjRWcEdDY3MwWnBnYlJZZUhNLW5yRGlvdkMya0RyOTBfY1l1bDRwS01vOTJlRllReUlRYVZ1UXJKRmZLS2RjM3h4ekVsNUdkcGx6VHVoX1F2Z2I4TTQ2Q2REdlFRcXhFMUJHOGFGek9iVV9RZEZUd2ttWGZHaUlNUGFKSVEtZ1FoUENPanIxdG5BMEhiNEZncVc2Q053blJsQ19uR21jVWwzUngtVVFmdFBfNTJIcFkzVlVyY3dYa1ox?oc=5",
       "published": "2026-12-11T14:44:00Z"
+    },
+    {
+      "title": "Costco CEO says outage panic buying also sold $1,300 massage chairs",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakJUaTlZM0hleUk3eFVzcFQ5dFFPWVZ3YUdwdENVbFFBRldRTGpXQzQ0cllMa1ZoLVA3aHRHVUNaaWp5S01adVViMWdpWlF0T0xZQ1Raamx1OEhsMTNQbmhSNW82NHp4ZEpMcnJ5RFRMRXhidVptU0h2bHZXa3I5S2dscXJuNkcxOV82U09YOA?oc=5",
+      "published": "2026-12-11T08:27:29Z"
     },
     {
       "title": "The five days of outages in November",
@@ -70,32 +88,14 @@
       "published": "2026-12-10T20:46:49Z"
     },
     {
-      "title": "Update: MultiCare links MyChart portal outage to a \u2018cybersecurity event\u2019",
-      "source": "Tacoma News Tribune",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16bHJMZUpvbElCZzBTcGpEQTVqLUpnTlRmc3UzYzlkeVV1cXJtc2hMcEdYdC0tMUsyYUc4YXhaUl9VdnlFQldZcTN2ZDRvQUFsYW1HTnZUZ3hvNFc4MHdmeHZrR2lQZFNFOUd4eVB1TUrSAXBBVV95cUxQQURVeFUxeWh6TEJZRDVTZlVlYWh0RUhPQVpDbFNDay1DV001LWZlRGt6clJKRmx2bE40cVpSdThPWW9wMTQ5MDFLOC15X2N6MjNiR2VhNDU0V3BHUE92ZmtzUHh5Zk9KZmpKZGRfVTQ5?oc=5",
-      "published": "2026-12-10T19:59:00Z"
-    },
-    {
-      "title": "The first 15 minutes of a production outage: an incident response playbook for backend teams",
-      "source": "news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU05HSUplUEo2eUI0SzZrS01TMEtmX25weWhfTVgwc0w2WF9RbHpMWXJGb1Rxd3VZUWllQXFvYW85aUtsQlVCUWJwemZ1Q1JnUXBRXzRXZ0hscjdwQ29xdEdUbkx0NXh3LW9BNV9SMkZydFBrSVMwM0kyQjBOM21xZU1GNzdMTWNjdENvOGRNLTBUOU03Ti1EYWp0Yk8xYV9qMWd2X21oUHNVQTV1UXo1U21QaWZNOHdNSlY5cw?oc=5",
-      "published": "2026-12-10T18:50:37Z"
-    },
-    {
-      "title": "Why does GitHub keep going down? 12 incidents in December so far, during its move to Azure",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxVS04yVXg3dUk5MHRGeVR4c0ZjZmVlaGgtb2tQRUxVNTV1WjZmZjlTa0lXdmkyOS10YTJZb2ZaUHZobi1kNGx5SjNuUG00dEhuTy03VldObzlJc1pFSHhVY3hKVG13S3VyWHlMZE1WajZTVmNtNm5JOFFmZFpOcUM3MmMwY0FWX3NZM296N2FtajRpUzUwTjZSWHh0S09DbTlEeg?oc=5",
-      "published": "2026-12-10T18:32:12Z"
-    },
-    {
-      "title": "Microsoft Outlook Crash Was the Biggest Tech Outage of 2026. What Else Made the List?",
-      "source": "CNET",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY09ON2lCa1Y2VG9OWTFZSDNSWHRGUkJkdmFXZGRicG9QcVJPUVRsLV9xclROQThYMTAwZEEtVlhKQURFMGJJN2dmWGRHYjVOWGZNdU5GeC1JdmZHMHF0LWlPNTJJalU4bW9DRWtLbkxrWWZta1BXR3NqaUVuTHJLQldTLU1FWl8tdHZ4SnlEcmhUY3pKUFRseTE2cmFYbVVnVjM3VXM3azN5VFRUMWFj?oc=5",
-      "published": "2026-12-10T18:11:24Z"
+      "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFpGUlJfVEZrZ2ZrZFN0ZUJOR1dsT0pCRzVPcG5IMXRnTl9wbjd3QndHazllN05tRlNVQ3VRZnZMSUpod3V1UFhpZW5FVkpWRXY3N3pjZVY4Z2ZJc19NbGRQRUdkS1hCeHIwZGZSREpZbWZvZzQydTJrU2hKaXF1NThzTDJFOXZlSFZHaER3NnE3aVZLVzBtVHpyMVhTdlVmdkswd2ozbTdiRzBDZEp0T2gwc2tkMkXSAbwBQVVfeXFMUDByTzZDQjVZQ1BSV0ZjNWtsQXg3TVJEVm1ZRnFFdkhxZE5aZEFQdmZEb1VSMy1QbTdtR09UVGJmcEtWYXNaRnZTVjVvS3dJVjc1RzVjd19ZTlA0VUFOQ2xOMDI2Rlc4LWNjdmRTNHRlaVJWc0FfNTVWYkhpbC05dmczSWlJNi14VHAyT3N0TXduSzlTQnV0c2NFbU9VZVZhMVV3dW5RZnJxNWdmOGphNVV6c19vcVpOOXFQaFE?oc=5",
+      "published": "2026-12-10T20:13:40Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T16:17:56Z",
+    "fetched_at": "2026-12-11T17:17:57Z",
     "items": [],
     "debug": {
       "bytes": 498,
