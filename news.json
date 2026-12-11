@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T08:17:46Z",
+  "fetched_at": "2026-12-11T09:17:50Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -82,20 +82,20 @@
       "published": "2026-12-10T11:36:41Z"
     },
     {
-      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
-      "published": "2026-12-10T09:52:03Z"
-    },
-    {
       "title": "Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands",
       "source": "VnExpress International",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
       "published": "2026-12-10T09:35:55Z"
+    },
+    {
+      "title": "The week email failed: Why the Microsoft outage strengthens the business case for frontline communications",
+      "source": "Ragan Communications",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTAyM21xX0hXcW13Uk8tWF9yRFlvZ2NiZHlxTzNhbnJSZFpEZzY1ZUpWODh3aWVqbF9yUG9NY3JMT0xybVRsUXdFcHlRMXBmbzZGM2oyam53d1NVTW16NGRIU2dwbmxiOTdTUGtXLVFCemRiZHJRVEZOX0VoVTYwaHpQbFlWX1RCQzQxdV9Cd1BJYV9yOVR3SENOMzU4ZU14a2JFdjh6X3NCV0ZCQTZfMkloVnZHTFlKRDNNSkdsWngzWWptMlo0?oc=5",
+      "published": "2026-12-10T09:05:37Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T08:17:46Z",
+    "fetched_at": "2026-12-11T09:17:51Z",
     "items": [],
     "debug": {
       "bytes": 498,
