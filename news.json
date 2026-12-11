@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T01:17:38Z",
+  "fetched_at": "2026-12-11T02:17:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -16,16 +16,16 @@
       "published": "2026-12-10T21:02:34Z"
     },
     {
+      "title": "Microsoft Outlook Down for Thousands Thursday, Downdetector Shows",
+      "source": "GV Wire",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWFTNUpocjJQQkFRWVJUQ01fdmRQZDNGWGZxRXJnMllaUzFqWmNSMFZJWC0wT00yZ3lqX2dIUWdzS3c1V0lpQmVVLWR2WUFpWnZxZnk5cTJPZXhBdzVNNWtTdDRUUDk3ZmhzSENRVUEzNWFRQVhETHFLZVVEYm93NGYzQ3lVVnVVZkR0ZURGYWpuWHNYeFdOWFBDTQ?oc=5",
+      "published": "2026-12-10T20:46:49Z"
+    },
+    {
       "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZkZMcUJfckxRX2JSUFdoV2xpaFNHQWN1a0x6WXpfRWpKLVlsTmZra1NKMWRGbVA5c3RwMGxxNWdXb0NzSHZ5UV82cndhUmxlODdHRTFWTGlReFhDSkZjTTAzNnVhZHIwUTRYS1pnOGN3ZUY4VUk2OW1MbjdHQ2ZBOUdISWtHOFh1VUpPbEdyV1dtdm5iODM0aEZnQTlpMDdwckFFLU1JZkZaOHNBdXprV0Z1aWN5NkwxSU5kak83TkVvVWF4RjQ4M0dKWFVnUi1XaHc0MFc1d2tQb0lVa1dYek9yenNNaW05S3g0ZkpzQjVNdlo2MFVsN2ZrWmlhMFZsa1lVR0dR?oc=5",
       "published": "2026-12-10T20:13:05Z"
-    },
-    {
-      "title": "Microsoft Outlook Down for Thousands Thursday, Downdetector Shows",
-      "source": "GV Wire",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWFTNUpocjJQQkFRWVJUQ01fdmRQZDNGWGZxRXJnMllaUzFqWmNSMFZJWC0wT00yZ3lqX2dIUWdzS3c1V0lpQmVVLWR2WUFpWnZxZnk5cTJPZXhBdzVNNWtTdDRUUDk3ZmhzSENRVUEzNWFRQVhETHFLZVVEYm93NGYzQ3lVVnVVZkR0ZURGYWpuWHNYeFdOWFBDTQ?oc=5",
-      "published": "2026-12-10T19:13:27Z"
     },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T01:17:39Z",
+    "fetched_at": "2026-12-11T02:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
