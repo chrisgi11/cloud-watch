@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T19:17:53Z",
+  "fetched_at": "2026-12-11T20:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -36,8 +36,8 @@
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in UK? Users Report Email Sending, Receiving, Login, Inbox Access and Calendar Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVFNaRDZabVhUWG1DQW5rTFRIVXN5YV9sTW54bkJNYnppVTJuUkIzVTR2T1ZCbFhQeDVkcmVuZEFIMXpEWXBHU1ZfWklVVDl6cUszc3lBYkFYWDFCSG9kdFRZZWhvSzJ2Q3lYTmRHeHE3dzFDeEdpSUhVZVhDQm9ONFZwR0NjczBacGdiUlllSE0tbnJEaW92QzJrRHI5MF9jWXVsNHBLTW85MmVGWVF5SVFhVnVRckpGZktLZGMzeHh6RWw1R2RwbHpUdWhfUXZnYjhNNDZDZER2UVFxeEUxQkc4YUZ6T2JVX1FkRlR3a21YZkdpSU1QYUpJUS1nUWhQQ09qcjF0bkEwSGI0RmdxVzZDTnduUmxDX25HbWNVbDNSeC1VUWZ0UF81MkhwWTNWVXJjd1hrWjHSAbgCQVVfeXFMUFRTWkQ2Wm1YVFhtQ0Fua0xUSFVzeWFfbE1ueG5CTWJ6aVUyblJCM1U0dk9WQmxYUHg1ZHJlbmRBSDF6RFlwR1NWX1pJVVQ5enFLM3N5QWJBWFgxQkhvZHRUWWVob0sydkN5WE5kR3hxN3cxQ3hHaUlIVWVYQ0JvTjRWcEdDY3MwWnBnYlJZZUhNLW5yRGlvdkMya0RyOTBfY1l1bDRwS01vOTJlRllReUlRYVZ1UXJKRmZLS2RjM3h4ekVsNUdkcGx6VHVoX1F2Z2I4TTQ2Q2REdlFRcXhFMUJHOGFGek9iVV9RZEZUd2ttWGZHaUlNUGFKSVEtZ1FoUENPanIxdG5BMEhiNEZncVc2Q053blJsQ19uR21jVWwzUngtVVFmdFBfNTJIcFkzVlVyY3dYa1ox?oc=5",
-      "published": "2026-12-11T14:44:00Z"
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNckNKcTV0eTVQVTl1LUJuclRlektnSGEtSFBGOHZUYXpVd0h2X1Vkel9kbS1wNlJNUktBLUp3ZXlDcFZJRUhydzZVV2d3RllMZ2o4cExMV0VJcFgyQmY4UW9vQ3h5NklmSi0xRmV2TjEwZGlIay1MZzNVQnRlQnBhTlpick5LQ1ZBMnAyR3kybjEteXduUl81V1JMa1lpU01fWWRUZGo5TVk5Y3BYSUNkWVFfek9YeEt2R19vYnNoTXdmWFlUZDJyU2laRGc2WVk3VU94ZnZZTW5td2xveEY3Qm1UcVljeU9NakhZeWxnLWYzUmllU1pleUs3R25pdXJvNEdCU0xpc2R6VE05Mm9EY2doNzBwYk0ycWM3SDhHV1pWU0d6NDdZNmRUN3duWTlERnVB0gG4AkFVX3lxTFBUU1pENlptWFRYbUNBbmtMVEhVc3lhX2xNbnhuQk1iemlVMm5SQjNVNHZPVkJsWFB4NWRyZW5kQUgxekRZcEdTVl9aSVVUOXpxSzNzeUFiQVhYMUJIb2R0VFllaG9LMnZDeVhOZEd4cTd3MUN4R2lJSFVlWENCb040VnBHQ2NzMFpwZ2JSWWVITS1uckRpb3ZDMmtEcjkwX2NZdWw0cEtNbzkyZUZZUXlJUWFWdVFySkZmS0tkYzN4eHpFbDVHZHBselR1aF9RdmdiOE00NkNkRHZRUXF4RTFCRzhhRnpPYlVfUWRGVHdrbVhmR2lJTVBhSklRLWdRaFBDT2pyMXRuQTBIYjRGZ3FXNkNOd25SbENfbkdtY1VsM1J4LVVRZnRQXzUySHBZM1ZVcmN3WGtaMQ?oc=5",
+      "published": "2026-12-11T13:58:02Z"
     },
     {
       "title": "Costco CEO says outage panic buying also sold $1,300 massage chairs",
@@ -88,14 +88,14 @@
       "published": "2026-12-10T23:00:07Z"
     },
     {
-      "title": "Microsoft (MSFT) Slides to $457.89 on EU Gatekeeper and China Cloud Probe; 48% Azure Growth Puts $490 in Reach",
-      "source": "TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZU91d0J3YlJNZDdOSElMWkRMNjdZOW1TRU1sREJfS181NXk4OXBlQUdId0tQLUJrZzE5aEpnNC1aUG1hVmluS0tQbUFyN1JPZi1Yc3E1aWlKaHMzYzJEeDFncGUtaFl3MmFFUzlnTndYSnRCeXBHdUcybGlIdGJTNVVUZDRWRy16YnlvQTZ3cFJ4Q1I2YnBDRjJkVzRSRDltdlo4OU5waC1raXQ1MWpHRWk3dC1PdGx4ckZxaEtOZ1hkVTE3TzZPTnBBdkxueDFCYzZmN3Q2dFVaSW15VjVQbkZOOA?oc=5",
-      "published": "2026-12-10T21:15:54Z"
+      "title": "UAE\u2019s 55th Eid Al Etihad: Ajman announces holiday dates",
+      "source": "Gulf Business",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUhDY2w1TkpENy1Rb3NBc1E0Zy11UzgyWWNjNUZXdHl2amlEWVpNNFRNU2VoUmhyVkdmVnNya0JDdlVKMEFkaGcxcDI3WGNQS1VianI3RlFFekpTV1ROeWY1WVE4cFlXRGNuWTMtcHEwRkkwalhneWF4bTAwNTd1aUMwTlA1SDNFaGx5Snk3bVFkdw?oc=5",
+      "published": "2026-12-10T21:02:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T19:17:53Z",
+    "fetched_at": "2026-12-11T20:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
