@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-11T00:17:50Z",
+  "fetched_at": "2026-12-11T01:17:38Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft services back online after global outage",
+      "source": "Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
+      "published": "2026-12-10T23:05:30Z"
+    },
     {
       "title": "UAE\u2019s 55th Eid Al Etihad: Ajman announces holiday dates",
       "source": "Gulf Business",
@@ -37,7 +43,7 @@
       "title": "Why does GitHub keep going down? 12 incidents in December so far, during its move to Azure",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxVS04yVXg3dUk5MHRGeVR4c0ZjZmVlaGgtb2tQRUxVNTV1WjZmZjlTa0lXdmkyOS10YTJZb2ZaUHZobi1kNGx5SjNuUG00dEhuTy03VldObzlJc1pFSHhVY3hKVG13S3VyWHlMZE1WajZTVmNtNm5JOFFmZFpOcUM3MmMwY0FWX3NZM296N2FtajRpUzUwTjZSWHh0S09DbTlEeg?oc=5",
-      "published": "2026-12-10T18:37:24Z"
+      "published": "2026-12-10T18:32:12Z"
     },
     {
       "title": "Microsoft Outlook Crash Was the Biggest Tech Outage of 2026. What Else Made the List?",
@@ -86,16 +92,10 @@
       "source": "CRN Asia",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUFwVGYtXzZNYm9vMEZFYjVhaUxUVnpkbm4tU1pPOXZaa3JMNzRXTlM4RjZOVEQ5ZXhwTHRiSUlzN0x1M0dqWnIzNFJwWTJPSnp0QzlvcGEwV3dnSE1EWjJEZlFSLUdBaTNuRGlkdWhJNU52NjRSeE85ci10c2JnVnhoUnNrcWVGTE5jQkZXdlJjcmViVzUxSHI5RE1VbmhJOXlTYWo1WQ?oc=5",
       "published": "2026-12-10T07:48:30Z"
-    },
-    {
-      "title": "Microsoft says some consumer emails hit a dead end in November\u2019s Outlook outage",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1OUGZRdjU5OWk2N2Rlc092SHNFcHJNNUdIazQzUDBTOVk0VFZLU1lTRzVzay1yZV85NlBaSENWMWdHenQt?oc=5",
-      "published": "2026-12-10T07:43:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T00:17:50Z",
+    "fetched_at": "2026-12-11T01:17:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
