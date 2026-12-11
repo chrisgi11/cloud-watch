@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-11T13:18:03Z",
+  "fetched_at": "2026-12-11T14:17:41Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "The five days of outages in November",
+      "source": "The Stute",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IaHJGMGdwdDJ2M0FYMjVZQ1ZfNTh2Y3hYeFlXQVRRN2x6Wkw5WHkweTRHS1FTTUZsNnBKT2RhbjBGekJTTlk4RnczRWlNUG15Z3ZuRWVyNm95TUhIYlJLMXQ3YnF3REQxdWdyOU1lUWVuM0U5ZTA4SQ?oc=5",
+      "published": "2026-12-11T06:00:31Z"
+    },
     {
       "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
       "source": "ET Telecom",
@@ -86,16 +92,10 @@
       "source": "BMI",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONG5FOWFIYWVNLXVvS0xUYkNPa0NHV1JTTDdFbGRUc044OWhWdGplMjVtYzgtQllYRHhibE1VZ3hiS2lsR0xmTkNBb2JtMG43dWZ5Wm9waFJISG5INXg2WktRelFPbHU4SXhRbWt5UW94Wk92RXRNVDlfeXFWcFBKZm52d2xPZEdJb0F1V2ExVW04MlljQUktcHBUVVRQZ0ExNFM4RWxVaUpINFNlTEJ3TVhJX3VlcEVZYnhkSjAycUZSeDFZczdwcG9Sb29oT1Y2OEUwYkU0VE8tTGRCbWVzS1poS1ZCRU3SAecBQVVfeXFMTjRuRTlhSGFlTS11b0tMVGJDT2tDR1dSU0w3RWxkVHNOODloVnRqZTI1bWM4LUJZWER4YmxNVWd4YktpbEdMZk5DQW9ibTBuN3VmeVpvcGhSSEhuSDV4NlpLUXpRT2x1OEl4UW1reVFveFpPdkV0TVQ5X3lxVnBQSmZudndsT2RHSW9BdVdhMVVtODJZY0FJLXBwVFVUUGdBMTRTOEVsVWlKSDRTZUxCd01YSV91ZXBFWWJ4ZEowMnFGUngxWXM3cHBvUm9vaE9WNjhFMGJFNFRPLUxkQm1lc0taaEtWQkVN?oc=5",
       "published": "2026-12-10T10:50:02Z"
-    },
-    {
-      "title": "Apple Outage Explained: What Went Wrong and Which Services Were Affected?",
-      "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTg5WVlwYkdKVWJaYXl0YkQ5cUhCZ3JUZE1TNXVGWU1Vajd3RHRsMWNEaFNvZ2p2bllqXzZCTnFTOW1nRy1sb3RuOTF0U3hVcWZFY2N1dU8tZXgzQ2xSQ0JNcDY3bllEVGVlOTM4RjdOSDN2LU1IODlBNWNmcXNNTi1NY3MzcjB4TndjZDE2NEtWUzZaYThVT1JNXzkwUkxVZlpVM1JjVHlzV0dKM0FLcjJyMmxsUmRsSHdVcXM1Yk03Z0txV2tfNGhRUVRFZHNDYk9RN3FfSGYwdkdaVVlwTWxWT0hMREs2ZEtvN183cDZ2T1lwTDFz?oc=5",
-      "published": "2026-12-10T10:36:41Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T13:18:03Z",
+    "fetched_at": "2026-12-11T14:17:41Z",
     "items": [],
     "debug": {
       "bytes": 498,
