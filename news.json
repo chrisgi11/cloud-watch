@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-11T05:17:45Z",
+  "fetched_at": "2026-12-11T06:17:45Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Outlook Outage Cripples Email for 365 Users",
+      "source": "The Tech Buzz",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDR4QUVsZDlqbU1VdDE5LWl6MndMTEhla2Z0Q1FNblM0X3p0VE95dGZKT0s0VHRNNTNKZVVNSlltc05hOEQyZDBsazdiejd3YjU5TFVKMUdHcEIxbk1qdlhaREUxeS12SzFIV2dlMU43Q2lzM2dlbXVKRW9rX3AxYnA1NXoyZnJYYWcxVzlVOA?oc=5",
+      "published": "2026-12-10T23:46:57Z"
+    },
     {
       "title": "Microsoft services back online after global outage",
       "source": "Ynetnews",
@@ -86,16 +92,10 @@
       "source": "Ragan Communications",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTAyM21xX0hXcW13Uk8tWF9yRFlvZ2NiZHlxTzNhbnJSZFpEZzY1ZUpWODh3aWVqbF9yUG9NY3JMT0xybVRsUXdFcHlRMXBmbzZGM2oyam53d1NVTW16NGRIU2dwbmxiOTdTUGtXLVFCemRiZHJRVEZOX0VoVTYwaHpQbFlWX1RCQzQxdV9Cd1BJYV9yOVR3SENOMzU4ZU14a2JFdjh6X3NCV0ZCQTZfMkloVnZHTFlKRDNNSkdsWngzWWptMlo0?oc=5",
       "published": "2026-12-10T09:05:37Z"
-    },
-    {
-      "title": "Key facts: Cloudflare 2027 Quantum Security; Nebius Deal; Outage Reports",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMmxzR2Jnc0JveDdaeDlzVEtxWmJkTG4xNDd4dEg4d29aS3RJQ09jM0hRaEgxR0pQTEg3ZTF5N0NEcmQzT3h4aTFnbFdsRF9ZWktQejZzNDJHVGUxYWZOQTJyYUx4aHRXeEl1X3hTMmJ5T1JHN0NsejJ4M3lyVWhTNUFWSEZRNnRfMXJoTDlLSk9OQVpKYWl3VnVvb29id25xY2NPbFV4c2xUUlQzb0o2UUpvNGxmTW9kTXFUb0pMMTdDNnB3blNXS0hWQQ?oc=5",
-      "published": "2026-12-10T08:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T05:17:45Z",
+    "fetched_at": "2026-12-11T06:17:45Z",
     "items": [],
     "debug": {
       "bytes": 498,
