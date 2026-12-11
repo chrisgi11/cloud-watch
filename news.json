@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T21:29:18Z",
+  "fetched_at": "2026-12-11T22:17:40Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -40,6 +40,18 @@
       "published": "2026-12-11T13:58:02Z"
     },
     {
+      "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
+      "source": "NZ Herald",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlpkMDZPWXJIVkg4QkdPakhLelQtSXI4SmJLd0ItTE9BUkY5MzktbWNseXEtOHRuMmc2ZWpkS0Fqeml3T2VOQzVkRjZfdkVKS2R2bFYtUUZ0WFdtNVVRVFJkd3RKdnZMR0VNR19FT2doNlhoSkl3ODFseVN3b0NaZl84ZUY5cnZKS2I3dE1HV1lRdEFqRkxIZnRCak5RNkxJZXJNUFJSdEw4aEJlcnhQREprdm5Qa3ZMXzZYYjVXcUU4SFBFU3RITmExRkc5al9hYWdlRDdKZk95WF92Z3JlNkpVS19qWkQ3dE9pblVITlA0MkJiWFJxcmRhQ1RTSG55Vmc?oc=5",
+      "published": "2026-12-11T12:17:37Z"
+    },
+    {
+      "title": "Microsoft services back online after global outage",
+      "source": "Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
+      "published": "2026-12-11T08:32:00Z"
+    },
+    {
       "title": "Costco CEO says outage panic buying also sold $1,300 massage chairs",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakJUaTlZM0hleUk3eFVzcFQ5dFFPWVZ3YUdwdENVbFFBRldRTGpXQzQ0cllMa1ZoLVA3aHRHVUNaaWp5S01adVViMWdpWlF0T0xZQ1Raamx1OEhsMTNQbmhSNW82NHp4ZEpMcnJ5RFRMRXhidVptU0h2bHZXa3I5S2dscXJuNkcxOV82U09YOA?oc=5",
@@ -58,10 +70,10 @@
       "published": "2026-12-11T05:43:58Z"
     },
     {
-      "title": "Tshwane taps run dry after power outage at Roodeplaat water treatment plant",
+      "title": "Tshwane taps run dry after power failure at Roodeplaat water treatment plant",
       "source": "eNCA",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkR0a2sxSG9aZnBMU1VZNGJZa1BSdGdjdFNLZnQ1Wkd1NXoyVzFUZXNqMW9Wbk94bF9RWWUySGdXODZUcGhCem4zQ2RHc3g2QkhvNzN1em0zczNpNEFvdmJjaDFqdjU1SlVQMnFVWWczVDBTdjlaQUdEbVlDNXBXb1U3aC1rMmZiWGs3UU45QzdKRmtGVzhMaTlZTXJxVWRmMlFOWXhDVEtoNUlyUVVz?oc=5",
-      "published": "2026-12-11T04:56:24Z"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2ZwQ2ZORGFBX3Y1SDVVdlpYUm9sVzdoVUUxSnhwaWt6LVVTQ3Y5cE92V3djNFNTQms0QkZ2RDQ4cXotR0V2dEFtc2dZUVd0d3Y2U3pzLWlreV9oOXZDV05tMVNvX1BNaU9qcWJmcS1XS3ctWDV5WG8xREFpOVAxdHctN1RnQ0RCVlItbkZuVXV3X2c4bElNRmtBVVhHbUlMb0U1dDhvQ0xHbjBJY1pwWA?oc=5",
+      "published": "2026-12-11T05:21:37Z"
     },
     {
       "title": "\u20181,000 per cent all in\u2019: Microsoft Copilot chief's message amid voluntary buyout offer",
@@ -76,26 +88,14 @@
       "published": "2026-12-10T23:46:57Z"
     },
     {
-      "title": "Microsoft services back online after global outage",
-      "source": "Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
-      "published": "2026-12-10T23:05:30Z"
-    },
-    {
       "title": "Their CEO Was \u2018Worried\u2019 About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Internet Services",
       "source": "Yahoo Tech",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkJqSmlvRk16Ujl1bi1zanJJWVBJbXVTWi1FSnJMb3RMQ20tLWx2b3hfNFpyMVcxMEdzSDJ2bnVLTlNaanVFenZYOTJfcktZSU80UmNRZW1FRkdCeTU4VzQ0SHpfLVdqWi1oS3VlMDVja3Jfb092T2FIcFBMckdfbGxpUEtfTmZsWnpEOVp6ajczb3l2SFRlTFZZRQ?oc=5",
       "published": "2026-12-10T23:00:07Z"
-    },
-    {
-      "title": "Microsoft (MSFT) Slides to $457.89 on EU Gatekeeper and China Cloud Probe; 48% Azure Growth Puts $490 in Reach",
-      "source": "TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZU91d0J3YlJNZDdOSElMWkRMNjdZOW1TRU1sREJfS181NXk4OXBlQUdId0tQLUJrZzE5aEpnNC1aUG1hVmluS0tQbUFyN1JPZi1Yc3E1aWlKaHMzYzJEeDFncGUtaFl3MmFFUzlnTndYSnRCeXBHdUcybGlIdGJTNVVUZDRWRy16YnlvQTZ3cFJ4Q1I2YnBDRjJkVzRSRDltdlo4OU5waC1raXQ1MWpHRWk3dC1PdGx4ckZxaEtOZ1hkVTE3TzZPTnBBdkxueDFCYzZmN3Q2dFVaSW15VjVQbkZOOA?oc=5",
-      "published": "2026-12-10T21:15:54Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T21:29:18Z",
+    "fetched_at": "2026-12-11T22:17:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
