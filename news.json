@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T14:17:41Z",
+  "fetched_at": "2026-12-11T15:17:43Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "ET Telecom",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMi16VGozSnliVEtjVjVFRnJmSlp1SUpiVHp1OVFjTnd5V0ktSmFUbHNCNHk0d1pjVWF5Ym9xUEN5WmVsYW9oWTRvM3lVWUZKajBvcmpJbmVOUFZaazhGVmRWOTVwZlF3WUVudm1FVTI3VmtiekdLMmozX0c3ZGFFMzZjVUZSaGpBanFkRks3eEJreUJsV1FPNkdwdkgybTV0blhDbmdsNHV4TVhJUmRjRWZJaW1wczFYZDF0SXM2bnVZN1NVa3ZseVkyWlhSclNPQWo0aVYwajQ2ZkRURXdzOEZvaHh4T2JCbXpv0gHwAUFVX3lxTE1heXRuQlZReUJIeVBxWDJjbmw5R1lxTnQ5ZHc4VjU3dTFtdWFSaldUVjBVcU1JTkFDMzRYSnJFZGt0VkRKbjZSd3dwbUVXTW51Z2I0T3dNTHBqenJuTGVUcml3SHYyLVFKdEdjdzBnZmd3WEhmTl9CUFpObkdaOURFTi16UjlwdG5saFhTSm9pY1BJV2ZQdXdZX1BNWDFULUJYOWc0SWpzOXVPbkhKRS1JTkhyRkpPZWI2aEo5RmJhbDlXRHZuVVZfWTBtRDREVUhtWkl4Y3d4OG9pNmxHSi1nV2ZUeVF2NzB5cjJYRHd1OA?oc=5",
       "published": "2026-12-11T05:43:58Z"
+    },
+    {
+      "title": "\u20181,000 per cent all in\u2019: Microsoft Copilot chief's message amid voluntary buyout offer",
+      "source": "Mathrubhumi English",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDhVZUlxRkpBZGl4S2JHSUtNaVB5Y1VqSjZtb1BZRUx3VW5oUVU5V1BnWkN4OElLbnFxRl9PN1M5Yk1EYUxrQW5hTG9BWjRjU01vY0Y2ZGhseDZjTGlhWnhqV1NYU3oyOUtUZ0xWVEY3Ynh6bDBqelpERXBvem1yTDIwQU0waXJ0U24wUjF1N2llNlZOVHRld19BWG9Qa25ETi1Rb3Nn0gGrAUFVX3lxTFB0RnBaSTFKZEJzZ0ltMGlhZEN1LVhSVFJMcUVHajFFbTczTnR3VFQ3Tl9QQjRGRTdqREJDeWV2U0QwSzdOYU5uMksxTjRaWDg0T2RiY2ZrQm1VcmN0NFcyUElobDlxN3I5UDBJRHRlRHpYRGFkVnNENVZBQTBZdzZUSFZCdkxtSno4UV9rVVJKU0NCcXRaZjdyal9MNEhOVmNrUHlXMWJ2bnljOA?oc=5",
+      "published": "2026-12-11T04:46:16Z"
     },
     {
       "title": "Microsoft Outlook Outage Cripples Email for 365 Users",
@@ -44,12 +50,6 @@
       "source": "GV Wire",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWFTNUpocjJQQkFRWVJUQ01fdmRQZDNGWGZxRXJnMllaUzFqWmNSMFZJWC0wT00yZ3lqX2dIUWdzS3c1V0lpQmVVLWR2WUFpWnZxZnk5cTJPZXhBdzVNNWtTdDRUUDk3ZmhzSENRVUEzNWFRQVhETHFLZVVEYm93NGYzQ3lVVnVVZkR0ZURGYWpuWHNYeFdOWFBDTQ?oc=5",
       "published": "2026-12-10T20:46:49Z"
-    },
-    {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-10T19:13:25Z"
     },
     {
       "title": "The first 15 minutes of a production outage: an incident response playbook for backend teams",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T14:17:41Z",
+    "fetched_at": "2026-12-11T15:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
