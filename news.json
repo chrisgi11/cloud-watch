@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T03:17:37Z",
+  "fetched_at": "2026-12-11T04:17:35Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -66,8 +66,8 @@
     {
       "title": "Apple Outage Explained: What Went Wrong and Which Services Were Affected?",
       "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTg5WVlwYkdKVWJaYXl0YkQ5cUhCZ3JUZE1TNXVGWU1Vajd3RHRsMWNEaFNvZ2p2bllqXzZCTnFTOW1nRy1sb3RuOTF0U3hVcWZFY2N1dU8tZXgzQ2xSQ0JNcDY3bllEVGVlOTM4RjdOSDN2LU1IODlBNWNmcXNNTi1NY3MzcjB4TndjZDE2NEtWUzZaYThVT1JNXzkwUkxVZlpVM1JjVHlzV0dKM0FLcjJyMmxsUmRsSHdVcXM1Yk03Z0txV2tfNGhRUVRFZHNDYk9RN3FfSGYwdkdaVVlwTWxWT0hMREs2ZEtvN183cDZ2T1lwTDFz?oc=5",
-      "published": "2026-12-10T10:36:41Z"
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTTFkX01XQjMwMHZfSUQ4Um41anNBdnJJTVEzc0ZLeHF2N1FDUkhGMDBibDBQSGJRdG5YdnpRLXNGNzIwWThsZndXeWxXYTBnUF9EME8xaTI2Szgwak5YSHJfZ0tqTlhNclFBR05JR3c5OVZLbDRhc1pDc3pwUzNUQllESms5eWQzS0lQZnVEemhfZ2VTaXJsSHBjZFZXOXFZeG9zTE14OUZPZFduZzNwTWU4VTFZMUZnd29POWJnNnV6WmlHTV9KMTAyTmtmNGp0NnNLM0Z0aWJ5VTVKSC1acDlZLW02Q3hobXFhanRzM2VvQlhtSDFXcQ?oc=5",
+      "published": "2026-12-10T11:36:41Z"
     },
     {
       "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T03:17:37Z",
+    "fetched_at": "2026-12-11T04:17:35Z",
     "items": [],
     "debug": {
       "bytes": 498,
