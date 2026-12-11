@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T04:39:39Z",
+  "fetched_at": "2026-12-11T05:17:45Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -70,6 +70,12 @@
       "published": "2026-12-10T11:36:41Z"
     },
     {
+      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
+      "published": "2026-12-10T09:52:03Z"
+    },
+    {
       "title": "Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands",
       "source": "VnExpress International",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGwtWWszbDN5ZWRLdndFamd6WjlCVjhfOU5GMHhlbE02aF8xNFJQMFV5RFF6NTVpQkZBN1ROYlJTYTczWkxRUGRSYU5va0xNS3dtVnRielNQZUgyVm80NXMwcFdhbldoVEp5Qjh4dXJkQW1mZVRVaXM4ZVU1SExza0VfT3diOVFleUJfQWNxUy16QlV5V1FXak4xMG12LVctMzVwMjg2OUM1MTZLX09iWjVDd3V3dXFOTS1ZcEpXaGJyREJnbmo5cUdndw?oc=5",
@@ -86,16 +92,10 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMmxzR2Jnc0JveDdaeDlzVEtxWmJkTG4xNDd4dEg4d29aS3RJQ09jM0hRaEgxR0pQTEg3ZTF5N0NEcmQzT3h4aTFnbFdsRF9ZWktQejZzNDJHVGUxYWZOQTJyYUx4aHRXeEl1X3hTMmJ5T1JHN0NsejJ4M3lyVWhTNUFWSEZRNnRfMXJoTDlLSk9OQVpKYWl3VnVvb29id25xY2NPbFV4c2xUUlQzb0o2UUpvNGxmTW9kTXFUb0pMMTdDNnB3blNXS0hWQQ?oc=5",
       "published": "2026-12-10T08:00:00Z"
-    },
-    {
-      "title": "Microsoft outage was the biggest in Asia Pacific in 2026",
-      "source": "CRN Asia",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUFwVGYtXzZNYm9vMEZFYjVhaUxUVnpkbm4tU1pPOXZaa3JMNzRXTlM4RjZOVEQ5ZXhwTHRiSUlzN0x1M0dqWnIzNFJwWTJPSnp0QzlvcGEwV3dnSE1EWjJEZlFSLUdBaTNuRGlkdWhJNU52NjRSeE85ci10c2JnVnhoUnNrcWVGTE5jQkZXdlJjcmViVzUxSHI5RE1VbmhJOXlTYWo1WQ?oc=5",
-      "published": "2026-12-10T07:48:30Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T04:39:39Z",
+    "fetched_at": "2026-12-11T05:17:45Z",
     "items": [],
     "debug": {
       "bytes": 498,
