@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T10:18:08Z",
+  "fetched_at": "2026-12-12T11:17:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -7,7 +7,7 @@
       "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
       "source": "NZ Herald",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlpkMDZPWXJIVkg4QkdPakhLelQtSXI4SmJLd0ItTE9BUkY5MzktbWNseXEtOHRuMmc2ZWpkS0Fqeml3T2VOQzVkRjZfdkVKS2R2bFYtUUZ0WFdtNVVRVFJkd3RKdnZMR0VNR19FT2doNlhoSkl3ODFseVN3b0NaZl84ZUY5cnZKS2I3dE1HV1lRdEFqRkxIZnRCak5RNkxJZXJNUFJSdEw4aEJlcnhQREprdm5Qa3ZMXzZYYjVXcUU4SFBFU3RITmExRkc5al9hYWdlRDdKZk95WF92Z3JlNkpVS19qWkQ3dE9pblVITlA0MkJiWFJxcmRhQ1RTSG55Vmc?oc=5",
-      "published": "2026-12-12T08:27:24Z"
+      "published": "2026-12-12T09:03:24Z"
     },
     {
       "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
@@ -40,6 +40,18 @@
       "published": "2026-12-11T21:04:00Z"
     },
     {
+      "title": "Global Microsoft outage affects campus technology",
+      "source": "The Exponent",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4d3JjSXRiYlExd3hhY3hWQTRaVjRQTnJISlkyaFhzeWo4MnNGam9QVkRvRERCdHlQVjJNQTdWbmlyMWREWDlsXzFiZHl0WkM4MXNIamxJckJHVFo0VmZPNF9tMVJJTEliMXdTT1FqMFhjYm1lcWxoMXF3cnNQdw?oc=5",
+      "published": "2026-12-11T20:52:30Z"
+    },
+    {
+      "title": "Equipment outage in Atlanta causes over 1,600 Delta flight delays",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWRfMUlqa2NON3pHbWVBT3NuRDBNajZQYklJRlBlNTdrT2J6cGpxWU5FODBmU29sSnJ5QlhpaVRJY3dpSFN6dEVCcVlVWTVkcWVfSU5XS1l2MWNfUXl0ckZObS11ckVhV0Rsb0ZGcXBHN0NmZ2MxbUxRNmlZRHNfbW9XYkJUZFpmaXMxbDBadWRFRnJHajNCc2hSSDZkaVnSAaQBQVVfeXFMTXVUSGQ5N2Q1MWRVdGRyLTdITHVfWlNtdzhWSWwzZ1dYVzJiTnJuRzlTOEY4MDNTM2p5MUlMcGZvZnVTU3FOV0RMTEpDcUFqbnVrbms5UXlwb2IzUEE4SXZJU0RQZEtjYUtnbGRUZjBjUkF5aS1yUXRBenZsR215WEJZWWZHRUI3NWdXZ1RqYmxEZEhGS3ZaZHQtTGdZUUtjSDdNczM?oc=5",
+      "published": "2026-12-11T19:47:28Z"
+    },
+    {
       "title": "Microsoft struggles to restore Outlook and 365 as global outage enters second day",
       "source": "Ynetnews",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wSHRhbW43QXd3SjNDSHFxWTJTVUZKZ1MyUWpNekRHdEFFZXlEcl9SSVA2Y1ZLVUFCS1JjV2hJcGV1d1M5WHVSXzhXaFc0T3pobGxHOVRmeVlod1JXVjk4OXlUcVZORDNlY2VkTg?oc=5",
@@ -50,6 +62,12 @@
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb2l4NFI0SDdhX2ZHY1hwWnJ3RE14WWY2UlUxVVByODQ4eVJoQkMzYzV3dWlYR3BIWnlCOFo0b2lRNkVGd1lIeml2X2dJaDVUMmdqYnFDSEFqZDNZVE1NN01rcFl5SEtLMWppcHR3V2Nad0xaZi1PZUF2TURBS21pZDc0R2V2SnZXMGdST0N2X2dScXFPZTFkZ1doXzktdjBYdjlFcjU1OXFzYlJZanVuMUwwQ1EtQXdWb1BHMU1PU0R4dw?oc=5",
       "published": "2026-12-11T18:32:00Z"
+    },
+    {
+      "title": "What to know about the Principal Financial Group outage barring customers from their 401(k) accounts",
+      "source": "Upper Michigan's Source",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMG9fREdHNG9jcmRIU1hWVGtqLXVmcWJRNWJRN2NCR254bmdQS19RLWctZGFrSDdqcHZkTXpLak1NbHI4ODUwbE5rNjV3emg0UWswLW5McU5xMUEtS2Y0N3FlN0JwQUIxSWtVVmxpQllqTjlVSUVxaHJyeUhzdmhSY1hTME1XOEd6QkpZRmplOHZpaEFZWFNhQ0xKd1U3eXZYemxOU0w3TV83SlV5VEV0a2QtOEM5OVBvOXUwaTJxVFl2Z2pscWVWTzcyNDNqNGpv0gHkAUFVX3lxTFB0bTExNjlZb0wzSVMzX1doeHA2LWozUDBYLUZ0YzEtblV2VG5Rb09LNnJkRUFjOHgzRzJVY2dXdkpmaVR0V2lhdFZwYld1UktXY2JTMEE0QWFQdEpRYlAtWXVaSlBHQ0JnZ2dMenlIazBPb1Uzd2U2bFBSUDlxX19qM01wWlRIQTd2cllFUjFVSWtITFFMdEJEZ0o3WkF3NFdmcWJyMWRkYUVDWUgwX01Wc0tqcjNxbmh1dUZaNHdyTlJHTm1rN3RkU3pxcnhWZXpaaXVERWwtdXUxMzdPUi1jSkNPYQ?oc=5",
+      "published": "2026-12-11T18:21:00Z"
     },
     {
       "title": "Risks of Depending on Big Tech",
@@ -74,28 +92,10 @@
       "source": "KSCJ 1360",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yZ3Uxb1FJRkdxMTZCOTNoOWY5bVg2U1ZFWmV3bkVhUm10akdObTlGSG16Wk9xbkl4MkdPdmRJWS1xazJVRDBWdDJHS0xYY1hpck5sUWtfSGhpRTZVRGdGOVdWUkQycnhNSXNWVFd4Q0VWYlVFWl82ek9iTQ?oc=5",
       "published": "2026-12-11T16:15:03Z"
-    },
-    {
-      "title": "Thermo International Highlights Five Equipment Checks to Help Avoid Outage Delays",
-      "source": "The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNTdfNl9mX2lDYTNWVDYzbTlBQnlkYnYzWlY1bXYyelp6Unl2c0RfY0dUcEZUZjd1cWl4Y2ROOVlFOE5WTkVRMzBmT0JFR19xbTFyZEZQZElDY3dadVVpVHFOMDVoTTdwcmZtc2RKVTZMTno3emZMMWlJa09NakVxclZqRk8wSXNCLUR3dDA5d1hYcVIzcnNqZDNoTEx5Rm1zMGthXzVzQW80YVp6Tm00UHNCQ21fR3hleloxcTRJV1BoVjRqQjloU2xPLUxDQmFlOGZoUkMtaGpJSDA?oc=5",
-      "published": "2026-12-11T15:54:29Z"
-    },
-    {
-      "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
-      "source": "CU Today",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5",
-      "published": "2026-12-11T15:43:57Z"
-    },
-    {
-      "title": "Microsoft Outlook Outage Today: Is Outlook Down in UK? Users Report Email Sending, Receiving, Login, Inbox Access and Calendar Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNckNKcTV0eTVQVTl1LUJuclRlektnSGEtSFBGOHZUYXpVd0h2X1Vkel9kbS1wNlJNUktBLUp3ZXlDcFZJRUhydzZVV2d3RllMZ2o4cExMV0VJcFgyQmY4UW9vQ3h5NklmSi0xRmV2TjEwZGlIay1MZzNVQnRlQnBhTlpick5LQ1ZBMnAyR3kybjEteXduUl81V1JMa1lpU01fWWRUZGo5TVk5Y3BYSUNkWVFfek9YeEt2R19vYnNoTXdmWFlUZDJyU2laRGc2WVk3VU94ZnZZTW5td2xveEY3Qm1UcVljeU9NakhZeWxnLWYzUmllU1pleUs3R25pdXJvNEdCU0xpc2R6VE05Mm9EY2doNzBwYk0ycWM3SDhHV1pWU0d6NDdZNmRUN3duWTlERnVB0gG4AkFVX3lxTFBUU1pENlptWFRYbUNBbmtMVEhVc3lhX2xNbnhuQk1iemlVMm5SQjNVNHZPVkJsWFB4NWRyZW5kQUgxekRZcEdTVl9aSVVUOXpxSzNzeUFiQVhYMUJIb2R0VFllaG9LMnZDeVhOZEd4cTd3MUN4R2lJSFVlWENCb040VnBHQ2NzMFpwZ2JSWWVITS1uckRpb3ZDMmtEcjkwX2NZdWw0cEtNbzkyZUZZUXlJUWFWdVFySkZmS0tkYzN4eHpFbDVHZHBselR1aF9RdmdiOE00NkNkRHZRUXF4RTFCRzhhRnpPYlVfUWRGVHdrbVhmR2lJTVBhSklRLWdRaFBDT2pyMXRuQTBIYjRGZ3FXNkNOd25SbENfbkdtY1VsM1J4LVVRZnRQXzUySHBZM1ZVcmN3WGtaMQ?oc=5",
-      "published": "2026-12-11T13:58:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T10:18:09Z",
+    "fetched_at": "2026-12-12T11:17:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
