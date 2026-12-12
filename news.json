@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-12T04:17:54Z",
+  "fetched_at": "2026-12-12T05:17:40Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
       "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
       "source": "PCMag Middle East",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVpjNnVKUUlrc2NOMkpIQWdXRVBEM0JxWVJnbXBRM0ZRY2RwQ29DYmQ0WUJHVGlpYkFqWW1McGtvbXd5Y0VqcjR5QTdxVkdHWE1IT3RZZTdYWEZDbHZlRkozYmN0TDBZS3hJRGhycWJINHB0ZnRVVzJnaUFYQXJodjg5WjV0TXJtQlExZmZsSnBFOF9wX0N4RU9jcmRfQy1tS1liVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2VUR2NNWEktNHZRVEdGME5jazkxRDFtRGxQbVk5OWx3Y3I3dG9qSFg4dmxTMlJkQTJndmpUUG9PRWF3OU1yb3VRVXlySkhacW02Yjk2LVk0SllZR296aEUxaFAtY1VBYm00SklTOTNXbkdwZ0lNbzkxSDRlaEFNTGZzMXl0YnV2RERiZkY3b0xySE14RkdLM2tWdUd3ZmVIWTJQYzJB?oc=5",
       "published": "2026-12-12T04:11:54Z"
     },
     {
@@ -70,12 +70,6 @@
       "published": "2026-12-11T13:58:02Z"
     },
     {
-      "title": "Ookla outage ranking: Microsoft tops 2026 as Nedbank lists",
-      "source": "DNE Africa",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1bzVhaS1fcXZjaWhVNW4zT2R2T2NmbVNqQlNILTZRbjIyb2llMnVQSTJIR3JXLXJFNS12TUxZZTFYWnpMMW41czJOaVFUSnhZd3FQN1ZrSVJYTHd6LXRsX01UTmNjdw?oc=5",
-      "published": "2026-12-11T11:48:00Z"
-    },
-    {
       "title": "Microsoft services back online after global outage",
       "source": "Ynetnews",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
@@ -92,10 +86,16 @@
       "source": "The Stute",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IaHJGMGdwdDJ2M0FYMjVZQ1ZfNTh2Y3hYeFlXQVRRN2x6Wkw5WHkweTRHS1FTTUZsNnBKT2RhbjBGekJTTlk4RnczRWlNUG15Z3ZuRWVyNm95TUhIYlJLMXQ3YnF3REQxdWdyOU1lUWVuM0U5ZTA4SQ?oc=5",
       "published": "2026-12-11T06:00:31Z"
+    },
+    {
+      "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
+      "source": "ET Telecom",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMi16VGozSnliVEtjVjVFRnJmSlp1SUpiVHp1OVFjTnd5V0ktSmFUbHNCNHk0d1pjVWF5Ym9xUEN5WmVsYW9oWTRvM3lVWUZKajBvcmpJbmVOUFZaazhGVmRWOTVwZlF3WUVudm1FVTI3VmtiekdLMmozX0c3ZGFFMzZjVUZSaGpBanFkRks3eEJreUJsV1FPNkdwdkgybTV0blhDbmdsNHV4TVhJUmRjRWZJaW1wczFYZDF0SXM2bnVZN1NVa3ZseVkyWlhSclNPQWo0aVYwajQ2ZkRURXdzOEZvaHh4T2JCbXpv0gHwAUFVX3lxTE1heXRuQlZReUJIeVBxWDJjbmw5R1lxTnQ5ZHc4VjU3dTFtdWFSaldUVjBVcU1JTkFDMzRYSnJFZGt0VkRKbjZSd3dwbUVXTW51Z2I0T3dNTHBqenJuTGVUcml3SHYyLVFKdEdjdzBnZmd3WEhmTl9CUFpObkdaOURFTi16UjlwdG5saFhTSm9pY1BJV2ZQdXdZX1BNWDFULUJYOWc0SWpzOXVPbkhKRS1JTkhyRkpPZWI2aEo5RmJhbDlXRHZuVVZfWTBtRDREVUhtWkl4Y3d4OG9pNmxHSi1nV2ZUeVF2NzB5cjJYRHd1OA?oc=5",
+      "published": "2026-12-11T05:43:58Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T04:17:54Z",
+    "fetched_at": "2026-12-12T05:17:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
