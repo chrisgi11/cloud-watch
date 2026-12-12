@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T23:17:56Z",
+  "fetched_at": "2026-12-12T00:17:48Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -40,10 +40,10 @@
       "published": "2026-12-11T13:58:02Z"
     },
     {
-      "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
-      "source": "NZ Herald",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlpkMDZPWXJIVkg4QkdPakhLelQtSXI4SmJLd0ItTE9BUkY5MzktbWNseXEtOHRuMmc2ZWpkS0Fqeml3T2VOQzVkRjZfdkVKS2R2bFYtUUZ0WFdtNVVRVFJkd3RKdnZMR0VNR19FT2doNlhoSkl3ODFseVN3b0NaZl84ZUY5cnZKS2I3dE1HV1lRdEFqRkxIZnRCak5RNkxJZXJNUFJSdEw4aEJlcnhQREprdm5Qa3ZMXzZYYjVXcUU4SFBFU3RITmExRkc5al9hYWdlRDdKZk95WF92Z3JlNkpVS19qWkQ3dE9pblVITlA0MkJiWFJxcmRhQ1RTSG55Vmc?oc=5",
-      "published": "2026-12-11T12:17:37Z"
+      "title": "Principal Financial\u2019s cyber outage freezes 401(k)s at American Express and McCormick",
+      "source": "Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUERYaHdUSkVHTHhncThxVThfS0FIQy1FWHJGM19wdmFscGFSR3NZUl8wLVpPV3B5NTJ2WC10ckQyOUpKV2gzWlVXWE1nYXhKZzhmbGIyODU4VEFodmYtekE5eHVMSXBkV3d1R3lDd1NOVk5CTUhkQmIxUkJXTjQ3YzluVWlLMkU?oc=5",
+      "published": "2026-12-11T12:41:54Z"
     },
     {
       "title": "Microsoft services back online after global outage",
@@ -58,6 +58,12 @@
       "published": "2026-12-11T08:27:29Z"
     },
     {
+      "title": "Key facts: Microsoft Risks; The New York Times Sues Microsoft, OpenAI",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnQzVlVMcjRkQWJJd2dzcUZ3YV8wdU5XU0JsVWt4UG80ZXRoTFN4QVNYYjhOSXVDMWt5VDVMVEF0MW13Wm80RWRvWjVZODFCWVBZZ1J2SGREaUJPNE5seGdkTkdpdmFJYXI3NzlaeTVZTUVCdTRQMEZlY1liT3lqYnZvbFZWcUkzcDB4MmtMQ2ZyTUlzVFh4enhoZVpuRnZCbVdvN1ZFZmdCM0JyWXVuVHo1d3N0YXUwMTRsM0IxNm9hMDhIX2xR?oc=5",
+      "published": "2026-12-11T08:00:00Z"
+    },
+    {
       "title": "The five days of outages in November",
       "source": "The Stute",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IaHJGMGdwdDJ2M0FYMjVZQ1ZfNTh2Y3hYeFlXQVRRN2x6Wkw5WHkweTRHS1FTTUZsNnBKT2RhbjBGekJTTlk4RnczRWlNUG15Z3ZuRWVyNm95TUhIYlJLMXQ3YnF3REQxdWdyOU1lUWVuM0U5ZTA4SQ?oc=5",
@@ -70,6 +76,12 @@
       "published": "2026-12-11T05:43:58Z"
     },
     {
+      "title": "US retirement savings face access crisis as Principal Financial outage enters Day 9, shares tank 13%",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTVVHNjZRR1QtVFYwNVpaSVk1TGFrcFo3ZHpvaFZnamZ0RkhURUtGQU55M3VWaTF5cWtHOXg2Q2FpVEVoV1VwSjEtX1d2SklZckphQ2RJaXBLdklfWjZETC15Tm5KY3gwNVRGbVpvRGQxc1k1cFlVWlVxNktvS3pHcFFBbHI4QUZ0eE9ubkRoc01kbzJ4bDB2a2hJaVg2ZG9xcUxlM01Hd25VRWFRQmtBTDBBQmI1dkEtZTE0WmFhRzJpMTZwSzI2bjlscVQtcWt2ZHFGTjZ2UFR4cW1JSkdxbXhodFJhd3BCMjM4NlNkVlbSAfABQVVfeXFMTk1VRzY2UUdULVRWMDVaWklZNUxha3BaN2R6b2hWZ2pmdEZIVEVLRkFOeTN1VmkxeXFrRzl4NkNhaVRFaFdVcEoxLV9XdkpJWXJKYUNkSWlwS3ZJX1o2REwteU5uSmN4MDVURm1ab0RkMXNZNXBZVVpVcTZLb0t6R3BRQWxyOEFGdHhPbm5EaHNNZG8yeGwwdmtoSWlYNmRvcXFMZTNNR3duVUVhUUJrQUwwQUJiNXZBLWUxNFphYUcyaTE2cEsyNm45bHFULXFrdmRxRk42dlBUeHFtSUpHcW14aHRSYXdwQjIzODZTZFZW?oc=5",
+      "published": "2026-12-11T05:24:08Z"
+    },
+    {
       "title": "Tshwane taps run dry after power failure at Roodeplaat water treatment plant",
       "source": "eNCA",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2ZwQ2ZORGFBX3Y1SDVVdlpYUm9sVzdoVUUxSnhwaWt6LVVTQ3Y5cE92V3djNFNTQms0QkZ2RDQ4cXotR0V2dEFtc2dZUVd0d3Y2U3pzLWlreV9oOXZDV05tMVNvX1BNaU9qcWJmcS1XS3ctWDV5WG8xREFpOVAxdHctN1RnQ0RCVlItbkZuVXV3X2c4bElNRmtBVVhHbUlMb0U1dDhvQ0xHbjBJY1pwWA?oc=5",
@@ -80,22 +92,10 @@
       "source": "Mathrubhumi English",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDhVZUlxRkpBZGl4S2JHSUtNaVB5Y1VqSjZtb1BZRUx3VW5oUVU5V1BnWkN4OElLbnFxRl9PN1M5Yk1EYUxrQW5hTG9BWjRjU01vY0Y2ZGhseDZjTGlhWnhqV1NYU3oyOUtUZ0xWVEY3Ynh6bDBqelpERXBvem1yTDIwQU0waXJ0U24wUjF1N2llNlZOVHRld19BWG9Qa25ETi1Rb3Nn0gGrAUFVX3lxTFB0RnBaSTFKZEJzZ0ltMGlhZEN1LVhSVFJMcUVHajFFbTczTnR3VFQ3Tl9QQjRGRTdqREJDeWV2U0QwSzdOYU5uMksxTjRaWDg0T2RiY2ZrQm1VcmN0NFcyUElobDlxN3I5UDBJRHRlRHpYRGFkVnNENVZBQTBZdzZUSFZCdkxtSno4UV9rVVJKU0NCcXRaZjdyal9MNEhOVmNrUHlXMWJ2bnljOA?oc=5",
       "published": "2026-12-11T04:46:16Z"
-    },
-    {
-      "title": "Microsoft Outlook Outage Cripples Email for 365 Users",
-      "source": "The Tech Buzz",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDR4QUVsZDlqbU1VdDE5LWl6MndMTEhla2Z0Q1FNblM0X3p0VE95dGZKT0s0VHRNNTNKZVVNSlltc05hOEQyZDBsazdiejd3YjU5TFVKMUdHcEIxbk1qdlhaREUxeS12SzFIV2dlMU43Q2lzM2dlbXVKRW9rX3AxYnA1NXoyZnJYYWcxVzlVOA?oc=5",
-      "published": "2026-12-10T23:46:57Z"
-    },
-    {
-      "title": "Their CEO Was \u2018Worried\u2019 About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Internet Services",
-      "source": "Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkJqSmlvRk16Ujl1bi1zanJJWVBJbXVTWi1FSnJMb3RMQ20tLWx2b3hfNFpyMVcxMEdzSDJ2bnVLTlNaanVFenZYOTJfcktZSU80UmNRZW1FRkdCeTU4VzQ0SHpfLVdqWi1oS3VlMDVja3Jfb092T2FIcFBMckdfbGxpUEtfTmZsWnpEOVp6ajczb3l2SFRlTFZZRQ?oc=5",
-      "published": "2026-12-10T23:00:07Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-11T23:17:56Z",
+    "fetched_at": "2026-12-12T00:17:48Z",
     "items": [],
     "debug": {
       "bytes": 498,
