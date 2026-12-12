@@ -42,5 +42,16 @@
   "incident": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
   "url": "https://statusgator.com/services/microsoft-teams",
   "sent": true
+ },
+ {
+  "t": "2026-12-12T03:00:35+00:00",
+  "id": "teams",
+  "name": "Microsoft Teams",
+  "from": "up",
+  "to": "warn",
+  "text": "Possible Microsoft Teams outage",
+  "incident": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
+  "url": "https://statusgator.com/services/microsoft-teams",
+  "sent": true
  }
 ]
