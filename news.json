@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T11:17:49Z",
+  "fetched_at": "2026-12-12T11:26:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -71,8 +71,8 @@
     },
     {
       "title": "Risks of Depending on Big Tech",
-      "source": "www.daily-sun.com",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80RXB0LVR0U1NiUF9Xc1NoRkVsbEF3T2xDa09OY1c2Nk1YUWlpU2FjWDd2bEFpTTRieG5DMldjQmtyWFVGVE5tU0pWX1FoUS1taTFJd2N6OGU5dS1wQ3VEY1hR?oc=5",
+      "source": "Daily Sun",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xUmJoOTZ3Q0JPdFBQZzJyYWUtS3lOTElYMEVYZjg0UGpfM3czY3RwWnl6UEh4ZVFoWjUyeVlVeGt2RjkxNzd2U3RDSjlVTVNRcUk2Nw?oc=5",
       "published": "2026-12-11T18:00:00Z"
     },
     {
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T11:17:49Z",
+    "fetched_at": "2026-12-12T11:26:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
