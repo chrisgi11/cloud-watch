@@ -53,5 +53,16 @@
   "incident": "Users may intermittently be unable to retrieve presence information through Microsoft Graph APIs",
   "url": "https://statusgator.com/services/microsoft-teams",
   "sent": true
+ },
+ {
+  "t": "2026-12-12T08:17:56+00:00",
+  "id": "exchange",
+  "name": "Exchange Online",
+  "from": "up",
+  "to": "warn",
+  "text": "Minor Exchange Online outage",
+  "incident": "",
+  "url": "https://statusgator.com/services/exchange-online",
+  "sent": true
  }
 ]
