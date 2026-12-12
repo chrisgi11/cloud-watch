@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T20:17:45Z",
+  "fetched_at": "2026-12-12T21:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -7,7 +7,13 @@
       "title": "Microsoft 365's weekend outage is resolved now",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
-      "published": "2026-12-12T19:20:41Z"
+      "published": "2026-12-12T20:41:11Z"
+    },
+    {
+      "title": "What caused the HotSchedules outage? No cause given, but it follows days of emergency Microsoft patching",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQklBc0JFcGdfSW5qeWJpamxpWllhSEtqSmdlQWRYVjhXRmxVajB3bG9HbW04QTBPV1BZSkdaRnJuNkNDV24zdmtEc3pVN2gyMndMS19URERJUUFZai0ybzRndzZTREtRTTV5TlNnU1JSMmtIc1RoRXNRTzVuVTlmb1cteHo5UkxhV3ZudzZsZXh2bUhJQWdrakE0QnU3VjJ2dUxLQlpzV0l3N1QzVmFJVkdmQ3A?oc=5",
+      "published": "2026-12-12T19:31:07Z"
     },
     {
       "title": "Microsoft (MSFT) Probes Microsoft 365 Sign-In Outage as Desktop Users Lose Access",
@@ -64,7 +70,7 @@
       "published": "2026-12-12T16:37:00Z"
     },
     {
-      "title": "Microsoft says it is investigating sign-in errors affecting some Microsoft 365 users",
+      "title": "Microsoft says it is investigating sign-in errors affecting some Microsoft 365 users: Updated",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMnE0dElOUFRFcUtTeWV6RkRXVkhsR2tLd0tLVXEzLU9LZUVWZkRfcllRSTN6TWFKS1JFM2Zza3N4V2VFN3BJTnpiSkFqNFRHZldYVWZxOUlRUWJyNFlKUlBHSnpUT1Azd0FTUDRVc25GMUlyT2xGV1NvUi1rNi1nTTRRQnlnRlV2c2p5c0I3OG51VXFyaGtodGZKSm8xWlF4dkpDU0NMbjR2bzNLVUE0dTVtd2RKNWhsSW9Td3ItTUtvREZjbFJBOXFYVUc2NWJLYTJybFVOZzRmdy1pT2k1SzVXQjM5dUhJY2VEd3RhMHBrblZhVi1iS0VMQdIBgAJBVV95cUxNT3B0ZTBOWjlnOXVLbUZ4emMxUUxPTk5YYTVLdGxTdll0MGRtVFdIUUZBeFlkQWlmWUd4NE55UGpvT2d3RjB0Y0tYMTNEbnpKVUFQdGQ3NWlaNUJHRUdWTlp4R2VSanQyMHpDSUNjdk8zLW13dWtETk9SYVBGVjFuMV9hb0Q1MV8wMUdZOGpfWHhFN2pLdzZualBBZFZtWHRkUS1IYUN0ZWFVRUUwZzNUTVEyZmZKM1V2SXFIanl3VEJpM2xkSXpVNkppWk5mZ01MYnNRS0RiQWxoUHdLLW9UbE9yaUlONmJSeVJIZThaQTRuUWFIV3FzTnIxM2ZXMzBK?oc=5",
       "published": "2026-12-12T16:30:00Z"
@@ -86,16 +92,10 @@
       "source": "The Straits Times",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01qQ1BVWDJkZnF0S0ltUjRUNldrQTN4aEVLeEwxY1BtWXpVVDliMmw2YWFRbjd6Y0hhM3lzOTNzbW9Rb0ZjVXctaHVCcV9VNVNUQ25WeEdMRzdtT0l2WEh0dG02YVR0UURVWURHbmJRU1d1UFhzQk9YMXZVUzVCbS01SUhHbUJCeElQeEFmRHdkUEdYNDlZczdtUGpodUhVRUZKeFVIS3Rhb0Jq?oc=5",
       "published": "2026-12-12T13:35:00Z"
-    },
-    {
-      "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
-      "source": "NZ Herald",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlpkMDZPWXJIVkg4QkdPakhLelQtSXI4SmJLd0ItTE9BUkY5MzktbWNseXEtOHRuMmc2ZWpkS0Fqeml3T2VOQzVkRjZfdkVKS2R2bFYtUUZ0WFdtNVVRVFJkd3RKdnZMR0VNR19FT2doNlhoSkl3ODFseVN3b0NaZl84ZUY5cnZKS2I3dE1HV1lRdEFqRkxIZnRCak5RNkxJZXJNUFJSdEw4aEJlcnhQREprdm5Qa3ZMXzZYYjVXcUU4SFBFU3RITmExRkc5al9hYWdlRDdKZk95WF92Z3JlNkpVS19qWkQ3dE9pblVITlA0MkJiWFJxcmRhQ1RTSG55Vmc?oc=5",
-      "published": "2026-12-12T09:03:24Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T20:17:45Z",
+    "fetched_at": "2026-12-12T21:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
