@@ -64,5 +64,16 @@
   "incident": "",
   "url": "https://statusgator.com/services/exchange-online",
   "sent": true
+ },
+ {
+  "t": "2026-12-12T12:18:00+00:00",
+  "id": "m365-apps",
+  "name": "Microsoft 365 apps",
+  "from": "up",
+  "to": "warn",
+  "text": "Possible Microsoft 365 apps outage",
+  "incident": "",
+  "url": "https://statusgator.com/services/microsoft-365-apps",
+  "sent": true
  }
 ]
