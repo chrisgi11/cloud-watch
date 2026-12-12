@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T18:17:40Z",
+  "fetched_at": "2026-12-12T19:17:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,12 +14,6 @@
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzF5TVlGd0RhQXJ3VnV0SkNpTERueTAyNUh2TFRmd2pIbnNlQXp2a2VkRFlrVXBlOHhlMGNnMEE5NHVZaHdJbHRTdk9zc3pqSVg5NEZ0eDVoVFZ1WVZlWHBUS0VKRWpkRUpQR3ZvX1U4NWFSanFvdFJjSGtNV0ZDVk1Md2w1bFprWjgyZjl3YlZOdzQ?oc=5",
       "published": "2026-12-12T17:37:38Z"
-    },
-    {
-      "title": "High Wind Watch Issued for Parts of Massachusetts and Rhode Island",
-      "source": "cedarnews.net",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZjhnenB0YUF5RTVKZ0x1cE5JS3JmTXR1d3FlVExuUFZwOE1GanZnaFRwd1FUaVUyUlFmZzNMYm8tRWY0enRBZmNfUHByQlJSbm9xdl84VVR4aXdzTnltVXVvdFYxdWl1X3dKM2t3QVJoRy1VSFlqb09OZl9EdXd5c2pQWlRlTTJtTkxr?oc=5",
-      "published": "2026-12-12T17:23:48Z"
     },
     {
       "title": "Microsoft Investigates Microsoft 365 Outage Affecting Desktop Users",
@@ -67,7 +61,7 @@
       "title": "Microsoft 365 is down again for some users",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
-      "published": "2026-12-12T16:16:53Z"
+      "published": "2026-12-12T16:26:02Z"
     },
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Inbox Loading, Account Login, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
@@ -92,10 +86,16 @@
       "source": "NZ Herald",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlpkMDZPWXJIVkg4QkdPakhLelQtSXI4SmJLd0ItTE9BUkY5MzktbWNseXEtOHRuMmc2ZWpkS0Fqeml3T2VOQzVkRjZfdkVKS2R2bFYtUUZ0WFdtNVVRVFJkd3RKdnZMR0VNR19FT2doNlhoSkl3ODFseVN3b0NaZl84ZUY5cnZKS2I3dE1HV1lRdEFqRkxIZnRCak5RNkxJZXJNUFJSdEw4aEJlcnhQREprdm5Qa3ZMXzZYYjVXcUU4SFBFU3RITmExRkc5al9hYWdlRDdKZk95WF92Z3JlNkpVS19qWkQ3dE9pblVITlA0MkJiWFJxcmRhQ1RTSG55Vmc?oc=5",
       "published": "2026-12-12T09:03:24Z"
+    },
+    {
+      "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
+      "source": "PCMag Middle East",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2VUR2NNWEktNHZRVEdGME5jazkxRDFtRGxQbVk5OWx3Y3I3dG9qSFg4dmxTMlJkQTJndmpUUG9PRWF3OU1yb3VRVXlySkhacW02Yjk2LVk0SllZR296aEUxaFAtY1VBYm00SklTOTNXbkdwZ0lNbzkxSDRlaEFNTGZzMXl0YnV2RERiZkY3b0xySE14RkdLM2tWdUd3ZmVIWTJQYzJB?oc=5",
+      "published": "2026-12-12T04:11:54Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T18:17:40Z",
+    "fetched_at": "2026-12-12T19:17:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
