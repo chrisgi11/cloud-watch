@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T00:17:48Z",
+  "fetched_at": "2026-12-12T01:17:41Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "The Des Moines Register",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVTczRnozUFFFckxmTzJiUGQ0Z04zWXF2Sk51VmdLTC1NdEtRRmR1MmR5ekRVV1B2TzMzU1hTS2JmdVlvLW94c1VySmFqNVhtRU5WbXUzaTJEZjZMNkJLd185YTVvUDZRaHpyZnI1X2t2TTNiQUhYNklPRkNRYnJTeTJ5YmNhNFZlVjZXLUVLOGk1U2k0d3F2NU95Z0YzLXFMU1FkaUtRbTNHVjN3cVRDYVdDb3QtazlPekFkT0hDMm96ZS12OUN5Zm5FME9nTTRDMGtxVHlMeVdWbkd3eXQwVQ?oc=5",
       "published": "2026-12-11T21:04:00Z"
+    },
+    {
+      "title": "Microsoft 365, Outlook down for thousands of US users, Downdetector shows",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb2l4NFI0SDdhX2ZHY1hwWnJ3RE14WWY2UlUxVVByODQ4eVJoQkMzYzV3dWlYR3BIWnlCOFo0b2lRNkVGd1lIeml2X2dJaDVUMmdqYnFDSEFqZDNZVE1NN01rcFl5SEtLMWppcHR3V2Nad0xaZi1PZUF2TURBS21pZDc0R2V2SnZXMGdST0N2X2dScXFPZTFkZ1doXzktdjBYdjlFcjU1OXFzYlJZanVuMUwwQ1EtQXdWb1BHMU1PU0R4dw?oc=5",
+      "published": "2026-12-11T18:32:00Z"
     },
     {
       "title": "Costco CEO says panic buying wave drives sales higher",
@@ -36,8 +42,8 @@
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in UK? Users Report Email Sending, Receiving, Login, Inbox Access and Calendar Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNckNKcTV0eTVQVTl1LUJuclRlektnSGEtSFBGOHZUYXpVd0h2X1Vkel9kbS1wNlJNUktBLUp3ZXlDcFZJRUhydzZVV2d3RllMZ2o4cExMV0VJcFgyQmY4UW9vQ3h5NklmSi0xRmV2TjEwZGlIay1MZzNVQnRlQnBhTlpick5LQ1ZBMnAyR3kybjEteXduUl81V1JMa1lpU01fWWRUZGo5TVk5Y3BYSUNkWVFfek9YeEt2R19vYnNoTXdmWFlUZDJyU2laRGc2WVk3VU94ZnZZTW5td2xveEY3Qm1UcVljeU9NakhZeWxnLWYzUmllU1pleUs3R25pdXJvNEdCU0xpc2R6VE05Mm9EY2doNzBwYk0ycWM3SDhHV1pWU0d6NDdZNmRUN3duWTlERnVB0gG4AkFVX3lxTFBUU1pENlptWFRYbUNBbmtMVEhVc3lhX2xNbnhuQk1iemlVMm5SQjNVNHZPVkJsWFB4NWRyZW5kQUgxekRZcEdTVl9aSVVUOXpxSzNzeUFiQVhYMUJIb2R0VFllaG9LMnZDeVhOZEd4cTd3MUN4R2lJSFVlWENCb040VnBHQ2NzMFpwZ2JSWWVITS1uckRpb3ZDMmtEcjkwX2NZdWw0cEtNbzkyZUZZUXlJUWFWdVFySkZmS0tkYzN4eHpFbDVHZHBselR1aF9RdmdiOE00NkNkRHZRUXF4RTFCRzhhRnpPYlVfUWRGVHdrbVhmR2lJTVBhSklRLWdRaFBDT2pyMXRuQTBIYjRGZ3FXNkNOd25SbENfbkdtY1VsM1J4LVVRZnRQXzUySHBZM1ZVcmN3WGtaMQ?oc=5",
-      "published": "2026-12-11T13:58:02Z"
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVFNaRDZabVhUWG1DQW5rTFRIVXN5YV9sTW54bkJNYnppVTJuUkIzVTR2T1ZCbFhQeDVkcmVuZEFIMXpEWXBHU1ZfWklVVDl6cUszc3lBYkFYWDFCSG9kdFRZZWhvSzJ2Q3lYTmRHeHE3dzFDeEdpSUhVZVhDQm9ONFZwR0NjczBacGdiUlllSE0tbnJEaW92QzJrRHI5MF9jWXVsNHBLTW85MmVGWVF5SVFhVnVRckpGZktLZGMzeHh6RWw1R2RwbHpUdWhfUXZnYjhNNDZDZER2UVFxeEUxQkc4YUZ6T2JVX1FkRlR3a21YZkdpSU1QYUpJUS1nUWhQQ09qcjF0bkEwSGI0RmdxVzZDTnduUmxDX25HbWNVbDNSeC1VUWZ0UF81MkhwWTNWVXJjd1hrWjHSAbgCQVVfeXFMUFRTWkQ2Wm1YVFhtQ0Fua0xUSFVzeWFfbE1ueG5CTWJ6aVUyblJCM1U0dk9WQmxYUHg1ZHJlbmRBSDF6RFlwR1NWX1pJVVQ5enFLM3N5QWJBWFgxQkhvZHRUWWVob0sydkN5WE5kR3hxN3cxQ3hHaUlIVWVYQ0JvTjRWcEdDY3MwWnBnYlJZZUhNLW5yRGlvdkMya0RyOTBfY1l1bDRwS01vOTJlRllReUlRYVZ1UXJKRmZLS2RjM3h4ekVsNUdkcGx6VHVoX1F2Z2I4TTQ2Q2REdlFRcXhFMUJHOGFGek9iVV9RZEZUd2ttWGZHaUlNUGFKSVEtZ1FoUENPanIxdG5BMEhiNEZncVc2Q053blJsQ19uR21jVWwzUngtVVFmdFBfNTJIcFkzVlVyY3dYa1ox?oc=5",
+      "published": "2026-12-11T14:44:00Z"
     },
     {
       "title": "Principal Financial\u2019s cyber outage freezes 401(k)s at American Express and McCormick",
@@ -86,16 +92,10 @@
       "source": "eNCA",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2ZwQ2ZORGFBX3Y1SDVVdlpYUm9sVzdoVUUxSnhwaWt6LVVTQ3Y5cE92V3djNFNTQms0QkZ2RDQ4cXotR0V2dEFtc2dZUVd0d3Y2U3pzLWlreV9oOXZDV05tMVNvX1BNaU9qcWJmcS1XS3ctWDV5WG8xREFpOVAxdHctN1RnQ0RCVlItbkZuVXV3X2c4bElNRmtBVVhHbUlMb0U1dDhvQ0xHbjBJY1pwWA?oc=5",
       "published": "2026-12-11T05:21:37Z"
-    },
-    {
-      "title": "\u20181,000 per cent all in\u2019: Microsoft Copilot chief's message amid voluntary buyout offer",
-      "source": "Mathrubhumi English",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDhVZUlxRkpBZGl4S2JHSUtNaVB5Y1VqSjZtb1BZRUx3VW5oUVU5V1BnWkN4OElLbnFxRl9PN1M5Yk1EYUxrQW5hTG9BWjRjU01vY0Y2ZGhseDZjTGlhWnhqV1NYU3oyOUtUZ0xWVEY3Ynh6bDBqelpERXBvem1yTDIwQU0waXJ0U24wUjF1N2llNlZOVHRld19BWG9Qa25ETi1Rb3Nn0gGrAUFVX3lxTFB0RnBaSTFKZEJzZ0ltMGlhZEN1LVhSVFJMcUVHajFFbTczTnR3VFQ3Tl9QQjRGRTdqREJDeWV2U0QwSzdOYU5uMksxTjRaWDg0T2RiY2ZrQm1VcmN0NFcyUElobDlxN3I5UDBJRHRlRHpYRGFkVnNENVZBQTBZdzZUSFZCdkxtSno4UV9rVVJKU0NCcXRaZjdyal9MNEhOVmNrUHlXMWJ2bnljOA?oc=5",
-      "published": "2026-12-11T04:46:16Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T00:17:48Z",
+    "fetched_at": "2026-12-12T01:17:41Z",
     "items": [],
     "debug": {
       "bytes": 498,
