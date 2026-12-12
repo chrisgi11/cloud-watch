@@ -1,8 +1,50 @@
 {
-  "fetched_at": "2026-12-12T16:18:05Z",
+  "fetched_at": "2026-12-12T17:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft 365 outage hits desktop clients, company says",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUQxOGhyTVlnRFBHblNZeHZic0VQUEF6R1R1cnZiRU9NbWRFWmxWenZsLUdUMXJ3bFZReTRVSFNrTkIzRUxzSnh0QU1yaUEzSllMSEpzN0RzdldUbGRMazFjd2FWd2drTTBqZ21ORmNQMERiQ3hOU1ZlMzNxVEY1bEhVNGQ1MlFwT3o1SzdES3RmcXBhWFlLQlpib1pKV1FlczFhdjZ0MDN5SmhmSkt2Nk5Bb3RTSF9Y?oc=5",
+      "published": "2026-12-12T17:01:42Z"
+    },
+    {
+      "title": "Microsoft 365 users face sign-in errors as company investigates service disruption",
+      "source": "People Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDFkWEQ4QUZtb2F0Y3lsRjNiZm81U0lUaEpsY2oyTE9WVUcxcWp4WVd4elpWbmtydmN5SFZVXzFzb0dIMlhpTDJTczMwSGFLajdBUDVpVk1GOUlDOEM0THh0YXoxVDlIb2V2bGFtSmlSYUFSTjI2MFFmTF9rZGp1VE5oNWF1M3U1LWYwNGcwUkRwa2l4ZV9PbWExUVJyb241RGF0eE85QWdsLS1JMmZKY21tX2xiUQ?oc=5",
+      "published": "2026-12-12T16:55:02Z"
+    },
+    {
+      "title": "Can't Sign In To Outlook Or Word? Microsoft Confirms It's Investigating 365 Sign-In Errors",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUxvcEhhdVRxVmJCcERMZ1hlYkxNWURwbERFSm5oNVVLeDNJdVRaa2R2ZXNyTTgzT1hXdjI5c1dQQXZXczJxaVpFMzRWZ1Iwa3MxYXo1bE01V29nTTJhTFhfTUk0U2FDX19TcTdNNDdzWW5aSXdNTFpnUEc3Nm1UXzVTWDFyVXBJZFBHd3RTRVIteXZPVGZDYVVwZlNyVDJiMmZ2WkRvV2g4NHMzZW5RbmZ2STdpc0ducGRmQ2dxa01UdUlzTzF0ajlnYWlySWs?oc=5",
+      "published": "2026-12-12T16:51:50Z"
+    },
+    {
+      "title": "Microsoft confirms Outlook and Microsoft 365 sign-in problems today",
+      "source": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0xkN0pqRUZuUmdyd1dTN0toa2ZLOVFLNS1fV1h0VzhsTXl0b183MUItVVNTVklMMkFuM3YzSVNFbTVtaWxuVnEzWUJpdnZ3eHNoTUY5dW41WHI0Vzh2cUFaX196QkNiR2pmUjlhYUVjQ2dyeWZCS283cFNjbXZ6Nl9IZ0lYZnAyZ2ZLeEp5SUZmbFd6R0ZRWmVtc2hrRGx4UTZnQ2I3N0wxUXZRWmprd1ljSUg?oc=5",
+      "published": "2026-12-12T16:45:30Z"
+    },
+    {
+      "title": "Microsoft says it is investigating sign-in errors affecting some Microsoft 365 users",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMnE0dElOUFRFcUtTeWV6RkRXVkhsR2tLd0tLVXEzLU9LZUVWZkRfcllRSTN6TWFKS1JFM2Zza3N4V2VFN3BJTnpiSkFqNFRHZldYVWZxOUlRUWJyNFlKUlBHSnpUT1Azd0FTUDRVc25GMUlyT2xGV1NvUi1rNi1nTTRRQnlnRlV2c2p5c0I3OG51VXFyaGtodGZKSm8xWlF4dkpDU0NMbjR2bzNLVUE0dTVtd2RKNWhsSW9Td3ItTUtvREZjbFJBOXFYVUc2NWJLYTJybFVOZzRmdy1pT2k1SzVXQjM5dUhJY2VEd3RhMHBrblZhVi1iS0VMQdIBgAJBVV95cUxNT3B0ZTBOWjlnOXVLbUZ4emMxUUxPTk5YYTVLdGxTdll0MGRtVFdIUUZBeFlkQWlmWUd4NE55UGpvT2d3RjB0Y0tYMTNEbnpKVUFQdGQ3NWlaNUJHRUdWTlp4R2VSanQyMHpDSUNjdk8zLW13dWtETk9SYVBGVjFuMV9hb0Q1MV8wMUdZOGpfWHhFN2pLdzZualBBZFZtWHRkUS1IYUN0ZWFVRUUwZzNUTVEyZmZKM1V2SXFIanl3VEJpM2xkSXpVNkppWk5mZ01MYnNRS0RiQWxoUHdLLW9UbE9yaUlONmJSeVJIZThaQTRuUWFIV3FzTnIxM2ZXMzBK?oc=5",
+      "published": "2026-12-12T16:30:00Z"
+    },
+    {
+      "title": "Microsoft 365 is down again for some users",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
+      "published": "2026-12-12T16:16:53Z"
+    },
+    {
+      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Inbox Loading, Account Login, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ub9IBzwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ubw?oc=5",
+      "published": "2026-12-12T15:57:27Z"
+    },
     {
       "title": "Yearender 2026: Microsoft, YouTube, Meta, And Other Biggest Tech Outages Of The Year",
       "source": "ETV Bharat",
@@ -12,14 +54,8 @@
     {
       "title": "Amazon cloud suffers outage after \u2018objects\u2019 hit UAE data centre",
       "source": "The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01qQ1BVWDJkZnF0S0ltUjRUNldrQTN4aEVLeEwxY1BtWXpVVDliMmw2YWFRbjd6Y0hhM3lzOTNzbW9Rb0ZjVXctaHVCcV9VNVNUQ25WeEdMRzdtT0l2WEh0dG02YVR0UURVWURHbmJRU1d1UFhzQk9YMXZVUzVCbS01SUhHbUJCeElQeEFmRHdkUEdYNDlZczdtUGpodUhVRUZKeFVIS3Rhb0Jq?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYThDQThraTM1VUU0cjZlZmlfWmNTVWdtTkRleEstRGhRb1NJZ1hDS0VRTTdJajBkZGhLQlIyRGNQSVA2N3haYVRiZzZUTllPOUNnM2lnR2ZPRkc5SUl5YnZZVDdJTU1iOG9lX3ZJeWpCYUZXNVZVWEZsbHpMT00xazNwZFdNVlB0d180elNpYWZ2akV5R0NLclRFZVFJcHRhZmVlYkJSS0FwWkFyeXVUb3hjQmlZdlRTb3FkaHV5MXNZbTZIS3RSMzNPOA?oc=5",
       "published": "2026-12-12T13:35:00Z"
-    },
-    {
-      "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It\u2019s a Buying Opportunity",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdkdaSjBCOEFLLVNOSGs3M0FEem5RSVFkWTNnUWx4b2FEVDhpNDhSS1RFR2tWNmF4a0xuMUc5YTcxd1doMHJ6UXUtRzh3UUpXbTJhRWFfWDhua2VLTHdhMm1WRWZPazZoNERtX1dQZnp5eVBpdkd0N1d3dW5WLWpmZHVLaGJhNDFIMXl4Q1hrckdkTUV2bklEdUVsVVZCSTVpcC1vZktqLTdaUEdQN0JxV2lLOTZzV2Q3MDE4Tm5GZjhrY1o3eWUxdENhOW1jZ19LYzdSNndWTnFwZW1YT3pNLXhXUHNhTU9pUVRFQnlTemZUMjQ5UW5NUnNfcC0?oc=5",
-      "published": "2026-12-12T12:24:50Z"
     },
     {
       "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
@@ -56,46 +92,10 @@
       "source": "The Des Moines Register",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVTczRnozUFFFckxmTzJiUGQ0Z04zWXF2Sk51VmdLTC1NdEtRRmR1MmR5ekRVV1B2TzMzU1hTS2JmdVlvLW94c1VySmFqNVhtRU5WbXUzaTJEZjZMNkJLd185YTVvUDZRaHpyZnI1X2t2TTNiQUhYNklPRkNRYnJTeTJ5YmNhNFZlVjZXLUVLOGk1U2k0d3F2NU95Z0YzLXFMU1FkaUtRbTNHVjN3cVRDYVdDb3QtazlPekFkT0hDMm96ZS12OUN5Zm5FME9nTTRDMGtxVHlMeVdWbkd3eXQwVQ?oc=5",
       "published": "2026-12-11T21:04:00Z"
-    },
-    {
-      "title": "Global Microsoft outage affects campus technology",
-      "source": "The Exponent",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4d3JjSXRiYlExd3hhY3hWQTRaVjRQTnJISlkyaFhzeWo4MnNGam9QVkRvRERCdHlQVjJNQTdWbmlyMWREWDlsXzFiZHl0WkM4MXNIamxJckJHVFo0VmZPNF9tMVJJTEliMXdTT1FqMFhjYm1lcWxoMXF3cnNQdw?oc=5",
-      "published": "2026-12-11T20:52:30Z"
-    },
-    {
-      "title": "Equipment outage in Atlanta causes over 1,600 Delta flight delays",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWRfMUlqa2NON3pHbWVBT3NuRDBNajZQYklJRlBlNTdrT2J6cGpxWU5FODBmU29sSnJ5QlhpaVRJY3dpSFN6dEVCcVlVWTVkcWVfSU5XS1l2MWNfUXl0ckZObS11ckVhV0Rsb0ZGcXBHN0NmZ2MxbUxRNmlZRHNfbW9XYkJUZFpmaXMxbDBadWRFRnJHajNCc2hSSDZkaVnSAaQBQVVfeXFMTXVUSGQ5N2Q1MWRVdGRyLTdITHVfWlNtdzhWSWwzZ1dYVzJiTnJuRzlTOEY4MDNTM2p5MUlMcGZvZnVTU3FOV0RMTEpDcUFqbnVrbms5UXlwb2IzUEE4SXZJU0RQZEtjYUtnbGRUZjBjUkF5aS1yUXRBenZsR215WEJZWWZHRUI3NWdXZ1RqYmxEZEhGS3ZaZHQtTGdZUUtjSDdNczM?oc=5",
-      "published": "2026-12-11T19:47:28Z"
-    },
-    {
-      "title": "Microsoft struggles to restore Outlook and 365 as global outage enters second day",
-      "source": "Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wSHRhbW43QXd3SjNDSHFxWTJTVUZKZ1MyUWpNekRHdEFFZXlEcl9SSVA2Y1ZLVUFCS1JjV2hJcGV1d1M5WHVSXzhXaFc0T3pobGxHOVRmeVlod1JXVjk4OXlUcVZORDNlY2VkTg?oc=5",
-      "published": "2026-12-11T19:19:00Z"
-    },
-    {
-      "title": "Microsoft 365, Outlook down for thousands of US users, Downdetector shows",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb2l4NFI0SDdhX2ZHY1hwWnJ3RE14WWY2UlUxVVByODQ4eVJoQkMzYzV3dWlYR3BIWnlCOFo0b2lRNkVGd1lIeml2X2dJaDVUMmdqYnFDSEFqZDNZVE1NN01rcFl5SEtLMWppcHR3V2Nad0xaZi1PZUF2TURBS21pZDc0R2V2SnZXMGdST0N2X2dScXFPZTFkZ1doXzktdjBYdjlFcjU1OXFzYlJZanVuMUwwQ1EtQXdWb1BHMU1PU0R4dw?oc=5",
-      "published": "2026-12-11T18:32:00Z"
-    },
-    {
-      "title": "What to know about the Principal Financial Group outage barring customers from their 401(k) accounts",
-      "source": "Upper Michigan's Source",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMG9fREdHNG9jcmRIU1hWVGtqLXVmcWJRNWJRN2NCR254bmdQS19RLWctZGFrSDdqcHZkTXpLak1NbHI4ODUwbE5rNjV3emg0UWswLW5McU5xMUEtS2Y0N3FlN0JwQUIxSWtVVmxpQllqTjlVSUVxaHJyeUhzdmhSY1hTME1XOEd6QkpZRmplOHZpaEFZWFNhQ0xKd1U3eXZYemxOU0w3TV83SlV5VEV0a2QtOEM5OVBvOXUwaTJxVFl2Z2pscWVWTzcyNDNqNGpv0gHkAUFVX3lxTFB0bTExNjlZb0wzSVMzX1doeHA2LWozUDBYLUZ0YzEtblV2VG5Rb09LNnJkRUFjOHgzRzJVY2dXdkpmaVR0V2lhdFZwYld1UktXY2JTMEE0QWFQdEpRYlAtWXVaSlBHQ0JnZ2dMenlIazBPb1Uzd2U2bFBSUDlxX19qM01wWlRIQTd2cllFUjFVSWtITFFMdEJEZ0o3WkF3NFdmcWJyMWRkYUVDWUgwX01Wc0tqcjNxbmh1dUZaNHdyTlJHTm1rN3RkU3pxcnhWZXpaaXVERWwtdXUxMzdPUi1jSkNPYQ?oc=5",
-      "published": "2026-12-11T18:21:00Z"
-    },
-    {
-      "title": "Risks of Depending on Big Tech",
-      "source": "Daily Sun",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xUmJoOTZ3Q0JPdFBQZzJyYWUtS3lOTElYMEVYZjg0UGpfM3czY3RwWnl6UEh4ZVFoWjUyeVlVeGt2RjkxNzd2U3RDSjlVTVNRcUk2Nw?oc=5",
-      "published": "2026-12-11T18:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T16:18:05Z",
+    "fetched_at": "2026-12-12T17:17:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
