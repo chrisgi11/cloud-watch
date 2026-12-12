@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-12T15:17:43Z",
+  "fetched_at": "2026-12-12T16:18:05Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Yearender 2026: Microsoft, YouTube, Meta, And Other Biggest Tech Outages Of The Year",
+      "source": "ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNRlFQR3dETm1haFZuaWpHdFdSOVN6QkpIZW5YOXVFQWdXdnJrVHJnU3dzT19Oc01YYnBVOWNtZFR5OFgtS25oeG0xVFowMzBsVGtCQlJlM1AxSGtxVU9falVGVTA5SV9taXpibHBiNWhvcXNKQlhHZEUxbHcycGhhV3J1TEVJeDRSN2lYek1OTk53dHFRcU1nMy03LVJfTUFCWUc1T1Rsbk5xZkFoamhpZlUyem9GWUlFcnlPOFo2TTdkQVpJUlY0amg5ZndMNXJabmppVDRHbVlQRTdMVDZTejRFQnZ6a3ZzS1BWSVIxcGVPeUtjZ0otUV9CWkR2MDBGdEY4amc0UzA5b0ZkQjdOLURUS2NBaVFXNERUS0hyMGZ0STl2UkUtODBNMF93akxmZDlTTHR6eVhwYWhBTGdPX0ltMVhvcmg5VE1Xa0c4VzBVQdIB1wJBVV95cUxOU1kxSW1uQThoR3ZTMjRTX0VIUEQ2eDJmMmpCc2FpcGNkYmltQmZMeS1Cd3p4Vk1ial82bjQ1X3ZCdHZ2MDBkemJPbGRHQ2dzLVg1SlNBVC1pbnF0SmJrYkdEZUdsY0t3bm85Smp0aVNRWWh0U1QzbWVsaUE2UmFhT3lQLWhQSHU1RWY2d0xkcmpyeDlNNHFkVUNqbzg4ZXJ1R0dRanppNUFMX0NwN09BQmZaMjJxM1AtVUJyVll4amdjR3dTM3JJSkZfNEJuTWVEWWtZNUZoM1ZWeHhOdHdmc1FOZ1p0RWdoWG5BRUdlLXZ1eEl1NW95VFRCalBhaFZ1cDJBbWstSm1lRHM1RW9MMG1INXJJOFMwLWpSR1ZnaUNvZDF0WmRRY2VwR1R2dlplYTcwd0pxRFRjRXdkbnJfRFZCVHlkeFRkSDBwZzN2M3RMak92UnVN?oc=5",
+      "published": "2026-12-12T15:16:47Z"
+    },
+    {
+      "title": "Amazon cloud suffers outage after \u2018objects\u2019 hit UAE data centre",
+      "source": "The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01qQ1BVWDJkZnF0S0ltUjRUNldrQTN4aEVLeEwxY1BtWXpVVDliMmw2YWFRbjd6Y0hhM3lzOTNzbW9Rb0ZjVXctaHVCcV9VNVNUQ25WeEdMRzdtT0l2WEh0dG02YVR0UURVWURHbmJRU1d1UFhzQk9YMXZVUzVCbS01SUhHbUJCeElQeEFmRHdkUEdYNDlZczdtUGpodUhVRUZKeFVIS3Rhb0Jq?oc=5",
+      "published": "2026-12-12T13:35:00Z"
+    },
     {
       "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It\u2019s a Buying Opportunity",
       "source": "The Globe and Mail",
@@ -77,25 +89,13 @@
     },
     {
       "title": "Risks of Depending on Big Tech",
-      "source": "www.daily-sun.com",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80RXB0LVR0U1NiUF9Xc1NoRkVsbEF3T2xDa09OY1c2Nk1YUWlpU2FjWDd2bEFpTTRieG5DMldjQmtyWFVGVE5tU0pWX1FoUS1taTFJd2N6OGU5dS1wQ3VEY1hR?oc=5",
+      "source": "Daily Sun",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xUmJoOTZ3Q0JPdFBQZzJyYWUtS3lOTElYMEVYZjg0UGpfM3czY3RwWnl6UEh4ZVFoWjUyeVlVeGt2RjkxNzd2U3RDSjlVTVNRcUk2Nw?oc=5",
       "published": "2026-12-11T18:00:00Z"
-    },
-    {
-      "title": "Costco CEO says panic buying wave drives sales higher",
-      "source": "The American Bazaar",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczRHNUp0S3I3V1Z4aWR3WFVjT0ZYNmtJQmQxSXd0amJQenhCRkhPVGpSM3dtZ3FSaGhUQXZrc3ZtMERMN3pta05rLWJrSW1zZ1pybElzSTRxczNabXptRWJWNkVuWjJOOU5WWEcxb3pFRWZCbWt1QTFEaGNCM2pqU2M1eUkyck5HVm92dFNXNHlLVnFidlp2eVIyckVOVWRwUnJqWWdKNEI?oc=5",
-      "published": "2026-12-11T17:49:53Z"
-    },
-    {
-      "title": "State\u2019s Payment Processing System Restored after Suspicious Activity",
-      "source": "Mix 94.7 KMCH",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWUxaVFYVXdEa19ON2ZBTnlXZnJnX19ha3NDSVBrd0NPQU1kQk8zT1ZRRXItVGtkbDlERFdzWUxjNnQ3WDVuTkFkTjdWcktUbGZMdmY1dmhpMHc5Q3piQng4TW9JUFp3c1F5MEFHLTB3dllsNFRnc2J2eXRnVXRKMmJldUk2RnNCc0I2TXpZSW00R3RMY28tUlo3N2U?oc=5",
-      "published": "2026-12-11T16:38:46Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T15:17:43Z",
+    "fetched_at": "2026-12-12T16:18:05Z",
     "items": [],
     "debug": {
       "bytes": 498,
