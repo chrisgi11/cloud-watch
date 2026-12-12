@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-12T13:18:15Z",
+  "fetched_at": "2026-12-12T14:17:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
       "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It\u2019s a Buying Opportunity",
       "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQkxqV3hoM19Pd1lKSzZHQXJ5dkdGOVk2SDJxTXNFamYwWjczcEI3QXp2alJGVVd1dG9ZWkttOE4yZDdpaW1CUHh0dGMzWXR3OUxRY3ZxNGNlT1h0UkplOGN1QWNkWWFhTHdYOEdJQXBmWlV2Y0Z0LU9hNWxtLXA0ME1nbGxWM3l5MDZpOEdoMUZwT054cDBxVHJEMVhXU2h1cFZKRTFYeU11LUNVSXlNUDVtSTFETWE0WlRBZFIzOXdBWXhKcFJYdjZOZEJtU3IxMkZWY1Q4T05ueUNpTmpRb0Ewd2M1SHgzVWVOc0xmUnRqelBCRlhYRVVn?oc=5",
-      "published": "2026-12-12T12:39:50Z"
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdkdaSjBCOEFLLVNOSGs3M0FEem5RSVFkWTNnUWx4b2FEVDhpNDhSS1RFR2tWNmF4a0xuMUc5YTcxd1doMHJ6UXUtRzh3UUpXbTJhRWFfWDhua2VLTHdhMm1WRWZPazZoNERtX1dQZnp5eVBpdkd0N1d3dW5WLWpmZHVLaGJhNDFIMXl4Q1hrckdkTUV2bklEdUVsVVZCSTVpcC1vZktqLTdaUEdQN0JxV2lLOTZzV2Q3MDE4Tm5GZjhrY1o3eWUxdENhOW1jZ19LYzdSNndWTnFwZW1YT3pNLXhXUHNhTU9pUVRFQnlTemZUMjQ5UW5NUnNfcC0?oc=5",
+      "published": "2026-12-12T12:24:50Z"
     },
     {
       "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
@@ -77,8 +77,8 @@
     },
     {
       "title": "Risks of Depending on Big Tech",
-      "source": "Daily Sun",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xUmJoOTZ3Q0JPdFBQZzJyYWUtS3lOTElYMEVYZjg0UGpfM3czY3RwWnl6UEh4ZVFoWjUyeVlVeGt2RjkxNzd2U3RDSjlVTVNRcUk2Nw?oc=5",
+      "source": "www.daily-sun.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80RXB0LVR0U1NiUF9Xc1NoRkVsbEF3T2xDa09OY1c2Nk1YUWlpU2FjWDd2bEFpTTRieG5DMldjQmtyWFVGVE5tU0pWX1FoUS1taTFJd2N6OGU5dS1wQ3VEY1hR?oc=5",
       "published": "2026-12-11T18:00:00Z"
     },
     {
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T13:18:16Z",
+    "fetched_at": "2026-12-12T14:17:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
