@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T07:17:53Z",
+  "fetched_at": "2026-12-12T08:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -76,26 +76,26 @@
       "published": "2026-12-11T13:58:02Z"
     },
     {
+      "title": "Principal Financial\u2019s cyber outage freezes 401(k)s at American Express and McCormick",
+      "source": "Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUERYaHdUSkVHTHhncThxVThfS0FIQy1FWHJGM19wdmFscGFSR3NZUl8wLVpPV3B5NTJ2WC10ckQyOUpKV2gzWlVXWE1nYXhKZzhmbGIyODU4VEFodmYtekE5eHVMSXBkV3d1R3lDd1NOVk5CTUhkQmIxUkJXTjQ3YzluVWlLMkU?oc=5",
+      "published": "2026-12-11T12:41:54Z"
+    },
+    {
+      "title": "Google Becomes Official AI, Search Partner of Indonesia's National Teams",
+      "source": "Tempo.co English",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHZieGQ4RG9VRWpMRmV1QURkdTlQSi15M2EtRzRub3NYeW9tWk9IYlZwTjF6TkFhcE9wYVN0cWFUQ2x1ZUc0dDB2dy1mOVRPU2JvRldDNHJST0pkWkZrWllzcER5Z0NKejl2eWo5UEZOWnhYMmJYWDI2bXQxbmpyUnZMWXlwS25DMk5oRHoyY0hGMkkwZ1RnV0xtdHhFLWpZWVhOVkJ3?oc=5",
+      "published": "2026-12-11T10:27:04Z"
+    },
+    {
       "title": "Microsoft services back online after global outage",
       "source": "Ynetnews",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
       "published": "2026-12-11T08:32:00Z"
-    },
-    {
-      "title": "Costco CEO says outage panic buying also sold $1,300 massage chairs",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakJUaTlZM0hleUk3eFVzcFQ5dFFPWVZ3YUdwdENVbFFBRldRTGpXQzQ0cllMa1ZoLVA3aHRHVUNaaWp5S01adVViMWdpWlF0T0xZQ1Raamx1OEhsMTNQbmhSNW82NHp4ZEpMcnJ5RFRMRXhidVptU0h2bHZXa3I5S2dscXJuNkcxOV82U09YOA?oc=5",
-      "published": "2026-12-11T08:27:29Z"
-    },
-    {
-      "title": "The five days of outages in November",
-      "source": "The Stute",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IaHJGMGdwdDJ2M0FYMjVZQ1ZfNTh2Y3hYeFlXQVRRN2x6Wkw5WHkweTRHS1FTTUZsNnBKT2RhbjBGekJTTlk4RnczRWlNUG15Z3ZuRWVyNm95TUhIYlJLMXQ3YnF3REQxdWdyOU1lUWVuM0U5ZTA4SQ?oc=5",
-      "published": "2026-12-11T06:00:31Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T07:17:53Z",
+    "fetched_at": "2026-12-12T08:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
