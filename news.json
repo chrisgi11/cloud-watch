@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T02:17:47Z",
+  "fetched_at": "2026-12-12T03:17:39Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -58,6 +58,12 @@
       "published": "2026-12-11T12:41:54Z"
     },
     {
+      "title": "Google Becomes Official AI, Search Partner of Indonesia's National Teams",
+      "source": "Tempo.co English",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHZieGQ4RG9VRWpMRmV1QURkdTlQSi15M2EtRzRub3NYeW9tWk9IYlZwTjF6TkFhcE9wYVN0cWFUQ2x1ZUc0dDB2dy1mOVRPU2JvRldDNHJST0pkWkZrWllzcER5Z0NKejl2eWo5UEZOWnhYMmJYWDI2bXQxbmpyUnZMWXlwS25DMk5oRHoyY0hGMkkwZ1RnV0xtdHhFLWpZWVhOVkJ3?oc=5",
+      "published": "2026-12-11T10:27:04Z"
+    },
+    {
       "title": "Microsoft services back online after global outage",
       "source": "Ynetnews",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUHM0VzBNQnVHbjBtaEpKVzRJOFVJU3QtdWVtTV9LS2kzNWpSZ1BLc0xfM0lSMVVQTk1ETlZUNEpsSFZhZ1lMXzZWT0ZpX3hsUDVsYVNsUGxBaEx2c24wRm9sS2tBOWlZUVpyTw?oc=5",
@@ -86,16 +92,10 @@
       "source": "ET Telecom",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMi16VGozSnliVEtjVjVFRnJmSlp1SUpiVHp1OVFjTnd5V0ktSmFUbHNCNHk0d1pjVWF5Ym9xUEN5WmVsYW9oWTRvM3lVWUZKajBvcmpJbmVOUFZaazhGVmRWOTVwZlF3WUVudm1FVTI3VmtiekdLMmozX0c3ZGFFMzZjVUZSaGpBanFkRks3eEJreUJsV1FPNkdwdkgybTV0blhDbmdsNHV4TVhJUmRjRWZJaW1wczFYZDF0SXM2bnVZN1NVa3ZseVkyWlhSclNPQWo0aVYwajQ2ZkRURXdzOEZvaHh4T2JCbXpv0gHwAUFVX3lxTE1heXRuQlZReUJIeVBxWDJjbmw5R1lxTnQ5ZHc4VjU3dTFtdWFSaldUVjBVcU1JTkFDMzRYSnJFZGt0VkRKbjZSd3dwbUVXTW51Z2I0T3dNTHBqenJuTGVUcml3SHYyLVFKdEdjdzBnZmd3WEhmTl9CUFpObkdaOURFTi16UjlwdG5saFhTSm9pY1BJV2ZQdXdZX1BNWDFULUJYOWc0SWpzOXVPbkhKRS1JTkhyRkpPZWI2aEo5RmJhbDlXRHZuVVZfWTBtRDREVUhtWkl4Y3d4OG9pNmxHSi1nV2ZUeVF2NzB5cjJYRHd1OA?oc=5",
       "published": "2026-12-11T05:43:58Z"
-    },
-    {
-      "title": "Tshwane taps run dry after power failure at Roodeplaat water treatment plant",
-      "source": "eNCA",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2ZwQ2ZORGFBX3Y1SDVVdlpYUm9sVzdoVUUxSnhwaWt6LVVTQ3Y5cE92V3djNFNTQms0QkZ2RDQ4cXotR0V2dEFtc2dZUVd0d3Y2U3pzLWlreV9oOXZDV05tMVNvX1BNaU9qcWJmcS1XS3ctWDV5WG8xREFpOVAxdHctN1RnQ0RCVlItbkZuVXV3X2c4bElNRmtBVVhHbUlMb0U1dDhvQ0xHbjBJY1pwWA?oc=5",
-      "published": "2026-12-11T05:21:37Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T02:17:47Z",
+    "fetched_at": "2026-12-12T03:17:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
