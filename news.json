@@ -1,8 +1,26 @@
 {
-  "fetched_at": "2026-12-12T03:17:39Z",
+  "fetched_at": "2026-12-12T04:17:54Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
+      "source": "PCMag Middle East",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVpjNnVKUUlrc2NOMkpIQWdXRVBEM0JxWVJnbXBRM0ZRY2RwQ29DYmQ0WUJHVGlpYkFqWW1McGtvbXd5Y0VqcjR5QTdxVkdHWE1IT3RZZTdYWEZDbHZlRkozYmN0TDBZS3hJRGhycWJINHB0ZnRVVzJnaUFYQXJodjg5WjV0TXJtQlExZmZsSnBFOF9wX0N4RU9jcmRfQy1tS1liVA?oc=5",
+      "published": "2026-12-12T04:11:54Z"
+    },
+    {
+      "title": "Iowa says state payroll processed on time after payment system outage",
+      "source": "KGAN",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdURGNDZiX0ZKVkp0MFQ1S2EzM3BpejMtdnRLOGtSTGtvRnhLaUZKakNIV1UzQlVKY2lmZFVlWXBQbkVGWEhJM0owdFhKQWNVUVVrSnJOWHBLcV9Ka0NLU3VYM0xORm5jUjNsS0hyMWFCMUVGNHV3M1hEMTE0QmVlVE8yVGRFb2lBT3JfRjlnXzJ6NEFVMU5lenBOZkRBV19VbU1z?oc=5",
+      "published": "2026-12-12T02:38:55Z"
+    },
+    {
+      "title": "High school in Kitchener closed due to water supply outage",
+      "source": "arabcanadanews.ca",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmRFRzlEZXJpNjJuZ3ZoVmpfeDMzQ2UzVU1BZ2dRU0NnSmFqbFlqWVo3ek0wd1NQR3R5V21hV1VUZGZCRi1VMFpxajFTRHN6UVZxN3d4NGlqRXdDZ3FMNWg1TF9HakU3MTVOU3lEV0J2Rk93blZnYWswcklubUFDc284elVBOGM1Uy1NMldJV1NyZlViZVRlVWZHUQ?oc=5",
+      "published": "2026-12-12T02:36:11Z"
+    },
     {
       "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
       "source": "NZ Herald",
@@ -16,6 +34,12 @@
       "published": "2026-12-11T21:04:00Z"
     },
     {
+      "title": "Microsoft struggles to restore Outlook and 365 as global outage enters second day",
+      "source": "Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wSHRhbW43QXd3SjNDSHFxWTJTVUZKZ1MyUWpNekRHdEFFZXlEcl9SSVA2Y1ZLVUFCS1JjV2hJcGV1d1M5WHVSXzhXaFc0T3pobGxHOVRmeVlod1JXVjk4OXlUcVZORDNlY2VkTg?oc=5",
+      "published": "2026-12-11T19:19:00Z"
+    },
+    {
       "title": "Microsoft 365, Outlook down for thousands of US users, Downdetector shows",
       "source": "marketscreener.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb2l4NFI0SDdhX2ZHY1hwWnJ3RE14WWY2UlUxVVByODQ4eVJoQkMzYzV3dWlYR3BIWnlCOFo0b2lRNkVGd1lIeml2X2dJaDVUMmdqYnFDSEFqZDNZVE1NN01rcFl5SEtLMWppcHR3V2Nad0xaZi1PZUF2TURBS21pZDc0R2V2SnZXMGdST0N2X2dScXFPZTFkZ1doXzktdjBYdjlFcjU1OXFzYlJZanVuMUwwQ1EtQXdWb1BHMU1PU0R4dw?oc=5",
@@ -26,12 +50,6 @@
       "source": "The American Bazaar",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczRHNUp0S3I3V1Z4aWR3WFVjT0ZYNmtJQmQxSXd0amJQenhCRkhPVGpSM3dtZ3FSaGhUQXZrc3ZtMERMN3pta05rLWJrSW1zZ1pybElzSTRxczNabXptRWJWNkVuWjJOOU5WWEcxb3pFRWZCbWt1QTFEaGNCM2pqU2M1eUkyck5HVm92dFNXNHlLVnFidlp2eVIyckVOVWRwUnJqWWdKNEI?oc=5",
       "published": "2026-12-11T17:49:53Z"
-    },
-    {
-      "title": "Iowa says state payroll processed on time after payment system outage",
-      "source": "KGAN",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdURGNDZiX0ZKVkp0MFQ1S2EzM3BpejMtdnRLOGtSTGtvRnhLaUZKakNIV1UzQlVKY2lmZFVlWXBQbkVGWEhJM0owdFhKQWNVUVVrSnJOWHBLcV9Ka0NLU3VYM0xORm5jUjNsS0hyMWFCMUVGNHV3M1hEMTE0QmVlVE8yVGRFb2lBT3JfRjlnXzJ6NEFVMU5lenBOZkRBV19VbU1z?oc=5",
-      "published": "2026-12-11T15:58:14Z"
     },
     {
       "title": "Thermo International Highlights Five Equipment Checks to Help Avoid Outage Delays",
@@ -52,16 +70,10 @@
       "published": "2026-12-11T13:58:02Z"
     },
     {
-      "title": "Principal Financial\u2019s cyber outage freezes 401(k)s at American Express and McCormick",
-      "source": "Martin Cid Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUERYaHdUSkVHTHhncThxVThfS0FIQy1FWHJGM19wdmFscGFSR3NZUl8wLVpPV3B5NTJ2WC10ckQyOUpKV2gzWlVXWE1nYXhKZzhmbGIyODU4VEFodmYtekE5eHVMSXBkV3d1R3lDd1NOVk5CTUhkQmIxUkJXTjQ3YzluVWlLMkU?oc=5",
-      "published": "2026-12-11T12:41:54Z"
-    },
-    {
-      "title": "Google Becomes Official AI, Search Partner of Indonesia's National Teams",
-      "source": "Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHZieGQ4RG9VRWpMRmV1QURkdTlQSi15M2EtRzRub3NYeW9tWk9IYlZwTjF6TkFhcE9wYVN0cWFUQ2x1ZUc0dDB2dy1mOVRPU2JvRldDNHJST0pkWkZrWllzcER5Z0NKejl2eWo5UEZOWnhYMmJYWDI2bXQxbmpyUnZMWXlwS25DMk5oRHoyY0hGMkkwZ1RnV0xtdHhFLWpZWVhOVkJ3?oc=5",
-      "published": "2026-12-11T10:27:04Z"
+      "title": "Ookla outage ranking: Microsoft tops 2026 as Nedbank lists",
+      "source": "DNE Africa",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1bzVhaS1fcXZjaWhVNW4zT2R2T2NmbVNqQlNILTZRbjIyb2llMnVQSTJIR3JXLXJFNS12TUxZZTFYWnpMMW41czJOaVFUSnhZd3FQN1ZrSVJYTHd6LXRsX01UTmNjdw?oc=5",
+      "published": "2026-12-11T11:48:00Z"
     },
     {
       "title": "Microsoft services back online after global outage",
@@ -76,26 +88,14 @@
       "published": "2026-12-11T08:27:29Z"
     },
     {
-      "title": "Key facts: Microsoft Risks; The New York Times Sues Microsoft, OpenAI",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnQzVlVMcjRkQWJJd2dzcUZ3YV8wdU5XU0JsVWt4UG80ZXRoTFN4QVNYYjhOSXVDMWt5VDVMVEF0MW13Wm80RWRvWjVZODFCWVBZZ1J2SGREaUJPNE5seGdkTkdpdmFJYXI3NzlaeTVZTUVCdTRQMEZlY1liT3lqYnZvbFZWcUkzcDB4MmtMQ2ZyTUlzVFh4enhoZVpuRnZCbVdvN1ZFZmdCM0JyWXVuVHo1d3N0YXUwMTRsM0IxNm9hMDhIX2xR?oc=5",
-      "published": "2026-12-11T08:00:00Z"
-    },
-    {
       "title": "The five days of outages in November",
       "source": "The Stute",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IaHJGMGdwdDJ2M0FYMjVZQ1ZfNTh2Y3hYeFlXQVRRN2x6Wkw5WHkweTRHS1FTTUZsNnBKT2RhbjBGekJTTlk4RnczRWlNUG15Z3ZuRWVyNm95TUhIYlJLMXQ3YnF3REQxdWdyOU1lUWVuM0U5ZTA4SQ?oc=5",
       "published": "2026-12-11T06:00:31Z"
-    },
-    {
-      "title": "2026 in review: Microsoft, YouTube, Meta lead biggest service outages globally, says Ookla",
-      "source": "ET Telecom",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMi16VGozSnliVEtjVjVFRnJmSlp1SUpiVHp1OVFjTnd5V0ktSmFUbHNCNHk0d1pjVWF5Ym9xUEN5WmVsYW9oWTRvM3lVWUZKajBvcmpJbmVOUFZaazhGVmRWOTVwZlF3WUVudm1FVTI3VmtiekdLMmozX0c3ZGFFMzZjVUZSaGpBanFkRks3eEJreUJsV1FPNkdwdkgybTV0blhDbmdsNHV4TVhJUmRjRWZJaW1wczFYZDF0SXM2bnVZN1NVa3ZseVkyWlhSclNPQWo0aVYwajQ2ZkRURXdzOEZvaHh4T2JCbXpv0gHwAUFVX3lxTE1heXRuQlZReUJIeVBxWDJjbmw5R1lxTnQ5ZHc4VjU3dTFtdWFSaldUVjBVcU1JTkFDMzRYSnJFZGt0VkRKbjZSd3dwbUVXTW51Z2I0T3dNTHBqenJuTGVUcml3SHYyLVFKdEdjdzBnZmd3WEhmTl9CUFpObkdaOURFTi16UjlwdG5saFhTSm9pY1BJV2ZQdXdZX1BNWDFULUJYOWc0SWpzOXVPbkhKRS1JTkhyRkpPZWI2aEo5RmJhbDlXRHZuVVZfWTBtRDREVUhtWkl4Y3d4OG9pNmxHSi1nV2ZUeVF2NzB5cjJYRHd1OA?oc=5",
-      "published": "2026-12-11T05:43:58Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T03:17:39Z",
+    "fetched_at": "2026-12-12T04:17:54Z",
     "items": [],
     "debug": {
       "bytes": 498,
