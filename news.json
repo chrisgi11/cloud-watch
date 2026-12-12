@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-12T01:17:41Z",
+  "fetched_at": "2026-12-12T02:17:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Worried about a cyber attack? Experts offer survival tips, call for Govt leadership",
+      "source": "NZ Herald",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlpkMDZPWXJIVkg4QkdPakhLelQtSXI4SmJLd0ItTE9BUkY5MzktbWNseXEtOHRuMmc2ZWpkS0Fqeml3T2VOQzVkRjZfdkVKS2R2bFYtUUZ0WFdtNVVRVFJkd3RKdnZMR0VNR19FT2doNlhoSkl3ODFseVN3b0NaZl84ZUY5cnZKS2I3dE1HV1lRdEFqRkxIZnRCak5RNkxJZXJNUFJSdEw4aEJlcnhQREprdm5Qa3ZMXzZYYjVXcUU4SFBFU3RITmExRkc5al9hYWdlRDdKZk95WF92Z3JlNkpVS19qWkQ3dE9pblVITlA0MkJiWFJxcmRhQ1RTSG55Vmc?oc=5",
+      "published": "2026-12-12T00:41:39Z"
+    },
     {
       "title": "Iowa's payment system back online and processing payroll after outage",
       "source": "The Des Moines Register",
@@ -42,8 +48,8 @@
     {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in UK? Users Report Email Sending, Receiving, Login, Inbox Access and Calendar Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVFNaRDZabVhUWG1DQW5rTFRIVXN5YV9sTW54bkJNYnppVTJuUkIzVTR2T1ZCbFhQeDVkcmVuZEFIMXpEWXBHU1ZfWklVVDl6cUszc3lBYkFYWDFCSG9kdFRZZWhvSzJ2Q3lYTmRHeHE3dzFDeEdpSUhVZVhDQm9ONFZwR0NjczBacGdiUlllSE0tbnJEaW92QzJrRHI5MF9jWXVsNHBLTW85MmVGWVF5SVFhVnVRckpGZktLZGMzeHh6RWw1R2RwbHpUdWhfUXZnYjhNNDZDZER2UVFxeEUxQkc4YUZ6T2JVX1FkRlR3a21YZkdpSU1QYUpJUS1nUWhQQ09qcjF0bkEwSGI0RmdxVzZDTnduUmxDX25HbWNVbDNSeC1VUWZ0UF81MkhwWTNWVXJjd1hrWjHSAbgCQVVfeXFMUFRTWkQ2Wm1YVFhtQ0Fua0xUSFVzeWFfbE1ueG5CTWJ6aVUyblJCM1U0dk9WQmxYUHg1ZHJlbmRBSDF6RFlwR1NWX1pJVVQ5enFLM3N5QWJBWFgxQkhvZHRUWWVob0sydkN5WE5kR3hxN3cxQ3hHaUlIVWVYQ0JvTjRWcEdDY3MwWnBnYlJZZUhNLW5yRGlvdkMya0RyOTBfY1l1bDRwS01vOTJlRllReUlRYVZ1UXJKRmZLS2RjM3h4ekVsNUdkcGx6VHVoX1F2Z2I4TTQ2Q2REdlFRcXhFMUJHOGFGek9iVV9RZEZUd2ttWGZHaUlNUGFKSVEtZ1FoUENPanIxdG5BMEhiNEZncVc2Q053blJsQ19uR21jVWwzUngtVVFmdFBfNTJIcFkzVlVyY3dYa1ox?oc=5",
-      "published": "2026-12-11T14:44:00Z"
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNckNKcTV0eTVQVTl1LUJuclRlektnSGEtSFBGOHZUYXpVd0h2X1Vkel9kbS1wNlJNUktBLUp3ZXlDcFZJRUhydzZVV2d3RllMZ2o4cExMV0VJcFgyQmY4UW9vQ3h5NklmSi0xRmV2TjEwZGlIay1MZzNVQnRlQnBhTlpick5LQ1ZBMnAyR3kybjEteXduUl81V1JMa1lpU01fWWRUZGo5TVk5Y3BYSUNkWVFfek9YeEt2R19vYnNoTXdmWFlUZDJyU2laRGc2WVk3VU94ZnZZTW5td2xveEY3Qm1UcVljeU9NakhZeWxnLWYzUmllU1pleUs3R25pdXJvNEdCU0xpc2R6VE05Mm9EY2doNzBwYk0ycWM3SDhHV1pWU0d6NDdZNmRUN3duWTlERnVB0gG4AkFVX3lxTFBUU1pENlptWFRYbUNBbmtMVEhVc3lhX2xNbnhuQk1iemlVMm5SQjNVNHZPVkJsWFB4NWRyZW5kQUgxekRZcEdTVl9aSVVUOXpxSzNzeUFiQVhYMUJIb2R0VFllaG9LMnZDeVhOZEd4cTd3MUN4R2lJSFVlWENCb040VnBHQ2NzMFpwZ2JSWWVITS1uckRpb3ZDMmtEcjkwX2NZdWw0cEtNbzkyZUZZUXlJUWFWdVFySkZmS0tkYzN4eHpFbDVHZHBselR1aF9RdmdiOE00NkNkRHZRUXF4RTFCRzhhRnpPYlVfUWRGVHdrbVhmR2lJTVBhSklRLWdRaFBDT2pyMXRuQTBIYjRGZ3FXNkNOd25SbENfbkdtY1VsM1J4LVVRZnRQXzUySHBZM1ZVcmN3WGtaMQ?oc=5",
+      "published": "2026-12-11T13:58:02Z"
     },
     {
       "title": "Principal Financial\u2019s cyber outage freezes 401(k)s at American Express and McCormick",
@@ -82,12 +88,6 @@
       "published": "2026-12-11T05:43:58Z"
     },
     {
-      "title": "US retirement savings face access crisis as Principal Financial outage enters Day 9, shares tank 13%",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTVVHNjZRR1QtVFYwNVpaSVk1TGFrcFo3ZHpvaFZnamZ0RkhURUtGQU55M3VWaTF5cWtHOXg2Q2FpVEVoV1VwSjEtX1d2SklZckphQ2RJaXBLdklfWjZETC15Tm5KY3gwNVRGbVpvRGQxc1k1cFlVWlVxNktvS3pHcFFBbHI4QUZ0eE9ubkRoc01kbzJ4bDB2a2hJaVg2ZG9xcUxlM01Hd25VRWFRQmtBTDBBQmI1dkEtZTE0WmFhRzJpMTZwSzI2bjlscVQtcWt2ZHFGTjZ2UFR4cW1JSkdxbXhodFJhd3BCMjM4NlNkVlbSAfABQVVfeXFMTk1VRzY2UUdULVRWMDVaWklZNUxha3BaN2R6b2hWZ2pmdEZIVEVLRkFOeTN1VmkxeXFrRzl4NkNhaVRFaFdVcEoxLV9XdkpJWXJKYUNkSWlwS3ZJX1o2REwteU5uSmN4MDVURm1ab0RkMXNZNXBZVVpVcTZLb0t6R3BRQWxyOEFGdHhPbm5EaHNNZG8yeGwwdmtoSWlYNmRvcXFMZTNNR3duVUVhUUJrQUwwQUJiNXZBLWUxNFphYUcyaTE2cEsyNm45bHFULXFrdmRxRk42dlBUeHFtSUpHcW14aHRSYXdwQjIzODZTZFZW?oc=5",
-      "published": "2026-12-11T05:24:08Z"
-    },
-    {
       "title": "Tshwane taps run dry after power failure at Roodeplaat water treatment plant",
       "source": "eNCA",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2ZwQ2ZORGFBX3Y1SDVVdlpYUm9sVzdoVUUxSnhwaWt6LVVTQ3Y5cE92V3djNFNTQms0QkZ2RDQ4cXotR0V2dEFtc2dZUVd0d3Y2U3pzLWlreV9oOXZDV05tMVNvX1BNaU9qcWJmcS1XS3ctWDV5WG8xREFpOVAxdHctN1RnQ0RCVlItbkZuVXV3X2c4bElNRmtBVVhHbUlMb0U1dDhvQ0xHbjBJY1pwWA?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T01:17:41Z",
+    "fetched_at": "2026-12-12T02:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
