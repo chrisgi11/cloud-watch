@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T21:17:46Z",
+  "fetched_at": "2026-12-12T22:17:35Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -76,6 +76,12 @@
       "published": "2026-12-12T16:30:00Z"
     },
     {
+      "title": "Microsoft says it is investigating sign-in errors affecting some Microsoft 365 users",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNT3B0ZTBOWjlnOXVLbUZ4emMxUUxPTk5YYTVLdGxTdll0MGRtVFdIUUZBeFlkQWlmWUd4NE55UGpvT2d3RjB0Y0tYMTNEbnpKVUFQdGQ3NWlaNUJHRUdWTlp4R2VSanQyMHpDSUNjdk8zLW13dWtETk9SYVBGVjFuMV9hb0Q1MV8wMUdZOGpfWHhFN2pLdzZualBBZFZtWHRkUS1IYUN0ZWFVRUUwZzNUTVEyZmZKM1V2SXFIanl3VEJpM2xkSXpVNkppWk5mZ01MYnNRS0RiQWxoUHdLLW9UbE9yaUlONmJSeVJIZThaQTRuUWFIV3FzTnIxM2ZXMzBK0gGAAkFVX3lxTE1PcHRlME5aOWc5dUttRnh6YzFRTE9OTlhhNUt0bFN2WXQwZG1UV0hRRkF4WWRBaWZZR3g0TnlQam9PZ3dGMHRjS1gxM0RuekpVQVB0ZDc1aVo1QkdFR1ZOWnhHZVJqdDIwekNJQ2N2TzMtbXd1a0ROT1JhUEZWMW4xX2FvRDUxXzAxR1k4al9YeEU3akt3Nm5qUEFkVm1YdGRRLUhhQ3RlYVVFRTBnM1RNUTJmZkozVXZJcUhqeXdUQmkzbGRJelU2SmlaTmZnTUxic1FLRGJBbGhQd0stb1RsT3JpSU42YlJ5UkhlOFpBNG5RYUhXcXNOcjEzZlczMEo?oc=5",
+      "published": "2026-12-12T16:30:00Z"
+    },
+    {
       "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Inbox Loading, Account Login, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ub9IBzwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ubw?oc=5",
@@ -86,16 +92,10 @@
       "source": "ETV Bharat",
       "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNRlFQR3dETm1haFZuaWpHdFdSOVN6QkpIZW5YOXVFQWdXdnJrVHJnU3dzT19Oc01YYnBVOWNtZFR5OFgtS25oeG0xVFowMzBsVGtCQlJlM1AxSGtxVU9falVGVTA5SV9taXpibHBiNWhvcXNKQlhHZEUxbHcycGhhV3J1TEVJeDRSN2lYek1OTk53dHFRcU1nMy03LVJfTUFCWUc1T1Rsbk5xZkFoamhpZlUyem9GWUlFcnlPOFo2TTdkQVpJUlY0amg5ZndMNXJabmppVDRHbVlQRTdMVDZTejRFQnZ6a3ZzS1BWSVIxcGVPeUtjZ0otUV9CWkR2MDBGdEY4amc0UzA5b0ZkQjdOLURUS2NBaVFXNERUS0hyMGZ0STl2UkUtODBNMF93akxmZDlTTHR6eVhwYWhBTGdPX0ltMVhvcmg5VE1Xa0c4VzBVQdIB1wJBVV95cUxOU1kxSW1uQThoR3ZTMjRTX0VIUEQ2eDJmMmpCc2FpcGNkYmltQmZMeS1Cd3p4Vk1ial82bjQ1X3ZCdHZ2MDBkemJPbGRHQ2dzLVg1SlNBVC1pbnF0SmJrYkdEZUdsY0t3bm85Smp0aVNRWWh0U1QzbWVsaUE2UmFhT3lQLWhQSHU1RWY2d0xkcmpyeDlNNHFkVUNqbzg4ZXJ1R0dRanppNUFMX0NwN09BQmZaMjJxM1AtVUJyVll4amdjR3dTM3JJSkZfNEJuTWVEWWtZNUZoM1ZWeHhOdHdmc1FOZ1p0RWdoWG5BRUdlLXZ1eEl1NW95VFRCalBhaFZ1cDJBbWstSm1lRHM1RW9MMG1INXJJOFMwLWpSR1ZnaUNvZDF0WmRRY2VwR1R2dlplYTcwd0pxRFRjRXdkbnJfRFZCVHlkeFRkSDBwZzN2M3RMak92UnVN?oc=5",
       "published": "2026-12-12T15:16:47Z"
-    },
-    {
-      "title": "Amazon cloud suffers outage after \u2018objects\u2019 hit UAE data centre",
-      "source": "The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01qQ1BVWDJkZnF0S0ltUjRUNldrQTN4aEVLeEwxY1BtWXpVVDliMmw2YWFRbjd6Y0hhM3lzOTNzbW9Rb0ZjVXctaHVCcV9VNVNUQ25WeEdMRzdtT0l2WEh0dG02YVR0UURVWURHbmJRU1d1UFhzQk9YMXZVUzVCbS01SUhHbUJCeElQeEFmRHdkUEdYNDlZczdtUGpodUhVRUZKeFVIS3Rhb0Jq?oc=5",
-      "published": "2026-12-12T13:35:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T21:17:47Z",
+    "fetched_at": "2026-12-12T22:17:35Z",
     "items": [],
     "debug": {
       "bytes": 498,
