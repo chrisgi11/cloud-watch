@@ -1,8 +1,32 @@
 {
-  "fetched_at": "2026-12-12T17:17:57Z",
+  "fetched_at": "2026-12-12T18:17:40Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft (MSFT) Probes Microsoft 365 Sign-In Outage as Desktop Users Lose Access",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcndzMTlVYU9KOFI4TVBlczE0d0pPVWR3akFLU2h3anh6LUo5a0xCUVFDV1NWcTBKVUxlYnhWLTJCSFpXV2lzdzY5SkF4LS0zbE1lREpuenJ2cEVhM1lmVXplUkNkUHU2bHJ6Y1loMkVsM21DZlFiUFp0bUxJeWdMNGxlQWVDX1FNdEVTWmExRnd1djJ3eGdBMzNTSFlSeDF6TnJYeWFIMEY1UVgtZjJJdGdJcHlRZjZ3?oc=5",
+      "published": "2026-12-12T18:08:59Z"
+    },
+    {
+      "title": "Microsoft 365 hit by desktop sign-in outage under incident OP1589375",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzF5TVlGd0RhQXJ3VnV0SkNpTERueTAyNUh2TFRmd2pIbnNlQXp2a2VkRFlrVXBlOHhlMGNnMEE5NHVZaHdJbHRTdk9zc3pqSVg5NEZ0eDVoVFZ1WVZlWHBUS0VKRWpkRUpQR3ZvX1U4NWFSanFvdFJjSGtNV0ZDVk1Md2w1bFprWjgyZjl3YlZOdzQ?oc=5",
+      "published": "2026-12-12T17:37:38Z"
+    },
+    {
+      "title": "High Wind Watch Issued for Parts of Massachusetts and Rhode Island",
+      "source": "cedarnews.net",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZjhnenB0YUF5RTVKZ0x1cE5JS3JmTXR1d3FlVExuUFZwOE1GanZnaFRwd1FUaVUyUlFmZzNMYm8tRWY0enRBZmNfUHByQlJSbm9xdl84VVR4aXdzTnltVXVvdFYxdWl1X3dKM2t3QVJoRy1VSFlqb09OZl9EdXd5c2pQWlRlTTJtTkxr?oc=5",
+      "published": "2026-12-12T17:23:48Z"
+    },
+    {
+      "title": "Microsoft Investigates Microsoft 365 Outage Affecting Desktop Users",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KM1FoRlZ5NXBEaFRac0V3VG1EOXAxc3JLRlNKYnZiUXJpeUZjcTFCNThLcDdjQ0tZT0FmdEU0YTdZU2Qzb25MbWFEQURIQWl0LTZfU1RiblYySXM?oc=5",
+      "published": "2026-12-12T17:16:12Z"
+    },
     {
       "title": "Microsoft 365 outage hits desktop clients, company says",
       "source": "TradingView",
@@ -26,6 +50,12 @@
       "source": "NewsBytes",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0xkN0pqRUZuUmdyd1dTN0toa2ZLOVFLNS1fV1h0VzhsTXl0b183MUItVVNTVklMMkFuM3YzSVNFbTVtaWxuVnEzWUJpdnZ3eHNoTUY5dW41WHI0Vzh2cUFaX196QkNiR2pmUjlhYUVjQ2dyeWZCS283cFNjbXZ6Nl9IZ0lYZnAyZ2ZLeEp5SUZmbFd6R0ZRWmVtc2hrRGx4UTZnQ2I3N0wxUXZRWmprd1ljSUg?oc=5",
       "published": "2026-12-12T16:45:30Z"
+    },
+    {
+      "title": "HotSchedules down? Users report widespread outage",
+      "source": "The News International",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTm8yZkJyZi1jRU9Nd2lVRVBxZVdUU2JzdkVGbGtCakp1cEkyM1dyMnRZTmhpUHZVcTRwS09mU3owa3ZDc0pOZkZhWEFSR0NOWFlWM0Z0cV94RjlUal9KNi05bHMxMWJ6S2VkRTB3MTd3TEk5Z0dKTThnSkN4cndUamdjc3lpWUdlZF9rajVHNGhiWkZh0gGQAUFVX3lxTE9lUFJ5VHNQdGJXZnhCeWVOdi1Pek1kTEtYc09zNk1Bb2I0aGRqaUx5NG5td3RwQUFYR0l4eXBYMUI2MHVZVnZuckdEQ3prTkg0RWRjbHFvdUNNRGUxUm1vMkR4X1l0T0JDbkJaTU5BSTZTX2ZwdkNnYllmLVp0NVpYV1FoQmJlOElwYWx4UWRrOQ?oc=5",
+      "published": "2026-12-12T16:37:00Z"
     },
     {
       "title": "Microsoft says it is investigating sign-in errors affecting some Microsoft 365 users",
@@ -54,7 +84,7 @@
     {
       "title": "Amazon cloud suffers outage after \u2018objects\u2019 hit UAE data centre",
       "source": "The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYThDQThraTM1VUU0cjZlZmlfWmNTVWdtTkRleEstRGhRb1NJZ1hDS0VRTTdJajBkZGhLQlIyRGNQSVA2N3haYVRiZzZUTllPOUNnM2lnR2ZPRkc5SUl5YnZZVDdJTU1iOG9lX3ZJeWpCYUZXNVZVWEZsbHpMT00xazNwZFdNVlB0d180elNpYWZ2akV5R0NLclRFZVFJcHRhZmVlYkJSS0FwWkFyeXVUb3hjQmlZdlRTb3FkaHV5MXNZbTZIS3RSMzNPOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01qQ1BVWDJkZnF0S0ltUjRUNldrQTN4aEVLeEwxY1BtWXpVVDliMmw2YWFRbjd6Y0hhM3lzOTNzbW9Rb0ZjVXctaHVCcV9VNVNUQ25WeEdMRzdtT0l2WEh0dG02YVR0UURVWURHbmJRU1d1UFhzQk9YMXZVUzVCbS01SUhHbUJCeElQeEFmRHdkUEdYNDlZczdtUGpodUhVRUZKeFVIS3Rhb0Jq?oc=5",
       "published": "2026-12-12T13:35:00Z"
     },
     {
@@ -62,40 +92,10 @@
       "source": "NZ Herald",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRlpkMDZPWXJIVkg4QkdPakhLelQtSXI4SmJLd0ItTE9BUkY5MzktbWNseXEtOHRuMmc2ZWpkS0Fqeml3T2VOQzVkRjZfdkVKS2R2bFYtUUZ0WFdtNVVRVFJkd3RKdnZMR0VNR19FT2doNlhoSkl3ODFseVN3b0NaZl84ZUY5cnZKS2I3dE1HV1lRdEFqRkxIZnRCak5RNkxJZXJNUFJSdEw4aEJlcnhQREprdm5Qa3ZMXzZYYjVXcUU4SFBFU3RITmExRkc5al9hYWdlRDdKZk95WF92Z3JlNkpVS19qWkQ3dE9pblVITlA0MkJiWFJxcmRhQ1RTSG55Vmc?oc=5",
       "published": "2026-12-12T09:03:24Z"
-    },
-    {
-      "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
-      "source": "PCMag Middle East",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2VUR2NNWEktNHZRVEdGME5jazkxRDFtRGxQbVk5OWx3Y3I3dG9qSFg4dmxTMlJkQTJndmpUUG9PRWF3OU1yb3VRVXlySkhacW02Yjk2LVk0SllZR296aEUxaFAtY1VBYm00SklTOTNXbkdwZ0lNbzkxSDRlaEFNTGZzMXl0YnV2RERiZkY3b0xySE14RkdLM2tWdUd3ZmVIWTJQYzJB?oc=5",
-      "published": "2026-12-12T04:11:54Z"
-    },
-    {
-      "title": "Iowa says state payroll processed on time after payment system outage",
-      "source": "KGAN",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdURGNDZiX0ZKVkp0MFQ1S2EzM3BpejMtdnRLOGtSTGtvRnhLaUZKakNIV1UzQlVKY2lmZFVlWXBQbkVGWEhJM0owdFhKQWNVUVVrSnJOWHBLcV9Ka0NLU3VYM0xORm5jUjNsS0hyMWFCMUVGNHV3M1hEMTE0QmVlVE8yVGRFb2lBT3JfRjlnXzJ6NEFVMU5lenBOZkRBV19VbU1z?oc=5",
-      "published": "2026-12-12T02:38:55Z"
-    },
-    {
-      "title": "High school in Kitchener closed due to water supply outage",
-      "source": "arabcanadanews.ca",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmRFRzlEZXJpNjJuZ3ZoVmpfeDMzQ2UzVU1BZ2dRU0NnSmFqbFlqWVo3ek0wd1NQR3R5V21hV1VUZGZCRi1VMFpxajFTRHN6UVZxN3d4NGlqRXdDZ3FMNWg1TF9HakU3MTVOU3lEV0J2Rk93blZnYWswcklubUFDc284elVBOGM1Uy1NMldJV1NyZlViZVRlVWZHUQ?oc=5",
-      "published": "2026-12-12T02:36:11Z"
-    },
-    {
-      "title": "Microsoft Outlook Outage Cripples Email for 365 Users",
-      "source": "The Tech Buzz",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDR4QUVsZDlqbU1VdDE5LWl6MndMTEhla2Z0Q1FNblM0X3p0VE95dGZKT0s0VHRNNTNKZVVNSlltc05hOEQyZDBsazdiejd3YjU5TFVKMUdHcEIxbk1qdlhaREUxeS12SzFIV2dlMU43Q2lzM2dlbXVKRW9rX3AxYnA1NXoyZnJYYWcxVzlVOA?oc=5",
-      "published": "2026-12-11T23:16:57Z"
-    },
-    {
-      "title": "Iowa's payment system back online and processing payroll after outage",
-      "source": "The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVTczRnozUFFFckxmTzJiUGQ0Z04zWXF2Sk51VmdLTC1NdEtRRmR1MmR5ekRVV1B2TzMzU1hTS2JmdVlvLW94c1VySmFqNVhtRU5WbXUzaTJEZjZMNkJLd185YTVvUDZRaHpyZnI1X2t2TTNiQUhYNklPRkNRYnJTeTJ5YmNhNFZlVjZXLUVLOGk1U2k0d3F2NU95Z0YzLXFMU1FkaUtRbTNHVjN3cVRDYVdDb3QtazlPekFkT0hDMm96ZS12OUN5Zm5FME9nTTRDMGtxVHlMeVdWbkd3eXQwVQ?oc=5",
-      "published": "2026-12-11T21:04:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-12T17:17:58Z",
+    "fetched_at": "2026-12-12T18:17:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
