@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-13T07:18:08Z",
+  "fetched_at": "2026-12-13T08:18:00Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft reveals status of outage that disrupted Word, Excel access",
+      "source": "People Daily",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzZ3Rmo5VlVlQXdPeDVSb3JtX05keDNicmNQNHNvZ3hoak03WWtMX0JRWlZwWkdEOW45YUdJZVJzM2otRVBBTkdOX0lBdGRUQUdxTVB4WVhfM29xNG1uSWUtbFJWMFVNMG5YT0tFU2c2cDZQTEhXdXBKYnl3ZXJ5SVdPMkhweTNSdEFTR2MyNzNyc3hfZ1B6aHY1VnBlZ0daNWc?oc=5",
+      "published": "2026-12-13T07:30:00Z"
+    },
     {
       "title": "Is Microsoft Planner Down? What Microsoft Has Said About the Fix",
       "source": "PopTV Culture",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zbWllMXB3dzRLUWV1NGRzRkR6TDdDaFZ4RUlJZ1hLU2hWeWp2RWRYSXNpUlVKNGNVUVNRNS1YbFB0bnBmTkU0Tjg5cERmanN3dW91NU9xbWJWVEFrT3dwbw?oc=5",
       "published": "2026-12-13T06:05:54Z"
+    },
+    {
+      "title": "Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops",
+      "source": "CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNnl6QkV0bGdzcnRXWW82LXFNaHpzYWloSVljTEpIUmdGUjhOaFAtSTZfYlg2OGttWHBSdWR2SlEtR251dk82TWRTTU5jelFOQk51dndlWWpxaWdwUFlLd3JuZWMzU2dOeTE3UFNURnFIVVHSAXhBVV95cUxNMElvMTZXcWhQNVBqRU1XOHdNMnE1Unhuc0RoXzE2Yno3U2M5dFpiVTVaTTVHUUU3SzYzUXZVTWJnVDZDdlFPcTVOemM0bUY1Y3FCUThISFRvVTFsMUFRZWdIc2dLME56Tnk0ZDBDZnpDSHl3OHZIVXE?oc=5",
+      "published": "2026-12-13T05:41:30Z"
     },
     {
       "title": "Is Outlook Down Right Now? 3 Ways to Check in a Minute",
@@ -80,22 +92,10 @@
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUxvcEhhdVRxVmJCcERMZ1hlYkxNWURwbERFSm5oNVVLeDNJdVRaa2R2ZXNyTTgzT1hXdjI5c1dQQXZXczJxaVpFMzRWZ1Iwa3MxYXo1bE01V29nTTJhTFhfTUk0U2FDX19TcTdNNDdzWW5aSXdNTFpnUEc3Nm1UXzVTWDFyVXBJZFBHd3RTRVIteXZPVGZDYVVwZlNyVDJiMmZ2WkRvV2g4NHMzZW5RbmZ2STdpc0ducGRmQ2dxa01UdUlzTzF0ajlnYWlySWs?oc=5",
       "published": "2026-12-12T16:51:50Z"
-    },
-    {
-      "title": "Microsoft confirms Outlook and Microsoft 365 sign-in problems today",
-      "source": "NewsBytes",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0xkN0pqRUZuUmdyd1dTN0toa2ZLOVFLNS1fV1h0VzhsTXl0b183MUItVVNTVklMMkFuM3YzSVNFbTVtaWxuVnEzWUJpdnZ3eHNoTUY5dW41WHI0Vzh2cUFaX196QkNiR2pmUjlhYUVjQ2dyeWZCS283cFNjbXZ6Nl9IZ0lYZnAyZ2ZLeEp5SUZmbFd6R0ZRWmVtc2hrRGx4UTZnQ2I3N0wxUXZRWmprd1ljSUg?oc=5",
-      "published": "2026-12-12T16:45:30Z"
-    },
-    {
-      "title": "Microsoft says it is investigating sign-in errors affecting some Microsoft 365 users: Updated",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMnE0dElOUFRFcUtTeWV6RkRXVkhsR2tLd0tLVXEzLU9LZUVWZkRfcllRSTN6TWFKS1JFM2Zza3N4V2VFN3BJTnpiSkFqNFRHZldYVWZxOUlRUWJyNFlKUlBHSnpUT1Azd0FTUDRVc25GMUlyT2xGV1NvUi1rNi1nTTRRQnlnRlV2c2p5c0I3OG51VXFyaGtodGZKSm8xWlF4dkpDU0NMbjR2bzNLVUE0dTVtd2RKNWhsSW9Td3ItTUtvREZjbFJBOXFYVUc2NWJLYTJybFVOZzRmdy1pT2k1SzVXQjM5dUhJY2VEd3RhMHBrblZhVi1iS0VMQdIBgAJBVV95cUxNT3B0ZTBOWjlnOXVLbUZ4emMxUUxPTk5YYTVLdGxTdll0MGRtVFdIUUZBeFlkQWlmWUd4NE55UGpvT2d3RjB0Y0tYMTNEbnpKVUFQdGQ3NWlaNUJHRUdWTlp4R2VSanQyMHpDSUNjdk8zLW13dWtETk9SYVBGVjFuMV9hb0Q1MV8wMUdZOGpfWHhFN2pLdzZualBBZFZtWHRkUS1IYUN0ZWFVRUUwZzNUTVEyZmZKM1V2SXFIanl3VEJpM2xkSXpVNkppWk5mZ01MYnNRS0RiQWxoUHdLLW9UbE9yaUlONmJSeVJIZThaQTRuUWFIV3FzTnIxM2ZXMzBK?oc=5",
-      "published": "2026-12-12T16:30:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T07:18:08Z",
+    "fetched_at": "2026-12-13T08:18:00Z",
     "items": [],
     "debug": {
       "bytes": 498,
