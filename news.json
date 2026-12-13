@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-13T05:17:52Z",
+  "fetched_at": "2026-12-13T06:17:51Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Is Microsoft Planner Down? What Microsoft Has Said About the Fix",
+      "source": "PopTV Culture",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zbWllMXB3dzRLUWV1NGRzRkR6TDdDaFZ4RUlJZ1hLU2hWeWp2RWRYSXNpUlVKNGNVUVNRNS1YbFB0bnBmTkU0Tjg5cERmanN3dW91NU9xbWJWVEFrT3dwbw?oc=5",
+      "published": "2026-12-13T06:05:54Z"
+    },
     {
       "title": "Is Outlook Down Right Now? 3 Ways to Check in a Minute",
       "source": "Digital Boom",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VWp5Zk1IcGREb3hvaFZYVlhRNk1mVDN1X3RVZkpSSk51LUVGaWlndTE1cGMweWN2SFBxSmNoN0k0SGxnQUpjSEU0TEdyMWR6aHVBdTdhYXlFa0dU?oc=5",
       "published": "2026-12-13T04:29:40Z"
+    },
+    {
+      "title": "Cyber risks to digital supply chains set to rise in 2027, threaten business creditworthiness: Report",
+      "source": "www.irishsun.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUhqanN6ajdmV3RRaUVFRVhCMGpFNGZDd2YteVllazU3dHJGUVowSzQ4SHgtUjR2b0JIaHl6TUxPNXQwT1ZzT3gyN1VWVlRjWnBjNDRXV1UtczZIcUYtUDRxMGhPTmVSNkpNVlZCeWVJd3ZfWG9ISDdRRkRTR2Y1YmtsVng0UTRlMTFiVFdlY3AtMkh4Y216Q1FiMlZZNWxaWjdsWTVWTkVRWjRkRFdzTWFjN0RyMm42bjdyUlJ6ZFFLSW8xQ0xMS2xJRzdOQ0ZBa0lPMQ?oc=5",
+      "published": "2026-12-13T01:30:00Z"
     },
     {
       "title": "Which restaurants use HotSchedules? The chains Fourth lists as customers, and who the outage hits",
@@ -80,22 +92,10 @@
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMnE0dElOUFRFcUtTeWV6RkRXVkhsR2tLd0tLVXEzLU9LZUVWZkRfcllRSTN6TWFKS1JFM2Zza3N4V2VFN3BJTnpiSkFqNFRHZldYVWZxOUlRUWJyNFlKUlBHSnpUT1Azd0FTUDRVc25GMUlyT2xGV1NvUi1rNi1nTTRRQnlnRlV2c2p5c0I3OG51VXFyaGtodGZKSm8xWlF4dkpDU0NMbjR2bzNLVUE0dTVtd2RKNWhsSW9Td3ItTUtvREZjbFJBOXFYVUc2NWJLYTJybFVOZzRmdy1pT2k1SzVXQjM5dUhJY2VEd3RhMHBrblZhVi1iS0VMQdIBgAJBVV95cUxNT3B0ZTBOWjlnOXVLbUZ4emMxUUxPTk5YYTVLdGxTdll0MGRtVFdIUUZBeFlkQWlmWUd4NE55UGpvT2d3RjB0Y0tYMTNEbnpKVUFQdGQ3NWlaNUJHRUdWTlp4R2VSanQyMHpDSUNjdk8zLW13dWtETk9SYVBGVjFuMV9hb0Q1MV8wMUdZOGpfWHhFN2pLdzZualBBZFZtWHRkUS1IYUN0ZWFVRUUwZzNUTVEyZmZKM1V2SXFIanl3VEJpM2xkSXpVNkppWk5mZ01MYnNRS0RiQWxoUHdLLW9UbE9yaUlONmJSeVJIZThaQTRuUWFIV3FzTnIxM2ZXMzBK?oc=5",
       "published": "2026-12-12T16:30:00Z"
-    },
-    {
-      "title": "Microsoft says it is investigating sign-in errors affecting some Microsoft 365 users",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNT3B0ZTBOWjlnOXVLbUZ4emMxUUxPTk5YYTVLdGxTdll0MGRtVFdIUUZBeFlkQWlmWUd4NE55UGpvT2d3RjB0Y0tYMTNEbnpKVUFQdGQ3NWlaNUJHRUdWTlp4R2VSanQyMHpDSUNjdk8zLW13dWtETk9SYVBGVjFuMV9hb0Q1MV8wMUdZOGpfWHhFN2pLdzZualBBZFZtWHRkUS1IYUN0ZWFVRUUwZzNUTVEyZmZKM1V2SXFIanl3VEJpM2xkSXpVNkppWk5mZ01MYnNRS0RiQWxoUHdLLW9UbE9yaUlONmJSeVJIZThaQTRuUWFIV3FzTnIxM2ZXMzBK0gGAAkFVX3lxTE1PcHRlME5aOWc5dUttRnh6YzFRTE9OTlhhNUt0bFN2WXQwZG1UV0hRRkF4WWRBaWZZR3g0TnlQam9PZ3dGMHRjS1gxM0RuekpVQVB0ZDc1aVo1QkdFR1ZOWnhHZVJqdDIwekNJQ2N2TzMtbXd1a0ROT1JhUEZWMW4xX2FvRDUxXzAxR1k4al9YeEU3akt3Nm5qUEFkVm1YdGRRLUhhQ3RlYVVFRTBnM1RNUTJmZkozVXZJcUhqeXdUQmkzbGRJelU2SmlaTmZnTUxic1FLRGJBbGhQd0stb1RsT3JpSU42YlJ5UkhlOFpBNG5RYUhXcXNOcjEzZlczMEo?oc=5",
-      "published": "2026-12-12T16:30:00Z"
-    },
-    {
-      "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Inbox Loading, Account Login, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ub9IBzwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ubw?oc=5",
-      "published": "2026-12-12T15:57:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T05:17:52Z",
+    "fetched_at": "2026-12-13T06:17:51Z",
     "items": [],
     "debug": {
       "bytes": 498,
