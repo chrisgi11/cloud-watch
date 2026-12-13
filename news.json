@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-13T18:00:22Z",
+  "fetched_at": "2026-12-13T18:18:02Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours",
+      "source": "CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWE9NQW1hNzFLU3M0dVlyR2tzQUdoWFhRU05BT0IxWG5ZQldnM2VQLXc4UUxLNmZKUFN0eGEzNmVwMEZUS0hDcy11dm9DQWw0Y0g0X1ZtZ1daSGpDSlhnUnZFaUtTOTlOa2lQbXpidXlac0pf0gF0QVVfeXFMT0xYT01BbWE3MUtTczR1WXJHa3NBR2hYWFFTTkFPQjFYbllCV2czZVAtdzhRTEs2ZkpQU3R4YTM2ZXAwRlRLSENzLXV2b0NBbDRjSDRfVm1nV1pIakNKWGdSdkVpS1M5OU5raVBtemJ1eVpzSl8?oc=5",
+      "published": "2026-12-13T15:59:16Z"
+    },
     {
       "title": "He jumped into the creek to save his sibling! The moments two siblings disappeared in Serik caught on camera",
       "source": "Haberler.com",
@@ -86,16 +92,10 @@
       "source": "Windows Report",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3JZdFpodWhXVE4xVGpjNlV1Rnl4a2RJZXZzYk1POVlsdTRqaEY4ZnVFS3pNbGZhOTlOd0ZTZ2pkeEk5LTNzNTBaS1RGM2pLNXRuZURkVTZuTmZpYXVrZy0zcmt2TW5PZkFNcjNNZEl1T2pPWGFOM3BzcW1tY2RPa0NEM0ZBWlVMZmNKbFBEd2g3c0RpQVhqTnVtOEktaThhOTJESFFkN3VsM0d5WU1R?oc=5",
       "published": "2026-12-12T19:17:41Z"
-    },
-    {
-      "title": "Microsoft 365's weekend outage is resolved now",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
-      "published": "2026-12-12T18:56:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T18:00:22Z",
+    "fetched_at": "2026-12-13T18:18:02Z",
     "items": [],
     "debug": {
       "bytes": 498,
