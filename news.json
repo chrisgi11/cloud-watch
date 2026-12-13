@@ -1,8 +1,38 @@
 {
-  "fetched_at": "2026-12-13T22:17:36Z",
+  "fetched_at": "2026-12-13T23:17:40Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
+      "source": "The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDNwMVhqMzVJTlNrMWwyMGxQbV9WakFLbVlMekkzcTQ3M0VqY2pwRmloQ0Y0VHBWbnAxZEt1LWtudS0tRkJfc1BWN20wdGt6YXcxcUhXVXJRZW5UYkFXbEFaNE1jdEJnWDZPTF9Sd0V2c2UwNXV4TFBmRjlkc0s3eDc0emxjWTROZDBwb3dEeFZjVGU5aWpIUEJmRDd6QjBFMDZ6OWNacl8?oc=5",
+      "published": "2026-12-13T23:11:37Z"
+    },
+    {
+      "title": "IndiGo Airline Services Impacted by Global Microsoft Azure Outage",
+      "source": "Asianet Newsable",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHhFZkN4M0VsV1dkSkNUdEVCbVl3Q1luQTNIVy00Uzhwdllsd0NqN2p2N0x4YzU1cFI3S0lDTVRKZEpfOTl4Tm5TcUZRQjl0NmZYMXV3aWluV0stUkhVUXVFTUdUS2pkVW1rRHRBZ0RUNjZrRldzZ2prS2hMYkI0dEdLbWFXS253eUZESXRweXBlc05pckNWVXNuQ013THplRzEwQ0ZaSDMzZmhpOGxkN1lzY0FDeEVoaDE4dlBIWUlOZ9IBxwFBVV95cUxPWUtRVWlOc0RBNDk3bk5OeDJaZXN1Rm9NWmFUdUU3UmdEbV90UlQ1YVV6V21nMkw1N0thNnktOW5XUGlQX1lFVm5pUDM2MWV2YWZpa1hfenhicU05X0NZYjNScFlXSnctc0RGVE5IRC1KR0Y2QmVXTVpsd0x2dDZ6bkZPdS1hemVxREZua2dGeDl2enJESnRJbU03UjJtODZ1cm5fTHRJaFI5STJyV1ItTXRIbFQtcmZNQ004WnNDVDk5UzJBaEZB?oc=5",
+      "published": "2026-12-13T23:00:03Z"
+    },
+    {
+      "title": "IndiGo services hit by global Microsoft outage, airline working to restore systems",
+      "source": "India Today",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZQSmJpc25YRVNJM2ZFb3ZkdHhSWUhPRlc5dWY1dFo3VlE0R25rQXR4TjE5VkU1Z09zcGN6X2ZWX19LdW9LWmFxV1hrYlFUQmhUUnBYbzdVQmQ0TjR5NVpieFpfcXZWSHN0NzdZdmg4cWc3Q0ktTGFBRVNKVEZDdWxKOXkxM2E5dnZkeVUxTWN5M3IyVy1LeG5Lb0NNUDFwSWYzUnNqRnlnWGRsbG8yZW9YMEg3QkHSAbwBQVVfeXFMUENuUmk4bVBidEZFR2YwS2hwS0pPa3B3dlhLdkhRdHktSDBQdzVobXYwSHpOdENfWlVwakx2NDFIbmVQdVRPVFgzNjlnSUgwQi1ZdzlGT3NNZVdWZlU3dlJySkdsVHh2ZUNCSHJpQlBlU1MzRDBzTWM3WUJ5cmY4MHhGWVpVdnRpTEhscTJpaERqdWxmQXJRWnVPd2tzSXF5ZFItS3BIb2pHUXZ2dUFPaUlHS1U3bU5IVVRjQUU?oc=5",
+      "published": "2026-12-13T22:37:45Z"
+    },
+    {
+      "title": "IndiGo faces disruptions amid Microsoft Azure storage outage",
+      "source": "The News Mill",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDRYRWxiQlFGcHJ4dDRHMW5GZ2szNlNBRnQwNWlyMkFjSms0ZjFiWGZDTGV2Y2hKTUIwYjRBZ0lXLWlqNmV1UkF4MGlVb2NDMFFWVkYzR2M0ZV94WktBYUFnWWZmMHZtX0RSaVJHWGNiYkxnQk11MGRTM0dfM0JPRDcteG9fVS16ZG1TdHd5NEZYV2dsQ2ppRg?oc=5",
+      "published": "2026-12-13T22:27:21Z"
+    },
+    {
+      "title": "Azure Outage Hits 15 Services; Microsoft Sees 3+ Hours More",
+      "source": "FourWeekMBA",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlJGUkQ5cEl2WGFlYjcxbUVxV1dVQXFqbUNibjMyT1dPRWt0bE4wanhMNDJlNU1ab2RtbzNRaHlvV0ZJVEJGLUc3MkloTXRRc0pOLUdNcU82Z3k1dkVQaFpPamptNDFLZXVHVFN1em1wT01zTHBFZTJMTDZtOXpDR1VCWDBtcGVsOXE3T01B?oc=5",
+      "published": "2026-12-13T22:24:35Z"
+    },
     {
       "title": "Azure Storage Outage Hits 58 Regions; No ETA for Full Fix",
       "source": "FourWeekMBA",
@@ -34,46 +64,16 @@
       "published": "2026-12-13T20:27:23Z"
     },
     {
-      "title": "Litigation In A Global IT System Outage: Technology Failure And The Courts\u2019 Approach",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPU1BVSUh1ZHptOUIzalVSZl8temtkRk5uZXdVVTZGOG94XzJzWEZlaTRMRm5haGFYcmNDZ25XUHhtSDlVQVRBLVV0WTJxTS1UNHFkS2VhUThheHlKT0sxRW1KRWs3LVNrZTR0SDdTSnFEaXN2SU1tZFlmNzluQ2U3S19CVjA4bEJVLVZtaXRJN1dtSGk5dzR5QUhyOFY4WEp6RkMwYnV3VnFhNkU1NVh4YmRMWnBFN01BQTRZMzE3bExfTVRJRmFwS0x1dWdKaHpfTENxcGF6dVpvRmpJZTFRb2I2OFJJcU9IcE5HZDBFLVJfbGpseXBsSWk1RVM?oc=5",
-      "published": "2026-12-13T19:23:38Z"
-    },
-    {
-      "title": "Is Microsoft Azure Down? Company Investigates Azure Storage Access Issues",
-      "source": "\uc7ac\uacbd\uc77c\ubcf4",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ORndFNFBabzlLODRVcE9RTmNtUG5hVXUyQmxDNEpPY1lvbVVUX1kxd0E1NkdQUDczN3BNSHVhNWRseUpOZ1I0NmdTQVpadVJBX25vRFBiZE95c3JtbHFBV1Bn?oc=5",
-      "published": "2026-12-13T18:58:00Z"
-    },
-    {
       "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
       "source": "Digg",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
       "published": "2026-12-13T17:27:50Z"
     },
     {
-      "title": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours",
-      "source": "CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWE9NQW1hNzFLU3M0dVlyR2tzQUdoWFhRU05BT0IxWG5ZQldnM2VQLXc4UUxLNmZKUFN0eGEzNmVwMEZUS0hDcy11dm9DQWw0Y0g0X1ZtZ1daSGpDSlhnUnZFaUtTOTlOa2lQbXpidXlac0pf0gF0QVVfeXFMT0xYT01BbWE3MUtTczR1WXJHa3NBR2hYWFFTTkFPQjFYbllCV2czZVAtdzhRTEs2ZkpQU3R4YTM2ZXAwRlRLSENzLXV2b0NBbDRjSDRfVm1nV1pIakNKWGdSdkVpS1M5OU5raVBtemJ1eVpzSl8?oc=5",
-      "published": "2026-12-13T15:59:16Z"
-    },
-    {
-      "title": "He jumped into the creek to save his sibling! The moments two siblings disappeared in Serik caught on camera",
-      "source": "Haberler.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVJIcWxZdEhjaVN6UkZacEw0eTNjUC1EVDZiRzcxYXRqU1haSFJPdm5rUTdRT1A5Z1hvakFkdXJKRXpVcDcwS1ZzeVotSEN1cHhoM1NDanRhQWFSVFVpNmpnR1NwMExuM3ViMFJwUHNtcjltRHcybWtGLVF6Sy1SZURFWlBpWnJ2?oc=5",
-      "published": "2026-12-13T14:53:42Z"
-    },
-    {
       "title": "Kenya Power explains cause of Kiambu electricity outage",
       "source": "People Daily",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHF3TVpxSXdtVmpfWHdJdDB6Wmp1NmRWdVQ3S2dKZlppSFRpMXIzb1R2UGpNbmNSVmdTdEpVVXZEUHE0VVdRa0FCSWpnUC1UU1dNQ1IyeldMNElTQ1ZYODNIMktGTmlCOHNpLWUxczhRTnFQQjFxY0EzQ2RqbERRWVlZbnJMRkFtcF9BTVZHX1dXZw?oc=5",
       "published": "2026-12-13T14:01:23Z"
-    },
-    {
-      "title": "Shibarium\u2019s blockchain remained operational dur...",
-      "source": "Pluang",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczJudXFOcjRUQmEwWmcwN3FKNlFJZ2w1aXF6SGxuNHhDUmxPemNWVUdjdzJ5ZXNEWExpYzRPbEh6cnJCZ2o4di1OUmxBeGJkVy02NlZUSG9IOGgyd0RNNmV3Q0NXaEZRNjNBV3RFTjdOSjM5ZWZjNnhVMzhYbEtZVTlkbUZ5NEc1Z3c?oc=5",
-      "published": "2026-12-13T11:03:53Z"
     },
     {
       "title": "Shibarium Explorer Shibariumscan Goes Down as Cloudflare Cannot Reach Its Servers",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T22:17:36Z",
+    "fetched_at": "2026-12-13T23:17:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
