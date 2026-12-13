@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-13T14:17:54Z",
+  "fetched_at": "2026-12-13T15:18:02Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "He jumped into the creek to save his sibling! The moments two siblings disappeared in Serik caught on camera",
+      "source": "Haberler.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVJIcWxZdEhjaVN6UkZacEw0eTNjUC1EVDZiRzcxYXRqU1haSFJPdm5rUTdRT1A5Z1hvakFkdXJKRXpVcDcwS1ZzeVotSEN1cHhoM1NDanRhQWFSVFVpNmpnR1NwMExuM3ViMFJwUHNtcjltRHcybWtGLVF6Sy1SZURFWlBpWnJ2?oc=5",
+      "published": "2026-12-13T14:53:42Z"
+    },
     {
       "title": "Kenya Power explains cause of Kiambu electricity outage",
       "source": "People Daily",
@@ -71,8 +77,8 @@
     },
     {
       "title": "Cyber risks to digital supply chains set to rise in 2027, threaten business creditworthiness: Report",
-      "source": "https://www.indiagazette.com/",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb09mSUNQUC1Uc1pfaGtad2E1RFRIWmd1eFJiRjNVQlZiMDBjV3BNRnVZX3BqTzE3UVl6S2c1MXhZcHBvdFZtaHdINlJXbkZpVWRnR3lLVmdwVXdObXVXbm9UUVhqY0hiTWhFWmNwdndOQ3lzZnpobS1SYUVWUXU2LTU3SFRaTGtRMUZmcUJwUDVMTmRHOUMydnBSYUxVSDFhMmJzSTJQTlh2bldVTnpTUEVLUE9MMFJGWXVndFdSLUJrRzBzTGhMeVRRVnBBbE9VcFlfZVdLWEl2UQ?oc=5",
+      "source": "https://www.irishsun.com/",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUhqanN6ajdmV3RRaUVFRVhCMGpFNGZDd2YteVllazU3dHJGUVowSzQ4SHgtUjR2b0JIaHl6TUxPNXQwT1ZzT3gyN1VWVlRjWnBjNDRXV1UtczZIcUYtUDRxMGhPTmVSNkpNVlZCeWVJd3ZfWG9ISDdRRkRTR2Y1YmtsVng0UTRlMTFiVFdlY3AtMkh4Y216Q1FiMlZZNWxaWjdsWTVWTkVRWjRkRFdzTWFjN0RyMm42bjdyUlJ6ZFFLSW8xQ0xMS2xJRzdOQ0ZBa0lPMQ?oc=5",
       "published": "2026-12-13T01:30:00Z"
     },
     {
@@ -86,16 +92,10 @@
       "source": "Sada Elbalad English",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UUFFOeElNX054TVRCbWtwM0J2Tl9FWnVWUEhPRW5PMXA0R1NRWDZtc3h3RUVTeU50RHdaZjhDZGxhRVVoa3Nzb2FVT1BUeFduQ2puUTdGWE50RlNxLTNpVGU3TWdLSGRpWE45NDU3ZEpQU0FwMzdBMGxWSWk?oc=5",
       "published": "2026-12-12T20:10:06Z"
-    },
-    {
-      "title": "A brief Microsoft 365 outage triggered desktop sign-in issues, but it's finally fixed",
-      "source": "Windows Report",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3JZdFpodWhXVE4xVGpjNlV1Rnl4a2RJZXZzYk1POVlsdTRqaEY4ZnVFS3pNbGZhOTlOd0ZTZ2pkeEk5LTNzNTBaS1RGM2pLNXRuZURkVTZuTmZpYXVrZy0zcmt2TW5PZkFNcjNNZEl1T2pPWGFOM3BzcW1tY2RPa0NEM0ZBWlVMZmNKbFBEd2g3c0RpQVhqTnVtOEktaThhOTJESFFkN3VsM0d5WU1R?oc=5",
-      "published": "2026-12-12T19:17:41Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T14:17:54Z",
+    "fetched_at": "2026-12-13T15:18:02Z",
     "items": [],
     "debug": {
       "bytes": 498,
