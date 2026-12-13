@@ -1,13 +1,37 @@
 {
-  "fetched_at": "2026-12-13T10:18:16Z",
+  "fetched_at": "2026-12-13T11:17:59Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Shibarium\u2019s blockchain remained operational dur...",
+      "source": "Pluang",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczJudXFOcjRUQmEwWmcwN3FKNlFJZ2w1aXF6SGxuNHhDUmxPemNWVUdjdzJ5ZXNEWExpYzRPbEh6cnJCZ2o4di1OUmxBeGJkVy02NlZUSG9IOGgyd0RNNmV3Q0NXaEZRNjNBV3RFTjdOSjM5ZWZjNnhVMzhYbEtZVTlkbUZ5NEc1Z3c?oc=5",
+      "published": "2026-12-13T11:03:53Z"
+    },
+    {
+      "title": "Shibarium Explorer Shibariumscan Goes Down as Cloudflare Cannot Reach Its Servers",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYVpOUmE5VHlTckdvcGoxbDZaV3VwS25mVktwSVpJUm5meE5VbW1TU2VOblV4UmtxU1M0bkFCaDczbUVfTmdOREtwQkNPX3hOdnFCRkY1QzdYaFpxa0VqTTRQdndseDlzckJDdE84RG5iVE1uMFVqMG1LRGF5ZXNaUlRmQl82dw?oc=5",
+      "published": "2026-12-13T10:30:00Z"
+    },
+    {
+      "title": "Shibarium Developer Says Website Outage Did Not Affect Network",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hSHRLY21yWlowTHZwcmpsdVN0cVZ1d2RCWVh6akVubXJXQXIyRzk0aGxZZThzaElVV1k2dGJCb3VVd0hDSVRoZjhjLTRZMHBrQTRXand0RDVTNVU?oc=5",
+      "published": "2026-12-13T10:26:20Z"
+    },
+    {
+      "title": "Microsoft 365's weekend outage is resolved now",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
+      "published": "2026-12-13T09:19:26Z"
+    },
+    {
       "title": "Microsoft reveals status of outage that disrupted Word, Excel access",
       "source": "People Daily",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzZ3Rmo5VlVlQXdPeDVSb3JtX05keDNicmNQNHNvZ3hoak03WWtMX0JRWlZwWkdEOW45YUdJZVJzM2otRVBBTkdOX0lBdGRUQUdxTVB4WVhfM29xNG1uSWUtbFJWMFVNMG5YT0tFU2c2cDZQTEhXdXBKYnl3ZXJ5SVdPMkhweTNSdEFTR2MyNzNyc3hfZ1B6aHY1VnBlZ0daNWc?oc=5",
-      "published": "2026-12-13T07:30:00Z"
+      "published": "2026-12-13T07:31:11Z"
     },
     {
       "title": "Is Microsoft Planner Down? What Microsoft Has Said About the Fix",
@@ -29,8 +53,8 @@
     },
     {
       "title": "Cyber risks to digital supply chains set to rise in 2027, threaten business creditworthiness: Report",
-      "source": "https://www.indiagazette.com/",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb09mSUNQUC1Uc1pfaGtad2E1RFRIWmd1eFJiRjNVQlZiMDBjV3BNRnVZX3BqTzE3UVl6S2c1MXhZcHBvdFZtaHdINlJXbkZpVWRnR3lLVmdwVXdObXVXbm9UUVhqY0hiTWhFWmNwdndOQ3lzZnpobS1SYUVWUXU2LTU3SFRaTGtRMUZmcUJwUDVMTmRHOUMydnBSYUxVSDFhMmJzSTJQTlh2bldVTnpTUEVLUE9MMFJGWXVndFdSLUJrRzBzTGhMeVRRVnBBbE9VcFlfZVdLWEl2UQ?oc=5",
+      "source": "www.irishsun.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUhqanN6ajdmV3RRaUVFRVhCMGpFNGZDd2YteVllazU3dHJGUVowSzQ4SHgtUjR2b0JIaHl6TUxPNXQwT1ZzT3gyN1VWVlRjWnBjNDRXV1UtczZIcUYtUDRxMGhPTmVSNkpNVlZCeWVJd3ZfWG9ISDdRRkRTR2Y1YmtsVng0UTRlMTFiVFdlY3AtMkh4Y216Q1FiMlZZNWxaWjdsWTVWTkVRWjRkRFdzTWFjN0RyMm42bjdyUlJ6ZFFLSW8xQ0xMS2xJRzdOQ0ZBa0lPMQ?oc=5",
       "published": "2026-12-13T01:30:00Z"
     },
     {
@@ -38,12 +62,6 @@
       "source": "Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1dyRE5MaHVlOExDdzUtLTJHOVl5aDdRVUJZT2MtanVhZEF5UFotMWt5RXdzMnphc0VWRmpCWE9wYkJGNTB5MVl6QUtRNFJCaVJtSGdoX0ctMUNsa3hnV1VfVjl3X3ZoSk9TaU8wWmxyT09LUzF0U1BlRXV0bTl2b0lSLXQyZFFobWs5NWdBYXVxM0lSR3hFWmp2Q1dOTlJZTTQ5ZHlyOWJpanhBTjJlUGE4RXIwU2hsRW5lOEZYYk90eXhaLXJJYkxTUVVOYkxDdzNQREtSSQ?oc=5",
       "published": "2026-12-12T20:34:07Z"
-    },
-    {
-      "title": "Which restaurants use HotSchedules? The chains Fourth lists as customers, and who the outage hits",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYjRYMnkwSGNtQ1dzeEZ2RzBqTlpIRkxWQl9pN1NjdkZ3Y1pBVXdpSDRjYThWLU85QW5pSGRoaUE0eXVwbXNkN24yMWVod0VZNEIzbm5EZnB5M2dhbTkzaDRtaU4tV3BUd2hNd3JmVkpPNEoxMWNFWEx6cHd6OUY4NTZ2XzhSX2xaaEpnYmgtM0N5TGxCMkxVRi1Iek55aWV1M0Zseg?oc=5",
-      "published": "2026-12-12T20:31:23Z"
     },
     {
       "title": "Cyberattack Disrupts UK Atomic Energy Authority Systems",
@@ -56,12 +74,6 @@
       "source": "Windows Report",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3JZdFpodWhXVE4xVGpjNlV1Rnl4a2RJZXZzYk1POVlsdTRqaEY4ZnVFS3pNbGZhOTlOd0ZTZ2pkeEk5LTNzNTBaS1RGM2pLNXRuZURkVTZuTmZpYXVrZy0zcmt2TW5PZkFNcjNNZEl1T2pPWGFOM3BzcW1tY2RPa0NEM0ZBWlVMZmNKbFBEd2g3c0RpQVhqTnVtOEktaThhOTJESFFkN3VsM0d5WU1R?oc=5",
       "published": "2026-12-12T19:17:41Z"
-    },
-    {
-      "title": "Microsoft 365's weekend outage is resolved now",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
-      "published": "2026-12-12T18:58:50Z"
     },
     {
       "title": "Microsoft (MSFT) Probes Microsoft 365 Sign-In Outage as Desktop Users Lose Access",
@@ -80,22 +92,10 @@
       "source": "TOKENPOST",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KM1FoRlZ5NXBEaFRac0V3VG1EOXAxc3JLRlNKYnZiUXJpeUZjcTFCNThLcDdjQ0tZT0FmdEU0YTdZU2Qzb25MbWFEQURIQWl0LTZfU1RiblYySXM?oc=5",
       "published": "2026-12-12T17:16:12Z"
-    },
-    {
-      "title": "Microsoft 365 outage hits desktop clients, company says",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUQxOGhyTVlnRFBHblNZeHZic0VQUEF6R1R1cnZiRU9NbWRFWmxWenZsLUdUMXJ3bFZReTRVSFNrTkIzRUxzSnh0QU1yaUEzSllMSEpzN0RzdldUbGRMazFjd2FWd2drTTBqZ21ORmNQMERiQ3hOU1ZlMzNxVEY1bEhVNGQ1MlFwT3o1SzdES3RmcXBhWFlLQlpib1pKV1FlczFhdjZ0MDN5SmhmSkt2Nk5Bb3RTSF9Y?oc=5",
-      "published": "2026-12-12T17:01:42Z"
-    },
-    {
-      "title": "Microsoft 365 users face sign-in errors as company investigates service disruption",
-      "source": "People Daily",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDFkWEQ4QUZtb2F0Y3lsRjNiZm81U0lUaEpsY2oyTE9WVUcxcWp4WVd4elpWbmtydmN5SFZVXzFzb0dIMlhpTDJTczMwSGFLajdBUDVpVk1GOUlDOEM0THh0YXoxVDlIb2V2bGFtSmlSYUFSTjI2MFFmTF9rZGp1VE5oNWF1M3U1LWYwNGcwUkRwa2l4ZV9PbWExUVJyb241RGF0eE85QWdsLS1JMmZKY21tX2xiUQ?oc=5",
-      "published": "2026-12-12T16:55:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T10:18:16Z",
+    "fetched_at": "2026-12-13T11:17:59Z",
     "items": [],
     "debug": {
       "bytes": 498,
