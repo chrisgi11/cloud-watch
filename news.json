@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T11:17:59Z",
+  "fetched_at": "2026-12-13T12:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -22,6 +22,18 @@
       "published": "2026-12-13T10:26:20Z"
     },
     {
+      "title": "A Cloudflare outage took Shibarium websites off...",
+      "source": "Pluang",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSEN2Y1pwaGdkVXBCamMwVHFUeHhQMUFTNEVEZzhmNTN1OEtLcUxmTTQ5eEpZOXBjdmtubmFzLUFhZzhaeE1JVHBCQkp3bXFXLVRuckJLRUFtYm9KdGpTVmgzOHU2cDBjS1YzWEQ2WWFpcFhXakNvdV9UVHItUzVYbkg4VVNES1E?oc=5",
+      "published": "2026-12-13T10:11:23Z"
+    },
+    {
+      "title": "Shiba Inu Developer Addresses Shibarium Website Outage: Is Network Safe?",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaGszUlFvbnVIRzIzQnRCekZUNncyVDk5ZVBGWm16allPRGlUQ24xY2V1QjNtVFBZbnFRSHpyS09Cc1AwNFNGaVVsTVJRaENpNXdjRnJvRUZfNlJxd0llOVFMcElTb3dqUG9Eckt6WjVxWjhnTEVpRDRIRjYtaTRWOG43cGJIZmFvbXZZcWtsdlQ0YlJ5NDJ5TXBkbGNfOXIzOEJYRzVaNU9wMlo0Q0FPOW5XdU8yQVJIN1JpZGdRaFdCZG8tTnJz?oc=5",
+      "published": "2026-12-13T09:55:35Z"
+    },
+    {
       "title": "Microsoft 365's weekend outage is resolved now",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
@@ -37,7 +49,7 @@
       "title": "Is Microsoft Planner Down? What Microsoft Has Said About the Fix",
       "source": "PopTV Culture",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zbWllMXB3dzRLUWV1NGRzRkR6TDdDaFZ4RUlJZ1hLU2hWeWp2RWRYSXNpUlVKNGNVUVNRNS1YbFB0bnBmTkU0Tjg5cERmanN3dW91NU9xbWJWVEFrT3dwbw?oc=5",
-      "published": "2026-12-13T06:05:54Z"
+      "published": "2026-12-13T06:07:34Z"
     },
     {
       "title": "Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops",
@@ -53,7 +65,7 @@
     },
     {
       "title": "Cyber risks to digital supply chains set to rise in 2027, threaten business creditworthiness: Report",
-      "source": "www.irishsun.com",
+      "source": "https://www.irishsun.com/",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUhqanN6ajdmV3RRaUVFRVhCMGpFNGZDd2YteVllazU3dHJGUVowSzQ4SHgtUjR2b0JIaHl6TUxPNXQwT1ZzT3gyN1VWVlRjWnBjNDRXV1UtczZIcUYtUDRxMGhPTmVSNkpNVlZCeWVJd3ZfWG9ISDdRRkRTR2Y1YmtsVng0UTRlMTFiVFdlY3AtMkh4Y216Q1FiMlZZNWxaWjdsWTVWTkVRWjRkRFdzTWFjN0RyMm42bjdyUlJ6ZFFLSW8xQ0xMS2xJRzdOQ0ZBa0lPMQ?oc=5",
       "published": "2026-12-13T01:30:00Z"
     },
@@ -80,22 +92,10 @@
       "source": "GuruFocus",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcndzMTlVYU9KOFI4TVBlczE0d0pPVWR3akFLU2h3anh6LUo5a0xCUVFDV1NWcTBKVUxlYnhWLTJCSFpXV2lzdzY5SkF4LS0zbE1lREpuenJ2cEVhM1lmVXplUkNkUHU2bHJ6Y1loMkVsM21DZlFiUFp0bUxJeWdMNGxlQWVDX1FNdEVTWmExRnd1djJ3eGdBMzNTSFlSeDF6TnJYeWFIMEY1UVgtZjJJdGdJcHlRZjZ3?oc=5",
       "published": "2026-12-12T18:08:59Z"
-    },
-    {
-      "title": "Microsoft 365 hit by desktop sign-in outage under incident OP1589375",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzF5TVlGd0RhQXJ3VnV0SkNpTERueTAyNUh2TFRmd2pIbnNlQXp2a2VkRFlrVXBlOHhlMGNnMEE5NHVZaHdJbHRTdk9zc3pqSVg5NEZ0eDVoVFZ1WVZlWHBUS0VKRWpkRUpQR3ZvX1U4NWFSanFvdFJjSGtNV0ZDVk1Md2w1bFprWjgyZjl3YlZOdzQ?oc=5",
-      "published": "2026-12-12T17:37:38Z"
-    },
-    {
-      "title": "Microsoft Investigates Microsoft 365 Outage Affecting Desktop Users",
-      "source": "TOKENPOST",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KM1FoRlZ5NXBEaFRac0V3VG1EOXAxc3JLRlNKYnZiUXJpeUZjcTFCNThLcDdjQ0tZT0FmdEU0YTdZU2Qzb25MbWFEQURIQWl0LTZfU1RiblYySXM?oc=5",
-      "published": "2026-12-12T17:16:12Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T11:17:59Z",
+    "fetched_at": "2026-12-13T12:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
