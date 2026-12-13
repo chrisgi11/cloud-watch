@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T09:17:59Z",
+  "fetched_at": "2026-12-13T10:18:16Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -29,8 +29,8 @@
     },
     {
       "title": "Cyber risks to digital supply chains set to rise in 2027, threaten business creditworthiness: Report",
-      "source": "www.irishsun.com",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUhqanN6ajdmV3RRaUVFRVhCMGpFNGZDd2YteVllazU3dHJGUVowSzQ4SHgtUjR2b0JIaHl6TUxPNXQwT1ZzT3gyN1VWVlRjWnBjNDRXV1UtczZIcUYtUDRxMGhPTmVSNkpNVlZCeWVJd3ZfWG9ISDdRRkRTR2Y1YmtsVng0UTRlMTFiVFdlY3AtMkh4Y216Q1FiMlZZNWxaWjdsWTVWTkVRWjRkRFdzTWFjN0RyMm42bjdyUlJ6ZFFLSW8xQ0xMS2xJRzdOQ0ZBa0lPMQ?oc=5",
+      "source": "https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb09mSUNQUC1Uc1pfaGtad2E1RFRIWmd1eFJiRjNVQlZiMDBjV3BNRnVZX3BqTzE3UVl6S2c1MXhZcHBvdFZtaHdINlJXbkZpVWRnR3lLVmdwVXdObXVXbm9UUVhqY0hiTWhFWmNwdndOQ3lzZnpobS1SYUVWUXU2LTU3SFRaTGtRMUZmcUJwUDVMTmRHOUMydnBSYUxVSDFhMmJzSTJQTlh2bldVTnpTUEVLUE9MMFJGWXVndFdSLUJrRzBzTGhMeVRRVnBBbE9VcFlfZVdLWEl2UQ?oc=5",
       "published": "2026-12-13T01:30:00Z"
     },
     {
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T09:17:59Z",
+    "fetched_at": "2026-12-13T10:18:16Z",
     "items": [],
     "debug": {
       "bytes": 498,
