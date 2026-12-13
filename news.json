@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T08:18:00Z",
+  "fetched_at": "2026-12-13T09:17:59Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -32,6 +32,12 @@
       "source": "www.irishsun.com",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUhqanN6ajdmV3RRaUVFRVhCMGpFNGZDd2YteVllazU3dHJGUVowSzQ4SHgtUjR2b0JIaHl6TUxPNXQwT1ZzT3gyN1VWVlRjWnBjNDRXV1UtczZIcUYtUDRxMGhPTmVSNkpNVlZCeWVJd3ZfWG9ISDdRRkRTR2Y1YmtsVng0UTRlMTFiVFdlY3AtMkh4Y216Q1FiMlZZNWxaWjdsWTVWTkVRWjRkRFdzTWFjN0RyMm42bjdyUlJ6ZFFLSW8xQ0xMS2xJRzdOQ0ZBa0lPMQ?oc=5",
       "published": "2026-12-13T01:30:00Z"
+    },
+    {
+      "title": "NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl \u2014 But Cloudflare Says No Widespread Outage",
+      "source": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1dyRE5MaHVlOExDdzUtLTJHOVl5aDdRVUJZT2MtanVhZEF5UFotMWt5RXdzMnphc0VWRmpCWE9wYkJGNTB5MVl6QUtRNFJCaVJtSGdoX0ctMUNsa3hnV1VfVjl3X3ZoSk9TaU8wWmxyT09LUzF0U1BlRXV0bTl2b0lSLXQyZFFobWs5NWdBYXVxM0lSR3hFWmp2Q1dOTlJZTTQ5ZHlyOWJpanhBTjJlUGE4RXIwU2hsRW5lOEZYYk90eXhaLXJJYkxTUVVOYkxDdzNQREtSSQ?oc=5",
+      "published": "2026-12-12T20:34:07Z"
     },
     {
       "title": "Which restaurants use HotSchedules? The chains Fourth lists as customers, and who the outage hits",
@@ -86,16 +92,10 @@
       "source": "People Daily",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDFkWEQ4QUZtb2F0Y3lsRjNiZm81U0lUaEpsY2oyTE9WVUcxcWp4WVd4elpWbmtydmN5SFZVXzFzb0dIMlhpTDJTczMwSGFLajdBUDVpVk1GOUlDOEM0THh0YXoxVDlIb2V2bGFtSmlSYUFSTjI2MFFmTF9rZGp1VE5oNWF1M3U1LWYwNGcwUkRwa2l4ZV9PbWExUVJyb241RGF0eE85QWdsLS1JMmZKY21tX2xiUQ?oc=5",
       "published": "2026-12-12T16:55:02Z"
-    },
-    {
-      "title": "Can't Sign In To Outlook Or Word? Microsoft Confirms It's Investigating 365 Sign-In Errors",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUxvcEhhdVRxVmJCcERMZ1hlYkxNWURwbERFSm5oNVVLeDNJdVRaa2R2ZXNyTTgzT1hXdjI5c1dQQXZXczJxaVpFMzRWZ1Iwa3MxYXo1bE01V29nTTJhTFhfTUk0U2FDX19TcTdNNDdzWW5aSXdNTFpnUEc3Nm1UXzVTWDFyVXBJZFBHd3RTRVIteXZPVGZDYVVwZlNyVDJiMmZ2WkRvV2g4NHMzZW5RbmZ2STdpc0ducGRmQ2dxa01UdUlzTzF0ajlnYWlySWs?oc=5",
-      "published": "2026-12-12T16:51:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T08:18:00Z",
+    "fetched_at": "2026-12-13T09:17:59Z",
     "items": [],
     "debug": {
       "bytes": 498,
