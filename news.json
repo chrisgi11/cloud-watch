@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-13T04:17:49Z",
+  "fetched_at": "2026-12-13T05:17:52Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Is Outlook Down Right Now? 3 Ways to Check in a Minute",
+      "source": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VWp5Zk1IcGREb3hvaFZYVlhRNk1mVDN1X3RVZkpSSk51LUVGaWlndTE1cGMweWN2SFBxSmNoN0k0SGxnQUpjSEU0TEdyMWR6aHVBdTdhYXlFa0dU?oc=5",
+      "published": "2026-12-13T04:29:40Z"
+    },
     {
       "title": "Which restaurants use HotSchedules? The chains Fourth lists as customers, and who the outage hits",
       "source": "Nacionale",
@@ -86,16 +92,10 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ub9IBzwJBVV95cUxQc05HWDVNdlZpdnprUEFJNjZjc216RXNibEpxUEUtUXpRSTVmNTJLcF9UTEhWWG1LY1NWbUdhRUYzY0xMY1RmdVVnYXZOR3pyZDN2WGs5RzFlbDJyS0RqZF9jYkdXR21DajlabXNYM0NucnRIU2kwWEM0UXBpejZLZ2pCdjZicFdpV3B6ZTFLUi1zcDJuSUNNdzlkOTdUelhYOHA2elpfT3NDS3dyZ2ttcmZ4aFc2YkdRWUJScmg3OXBDYnRyZUNwSXd3OXh3M3VZS3BlUDBPeVg3OGFmNHkyZzMzSlBWOXBSRDkzZjNieThtZjczaENSZVpjcGNEQ05lZkhOMVNZZzlPSUNVcnpTcHl0S3pka3dIOFVhX3o5cE15OEItRVJ5WFpOX2c1U3pQcWh6a2pNSzREd3VpNGtqWUVOSDR4OGlEcV8xVm5ubw?oc=5",
       "published": "2026-12-12T15:57:27Z"
-    },
-    {
-      "title": "Yearender 2026: Microsoft, YouTube, Meta, And Other Biggest Tech Outages Of The Year",
-      "source": "ETV Bharat",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNRlFQR3dETm1haFZuaWpHdFdSOVN6QkpIZW5YOXVFQWdXdnJrVHJnU3dzT19Oc01YYnBVOWNtZFR5OFgtS25oeG0xVFowMzBsVGtCQlJlM1AxSGtxVU9falVGVTA5SV9taXpibHBiNWhvcXNKQlhHZEUxbHcycGhhV3J1TEVJeDRSN2lYek1OTk53dHFRcU1nMy03LVJfTUFCWUc1T1Rsbk5xZkFoamhpZlUyem9GWUlFcnlPOFo2TTdkQVpJUlY0amg5ZndMNXJabmppVDRHbVlQRTdMVDZTejRFQnZ6a3ZzS1BWSVIxcGVPeUtjZ0otUV9CWkR2MDBGdEY4amc0UzA5b0ZkQjdOLURUS2NBaVFXNERUS0hyMGZ0STl2UkUtODBNMF93akxmZDlTTHR6eVhwYWhBTGdPX0ltMVhvcmg5VE1Xa0c4VzBVQdIB1wJBVV95cUxOU1kxSW1uQThoR3ZTMjRTX0VIUEQ2eDJmMmpCc2FpcGNkYmltQmZMeS1Cd3p4Vk1ial82bjQ1X3ZCdHZ2MDBkemJPbGRHQ2dzLVg1SlNBVC1pbnF0SmJrYkdEZUdsY0t3bm85Smp0aVNRWWh0U1QzbWVsaUE2UmFhT3lQLWhQSHU1RWY2d0xkcmpyeDlNNHFkVUNqbzg4ZXJ1R0dRanppNUFMX0NwN09BQmZaMjJxM1AtVUJyVll4amdjR3dTM3JJSkZfNEJuTWVEWWtZNUZoM1ZWeHhOdHdmc1FOZ1p0RWdoWG5BRUdlLXZ1eEl1NW95VFRCalBhaFZ1cDJBbWstSm1lRHM1RW9MMG1INXJJOFMwLWpSR1ZnaUNvZDF0WmRRY2VwR1R2dlplYTcwd0pxRFRjRXdkbnJfRFZCVHlkeFRkSDBwZzN2M3RMak92UnVN?oc=5",
-      "published": "2026-12-12T15:16:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T04:17:49Z",
+    "fetched_at": "2026-12-13T05:17:52Z",
     "items": [],
     "debug": {
       "bytes": 498,
