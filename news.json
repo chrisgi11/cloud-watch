@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-13T19:17:42Z",
+  "fetched_at": "2026-12-13T20:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Litigation In A Global IT System Outage: Technology Failure And The Courts\u2019 Approach",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPU1BVSUh1ZHptOUIzalVSZl8temtkRk5uZXdVVTZGOG94XzJzWEZlaTRMRm5haGFYcmNDZ25XUHhtSDlVQVRBLVV0WTJxTS1UNHFkS2VhUThheHlKT0sxRW1KRWs3LVNrZTR0SDdTSnFEaXN2SU1tZFlmNzluQ2U3S19CVjA4bEJVLVZtaXRJN1dtSGk5dzR5QUhyOFY4WEp6RkMwYnV3VnFhNkU1NVh4YmRMWnBFN01BQTRZMzE3bExfTVRJRmFwS0x1dWdKaHpfTENxcGF6dVpvRmpJZTFRb2I2OFJJcU9IcE5HZDBFLVJfbGpseXBsSWk1RVM?oc=5",
+      "published": "2026-12-13T19:23:38Z"
+    },
     {
       "title": "Is Microsoft Azure Down? Company Investigates Azure Storage Access Issues",
       "source": "\uc7ac\uacbd\uc77c\ubcf4",
@@ -26,12 +32,6 @@
       "source": "Haberler.com",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVJIcWxZdEhjaVN6UkZacEw0eTNjUC1EVDZiRzcxYXRqU1haSFJPdm5rUTdRT1A5Z1hvakFkdXJKRXpVcDcwS1ZzeVotSEN1cHhoM1NDanRhQWFSVFVpNmpnR1NwMExuM3ViMFJwUHNtcjltRHcybWtGLVF6Sy1SZURFWlBpWnJ2?oc=5",
       "published": "2026-12-13T14:53:42Z"
-    },
-    {
-      "title": "Cyber risks to digital supply chains set to rise in 2027, threaten business creditworthiness: S&P report",
-      "source": "Asia Insurance Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TU3MwRzJSUFZRSTAzd1BLeHlaQkppTlFlTWllME1sMHZYTWdjX2dYZ2lIWU4xVFdXaHozYXNKYjJlbEN2QlU4NzdqSjU4VmprNk15b2lPWQ?oc=5",
-      "published": "2026-12-13T14:20:52Z"
     },
     {
       "title": "Kenya Power explains cause of Kiambu electricity outage",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T19:17:42Z",
+    "fetched_at": "2026-12-13T20:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
