@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-13T21:17:59Z",
+  "fetched_at": "2026-12-13T22:17:36Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Azure Storage Outage Hits 58 Regions; No ETA for Full Fix",
+      "source": "FourWeekMBA",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHZ1NldWQ2hDYXJtUGN3QS1HWU5HSUFiRkQ0SWx3cE14NmxwcHhZNTUtTm5HUlpnYk5lc2ZseG0yZ1AxWmZ3RmkyN2VHVlZvTHBNQ3A3Y24xb3R0aDJ5U0RNSzU3dFVJQ29lUzRvVjBSRElDVnRiSEQ5Q0tVX1hueEQ1bVlDSnh6QmptSw?oc=5",
+      "published": "2026-12-13T21:54:39Z"
+    },
+    {
+      "title": "Microsoft Azure Storage Outage: Host Agent Bug Hits Cloud",
+      "source": "PaidFreeDroid",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlVRT0F5NmdIM0U2ZGY3QXNBZm9lN3ZyeTRZRm0xckNZYmFRcHZ5YzFUekNRWDJfM1d5cHRrcngtcHVuajJFdkJIX3lSbkc0UXNHR1lLY1BOejdWYzZoZGNIQXoweVJ1Y09wbVB3d3hobmM0Rk04Y3c1MTNSYlhvY3MxSXQzMmJhVnZFZG1lSGRLdWVsaXQ3bXJNVk1nT3BuQmkya1RNa1JMcXVKUnoyNDhQdw?oc=5",
+      "published": "2026-12-13T21:44:17Z"
+    },
+    {
       "title": "IndiGo operations hit by global Microsoft outage on July 19",
-      "source": "www.thetraveler.org",
+      "source": "https://www.thetraveler.org/",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGVZTkJIMENZamdWVXY4WXhfWXRyb1RkaC1TQzJabjhtdjBicmNCRXpiOHpXVVFReE1pczIzQkZVcmFsZ3NsYzlQcTh5NElQVDFvQmkxWUJKSGowNHJpdTJJeHc4ek1VblVFaDRuWVdXRjU0NFoxZ1h4amoyUjJyek5JZzdDSFJMcEd3VkxFekxsQQ?oc=5",
-      "published": "2026-12-13T21:12:11Z"
+      "published": "2026-12-13T21:10:55Z"
     },
     {
       "title": "IndiGo hit by Microsoft outage: What passengers need to know",
@@ -52,12 +64,6 @@
       "published": "2026-12-13T14:53:42Z"
     },
     {
-      "title": "Water and power customers get temporary online payment option during portal outage",
-      "source": "Yo! Venice!",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3JDU2JDQ2FpeVZtVmZaNXJkU0tIQVVBRXItZ1NJcHdYN0JMeHVrNFBJZ0pJTzNSM0VIQTQ3UmQyQnNxXzhBYkZrb0NlM29TNXpBUkNsY1hLYUZOdk5ELVd2d1Bjc01TcmJVQkRKLWJEdENGUHYyMVFMQTFsZU5UcmFQdTU3SXVWbUZualUtYU9KZmFObFl6cXln?oc=5",
-      "published": "2026-12-13T14:10:18Z"
-    },
-    {
       "title": "Kenya Power explains cause of Kiambu electricity outage",
       "source": "People Daily",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHF3TVpxSXdtVmpfWHdJdDB6Wmp1NmRWdVQ3S2dKZlppSFRpMXIzb1R2UGpNbmNSVmdTdEpVVXZEUHE0VVdRa0FCSWpnUC1UU1dNQ1IyeldMNElTQ1ZYODNIMktGTmlCOHNpLWUxczhRTnFQQjFxY0EzQ2RqbERRWVlZbnJMRkFtcF9BTVZHX1dXZw?oc=5",
@@ -86,16 +92,10 @@
       "source": "Pluang",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSEN2Y1pwaGdkVXBCamMwVHFUeHhQMUFTNEVEZzhmNTN1OEtLcUxmTTQ5eEpZOXBjdmtubmFzLUFhZzhaeE1JVHBCQkp3bXFXLVRuckJLRUFtYm9KdGpTVmgzOHU2cDBjS1YzWEQ2WWFpcFhXakNvdV9UVHItUzVYbkg4VVNES1E?oc=5",
       "published": "2026-12-13T10:11:23Z"
-    },
-    {
-      "title": "Microsoft reveals status of outage that disrupted Word, Excel access",
-      "source": "People Daily",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzZ3Rmo5VlVlQXdPeDVSb3JtX05keDNicmNQNHNvZ3hoak03WWtMX0JRWlZwWkdEOW45YUdJZVJzM2otRVBBTkdOX0lBdGRUQUdxTVB4WVhfM29xNG1uSWUtbFJWMFVNMG5YT0tFU2c2cDZQTEhXdXBKYnl3ZXJ5SVdPMkhweTNSdEFTR2MyNzNyc3hfZ1B6aHY1VnBlZ0daNWc?oc=5",
-      "published": "2026-12-13T07:31:11Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T21:17:59Z",
+    "fetched_at": "2026-12-13T22:17:36Z",
     "items": [],
     "debug": {
       "bytes": 498,
