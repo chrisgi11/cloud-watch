@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-13T13:18:12Z",
+  "fetched_at": "2026-12-13T14:17:54Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Kenya Power explains cause of Kiambu electricity outage",
+      "source": "People Daily",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHF3TVpxSXdtVmpfWHdJdDB6Wmp1NmRWdVQ3S2dKZlppSFRpMXIzb1R2UGpNbmNSVmdTdEpVVXZEUHE0VVdRa0FCSWpnUC1UU1dNQ1IyeldMNElTQ1ZYODNIMktGTmlCOHNpLWUxczhRTnFQQjFxY0EzQ2RqbERRWVlZbnJMRkFtcF9BTVZHX1dXZw?oc=5",
+      "published": "2026-12-13T14:01:23Z"
+    },
     {
       "title": "Shibarium\u2019s blockchain remained operational dur...",
       "source": "Pluang",
@@ -65,8 +71,8 @@
     },
     {
       "title": "Cyber risks to digital supply chains set to rise in 2027, threaten business creditworthiness: Report",
-      "source": "https://www.irishsun.com/",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUhqanN6ajdmV3RRaUVFRVhCMGpFNGZDd2YteVllazU3dHJGUVowSzQ4SHgtUjR2b0JIaHl6TUxPNXQwT1ZzT3gyN1VWVlRjWnBjNDRXV1UtczZIcUYtUDRxMGhPTmVSNkpNVlZCeWVJd3ZfWG9ISDdRRkRTR2Y1YmtsVng0UTRlMTFiVFdlY3AtMkh4Y216Q1FiMlZZNWxaWjdsWTVWTkVRWjRkRFdzTWFjN0RyMm42bjdyUlJ6ZFFLSW8xQ0xMS2xJRzdOQ0ZBa0lPMQ?oc=5",
+      "source": "https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb09mSUNQUC1Uc1pfaGtad2E1RFRIWmd1eFJiRjNVQlZiMDBjV3BNRnVZX3BqTzE3UVl6S2c1MXhZcHBvdFZtaHdINlJXbkZpVWRnR3lLVmdwVXdObXVXbm9UUVhqY0hiTWhFWmNwdndOQ3lzZnpobS1SYUVWUXU2LTU3SFRaTGtRMUZmcUJwUDVMTmRHOUMydnBSYUxVSDFhMmJzSTJQTlh2bldVTnpTUEVLUE9MMFJGWXVndFdSLUJrRzBzTGhMeVRRVnBBbE9VcFlfZVdLWEl2UQ?oc=5",
       "published": "2026-12-13T01:30:00Z"
     },
     {
@@ -86,16 +92,10 @@
       "source": "Windows Report",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3JZdFpodWhXVE4xVGpjNlV1Rnl4a2RJZXZzYk1POVlsdTRqaEY4ZnVFS3pNbGZhOTlOd0ZTZ2pkeEk5LTNzNTBaS1RGM2pLNXRuZURkVTZuTmZpYXVrZy0zcmt2TW5PZkFNcjNNZEl1T2pPWGFOM3BzcW1tY2RPa0NEM0ZBWlVMZmNKbFBEd2g3c0RpQVhqTnVtOEktaThhOTJESFFkN3VsM0d5WU1R?oc=5",
       "published": "2026-12-12T19:17:41Z"
-    },
-    {
-      "title": "Microsoft (MSFT) Probes Microsoft 365 Sign-In Outage as Desktop Users Lose Access",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcndzMTlVYU9KOFI4TVBlczE0d0pPVWR3akFLU2h3anh6LUo5a0xCUVFDV1NWcTBKVUxlYnhWLTJCSFpXV2lzdzY5SkF4LS0zbE1lREpuenJ2cEVhM1lmVXplUkNkUHU2bHJ6Y1loMkVsM21DZlFiUFp0bUxJeWdMNGxlQWVDX1FNdEVTWmExRnd1djJ3eGdBMzNTSFlSeDF6TnJYeWFIMEY1UVgtZjJJdGdJcHlRZjZ3?oc=5",
-      "published": "2026-12-12T18:08:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T13:18:12Z",
+    "fetched_at": "2026-12-13T14:17:54Z",
     "items": [],
     "debug": {
       "bytes": 498,
