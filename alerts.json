@@ -119,5 +119,16 @@
   "incident": "Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted",
   "url": "https://statusgator.com/services/microsoft-365-suite",
   "sent": true
+ },
+ {
+  "t": "2026-12-14T13:17:52+00:00",
+  "id": "azure",
+  "name": "Azure",
+  "from": "up",
+  "to": "warn",
+  "text": "Possible Azure outage",
+  "incident": "",
+  "url": "https://statusgator.com/services/azure",
+  "sent": true
  }
 ]
