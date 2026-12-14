@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-14T22:17:47Z",
+  "fetched_at": "2026-12-14T23:17:39Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Azure Outage Disrupts Global Services as Meta Users Report Issues in Colombia",
+      "source": "ColombiaOne.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFyRFZMd1lWeC1mRnBhYmRlVklwc0d6TjhZNks4eDJtRWJQNERvY3ZpbVJyNkU5VHNrSTQzem44dS1fTGdQVzdIcXpkaXV5NDNMRmJQaFBWUjQtQ241NTZhYlQ1Ry05ZEsyR3RtTmItcDFQLUxmWElveWxUcUQzWFJWTS10N0hxTVp3SUJ4cnc?oc=5",
+      "published": "2026-12-14T21:15:00Z"
+    },
+    {
+      "title": "Microsoft outage sparks hundreds of flight cancellations",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHBuYmRFVFpYcFoteWdVM21PWGI5ZENZTnNRRjY4QlJRRUtUSTlQUkU0aElrZzY4MUE3dUVSOTR0QkdyREhtdmswRzI5S1hZeU55dG5iemFkXzdlX0VfeFJYX0FBU1NYd0ZTYnhERjNvMFl6enFNMVl5MlROYzMyWlM5TmoxNS0yOUE3NmdnbzZENTZa?oc=5",
+      "published": "2026-12-14T20:43:44Z"
+    },
     {
       "title": "Microsoft 365 hit by outage hours after Azure disruption grounds nearly 300 IndiGo flights | World News",
       "source": "Hindustan Times",
@@ -11,15 +23,15 @@
     },
     {
       "title": "Microsoft Azure Outage Forces IndiGo to Cancel Close to 290 Flights Across India",
-      "source": "homeland411.com",
+      "source": "Homeland411",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX0JTaW9HeDltWVY2VnB6WEVDU3N6QWxmcTFkYl9QMmlyekFJX0tZQ243cXpKRWQ4Qzk0NzBtY3BjYVBxbS1XOUVCb3RsdnpWVURQd2FienVaaExQT0Z5OERGdWRRazlPS1h4S0JxaFlEZDdkc2NpaGM4UWtPSkVVMnBIcjczc2FfTjVFQ3p2X3hWVFowQTUwVVhqSGNjRWw5eHV0ZUJ3aVA?oc=5",
-      "published": "2026-12-14T20:42:12Z"
+      "published": "2026-12-14T20:41:51Z"
     },
     {
-      "title": "Microsoft outage sparks hundreds of flight cancellations",
-      "source": "The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHBuYmRFVFpYcFoteWdVM21PWGI5ZENZTnNRRjY4QlJRRUtUSTlQUkU0aElrZzY4MUE3dUVSOTR0QkdyREhtdmswRzI5S1hZeU55dG5iemFkXzdlX0VfeFJYX0FBU1NYd0ZTYnhERjNvMFl6enFNMVl5MlROYzMyWlM5TmoxNS0yOUE3NmdnbzZENTZa?oc=5",
-      "published": "2026-12-14T20:16:13Z"
+      "title": "Microsoft 365 Outage Hits West Europe",
+      "source": "App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JSkxaNVlfZVNKdFVSbHN1MjVlVXFGekFSVmJycTR3eXh4ZElHbTZSa0J4YVBYbzhCa0t4WUFocm11LUphVzZES2NOLVc2Z1VVRWl3U0ZCUkV0YVhhVzFobk5pUDJXNWE2NnFZLTV2UUNMVndEUEZTbXZiVQ?oc=5",
+      "published": "2026-12-14T20:30:46Z"
     },
     {
       "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
@@ -80,22 +92,10 @@
       "source": "6abc Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1FaMmExOWk3d052al9UbEZWaHJlUUlta3BtQjVocDZfc0FwZ0pNSklhdGFqaUhFWVlTeWZGLXdjRmttN0ZmbDlBLV9WTnNyYXZkWTlMWWJ5ZjkyVHF3MUt5SGxyT3VsV0RqY05BV1RuTVFNekVxOGxIUzF0SXg1TUF4XzRLbFN0dVc00gGQAUFVX3lxTE42VlgwX0ZFNDRRQm92OE9tTGhQdWNKQlhkSlJiYVRxR2w0Y05OTFcwdlVlQmZhS3gyVGxxVmlOODdzb1VpUHRfNEJVQlRxNGhWcjlQN1FFYXlLczNCbUxVOG5qSVN2Z0pway1JUnRROV9pR2kxUlRpSkc3bW5jeWJnMFo0ZzRoVlRacFYwWG1PZA?oc=5",
       "published": "2026-12-14T18:18:50Z"
-    },
-    {
-      "title": "Microsoft 365 hit by another outage: Azure network problems disrupt Teams, OneDrive and SharePoint",
-      "source": "KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQldUTVJpd3pGV0xYM2thZmdRSll2UFIyeXdwdzRIZHEyMi1pUUMxNGtBaUNBRFFSWmF2Y1QwbVNLLXF0RFZPZzVwNllhUzg5TXNqQTR4aVk4UTV0V05zVHF0bXJIQ3lreko3Q3owdXVWczRrN1RuZnpLZWJmWHNtYkZ1d3p3TVktcmtHMWllckpzZm96LWh2bloza2JhUU42N2ZpNmFzd0lEbW9uc1dzdUlTTXBaU0NZQVdRUmRn?oc=5",
-      "published": "2026-12-14T18:09:10Z"
-    },
-    {
-      "title": "Microsoft Teams, Outlook and OneDrive Hit by Another Azure Disruption",
-      "source": "INDIA New England News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY0FOV0twTE85aUItY2U3ajVOYUF3czF2a2R1SGVEaEJrTG9IN2ZXU0VQNkNJZWcxd0Q0blB4b2YtUDR6ZVVZaTg5OWhjUGtvZW9WR3hTYUI0aUdaM3A1U0U4d004czd5b0pleGlHMm1IemhMa2NQUzF4ZW5LVXlIaFkwQnRwTE1GVjJKWmFFQ25OZGhROWpvaVR5aXJZZw?oc=5",
-      "published": "2026-12-14T18:08:58Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-14T22:17:47Z",
+    "fetched_at": "2026-12-14T23:17:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
