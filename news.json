@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T21:17:53Z",
+  "fetched_at": "2026-12-14T22:17:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,18 @@
       "source": "Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdEdpY2lHRjJuZ1UwQ1BpU0ZaaUdDQnI0NTNQNVlFOTZYcjVNVGZNalZJSEp2VXZ5cGlwZ1RZZ00tYVNFd3BQMVlWNG9PbWFiOUk5eDZoRzN1N0JqbE1XMV9IWHRyaW1tMjJ0VnpkaVZfRGg1UkR0SE0ydm95R1pGRk1aN2xfZUpoN0U2b1J3RnVxRk1ubFI3elpFcWZ0UjU4b3IzMDVvWF9vdmxOTGdrOXNDaFA4ODV5SERUTnRvaXNSeVgtTmU1OEM4RU5oaUhCYnVsd0V4dV9DZXE0SS1rcTd4SEnSAeoBQVVfeXFMTXd6ZVR2UC1KNWZvMGVhX2xNM2g0Qno3elVETVQ1dk94T2EzWlVBNEM5cVdYN2lIbDdzcjBkQ2VOSnBCckRseE1lbG5LUnFHbEtWNk9QMkItallXU2lIeWwzQWxKcTNjX3FaMHV5STdtMWNyMHBVNnJjczJ4U1NlNHQxRHVBX0JrUk95bGIzaVhjcmVoaDJjUVBWdTN5MkV2UTRIckJ2ZTkzOGNQU0J2amEyN0lSSUxXNHpjLWNhVVJJejJaOFp1aXdyWElZM3M0UnZDcTllMTNMcmtmQ3FianRLRWxEUDhZNFlR?oc=5",
       "published": "2026-12-14T20:42:16Z"
+    },
+    {
+      "title": "Microsoft Azure Outage Forces IndiGo to Cancel Close to 290 Flights Across India",
+      "source": "homeland411.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX0JTaW9HeDltWVY2VnB6WEVDU3N6QWxmcTFkYl9QMmlyekFJX0tZQ243cXpKRWQ4Qzk0NzBtY3BjYVBxbS1XOUVCb3RsdnpWVURQd2FienVaaExQT0Z5OERGdWRRazlPS1h4S0JxaFlEZDdkc2NpaGM4UWtPSkVVMnBIcjczc2FfTjVFQ3p2X3hWVFowQTUwVVhqSGNjRWw5eHV0ZUJ3aVA?oc=5",
+      "published": "2026-12-14T20:42:12Z"
+    },
+    {
+      "title": "Microsoft outage sparks hundreds of flight cancellations",
+      "source": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHBuYmRFVFpYcFoteWdVM21PWGI5ZENZTnNRRjY4QlJRRUtUSTlQUkU0aElrZzY4MUE3dUVSOTR0QkdyREhtdmswRzI5S1hZeU55dG5iemFkXzdlX0VfeFJYX0FBU1NYd0ZTYnhERjNvMFl6enFNMVl5MlROYzMyWlM5TmoxNS0yOUE3NmdnbzZENTZa?oc=5",
+      "published": "2026-12-14T20:16:13Z"
     },
     {
       "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
@@ -64,12 +76,6 @@
       "published": "2026-12-14T18:29:18Z"
     },
     {
-      "title": "Microsoft Teams, Outlook and OneDrive Hit by Another Azure Disruption",
-      "source": "INDIA New England News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY0FOV0twTE85aUItY2U3ajVOYUF3czF2a2R1SGVEaEJrTG9IN2ZXU0VQNkNJZWcxd0Q0blB4b2YtUDR6ZVVZaTg5OWhjUGtvZW9WR3hTYUI0aUdaM3A1U0U4d004czd5b0pleGlHMm1IemhMa2NQUzF4ZW5LVXlIaFkwQnRwTE1GVjJKWmFFQ25OZGhROWpvaVR5aXJZZw?oc=5",
-      "published": "2026-12-14T18:24:08Z"
-    },
-    {
       "title": "Hospital-wide network outage at Children's Hospital of Philadelphia resolved, officials say",
       "source": "6abc Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1FaMmExOWk3d052al9UbEZWaHJlUUlta3BtQjVocDZfc0FwZ0pNSklhdGFqaUhFWVlTeWZGLXdjRmttN0ZmbDlBLV9WTnNyYXZkWTlMWWJ5ZjkyVHF3MUt5SGxyT3VsV0RqY05BV1RuTVFNekVxOGxIUzF0SXg1TUF4XzRLbFN0dVc00gGQAUFVX3lxTE42VlgwX0ZFNDRRQm92OE9tTGhQdWNKQlhkSlJiYVRxR2w0Y05OTFcwdlVlQmZhS3gyVGxxVmlOODdzb1VpUHRfNEJVQlRxNGhWcjlQN1FFYXlLczNCbUxVOG5qSVN2Z0pway1JUnRROV9pR2kxUlRpSkc3bW5jeWJnMFo0ZzRoVlRacFYwWG1PZA?oc=5",
@@ -82,20 +88,14 @@
       "published": "2026-12-14T18:09:10Z"
     },
     {
-      "title": "Azure Outage Hits IndiGo as 10 Regions Are Listed",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXVqX1Y3cW5LWkpNRWE5U28wTi1rWVRXTXpsR1NnNlc3bnZwUURHNlA0cW44TXk0dC1rdU45SHl4VXhJTWVGclpVSEJSNk9aUGlYbDdOTmdYMmN6Q2puRktBY3FheUlwVWlWcllnNFk3bkJIb053b1dvN3Ayc2lGcl85UDlCUkE?oc=5",
-      "published": "2026-12-14T18:06:40Z"
-    },
-    {
-      "title": "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMEItTmhhWG56R091ZTBDWXMtNHItcXdwRmhGNmlfZlJwMXNPREJiRXZtTHRRU3U1MndxMjRpNF9UVlI2R001WWdIOW9jMk82WUZNaGN2U01LQ25qaDBhUVk2aW1Rb3lPYV9CS1JqVldYd0l6ZlN5NmlHSXFQVENQMVMzd2hsWWpQTEtQNmltUW44TEFkSklnbjVsMXFWLUQ3U1FvSDNaNGg0NVdmU1NyaHpwcWVVd2s0VFRTRVFwdmNtWmc?oc=5",
-      "published": "2026-12-14T17:51:10Z"
+      "title": "Microsoft Teams, Outlook and OneDrive Hit by Another Azure Disruption",
+      "source": "INDIA New England News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY0FOV0twTE85aUItY2U3ajVOYUF3czF2a2R1SGVEaEJrTG9IN2ZXU0VQNkNJZWcxd0Q0blB4b2YtUDR6ZVVZaTg5OWhjUGtvZW9WR3hTYUI0aUdaM3A1U0U4d004czd5b0pleGlHMm1IemhMa2NQUzF4ZW5LVXlIaFkwQnRwTE1GVjJKWmFFQ25OZGhROWpvaVR5aXJZZw?oc=5",
+      "published": "2026-12-14T18:08:58Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-14T21:17:53Z",
+    "fetched_at": "2026-12-14T22:17:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
