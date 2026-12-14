@@ -1,13 +1,31 @@
 {
-  "fetched_at": "2026-12-13T23:17:40Z",
+  "fetched_at": "2026-12-14T00:17:39Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
-      "source": "The Defiant",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDNwMVhqMzVJTlNrMWwyMGxQbV9WakFLbVlMekkzcTQ3M0VqY2pwRmloQ0Y0VHBWbnAxZEt1LWtudS0tRkJfc1BWN20wdGt6YXcxcUhXVXJRZW5UYkFXbEFaNE1jdEJnWDZPTF9Sd0V2c2UwNXV4TFBmRjlkc0s3eDc0emxjWTROZDBwb3dEeFZjVGU5aWpIUEJmRDd6QjBFMDZ6OWNacl8?oc=5",
-      "published": "2026-12-13T23:11:37Z"
+      "title": "NFL Reportedly Had League-Wide Headset Outage During Early Slate, Chiefs Seen Having Issues on Video",
+      "source": "Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbTFLWHROSExJS0dmQVVrNFlpUDQ1Y0xEYXhHcGEtQlN0eFVBTW8zM0g0c3NncDlFdjFWM3lKWGtSQWVQVjRUeUhqWnlrMExlMEw2TzRqSFZZRjdvel9fZ3JhQU5kQ3dZcTVzT3RnVnFHYlU2ajY1OXNZbGhDeklHQlFsWXlBdW8wb3JwcDNPWGt4YUtTNFMycWJnek5FOWt1ZVNmdUpabE95eFpsQkxMck5jdVpZZUVSZnZHSmxSdTV0bmR1bHlQUU9jV3BGb2VBWWhodXBSS24?oc=5",
+      "published": "2026-12-13T23:58:38Z"
+    },
+    {
+      "title": "IndiGo lists at least 60 flights cancelled for Monday as Microsoft Azure outage impacts IT systems",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN3FrZk9DUnBJR2RmRmNQQzdvYldHRjJqQ2FSM3FUcmwxX29LR1FEUV9tWWhhNkY5ZFh0a0tOVXFhM3FLZ0hYbnBSRzJxQ0lkeE4yMWtHdXZ5dnI5M1RDUmo2VVctOG43Q1VFRzQ3U2lWR0h4ZlN3R3k0SlQ4OHByVU5TS21pZFpXdEhTRUZYSXZxUG9pb1F6eDd2WWo5ZkhCVUhZN2s5S210ZjJHYXVHTGRxdEZzdl9mWWgxbzhKaW16QnJ1Sm5vYVNxaUtOOGJocE1mS3Y1bTN6Q2d4MmZGQ3Zka0FYQdIB6wFBVV95cUxPWURfa3hzenlMeWhkeWdGTjZQOEpLSUo5MVZpZVlxYTZqdlBHTlpFcG1iVU8wVDlpcU1JbmtuZWZwa005eHNlN0NESHFyblhPSDJETVFkZW0waFpfalVpNG94RWFvaWRmSkQ2bGxJUm8wVkdlc1J5NEQ2RkFfVjFQY2JfeG5KTks1TFZpT1RIR05PelBNdHNGazNjSGJ4VWgxM3FKaTNTU01oNGFFS3BrZFVlU3U3MGJFM00tbUhKOURyR1lsdVkwajVkeWpkeDhZbGI0ZDB0YTlJUFYxcFFmVDZxb0c1NG5ra1pr?oc=5",
+      "published": "2026-12-13T23:42:49Z"
+    },
+    {
+      "title": "Microsoft works to restore Azure Storage after global outage",
+      "source": "Ticker News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanJhSVJLWHc3VlBJZEx5Z2MtUnZxY2FHQU9JZHhodkliNmtSNUNvSUVkOWx6Q21LU2dYTmdRNDgtTWQ2cWw0VndTSlJFMzV3X3hrTktNMjRvWHVwblJiN3hpWE5tTVQyRW9QMEpEcEwyQ1pYQVQta2h4VVlMNzlZeUkyM0VYdlN4Tjhj?oc=5",
+      "published": "2026-12-13T23:22:38Z"
+    },
+    {
+      "title": "Microsoft Azure hit by global storage outage after Host Agent memory corruption",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWk9ETXl2c2M3cUZIZ2N0cmc1cThRbFhkS0tPblNPWlRyN056WG91QjlVZFkwSkxvQm40Vy1wVEVObGdrMjR0OThHYW1ERGdYaFFfTTJtNGQ0dHBxMC1kdTlMZm1vUEY3N1UzUkZDeEl1dy1yaDloUFJQOEpQTlRHZFVBRVRNYkFaZVYyeHpFZE9lczBrX29UeXhFdFdoMllYQ0E?oc=5",
+      "published": "2026-12-13T23:22:38Z"
     },
     {
       "title": "IndiGo Airline Services Impacted by Global Microsoft Azure Outage",
@@ -20,6 +38,12 @@
       "source": "India Today",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZQSmJpc25YRVNJM2ZFb3ZkdHhSWUhPRlc5dWY1dFo3VlE0R25rQXR4TjE5VkU1Z09zcGN6X2ZWX19LdW9LWmFxV1hrYlFUQmhUUnBYbzdVQmQ0TjR5NVpieFpfcXZWSHN0NzdZdmg4cWc3Q0ktTGFBRVNKVEZDdWxKOXkxM2E5dnZkeVUxTWN5M3IyVy1LeG5Lb0NNUDFwSWYzUnNqRnlnWGRsbG8yZW9YMEg3QkHSAbwBQVVfeXFMUENuUmk4bVBidEZFR2YwS2hwS0pPa3B3dlhLdkhRdHktSDBQdzVobXYwSHpOdENfWlVwakx2NDFIbmVQdVRPVFgzNjlnSUgwQi1ZdzlGT3NNZVdWZlU3dlJySkdsVHh2ZUNCSHJpQlBlU1MzRDBzTWM3WUJ5cmY4MHhGWVpVdnRpTEhscTJpaERqdWxmQXJRWnVPd2tzSXF5ZFItS3BIb2pHUXZ2dUFPaUlHS1U3bU5IVVRjQUU?oc=5",
       "published": "2026-12-13T22:37:45Z"
+    },
+    {
+      "title": "Azure Outage: Storage Failure Hits Services in Multiple Regions, Microsoft Says Recovery Will Take Hours",
+      "source": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNkJFWlJUcklqNEFuZXZRcDRWcEM1NGhZelBPeUVJeXh5eHlkNXJEUi1ITG1fdTdVUjVnd0M3Z3RnT2JNTmxlZTJWM0pBUXFmdjFaYzZ3?oc=5",
+      "published": "2026-12-13T22:34:03Z"
     },
     {
       "title": "IndiGo faces disruptions amid Microsoft Azure storage outage",
@@ -68,34 +92,10 @@
       "source": "Digg",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
       "published": "2026-12-13T17:27:50Z"
-    },
-    {
-      "title": "Kenya Power explains cause of Kiambu electricity outage",
-      "source": "People Daily",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHF3TVpxSXdtVmpfWHdJdDB6Wmp1NmRWdVQ3S2dKZlppSFRpMXIzb1R2UGpNbmNSVmdTdEpVVXZEUHE0VVdRa0FCSWpnUC1UU1dNQ1IyeldMNElTQ1ZYODNIMktGTmlCOHNpLWUxczhRTnFQQjFxY0EzQ2RqbERRWVlZbnJMRkFtcF9BTVZHX1dXZw?oc=5",
-      "published": "2026-12-13T14:01:23Z"
-    },
-    {
-      "title": "Shibarium Explorer Shibariumscan Goes Down as Cloudflare Cannot Reach Its Servers",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYVpOUmE5VHlTckdvcGoxbDZaV3VwS25mVktwSVpJUm5meE5VbW1TU2VOblV4UmtxU1M0bkFCaDczbUVfTmdOREtwQkNPX3hOdnFCRkY1QzdYaFpxa0VqTTRQdndseDlzckJDdE84RG5iVE1uMFVqMG1LRGF5ZXNaUlRmQl82dw?oc=5",
-      "published": "2026-12-13T10:30:00Z"
-    },
-    {
-      "title": "Shibarium Developer Says Website Outage Did Not Affect Network",
-      "source": "www.tokenpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hSHRLY21yWlowTHZwcmpsdVN0cVZ1d2RCWVh6akVubXJXQXIyRzk0aGxZZThzaElVV1k2dGJCb3VVd0hDSVRoZjhjLTRZMHBrQTRXand0RDVTNVU?oc=5",
-      "published": "2026-12-13T10:26:20Z"
-    },
-    {
-      "title": "A Cloudflare outage took Shibarium websites off...",
-      "source": "Pluang",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSEN2Y1pwaGdkVXBCamMwVHFUeHhQMUFTNEVEZzhmNTN1OEtLcUxmTTQ5eEpZOXBjdmtubmFzLUFhZzhaeE1JVHBCQkp3bXFXLVRuckJLRUFtYm9KdGpTVmgzOHU2cDBjS1YzWEQ2WWFpcFhXakNvdV9UVHItUzVYbkg4VVNES1E?oc=5",
-      "published": "2026-12-13T10:11:23Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-13T23:17:40Z",
+    "fetched_at": "2026-12-14T00:17:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
