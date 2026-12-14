@@ -1,13 +1,61 @@
 {
-  "fetched_at": "2026-12-14T15:17:51Z",
+  "fetched_at": "2026-12-14T16:17:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Following Azure, Microsoft confirms SharePoint, Teams, OneDrive outage",
-      "source": "Neowin",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZE1XZk5GZGNZMk0xMTdsWGc3eE1jc1IxSFhCbWY2Tm9YWWZ3VEplbHZ2bkJWZWlPUThGSnpNZ21oWEl6TzJhNWRFQ29nODBQUXVRWVlxN0c5cVo2VTJoWWVNVExwb3d4aDNHTGJmRF96M0tmTmJlR2ozMjhnb01RZ1R1cnZZWVVlWDBTTGhNT252VkNqSzVnX2U5WVI?oc=5",
-      "published": "2026-12-14T15:16:40Z"
+      "title": "Second Microsoft outage reported within 24 hours",
+      "source": "Qazinform",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0JhVTFtcExVZlVvTzVTRTIwNm5jUTR4SlhhSHBzLWtjdzZiWVBhb25QUUJIRUZWODYzU2JqdHl3N3R6Rk1SMGFqQlFNMjlWcm9PbnZwSnRDN0ItUzNmYlNWVF95QnhGV1lBOTJfV0NFTTY1ZVBTT25CVjJVMTJ6RUhyV1E0TnlMY0HSAYoBQVVfeXFMUGZ2MGhzZUdBN0Z5WUloeTZGTDlIanIwNzI2RjlJVk8tYlRyNEFLQlI1UzBrdmNiMmFiQW9jZUptTEJud0lHTk9xTTA2akFIaE9yZGIzcUttYUR5cTk4Z2hNaDQ4dGdxNWZxTDJ5YUR1QTlCLVgyQW1MZzVGSDV3NnJ2T0h0T01RSDZn?oc=5",
+      "published": "2026-12-14T16:11:59Z"
+    },
+    {
+      "title": "Is Microsoft 365 Down? Microsoft Confirms Network Issue",
+      "source": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ndVdqWDliQ1IzdFQyWTgzOVZrUlYtWEFsZFp2WElUeWJrck9GelloZ2w4SXQ1MUJNb1RsV0syRUN2SE51SVdzRWdkQVpzby1yVms1eW9Xc0lIWUxoWDFzNw?oc=5",
+      "published": "2026-12-14T15:53:30Z"
+    },
+    {
+      "title": "Microsoft Azure Outage Disrupts Storage, Databases and IndiGo Check-In",
+      "source": "TechRepublic",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUZHTEFBVXdTYTBydWt4QlduMnY1Yi0xV0IwSWxBTHlDQk1RLVlxeU0tcXY4MWdzd01GV1prYjZFRUYtaTlrcW1LcF9UTFktOEo2OVJLV3hzb2gzbFBxU29waEdNS2F0LTlUR1FHVHNHLUlFU3JockNEalpXQkNpT0VGNzVyamc?oc=5",
+      "published": "2026-12-14T15:51:34Z"
+    },
+    {
+      "title": "New outage disrupts Microsoft 365 services",
+      "source": "Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVDRCZllMcXkxQzJIZU9rZU1uQUMwSjN3TGtPWGR0SWIzQXBHVk1DdnlTMnduVURPd2RuREptWXpmSG96NXRzZlk2Y3puVXVNeHcxY2E3Rlh3ZnJaSDdNejhDblUzdmtNd3BjUWd5clZLTDZ3cWdabUJEWVBxSUVMZExHa2lYR1hGSzZrZEFKdTg?oc=5",
+      "published": "2026-12-14T15:41:00Z"
+    },
+    {
+      "title": "Microsoft hit by 2nd outage in less than 24 hours",
+      "source": "Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQekVuX3N6X1dXemZmWHpPclVzU1hrVjhnNmphdEVlSzFldkgxR0xxWWQ1TTJIeEJPMDNyX1FFVzRTMXZ4QlZBcUpZcHd4QUQtTE5uekVMSnZyYjEtclVZQ3VYQlRzbmE2TFNBU3l1U3plNTZRSlRQZDBlNlFMbUlhaFJQUFMwWGtlZmxYTm40Rll1QQ?oc=5",
+      "published": "2026-12-14T15:40:52Z"
+    },
+    {
+      "title": "Cloudflare says outage rumors had \u2018zero merit\u2019 as shares fall 19.4%",
+      "source": "Protos | Informed crypto news",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVzhCSDd4Z0lvOUZSRTU5N1liMzVpQS1OUkhxeThCbFoxMEpSSWo3NDAxRW1FWlg2MzBpRl85VVhGUF9udHVFeVY4T3BLWnVOemFIT0dqT05pZWF5UVJJdTMyRVhFSmdacjVuUFU0RXAxR2Z5VGxuQVg2WUZXUnFHUy1MYzQ2elItcVN6aQ?oc=5",
+      "published": "2026-12-14T15:40:00Z"
+    },
+    {
+      "title": "Meta apps, Microsoft experience overnight outage",
+      "source": "The Hill",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1UDhRUXBzdHlQUVZzRGZsdXFodUZWYnJzcFAySXQ4Ui1oSFRfQU9tVjNhcjNQNHFaQ0RfWW5mU0tTd081Z3VfT19zX3pIbko1YndnRUluMGlqN0d3RkZ0dmZpalNLTlQtYkxuZ1dKc1VhdU9LS0NidVUydk9zUE1uSUVJZE5rRkNwMUl6ejEtbVV6UWxwdVpn0gGfAUFVX3lxTE1ub1hEVFlqd2s3TkF5bElzSGpIbE0yMHRfVGdkZWduYmRvRnFrMjc4d0lyNWhvUXluVlE4U3ZVNkk4cmt1amxoeU9oLWhZWUQxQ0lfVWhhY0VOVk85a2ZybjR3a3Z6bk9KdkE2cFhlNExqMkRoZFpJMnBNZVZ5STVnbFduUmhjLWlXZnJISkJlQl9ueEFaU0d3VHA1NDZwaw?oc=5",
+      "published": "2026-12-14T15:30:00Z"
+    },
+    {
+      "title": "IndiGo cancels 280 flights after Microsoft Azure outage; impacts 51,000 passengers",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX09LZFB2bGdxVDNIVml5LXVweW5tMWw3T0Jha296cWEtbXFTcE0wZjV5TUEtVVNtb19KNmtOem1JUUV2bHlrN0VWVUVRSElMSloxLTlWck5HS09CRHJud0toWHZGdnRvRUxWb2lFUmoxWUxxS0xEZEU0ckg5QlVFZjlJSmtDRWVmdkRFdW0wRXVCQlBFNkNJRHQzTS1xajBwQ1BIbVJqRWkwYUJ3WDUzazVwbGR5T2ZPXzB5R2V5N2FIU0VsNzM3aE8zTVB0UHhXZmNjbkVkOERCZG9TbER3T3FKSFRHZ2l4V2pN0gHyAUFVX3lxTFBmQnJlQU1ULVd6VHpNaDdsbXY4S1VGZU9lTGVTS2lpQTdwQzdHVFVtYUZjblFULU1nVDR3MnhYYlY4M0lvcU16dlBORWFqRi10M2liTzN0YmhVcGNpTVBqOFRkRDRiMnlWUjFjZ1hKSXNrWG9BYlZ6cXhRSDNBSVFSMlVtZ3lGeWpwdXBrS0VVNHVJOXRqUmxnTWNfTVdxdkp0QzR6dHdlVzlrZW1EVjdKYkdPSWNXSi1GY01OZHE1bENpdGFwbXk3VjJjZ3BMVG5UNXZRLVdVT0pyZXNZc2t6cXJ3ZG1IanNCOU52RFlQY0lB?oc=5",
+      "published": "2026-12-14T15:27:20Z"
+    },
+    {
+      "title": "Is Microsoft Down? Outlook, Teams and Excel Users Report Problems as Microsoft Confirms Outage",
+      "source": "Men's Journal",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDdBOUVpMTZFc3FJRXJXd2VMbEoyNkd0WFM4c0xYaUhCeUI2eFREUGFDajE0OUtYZ0xKa0JEeHBDTkxiQXpiWDlCOGRqd2JSa1dTemF0ZXk4Umd6UTNhakw1aGR6WTFfdF9FNE1raThPR1pvNVNRSjAyaUlhVkMxeU15SEFkQQ?oc=5",
+      "published": "2026-12-14T15:19:34Z"
     },
     {
       "title": "Azure Outage Update: Microsoft Says Services Restored, Cause Still Under Review",
@@ -22,16 +70,16 @@
       "published": "2026-12-14T14:49:42Z"
     },
     {
-      "title": "NFL teams briefly lost headset communication due to network issue: Sources - The Athletic",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMzRDMFBBSkhqLXU4MmxSMy1WU2dFY29pb0xGS1IzNkIyc2ZNMjFjeHpadVVqV2otemNrOGk3SnB5T1Q5TC0tOEd2LTNTVEpCRU43Znp3dmxoU0tYenZsMTd0TDRHOFRkckRlVVl2bnNSV2tvVS1YS1J0Wm1SajYzN0o0UXJ0NmxwYUVYcW90ZnhLNXEtY1dweGVINA?oc=5",
-      "published": "2026-12-14T14:49:00Z"
-    },
-    {
       "title": "Meta and Microsoft Went Down Again. This Time, the Fallout Went Far Beyond Your Phone",
       "source": "Inc.com",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHg2MjYtbUU0NmlZZTlISkF2akFiZWV1RjFvdWpxamlhcEpWU2pWY2gybmw3ME44cW5IUlJwWnhaLS16RElpT19YOGJjNVMyWG1tSGZQN0hxcnVRajFobkJfamNudDRFNlRiT2F1Nmxfb3Z4QllCbnVKTW9BS3Q2T090dHZlWHhuVXpOZXI0ZGpKeGJYVWxMNmc0WVRqRmdqRUJPaw?oc=5",
       "published": "2026-12-14T14:41:20Z"
+    },
+    {
+      "title": "Meta, Microsoft Suffer Outages Across Services",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+      "published": "2026-12-14T14:38:00Z"
     },
     {
       "title": "A bug in Microsoft's Azure cloud storage hit IndiGo's systems overnight, and more than 300 flights were cancelled. Hours later, WhatsApp, Instagram and Facebook went down for users in India and around the world. Both companies say services are now restor",
@@ -44,58 +92,10 @@
       "source": "Airways Magazine",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnI4Z2pDRG9fYTZSZE5LNkNtQ0Y3VTE5eTdvVTNHdTNoZ0FGMXR4enVSZXA4QUpVSW9QRlMxV1cwS1VVd1NoYXdURHEwQ1NjRi04Z2h3c3JScDhObHRYcXphWkF0bkMtVHJ4czUzcFZNM25mN042OTI5OTNDVmpiWUNoVQ?oc=5",
       "published": "2026-12-14T14:05:24Z"
-    },
-    {
-      "title": "Global Azure Outage: Storage Incident Resolved",
-      "source": "remio",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFhiQ3V0NjNKcW5aLXByYm1fb0owdTdIYkl2dk82NkhNMGJxMUZ5b3pRdXVod3NQYkhyenIybVNaTkNyU3ZjQnJCakhTUW54VW9MdDVoLVdGaWFGU2ZRVWNCUkZGbUZOTWlxcjRGbkt5RGdoUk5LZ2pISDBhZm51cQ?oc=5",
-      "published": "2026-12-14T13:47:38Z"
-    },
-    {
-      "title": "Why did the Microsoft outage cancel IndiGo flights? Its check-in systems run on Azure",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdU5iQ3Awc1JITDhrajFOUTJMZ0hXaWU0QUZkN0lONHMyRjFicWlERFhwNkRyX2V3dzV2aG5DMUU0Y2lfaXd2Tzc5SXpsNXpOdVhxZkJ3c3BSQ2hvR0IyQUFmSVdmTk9NY0lxS3NzUm1fMDFRYjdpZnpJVVFGQTNEdENhRkdfaXBDQ2ZqTTJMRmJ0UFh6WTYtT0p2RENwOWxfeHE3X1RzcWRHU1pQMDVQOXN3?oc=5",
-      "published": "2026-12-14T13:33:43Z"
-    },
-    {
-      "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
-      "source": "CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmpyMnJzRnJjN2pIYzc4ek9BYVZvRHRfMUZSSGRKMmRaUzl3ZHdFTV9NU1M5UVJnSDhOTk9IeUdDT2hMSnlqRU1WdGN5cHktMHJWS3NWWlNLdEZhaW9RcG1LZ0I2eVFvdW1QWWxxV0l3aUVaZGprLXduTUs4cWZGMFlFSzBMWXEz?oc=5",
-      "published": "2026-12-14T13:28:00Z"
-    },
-    {
-      "title": "Microsoft Azure Outage Lasts 11 Hours, Meta Hit Too: Big Tech Dependency Risk Becomes Reality",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CLXRYQ2N0Ri03bFkxRDJWaW5VQVBEZHBrUHJkTFhmdUpOUnI5T21yNDlaQWVVbmRRZEVfS0ZWQm1teHBhLS1ZeUxWM1hFdnpsWHc3OU03d3NGcWkwN2hTQ2VmMHRBY0hoSGFfUE4wTTFYeE9OQ2c?oc=5",
-      "published": "2026-12-14T13:25:00Z"
-    },
-    {
-      "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
-      "source": "AeroTime",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR1NXX2o2cmtpT1JIdTltU0RyenlGQUEtNnN3VmZWX1RZdl9SYUU3dHVWZm9JZ0U2VHpwQVZjYVNmYjViRGo1emxBX0pFZDZ3eS13MGFuZzNJWVNzSzdob09taVJlajh5cWpqakoyVUlFaHlvZlZ0d3dNTEIxV2RiYzhRM21mcjc0MWh5TjVR0gGTAUFVX3lxTE9UeXRPOVJVSlBwMHJXMUhyZTFOUEZhWi0tQ2tsd1FodkNrQmZNU1JKVllpcjg5X2ZPd2xybV9vRUhES3FrUjRVc0M5dGJxWURHQ1ZtMF90LUlTWXZtTzlUdWlLcW9xdTVGU1kxQWlMaGVSUFZvcTU3RGV0WHM2STc1eTlDRVhJNkEzc3plZU5WSU9ZQQ?oc=5",
-      "published": "2026-12-14T13:16:06Z"
-    },
-    {
-      "title": "IndiGo Cancels 287 Flights After Microsoft Azure Outage Disrupts Check-In Systems",
-      "source": "Forbes Middle East",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONHk3YW5tRmxQaVJkN1pLck50YUtjYUhET180bzBOUlIyUy1JQ1gzX1JnQkxGcHdJb1BxbXBCTkJMTjU0R0VfQTNueFI2b2ZVNGl1aXhmZ01LOTkyLTlDeXF1eURMOEhUc1UtRF81ZkVEWTdIUjNka0JDd3NGbFgzM0lGSjNPRUpMZ28wcUhWaHpkV2RHWEpIdmpyUldKZ0tLQ28tMGF3Mnd1ZWlGb05wbnJibTZxY0FVZl9Vc3JCMkJ5RXMtV19VaWNGWE9rRzg?oc=5",
-      "published": "2026-12-14T13:13:42Z"
-    },
-    {
-      "title": "A massive Microsoft Azure outage saw hundreds of flights cancelled and businesses hit",
-      "source": "TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3ZFUWFsV0hkVi1KVlpTMndJX0YwRjFBcGprSnVJUk1kSE1jek5rZHJYeFhNWklsZ0gtV1FQbV9zcWVqVml1U2R4WG91VkNYZTNERjE0ZHlMZkdWNUhGbnVEQ3JKZjBLNUYycEhjOVJQWnNnSE5EVUFYa3dyN3FVOGRJbk1tcm01NWFRVGF6WUdRR1gtNHZ5UFlvNFE2dnY4SjlWVmxwQk5RLXpZTkxmZzVWcWFLZw?oc=5",
-      "published": "2026-12-14T13:05:00Z"
-    },
-    {
-      "title": "From Microsoft to AWS: 5 major Big Tech outages that disrupted businesses and services worldwide in 2026",
-      "source": "Storyboard18",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVHhJY0VibVU1Zy1HR2gybFdNbmZwQU56X2JCUlA1NjZKTXRSX2p5SmJoQzhha1RTVHlJd2VzdGxBVFIzdjVhZWN6bkxzSFlJbkxNczRhN0tScVJ2aHZiMW51Ul9Zd2t6bHVGTW9TQjFDSUhiaTRNWlBBOFZ3cTRnZmJhdUNLSHMwaS12b0JWcTBjZzRiTzhWUFBUdVhlZXJ6c05saWotNlRmYnN5dkRmc0loSGh0a3Ffd0NpNktkSXdIV3NRNXJNQ1BqV0ZxeXFKX1FWZ1FISXppaUh0STV0cEtzWllTUEdzSEFfZdIB8gFBVV95cUxPV0pZQk84bkttcE9CUFRPYW9kU0JjaUxDWUwwd3ZubEhuYlNWY05XWDlKYmUwNXdEUzNtcVpmcWNyTkFzOXRDV2poeEd2SWtTX0lQYzZWemVNREJuc2lqNjhjQS1tVC1hU3NEN1BSaFpDdy00eG1JbWc2WW1xNDR6QmlCMUJ6aktiYzVMM2Q3MVg3Z21wYVp0aXRYWGxsUmZCT0EtcUtwVjY4andaMjhzbE9RY0NkOGhhSmpjMnRKcW1pNnpWZGhBUWRuWWNhVzdUMjJUY3VocGRNak9rWHZ3cnBOV0UxaVIyN1hOclZ2a0ZRQQ?oc=5",
-      "published": "2026-12-14T13:01:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-14T15:17:52Z",
+    "fetched_at": "2026-12-14T16:17:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
