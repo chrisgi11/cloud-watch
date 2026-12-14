@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:17:53Z",
+  "generated_at": "2026-12-14T17:17:52Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -10,16 +10,16 @@
       "group": "Microsoft 365 and Azure",
       "status": "warn",
       "status_text": "Minor Microsoft Teams outage",
-      "sg_last_checked": "December 14, 2026 at 4:16 PM UTC",
-      "reports_24h": 31,
+      "sg_last_checked": "December 14, 2026 at 5:16 PM UTC",
+      "reports_24h": 33,
       "active_incident": "Some users may be unable to access the Microsoft 365 admin center or SharePoint Online",
       "latest_incident": {
         "title": "Some users may be unable to access the Microsoft 365 admin center or SharePoint Online",
         "start": "Dec 14, 2026 2:58 PM",
         "severity": "Warn",
-        "duration": "1h 19m"
+        "duration": "2h 19m"
       },
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -31,11 +31,11 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Exchange Online is up",
-      "sg_last_checked": "December 14, 2026 at 4:13 PM UTC",
+      "sg_last_checked": "December 14, 2026 at 5:13 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -47,11 +47,11 @@
       "group": "Microsoft 365 and Azure",
       "status": "warn",
       "status_text": "Minor Microsoft 365 apps outage",
-      "sg_last_checked": "December 14, 2026 at 4:17 PM UTC",
-      "reports_24h": 26,
+      "sg_last_checked": "December 14, 2026 at 5:17 PM UTC",
+      "reports_24h": 27,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -63,16 +63,16 @@
       "group": "Microsoft 365 and Azure",
       "status": "warn",
       "status_text": "Minor Microsoft 365 suite outage",
-      "sg_last_checked": "December 14, 2026 at 4:14 PM UTC",
+      "sg_last_checked": "December 14, 2026 at 5:13 PM UTC",
       "reports_24h": 2,
       "active_incident": "Some users may be unable to access multiple Microsoft 365 services",
       "latest_incident": {
         "title": "Some users may be unable to access multiple Microsoft 365 services",
         "start": "Dec 14, 2026 1:29 PM",
         "severity": "Warn",
-        "duration": "2h 48m"
+        "duration": "3h 48m"
       },
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -82,13 +82,13 @@
       "covers": "Azure platform",
       "url": "https://statusgator.com/services/azure",
       "group": "Microsoft 365 and Azure",
-      "status": "warn",
-      "status_text": "Possible Azure outage",
-      "sg_last_checked": "December 14, 2026 at 4:17 PM UTC",
+      "status": "up",
+      "status_text": "Azure is up",
+      "sg_last_checked": "December 14, 2026 at 5:15 PM UTC",
       "reports_24h": 109,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -100,7 +100,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Microsoft Entra is up",
-      "sg_last_checked": "December 14, 2026 at 4:13 PM UTC",
+      "sg_last_checked": "December 14, 2026 at 5:13 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -109,7 +109,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -121,7 +121,7 @@
       "group": "Microsoft 365 and Azure",
       "status": "up",
       "status_text": "Power Platform is up",
-      "sg_last_checked": "December 14, 2026 at 4:15 PM UTC",
+      "sg_last_checked": "December 14, 2026 at 5:16 PM UTC",
       "reports_24h": 2,
       "active_incident": null,
       "latest_incident": {
@@ -130,7 +130,7 @@
         "severity": "Unconfirmed",
         "duration": "43m"
       },
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -142,11 +142,11 @@
       "group": "Amazon Web Services",
       "status": "warn",
       "status_text": "Minor Amazon Web Services outage",
-      "sg_last_checked": "December 14, 2026 at 4:17 PM UTC",
+      "sg_last_checked": "December 14, 2026 at 5:16 PM UTC",
       "reports_24h": 3,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     },
@@ -158,11 +158,11 @@
       "group": "Google Cloud Platform",
       "status": "up",
       "status_text": "Google Cloud is up",
-      "sg_last_checked": "December 14, 2026 at 4:14 PM UTC",
+      "sg_last_checked": "December 14, 2026 at 5:14 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-14T16:17:53Z",
+      "fetched_at": "2026-12-14T17:17:52Z",
       "fetch_ok": true,
       "fetch_error": null
     }
