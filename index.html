@@ -44,7 +44,10 @@
     background: var(--surface); color: var(--text);
     font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
-  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-bottom: 12px; }
+  header { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 6px 16px; margin-bottom: 12px; }
+  header h1 { grid-column: 1; grid-row: 1; }
+  header .summary { grid-column: 1; grid-row: 2; justify-self: start; }
+  header .meta { grid-column: 2; grid-row: 1; justify-self: end; text-align: right; }
   h1 { font-size: 21px; margin: 0; font-weight: 650; }
   .meta { color: var(--text-2); font-size: 13px; }
   .summary {
@@ -117,7 +120,8 @@
   @media (max-width: 720px) {
     body { padding: 12px; }
     h1, .news h2#newsh { font-size: 19px; }
-    header { gap: 4px 12px; }
+    header { gap: 4px 12px; grid-template-columns: 1fr; }
+    header .meta { grid-column: 1; grid-row: 3; }
     .wrap { overflow-x: visible; }
     table, tbody, tr, td { display: block; width: 100%; min-width: 0; }
     thead { display: none; }
@@ -286,7 +290,7 @@ function render(status, history) {
     const worst = bad.some(x => x.status === "down") ? "down" : "warn";
     sum.innerHTML = `<span class="status s-${worst}"><span class="dot" aria-hidden="true">${ICON[worst]}</span></span>${bad.length} of ${status.services.length} with issues: ${esc(bad.map(x => x.name).join(", "))}`;
   }
-  document.getElementById("updated").textContent = `Checked ${fmtTime(status.generated_at)} (${ago(status.generated_at)})`;
+  document.getElementById("updated").textContent = `Updated ${new Date(status.generated_at).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} (${ago(status.generated_at)})`;
 
   const banner = document.getElementById("banner");
   const ageMin = (Date.now() - new Date(status.generated_at)) / 60000;
