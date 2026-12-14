@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-14T20:17:50Z",
+  "fetched_at": "2026-12-14T21:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft 365 hit by outage hours after Azure disruption grounds nearly 300 IndiGo flights | World News",
+      "source": "Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdEdpY2lHRjJuZ1UwQ1BpU0ZaaUdDQnI0NTNQNVlFOTZYcjVNVGZNalZJSEp2VXZ5cGlwZ1RZZ00tYVNFd3BQMVlWNG9PbWFiOUk5eDZoRzN1N0JqbE1XMV9IWHRyaW1tMjJ0VnpkaVZfRGg1UkR0SE0ydm95R1pGRk1aN2xfZUpoN0U2b1J3RnVxRk1ubFI3elpFcWZ0UjU4b3IzMDVvWF9vdmxOTGdrOXNDaFA4ODV5SERUTnRvaXNSeVgtTmU1OEM4RU5oaUhCYnVsd0V4dV9DZXE0SS1rcTd4SEnSAeoBQVVfeXFMTXd6ZVR2UC1KNWZvMGVhX2xNM2g0Qno3elVETVQ1dk94T2EzWlVBNEM5cVdYN2lIbDdzcjBkQ2VOSnBCckRseE1lbG5LUnFHbEtWNk9QMkItallXU2lIeWwzQWxKcTNjX3FaMHV5STdtMWNyMHBVNnJjczJ4U1NlNHQxRHVBX0JrUk95bGIzaVhjcmVoaDJjUVBWdTN5MkV2UTRIckJ2ZTkzOGNQU0J2amEyN0lSSUxXNHpjLWNhVVJJejJaOFp1aXdyWElZM3M0UnZDcTllMTNMcmtmQ3FianRLRWxEUDhZNFlR?oc=5",
+      "published": "2026-12-14T20:42:16Z"
+    },
     {
       "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
       "source": "Ars Technica",
@@ -82,20 +88,14 @@
       "published": "2026-12-14T18:06:40Z"
     },
     {
-      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-      "source": "TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
-      "published": "2026-12-14T17:49:03Z"
-    },
-    {
-      "title": "Microsoft 365 Outage Traced to Azure Front Door Fault",
-      "source": "SQ Magazine",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6MHlUTFBEcHBiN3JveUdoSFU0M1hlNGh0dGl5SERUWXpNU2lRTGlZdDhHQWVjcVJ4Nkd5clhSdW85TGtyb1JvQUJXX1dOcnhTVjlRRVBUUEtfYlJqVUlhRDhnbDh0bFRVMHJ3eA?oc=5",
-      "published": "2026-12-14T17:17:17Z"
+      "title": "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMEItTmhhWG56R091ZTBDWXMtNHItcXdwRmhGNmlfZlJwMXNPREJiRXZtTHRRU3U1MndxMjRpNF9UVlI2R001WWdIOW9jMk82WUZNaGN2U01LQ25qaDBhUVk2aW1Rb3lPYV9CS1JqVldYd0l6ZlN5NmlHSXFQVENQMVMzd2hsWWpQTEtQNmltUW44TEFkSklnbjVsMXFWLUQ3U1FvSDNaNGg0NVdmU1NyaHpwcWVVd2s0VFRTRVFwdmNtWmc?oc=5",
+      "published": "2026-12-14T17:51:10Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-14T20:17:51Z",
+    "fetched_at": "2026-12-14T21:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
