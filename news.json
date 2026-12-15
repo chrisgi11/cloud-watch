@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T07:17:48Z",
+  "fetched_at": "2026-12-15T08:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -20,6 +20,12 @@
       "source": "The Indian Express",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGNjcXhxbWZrNWxDeThLVm0teEI2azZvM1NYZWV6a2hlY05xNUxPWS1LT0NsLWxwMU1XR3gzNVFZU0RZTDJucDRNcHpyZG9mRm0tdzNPb1ViN2stMXpQOTdkcXJxX3REVzNwaDNubmhlZnZDcGRDTE1qTWRscUVxMndBSjdzME1XQ0FxNXJsUUdwOVlxLVZjVGJ0ekZhTF80ek1WQWF6bjNfNVdQUVZuclJfZW9FQdIBvAFBVV95cUxNRUJ6aVdtNGM1cFdjSVpGRzNHdXp1eXZ2clBIMHlNTU12TElfMUljTXpDTG9tTnJraHc4em9iMk1DcHpUd09PSVJJbkFFVXFWSE5iZEwwbHNBS3hoZk83QWxLUmhtbXZxV0hLblMzNmVUMGlIaVo5VVBPM3Bocjl0UDJYcnp2YjRDTVY0OE9Hb3Jkb2VfcUVVWE5qNy1EcmQxaWFfYjJ1Mkx3U2xmZkZTZmJZSV9lZzdPOW5VNA?oc=5",
       "published": "2026-12-15T03:58:00Z"
+    },
+    {
+      "title": "IndiGo cancels over 280 flights following Microsoft Azure outage",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3E5dHB3cFhnRkdhRzNYUVFtTEtuTzVaUk9tTDY1RnlRN3UtRFJMWW9iZmJwMWlDRUhMOGZyQlVuQURJVlJ4OUpCa2Z6QTlHbXlVZDltTUV0eW9jMFByZ1lYbFNIUkIxTG1wRWJJSVV1YWo1Q09QUDZNV3MzQ0pFd0dweWl0TDMtVmRQWFh0Wk9qVHZuSTBQcGFORVlOa0JZdU9SMTE1TTktWVEwZ1lpWTllcFcwSzNwMFVseUVFVmJLZ9IBwgFBVV95cUxPZ3E5dHB3cFhnRkdhRzNYUVFtTEtuTzVaUk9tTDY1RnlRN3UtRFJMWW9iZmJwMWlDRUhMOGZyQlVuQURJVlJ4OUpCa2Z6QTlHbXlVZDltTUV0eW9jMFByZ1lYbFNIUkIxTG1wRWJJSVV1YWo1Q09QUDZNV3MzQ0pFd0dweWl0TDMtVmRQWFh0Wk9qVHZuSTBQcGFORVlOa0JZdU9SMTE1TTktWVEwZ1lpWTllcFcwSzNwMFVseUVFVmJLZw?oc=5",
+      "published": "2026-12-15T03:40:49Z"
     },
     {
       "title": "Microsoft Azure Troubles Continue: Second Outage Follows Storage Failure and Flight Chaos",
@@ -58,6 +64,12 @@
       "published": "2026-12-15T01:06:20Z"
     },
     {
+      "title": "Microsoft Azure Outage: Azure Storage hit 12 services across regions",
+      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wYkFmWFBMemlNSllmRTlRTUZZV2NwVFl3QzdjRDNJTGNjSnhvSkMyY0VSZzBUS3hHczN1U2ZYTjVTNmVua1dTYTR3b0wzYkhwR0J3?oc=5",
+      "published": "2026-12-15T01:00:24Z"
+    },
+    {
       "title": "Microsoft Azure outage disrupts IndiGo flights, exposes risks of cloud dependence",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNS0hqS2c4TjFZajN3QzN2OFo0dmZJSHpfZnJaa1R6b3ZRTVRDaUJsMWg1d1ZEbVpucHI5MWwtVk0wN2hDMnpBQ1VDSVpkaUVUQlBfNFdqcklkT09LQUltUlJhem1zSWRuT05YMlJhSF9jR3NwMGxRd1BDajk2alpNQXlhM3d5LW1CVWw5NGlDMXI2U1pMRE1tMjZ0dnQyLXVlY05wSXFYM2FZblpna09sZGhpZ0swM25tMk14MExPVURxZFNnY2g2TXFrVDJxQ19HbWF0OERXVHV1TjkzZkJRUGlJYXTSAeoBQVVfeXFMTWxyS1U1bS1kNUMxbUI5XzJ2eVZUeWd2OWVDcmFLV1JyRWVuNzFqRVJ1SnBPelZKOXdYLW1mYVRIcktrMUpwc1pPeDRGWk5hTWRuSkJXRVRZRm5lUmVNdUVqTHZNcnVhLUJjOVFQSDNiMzVzdnltZHZkU1IwWWRDRFFkWFN4N2t2VDdZczdmVzgzNTFxTWlyWFR2dFFWaFV5a0xqZ3VvcmpRaHdwOFhlVjRuTGVMb0Y3LU9oek94WnQzTHNCV2lHc3FaSzVPcFVPWWplUTFqWUlnWGZ3Q3AzalF2MjBSbVRmVlZn?oc=5",
@@ -80,22 +92,10 @@
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXBIXzZUMlhpQkZTVHFmVFdrMGZEM2o5eUxiN0hmS2hxM2VUQkI5enRCTHpRUTU4aVdVb19OYkZUZXV1S2ltR1EwS01USDdrUXc5aU9iNWpVaU9yNnpENUw3dlBOWm1DNUFCdDB3UUJ3d0VCSXhVM0xNUjZhYlBxcVJPM0t1R3dfTmtaRldiaHZ6bHVaRVNrY3I3UDQ?oc=5",
       "published": "2026-12-15T00:13:00Z"
-    },
-    {
-      "title": "IndiGo ops crash after MS Azure outage disrupts hundreds of flights, hits over 50,000 passengers",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQel9Wd0l2VnI4d1pxblNtWE1zaUptSklEcDZSeHlsWVNVODltNnMtZFpRV0RVYnUwYjA1N1NMX0lkZzZCOS1vcURsWUx0OVFYQ0txRVk1dVVvRWxfZnBqRnFLT1pCdWhBLWI2Qkl0blgtTkdmT1BKZFdSbGVpSXUtY044X1lnZEltY3ZYRFdQOHFPRlU0R1J1aGgtZktlMURPbjBWYktZZ1gxZ3JJV1l0RWx5WmlmM2s2T04tNDFMN2h6MmNoRWcyanY5WlpiNkZudDR1TnoxTTRpUWJvWUJCbmh6NzhqZllnT3k4LTg5SzRHSloyWmpnZVpnWm5aUVZzUGxzcHk4SW14LTZjeUZZZWx6V3I4YTRJcllaTNIBogJBVV95cUxQV01QUVlZR2pRMWt4b2c1TWQ1Sjdlc0pFQ3lidWNzZVhfQkhqWTB2TlJmUktFTzVReTF0OUJ0cVNkOC1ldDI0Ymd0ajZUMTBES2N2X0xiNGdBR19XNGFyc2pOVUVpLTliak05WGpQSnFWT1ZxS29DdnVSMVBpWC1WNUplWXgzSml1MGhVM1pUNUJCOUJ0NWRYNDdEcGl5VjNzdnJHeUw5aTZFTW5XVzFTVGJmN0ZPTUtLaEw3czZfcll2UGxUR005aXc4TkxMa2d0M1M1Qm1xT25DN1RkX3o3ZHpEM2gwTnlfOHJEQkpDek1JMzdreDY2eTVPM3FINmVCWXlLLVVTalFQamlVay1ueE91aTU2ampjbmh4MVZMZzA5dw?oc=5",
-      "published": "2026-12-15T00:00:00Z"
-    },
-    {
-      "title": "IndiGo cancels over 280 flights after Microsoft Azure outage",
-      "source": "Ticker News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUVR5TFNFbjZiV2xqZzRVT0xtMlhaTTYxVGtqRkFCN0ZxQmFaalIwVHByUHY5eFRyS1RFb3FlWEtqLTJxTVNNVXZSb0FoaUV0endseU16eHRVTWJlUFVxcUI0OEJZc0N2c0lmWUxUV2J0akNzTWVMX1d4REtaYTdfR0ZfcVhOTnZaLXBR?oc=5",
-      "published": "2026-12-14T23:35:19Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T07:17:48Z",
+    "fetched_at": "2026-12-15T08:17:57Z",
     "items": [],
     "debug": {
       "bytes": 498,
