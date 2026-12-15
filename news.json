@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-15T15:18:05Z",
+  "fetched_at": "2026-12-15T16:17:51Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
+      "source": "Daily Voice Of Asia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY294NmxpRHI5R3VPNjlESUVHYlZIS2tkWVk0TmdGQzdZTnlXU0tEX0ZzcmNKREduQXZRbTZ2NVdmY0E0VGFZZHV2aVRsNnMwbE1ocl9LSnNCcmptczhmRElkSG1JbFZHZEZ2Yjdpb0RR?oc=5",
+      "published": "2026-12-15T15:24:42Z"
+    },
     {
       "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1Vxc3BqVFR3THJCRENzSW9na0p4MUJvZkhVMnNtOUpaQ2NjeG1Mdm5TRjhldlpKYjN4QWdtM1JydEhTSy0xQlZzTUNSMHVfTXRKWjFmMmlvMVVuVFNzWm14RFdvYlI5b0xqci1rYkU0bUJNaXJIbHJkdkIzQzBqWVlhWWtGYkluMFJTci1uZkM5Qnl4anhVTmtCTjVQcHc5R1ZRMDJzWlpFZGtTZ202ZkhFaC1RVHY2MHc?oc=5",
       "published": "2026-12-15T15:08:00Z"
+    },
+    {
+      "title": "Microsoft 365 outage stemmed from network issue as Outlook and other services recover",
+      "source": "WPDE",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQ2hMWUdZc3p0WlMtb0FsdThQajlfdjRDUVJZNnB2dFNMNUxvSDNkbkp0YmR5WllzNWRBZjJCTUNiUUl3NGhIMkFVUHEyUUc0UGdTWGlIcnNDRk1qMTBpV1VHQ3p4eUhtajRPcUtlVUJJa1IxZWF2YTd2SVFjYXpWaXNPa0tWWkdOVi1JWnpZXzBCRWl0NDV2c3hiUUI1V1VGaXZybVBLLUZaZ01EUFNUVlAxdkNqNWZDRmd4WG12Vlh0UlVQWWNsb195Z1E5NkxfRVpCbUlmODZnX3hVcFdIbzlLNFJxcUFvRXdzY3ZjSjI3eEFrY3N6LUpMLXFLYkY3Nlhid2ZOdFUtT0FkSGREak5KbGNHdFlTaTZid1BlMW5DS2VXWnVr?oc=5",
+      "published": "2026-12-15T14:30:24Z"
     },
     {
       "title": "Hundreds of Flights Cancelled After Yet Another Microsoft Outage",
@@ -16,22 +28,16 @@
       "published": "2026-12-15T13:36:02Z"
     },
     {
-      "title": "Factbox-Major tech outages in recent years",
-      "source": "SRN News",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvWGZLTEQ2YVhFMUlXWlVwNU9vejNVZDU4eldyMkRFdVhmcG5xT2dNOURiY0hEQk45MUdSVm1vQm9wbHA2bXEyTkh5eXBVblhSX19FZ3pUd0V3T0hIMHhMV3ZXZjl4QlRWZFlLdm9uQklmMjA?oc=5",
-      "published": "2026-12-15T11:45:44Z"
+      "title": "Major tech outages in recent years",
+      "source": "The Standard (HK)",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT2NrRndmN0tsQUJ3SVBjSGt1T2g3cEkybWlUY3FsSXM3T29tNkwyenR6anQ4Uy1iSWhTMTZublNzZ2dBd2FoYjdvemxOSVRKM0NNemd6RTRFR19TUmR6Ums0LS1BeFVua0tDR2JTY2dBc3R1TV9PNHZJOWpCWWc1R19Gajk5ci12SWotMXZwWQ?oc=5",
+      "published": "2026-12-15T12:15:35Z"
     },
     {
       "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
       "source": "UG Diplomat",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEhHVmdOVkQ4WkdjMHo1QzZDMGNQM3U4WF8wUlpJd0FCblJ6bFN2UEw0amlYQkNCVFhlcmhvb3pycEw1RHAtcHJlY19SLVVGZnM1X2FxQzc2a1o4MWRlVVp2STJKSmd5U1hsYTdwcndxOXotNk9pWWJlTmxZTy1OQ2MyamxyaG9ZZkVaZGMtZFNtLTRPaFNPMG82NUdmalFYaUE?oc=5",
       "published": "2026-12-15T10:48:17Z"
-    },
-    {
-      "title": "Microsoft Restores Azure Services After Global Outage",
-      "source": "Limapagi",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40WEJwc1RIbTZMaFpEMmdCZzdlYngzalNPNGhTWnJSX3NUTkdwR1lpMXFGRHhlcGVGLXJVeFJ0bjdfWEowNXFkNU9RVmdic2dwRHhGeXFxRDJwdnpMVmNBNUpKLWpJN05KbVdQQlpFSnAwR1F0Y0E?oc=5",
-      "published": "2026-12-15T10:42:58Z"
     },
     {
       "title": "IndiGo Cancels 287 Flights After Azure Outage Despite Backup Check-In",
@@ -56,12 +62,6 @@
       "source": "StratNews Global",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1RPbGc1WXdGU0lHQzNiUzRicXBpUVdkcWtNajNRbEJIUlJMeTljVW43aWM1RXpoV1p3X0RXQW1KS20xU0ROQTZFc2RKY3lqVVhZSHd2azNRR0Q1cC1OZFBzc01UNTk4eWJiMFFYcHB1b3RCTExxdVE0TE5OWk1Xenp2ZjlRcWs2ZVZiVTl2OWJZYVdyLW41c3hMaC1PS1g2eEI4cUNKYzNnUDZVdnFBWjMtYnczSkdFUnB0OGdYU3V1QlU?oc=5",
       "published": "2026-12-15T08:13:59Z"
-    },
-    {
-      "title": "Microsoft (MSFT) Said Internal Memory Corruption Caused Its Azure Storage Outage",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2NObF9RSTh4Y0J0UXdCOXlQT0djM1N6UlMxR1pBYUY1U04ybVZESHdpMHZuNTM3S28wS01OdUlKZkxkd3pCN0s3TWQzUUphVml4NVBKbWNYYUZlcFNyNVRBNGdyV1JLbnpYemJITWtGV2Riejc0VERFakstaG5mbkl5aHNlaFgtRkNJbW9Kd1NNS1l3bm5SWTBkSlM5X3JqT2lMcFNKOE9YQkk2QS1qQkgxOEg1SE9FTGdCd2pkZExnSlh6STZB0gHMAUFVX3lxTE5DajVsdGZhbE5DWjRwdmFCMGhRSnVqcUdCTF80bGJzMTFNSVVqMXJZTGFzYW9uU3lFZTJKaDNhX2xSbjhVSHpWZjhrZVo4UnZjRjgwR3RKWVBuSER1emJGSEhRSWt5WXdQN01JR0FWOXotcUFPODYyd0h1akhDQlVvdGkyWTFJei1RWUNZckNMVEpZaW5kZDFDSlJ6YW83d3FSSFNqTXZabXVIYUVVMjZDckY0N3FQM2RMRW5qMFBKcUJaS3dRZkRnSGpxXw?oc=5",
-      "published": "2026-12-15T08:09:52Z"
     },
     {
       "title": "IndiGo 'restores' systems after Microsoft Azure outage; says operations gradually stabilising",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T15:18:05Z",
+    "fetched_at": "2026-12-15T16:17:51Z",
     "items": [],
     "debug": {
       "bytes": 498,
