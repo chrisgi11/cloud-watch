@@ -1,25 +1,31 @@
 {
-  "fetched_at": "2026-12-14T23:17:39Z",
+  "fetched_at": "2026-12-15T00:17:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Microsoft Azure Outage Disrupts Global Services as Meta Users Report Issues in Colombia",
-      "source": "ColombiaOne.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHFyRFZMd1lWeC1mRnBhYmRlVklwc0d6TjhZNks4eDJtRWJQNERvY3ZpbVJyNkU5VHNrSTQzem44dS1fTGdQVzdIcXpkaXV5NDNMRmJQaFBWUjQtQ241NTZhYlQ1Ry05ZEsyR3RtTmItcDFQLUxmWElveWxUcUQzWFJWTS10N0hxTVp3SUJ4cnc?oc=5",
-      "published": "2026-12-14T21:15:00Z"
+      "title": "Microsoft Azure Storage Outage Hits Most Regions Worldwide",
+      "source": "www.thelec.net",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lcEh1akYyRmFQUDRnZG1wUE1LLUR3RFE1a3V6SnRKem5MU1pncTNLUUV3a3Z2ckVycmFiU1FSMGRCUHVKeEdaM3o1TklLSHVoeUt0RlZhcFpJeXlGWTZrbldhZkpJMXM?oc=5",
+      "published": "2026-12-15T00:08:57Z"
+    },
+    {
+      "title": "IndiGo ops crash after MS Azure outage disrupts hundreds of flights, hits over 50,000 passengers",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQel9Wd0l2VnI4d1pxblNtWE1zaUptSklEcDZSeHlsWVNVODltNnMtZFpRV0RVYnUwYjA1N1NMX0lkZzZCOS1vcURsWUx0OVFYQ0txRVk1dVVvRWxfZnBqRnFLT1pCdWhBLWI2Qkl0blgtTkdmT1BKZFdSbGVpSXUtY044X1lnZEltY3ZYRFdQOHFPRlU0R1J1aGgtZktlMURPbjBWYktZZ1gxZ3JJV1l0RWx5WmlmM2s2T04tNDFMN2h6MmNoRWcyanY5WlpiNkZudDR1TnoxTTRpUWJvWUJCbmh6NzhqZllnT3k4LTg5SzRHSloyWmpnZVpnWm5aUVZzUGxzcHk4SW14LTZjeUZZZWx6V3I4YTRJcllaTNIBogJBVV95cUxQV01QUVlZR2pRMWt4b2c1TWQ1Sjdlc0pFQ3lidWNzZVhfQkhqWTB2TlJmUktFTzVReTF0OUJ0cVNkOC1ldDI0Ymd0ajZUMTBES2N2X0xiNGdBR19XNGFyc2pOVUVpLTliak05WGpQSnFWT1ZxS29DdnVSMVBpWC1WNUplWXgzSml1MGhVM1pUNUJCOUJ0NWRYNDdEcGl5VjNzdnJHeUw5aTZFTW5XVzFTVGJmN0ZPTUtLaEw3czZfcll2UGxUR005aXc4TkxMa2d0M1M1Qm1xT25DN1RkX3o3ZHpEM2gwTnlfOHJEQkpDek1JMzdreDY2eTVPM3FINmVCWXlLLVVTalFQamlVay1ueE91aTU2ampjbmh4MVZMZzA5dw?oc=5",
+      "published": "2026-12-15T00:00:00Z"
+    },
+    {
+      "title": "IndiGo cancels over 280 flights after Microsoft Azure outage",
+      "source": "Ticker News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUVR5TFNFbjZiV2xqZzRVT0xtMlhaTTYxVGtqRkFCN0ZxQmFaalIwVHByUHY5eFRyS1RFb3FlWEtqLTJxTVNNVXZSb0FoaUV0endseU16eHRVTWJlUFVxcUI0OEJZc0N2c0lmWUxUV2J0akNzTWVMX1d4REtaYTdfR0ZfcVhOTnZaLXBR?oc=5",
+      "published": "2026-12-14T23:33:04Z"
     },
     {
       "title": "Microsoft outage sparks hundreds of flight cancellations",
       "source": "The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHBuYmRFVFpYcFoteWdVM21PWGI5ZENZTnNRRjY4QlJRRUtUSTlQUkU0aElrZzY4MUE3dUVSOTR0QkdyREhtdmswRzI5S1hZeU55dG5iemFkXzdlX0VfeFJYX0FBU1NYd0ZTYnhERjNvMFl6enFNMVl5MlROYzMyWlM5TmoxNS0yOUE3NmdnbzZENTZa?oc=5",
       "published": "2026-12-14T20:43:44Z"
-    },
-    {
-      "title": "Microsoft 365 hit by outage hours after Azure disruption grounds nearly 300 IndiGo flights | World News",
-      "source": "Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdEdpY2lHRjJuZ1UwQ1BpU0ZaaUdDQnI0NTNQNVlFOTZYcjVNVGZNalZJSEp2VXZ5cGlwZ1RZZ00tYVNFd3BQMVlWNG9PbWFiOUk5eDZoRzN1N0JqbE1XMV9IWHRyaW1tMjJ0VnpkaVZfRGg1UkR0SE0ydm95R1pGRk1aN2xfZUpoN0U2b1J3RnVxRk1ubFI3elpFcWZ0UjU4b3IzMDVvWF9vdmxOTGdrOXNDaFA4ODV5SERUTnRvaXNSeVgtTmU1OEM4RU5oaUhCYnVsd0V4dV9DZXE0SS1rcTd4SEnSAeoBQVVfeXFMTXd6ZVR2UC1KNWZvMGVhX2xNM2g0Qno3elVETVQ1dk94T2EzWlVBNEM5cVdYN2lIbDdzcjBkQ2VOSnBCckRseE1lbG5LUnFHbEtWNk9QMkItallXU2lIeWwzQWxKcTNjX3FaMHV5STdtMWNyMHBVNnJjczJ4U1NlNHQxRHVBX0JrUk95bGIzaVhjcmVoaDJjUVBWdTN5MkV2UTRIckJ2ZTkzOGNQU0J2amEyN0lSSUxXNHpjLWNhVVJJejJaOFp1aXdyWElZM3M0UnZDcTllMTNMcmtmQ3FianRLRWxEUDhZNFlR?oc=5",
-      "published": "2026-12-14T20:42:16Z"
     },
     {
       "title": "Microsoft Azure Outage Forces IndiGo to Cancel Close to 290 Flights Across India",
@@ -32,6 +38,12 @@
       "source": "App Developer Magazine",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JSkxaNVlfZVNKdFVSbHN1MjVlVXFGekFSVmJycTR3eXh4ZElHbTZSa0J4YVBYbzhCa0t4WUFocm11LUphVzZES2NOLVc2Z1VVRWl3U0ZCUkV0YVhhVzFobk5pUDJXNWE2NnFZLTV2UUNMVndEUEZTbXZiVQ?oc=5",
       "published": "2026-12-14T20:30:46Z"
+    },
+    {
+      "title": "Microsoft, Meta outages underscore ongoing system woes",
+      "source": "CIO Dive",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0ZzZmhFTmk2dVhYZEd5OGU0ajJYT1h1cVUzS2hYX2NfakRUX3Z0MjB4TDFJRU12bGViYlBmTE9Gc0pyRWRXLWhEWkpLUnNMVHR5c0N0T012Vjl4TDM4YXZMOFVTaDg3V2hkXzdEUnl3QkVlUVJIMWVCeDREdkVSODRRSEhVX19MTnM1ZTI1U1psc2F4?oc=5",
+      "published": "2026-12-14T20:28:04Z"
     },
     {
       "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
@@ -70,12 +82,6 @@
       "published": "2026-12-14T19:02:48Z"
     },
     {
-      "title": "Microsoft 365 outage hits Teams and SharePoint in Europe a day after Azure",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2Q0T3ktLVBTSXpGQmgxUkZKbzdxNG0xZ09nWk1IanZaSTZXaEN3NHNJcXVDakhrN1ZiRHBhYk4tS2VkcVd6c2FKTlNsdmFpT2I1eXVWYVFiS3oyUFIzOGx5aGEtTklHUmk2bGdBUVJVZzhYdHBHWllZczdLdVhIMWZQUFdlNmdlaWZmODNxZGR4X0hWcV9xVUdrQQ?oc=5",
-      "published": "2026-12-14T18:37:38Z"
-    },
-    {
       "title": "Azure Storage Outage: One Agent Failure, 11 Hours of Global Disruption",
       "source": "Yahoo Tech",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkZqNnFRYWcyUVJVeHFlb3hfRWtETEJoM2F3aXE4dVNVVkpZWlpJUkNJNk1XQnNHWjdTLWtfeFdIWWVMRnJqaUkxWTZIX2VkS1k2WDRPQXJ4UmpVd21SbV8wTkVnLWVkZVREWEFPUTVPRWh1WGxmbkFDSFNqR2s1TGtvZ2cyLXBsOXlXb2hXMmI?oc=5",
@@ -86,16 +92,10 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZWFvcXhNc3FPWkhVYW5VUkhaVUVrbXlscVVOcVUzMjRCYlVNZHo5SVc1c2lpNXY1djVxenBmWUtJMEEwRmNPWUM2LTRKRTVRVmpINlUwWl9ncTB0cmYzdm5ENWx6ZVBMdUtMdE9lZzFXVUtnRC1QRHduSTlBT0JvTDNPbEtwU1g5ck9vVWVvekwxZVpVT0w5eGRvMkRuUTZSWEVFUGtMQWhkRGZGY2VIa1lyQ1hyc00?oc=5",
       "published": "2026-12-14T18:29:18Z"
-    },
-    {
-      "title": "Hospital-wide network outage at Children's Hospital of Philadelphia resolved, officials say",
-      "source": "6abc Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1FaMmExOWk3d052al9UbEZWaHJlUUlta3BtQjVocDZfc0FwZ0pNSklhdGFqaUhFWVlTeWZGLXdjRmttN0ZmbDlBLV9WTnNyYXZkWTlMWWJ5ZjkyVHF3MUt5SGxyT3VsV0RqY05BV1RuTVFNekVxOGxIUzF0SXg1TUF4XzRLbFN0dVc00gGQAUFVX3lxTE42VlgwX0ZFNDRRQm92OE9tTGhQdWNKQlhkSlJiYVRxR2w0Y05OTFcwdlVlQmZhS3gyVGxxVmlOODdzb1VpUHRfNEJVQlRxNGhWcjlQN1FFYXlLczNCbUxVOG5qSVN2Z0pway1JUnRROV9pR2kxUlRpSkc3bW5jeWJnMFo0ZzRoVlRacFYwWG1PZA?oc=5",
-      "published": "2026-12-14T18:18:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-14T23:17:39Z",
+    "fetched_at": "2026-12-15T00:17:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
