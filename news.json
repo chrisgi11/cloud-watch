@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-15T01:17:57Z",
+  "fetched_at": "2026-12-15T02:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Bad Monday for entrepreneurs, Instagrammers after Microsoft Azure outage causes disruption",
+      "source": "Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYkx6MWpKVlJwN2NBdnEySld3UlI0YUF1c3BUR0dyTmRNZS1kRVRRdldJMU1nSVN3UlBvWXRhTllMOGJqYm91bGgtTDNZTGlzeE5WSmxNay1fWVMtLVkwUkhNc2FHeUNBN2pUSjZtS2hQN0p4c2w4dkJrdzQyaWJUbFNueEkxNjctYkJBdGdEdFhEWHh2UU5iamlSQzctX3kzaV9iWmwwUUpLcFYzNG1rT1BZZUZIc3Jmc0JrQ3N1blk1eVFMTnJwOV9qcUdnNmI4UXhzNy0tcGduZFZXZ2FYbVpnMWZKdEZEMDZEdTFn0gHzAUFVX3lxTE1TaWcwUDJxWjUtR0tGYTIteEoyZWc1c0N3Ym1uZ1pVQUJxM2Vpc3pybmlBV250bEZOcTdjejZIRW50eW5sei10TDl6ZXkwTFI1RXJXczNIdnJoeHdqZmxKQWpaUUhpSnBobmUwS3lYTHRlVDNjT2ZZaUw4ZHkyT0diZnl4aUQ0a2pOTi1qZEV1YWNuVThyR3JXV00xTmVWQWZGTnl2bVNPOWdkTENtSEgyb2lQOVYyckptQ0VYdnBLT2pfbmhMYTNMSkQ3ODZ2Z2lXNjZqcGI5VklORUpkRm5vN0ZPemFZTDBNU1JrSVg5NE9WRQ?oc=5",
+      "published": "2026-12-15T01:40:52Z"
+    },
+    {
+      "title": "Microsoft Azure Cloud Outage Grounds Nearly 300 IndiGo Flights Across India - Aero-News Journal",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BTlgwcVhNcjdVdURDYktwYzl0UTFvVWZsNzdxT3VfUHBYaFhMMm1fcDFTUXo2bHVqSnhr?oc=5",
+      "published": "2026-12-15T01:22:25Z"
+    },
     {
       "title": "Microsoft investigates new outage affecting 365 services",
       "source": "SC Media",
@@ -80,22 +92,10 @@
       "source": "The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORzN3VFlqTThCLXltN1d0QWcwMkhXdTNDcm1KUVR1U2FmZVoxeXVUT1RoSzFWbUVYY19VNTY3Q0lFaGpfbGd6c1NsTm04SEpHZjJOM2pEVXhsYXVXdEhoZ1I0VTlUclItWGo0VnhKYjROQ252UnBxMy1QREVUdXpDc0pmdmNlTkJlUVgtNlI3MkE1NjQwQVFleGZ2cGR6YUhiRGJuM1dnaWNONzZvUnEzaGItdw?oc=5",
       "published": "2026-12-14T19:47:00Z"
-    },
-    {
-      "title": "Microsoft Azure outage disrupts flights, school software and business apps",
-      "source": "LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU9DZTdoeHQ5YW9GOUQxMkxzSWNLLXlmSTBzRzFDVk5Da1MwczloOHdndjloRl9UMlpRLUJMaEtsNU1vVXgxcnRMeGNzZm10eDYwRVJqSDBaa0JsRE9JX082QVk5ZHY4cS1YTzdiR0cxcDV6bFBfSnlsc2xLTFRmVW1tVllUNjdtdGx6U1paUkI1Wl9YUTRNTjNEdWZJNFk3S1d3?oc=5",
-      "published": "2026-12-14T19:41:43Z"
-    },
-    {
-      "title": "Microsoft Azure outage disrupts cloud services across six continents, grounds hundreds of flights",
-      "source": "CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWhxQTBkanAzSnlRTFo2dWR2OVV6ZkdMbEhoQnBVMWJWbEpRM0tHWFhSSGpBaENoNlNQNF9zTGJyendHWXlNUE4weTRSM3lCbHBmUzN3V1h2SzV4U3gzNUdHeVZsUHFya3h6Vnd3TFRrUGcxYU1NcDJyZkVmVDNXai1kRlVkUWRXMVQxZDFzOGgwTHJVSUxnY09zdTF6aE5KM29F?oc=5",
-      "published": "2026-12-14T19:34:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T01:17:58Z",
+    "fetched_at": "2026-12-15T02:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
