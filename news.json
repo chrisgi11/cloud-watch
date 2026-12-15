@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T11:17:52Z",
+  "fetched_at": "2026-12-15T12:18:13Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -26,6 +26,12 @@
       "source": "The Federal",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmRvWmxTUFNjcUtYQ0JiSVRfNk9CT21qS19rU1BmN2FnTFFKQ2o4WWFJR001ekFIN0tvaFd0TWZ3ZnZXdlZ0Vkg5Mzh2emZRbEc3ZGhoYTF1ZF9saWhDbjM1OU00VThCcGV5eHhmRjBoa0o2MFFhSjJvMktlUG41RFk4MlhTZ0poaWtMUDRpUFc1emZzazIxTXF5N2xqNkV5ajNQaGFsNlV4X2lBSVFQR0xWcTJsTGpnMENSWk1hbXg?oc=5",
       "published": "2026-12-15T08:52:45Z"
+    },
+    {
+      "title": "Azure outage hits IndiGo; leaves 51K flyers stranded | Hindustan Times - newspaper",
+      "source": "Magzter",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0RYTUxtekxaY0JVRUVmQ2JheHZ1ZmgzcGNLU0d3VWdFanRQWmY0OHJzSC1GSE9zaGktSDlHSWlkVXJZLTZvS0JyMjgxSzk3dGx3VEU2d3dTbWplRDM3MmVSLVlORV90V0hHUE1nUEY5aHo0N3d0Nk1oYTZaMHhYMVRCVE9PNGhHbFBielRLamtLTmxZZkZQMTRoS2x1MjhicVgtUlF3anVJNnJUckE?oc=5",
+      "published": "2026-12-15T08:15:20Z"
     },
     {
       "title": "IndiGo Restores Check-In Systems After Global Microsoft Azure Outage Disrupts Flights",
@@ -86,16 +92,10 @@
       "source": "ET Datacenters",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcldmR3ozY0RYOHB4bFdmQXVzaTJoNTAtbnNlRmNDZXdPbGxDXzBHb2ZRTVdIYnpmNTFNb2o0dWh5Q2kyZFYwNE16X1QzZ0kzSl9FaDhab0Zuc3pMbmtNYzNQVzdUckdZb09LX0RtSXlZRmliQko4S2FaQldJZWNfWlNwZ1RqNTBiTGdIdklIc2pyM1ZDNXYzYlVERktmTXZLMDNJUUduLXVvUzU1aXBzdkZJbzRPUGsxZjBzY180bTdheFJ1blExWXBndlBUT1pBVjFCRVNaRGxIbVFLU2l1Y3JHYV9nQmcy0gHuAUFVX3lxTE12SUZtOTFZc2NqNE9vWUJiZjZLZTUzWVpsMjhPRk1NRHhmczVnR0hmcWMtMjJic2dEN0ZvMlYzNnJnY1FmYVBYQkRlZ29nMnBLMmdIelZJdDhpSl9DRVN0eWZfZW9GY1Z5TXRoRmQ1Q3ZHRU9TMlE3Y0hRWjB3Wm5zQW43S2V3eFBkT3FfSVNJQkFCdGp2ZEpSc1R1NDhzRHM5NXQycmZhejZmVGxrRTk5b01Bc0xHWFlySm1Yc09BY2t3dVo0YXIwRUtMbmJCSjdyN1hDS1RrMUNuaHZ3NURZVVdPWVc3SHZRM2Jhbnc?oc=5",
       "published": "2026-12-15T02:22:41Z"
-    },
-    {
-      "title": "Satya Nadella\u2019s Microsoft outage hit 51,000 IndiGo flyers",
-      "source": "TheStreet",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclNYQmNDUER3ZGpjbTFsQU5qaVdjTzhHMTZaV0pDTDB5aWhCMlpaRG5PdDA1dlZvQ2l2ZHk3UnN2R0xaTTBxdzhXaWs1d2RrWlFZQ2lTbjEyNjlzODNvdkJTQmhVa0RLZ0ZybzlQMUpfR1RRS2tRR0UtU0JLazZoZnhkcUtzRW1pN0FEY0J2Slk1QQ?oc=5",
-      "published": "2026-12-15T02:03:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T11:17:52Z",
+    "fetched_at": "2026-12-15T12:18:13Z",
     "items": [],
     "debug": {
       "bytes": 498,
