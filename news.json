@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T17:17:51Z",
+  "fetched_at": "2026-12-15T18:18:02Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,18 @@
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1Vxc3BqVFR3THJCRENzSW9na0p4MUJvZkhVMnNtOUpaQ2NjeG1Mdm5TRjhldlpKYjN4QWdtM1JydEhTSy0xQlZzTUNSMHVfTXRKWjFmMmlvMVVuVFNzWm14RFdvYlI5b0xqci1rYkU0bUJNaXJIbHJkdkIzQzBqWVlhWWtGYkluMFJTci1uZkM5Qnl4anhVTmtCTjVQcHc5R1ZRMDJzWlpFZGtTZ202ZkhFaC1RVHY2MHc?oc=5",
       "published": "2026-12-15T15:08:00Z"
+    },
+    {
+      "title": "Microsoft 365 outage stemmed from network issue as Outlook and other services recover",
+      "source": "WPDE",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQ2hMWUdZc3p0WlMtb0FsdThQajlfdjRDUVJZNnB2dFNMNUxvSDNkbkp0YmR5WllzNWRBZjJCTUNiUUl3NGhIMkFVUHEyUUc0UGdTWGlIcnNDRk1qMTBpV1VHQ3p4eUhtajRPcUtlVUJJa1IxZWF2YTd2SVFjYXpWaXNPa0tWWkdOVi1JWnpZXzBCRWl0NDV2c3hiUUI1V1VGaXZybVBLLUZaZ01EUFNUVlAxdkNqNWZDRmd4WG12Vlh0UlVQWWNsb195Z1E5NkxfRVpCbUlmODZnX3hVcFdIbzlLNFJxcUFvRXdzY3ZjSjI3eEFrY3N6LUpMLXFLYkY3Nlhid2ZOdFUtT0FkSGREak5KbGNHdFlTaTZid1BlMW5DS2VXWnVr?oc=5",
+      "published": "2026-12-15T14:30:24Z"
+    },
+    {
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
+      "published": "2026-12-15T13:59:00Z"
     },
     {
       "title": "Hundreds of Flights Cancelled After Yet Another Microsoft Outage",
@@ -46,10 +58,10 @@
       "published": "2026-12-15T10:08:09Z"
     },
     {
-      "title": "IndiGo Restores Check-In Systems After Global Microsoft Azure Outage Disrupts Flights",
-      "source": "StratNews Global",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1RPbGc1WXdGU0lHQzNiUzRicXBpUVdkcWtNajNRbEJIUlJMeTljVW43aWM1RXpoV1p3X0RXQW1KS20xU0ROQTZFc2RKY3lqVVhZSHd2azNRR0Q1cC1OZFBzc01UNTk4eWJiMFFYcHB1b3RCTExxdVE0TE5OWk1Xenp2ZjlRcWs2ZVZiVTl2OWJZYVdyLW41c3hMaC1PS1g2eEI4cUNKYzNnUDZVdnFBWjMtYnczSkdFUnB0OGdYU3V1QlU?oc=5",
-      "published": "2026-12-15T08:13:59Z"
+      "title": "Microsoft (MSFT) Said Internal Memory Corruption Caused Its Azure Storage Outage",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2NObF9RSTh4Y0J0UXdCOXlQT0djM1N6UlMxR1pBYUY1U04ybVZESHdpMHZuNTM3S28wS01OdUlKZkxkd3pCN0s3TWQzUUphVml4NVBKbWNYYUZlcFNyNVRBNGdyV1JLbnpYemJITWtGV2Riejc0VERFakstaG5mbkl5aHNlaFgtRkNJbW9Kd1NNS1l3bm5SWTBkSlM5X3JqT2lMcFNKOE9YQkk2QS1qQkgxOEg1SE9FTGdCd2pkZExnSlh6STZB0gHMAUFVX3lxTE5DajVsdGZhbE5DWjRwdmFCMGhRSnVqcUdCTF80bGJzMTFNSVVqMXJZTGFzYW9uU3lFZTJKaDNhX2xSbjhVSHpWZjhrZVo4UnZjRjgwR3RKWVBuSER1emJGSEhRSWt5WXdQN01JR0FWOXotcUFPODYyd0h1akhDQlVvdGkyWTFJei1RWUNZckNMVEpZaW5kZDFDSlJ6YW83d3FSSFNqTXZabXVIYUVVMjZDckY0N3FQM2RMRW5qMFBKcUJaS3dRZkRnSGpxXw?oc=5",
+      "published": "2026-12-15T08:09:52Z"
     },
     {
       "title": "IndiGo 'restores' systems after Microsoft Azure outage; says operations gradually stabilising",
@@ -64,10 +76,10 @@
       "published": "2026-12-15T07:04:11Z"
     },
     {
-      "title": "Microsoft Outages: IndiGo cancels 287 flights after Azure outage",
-      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NNmxsbHI4aGNoRW90R3laSjg4RG9EX2VZSHNScjM3dUNMZ0xWZWZ6RVhoQU5tWHJVZnlFLTV1UWFpWGNoQ01hQTd0RDFZckg5MGE4?oc=5",
-      "published": "2026-12-15T04:34:23Z"
+      "title": "Microsoft suffers major outage: 30-plus regions impacted, ministry of civil aviation issues advisory as m",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVWJVUXY0UE5ITE9qOUI4Rkx5eE9qZ0oyR3N0TGRjdGEtZFFZU2pKQUxpVFdmSkhTbHdJcXZMemVsWS1MbllTNERjNmFsTjRscHVnWm5FV043SGlra19yOEVsaXF2YTNoeTZSTU9ZSVdSYjFDV0FtZVFlNURKRUNNN2pKVXVCdlljWUlDNFowOG5LU3Roa0FEM0JjYndId0tJRDVfZTljSWJsUHlGUGdWLXhLY2FMT1c3cmpjUW55Z01SWTZacF92MDh0Vzc1cnFHcV84VmJrN0FmLW9YYW8wYWJlc0tqWWljeU9yUnFoVUlMa1NtWlJzYXBua2VkTlhabGtUamVPVVhSdUhEV3VnQVB1aEpxNk1BMm1LSDhkN2syaHVUS2hzZzZ1R1VsRC1rdW82bW42NjRPNm16c2V2dEJnUXBMd9IBywJBVV95cUxNWTVZZGhjLXZYTG9PX1BKb2JGSFdaTmRIelpBVVItcENQX2dkSEQzUUZjcjR1LU8yeUJBeWxsX3hBc2gxSVZWaWlPOW9tbVNKQ2xLdlctYUhJYXlIQU9qMWR4TjVKb0EtT3hqV2JnUklUTFRRZEdzRllaa1diM3psM1lhcm41NnFOM1RmbXJCNUg1WDBnSllkeFZRWHo1bEx6ZWc5TEZ2X1pkVmVfNmVlSW9kWC0zb0RyZ1FxbWFlRno2cnktSnRUekxBRVp1blNDcWR0TDQxSHc4TGI4Z3I1SFBRVzBXelJOSFdYMHN4VDJkVVBabzlUU0VFOURTaWJMLVkzZTVDcXozcE9RZnM4WXB6Xzl3OW9nTE5Kd180YlpYeVp3Zy1qRjBqRERyV3Jaak5PcnJHeG9jRXZvbHNpSEFHcmV2TWVJeEZ3?oc=5",
+      "published": "2026-12-15T04:58:00Z"
     },
     {
       "title": "IndiGo works to restore normalcy after Microsoft Azure outage hits 51,000 passengers",
@@ -80,22 +92,10 @@
       "source": "The Indian Express",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGNjcXhxbWZrNWxDeThLVm0teEI2azZvM1NYZWV6a2hlY05xNUxPWS1LT0NsLWxwMU1XR3gzNVFZU0RZTDJucDRNcHpyZG9mRm0tdzNPb1ViN2stMXpQOTdkcXJxX3REVzNwaDNubmhlZnZDcGRDTE1qTWRscUVxMndBSjdzME1XQ0FxNXJsUUdwOVlxLVZjVGJ0ekZhTF80ek1WQWF6bjNfNVdQUVZuclJfZW9FQdIBvAFBVV95cUxNRUJ6aVdtNGM1cFdjSVpGRzNHdXp1eXZ2clBIMHlNTU12TElfMUljTXpDTG9tTnJraHc4em9iMk1DcHpUd09PSVJJbkFFVXFWSE5iZEwwbHNBS3hoZk83QWxLUmhtbXZxV0hLblMzNmVUMGlIaVo5VVBPM3Bocjl0UDJYcnp2YjRDTVY0OE9Hb3Jkb2VfcUVVWE5qNy1EcmQxaWFfYjJ1Mkx3U2xmZkZTZmJZSV9lZzdPOW5VNA?oc=5",
       "published": "2026-12-15T03:58:00Z"
-    },
-    {
-      "title": "Microsoft Azure Troubles Continue: Second Outage Follows Storage Failure and Flight Chaos",
-      "source": "Around Prague",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXBzbkFVdE9DUG94OUNHQmpybTVPNmpxcmlKRDlJam82NXdxUGZwQW9tb3pwUHBmT29CVXl6NWdTMDFjWW9PZ3FjMXFCNnBnb25wWkJGR0w5MlB3SzBZUnFmb2d2ek9DOVVkRmZEM1dmZE5FbGotVnNtZ0Y5NXNCMmJVSlp5X0dsQk00RlVLVm11eEtONE1RZ3ptemltWFVVWDNUcGxkUTdKSE56TS1V?oc=5",
-      "published": "2026-12-15T03:39:09Z"
-    },
-    {
-      "title": "NFL Reportedly Finds Company Behind Leaguewide Headset Outage",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSk4yVWtqZXdaTG1YOEY4M2F5ZEFJZnVHZmNYSmdodERLVUYwZVZ0WDVRZlRXeTNGMFphQWdvSkJBT05feDZTdjJDVmwxNjdLVzhtc0F0cU5kazZtRTE4VEtQYTJqU1FJT3BTeDQwc3phYzE3S0s2Q3ZRdndpLUw4VkU5ZUJGSUIzbERGNExBc3ZMdjlqQVJFNDhWV2ZWR1FtcDE2Q3k0Um9iNEJPSDB4QVFsUVhDalFPNm1DMmZxeGh4cHRDVWJHNlp6d09xdw?oc=5",
-      "published": "2026-12-15T03:37:49Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T17:17:51Z",
+    "fetched_at": "2026-12-15T18:18:03Z",
     "items": [],
     "debug": {
       "bytes": 498,
