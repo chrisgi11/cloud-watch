@@ -1,13 +1,31 @@
 {
-  "fetched_at": "2026-12-15T00:17:46Z",
+  "fetched_at": "2026-12-15T01:17:57Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Microsoft Azure Storage Outage Hits Most Regions Worldwide",
-      "source": "www.thelec.net",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lcEh1akYyRmFQUDRnZG1wUE1LLUR3RFE1a3V6SnRKem5MU1pncTNLUUV3a3Z2ckVycmFiU1FSMGRCUHVKeEdaM3o1TklLSHVoeUt0RlZhcFpJeXlGWTZrbldhZkpJMXM?oc=5",
-      "published": "2026-12-15T00:08:57Z"
+      "title": "Microsoft investigates new outage affecting 365 services",
+      "source": "SC Media",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWkR3OS1ZZG1RXzFMSGVNbVhNNHJtanpxLWYtbXdrNGNmNHJUOFlIcHh4NFdQT1VsVU54MFhLOVpTZ1BiYjZmVElnTWdXaGNaVWVNaXhVSnVYaEo2MDlYeUdycDkxTDJzbHFQZTZBcFpRZlBhamdXRExEQmtxZTlFWUVabkNtemxIM1VQSWFhYw?oc=5",
+      "published": "2026-12-15T01:06:20Z"
+    },
+    {
+      "title": "Microsoft Azure outage disrupts IndiGo flights, exposes risks of cloud dependence",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNS0hqS2c4TjFZajN3QzN2OFo0dmZJSHpfZnJaa1R6b3ZRTVRDaUJsMWg1d1ZEbVpucHI5MWwtVk0wN2hDMnpBQ1VDSVpkaUVUQlBfNFdqcklkT09LQUltUlJhem1zSWRuT05YMlJhSF9jR3NwMGxRd1BDajk2alpNQXlhM3d5LW1CVWw5NGlDMXI2U1pMRE1tMjZ0dnQyLXVlY05wSXFYM2FZblpna09sZGhpZ0swM25tMk14MExPVURxZFNnY2g2TXFrVDJxQ19HbWF0OERXVHV1TjkzZkJRUGlJYXTSAeoBQVVfeXFMTWxyS1U1bS1kNUMxbUI5XzJ2eVZUeWd2OWVDcmFLV1JyRWVuNzFqRVJ1SnBPelZKOXdYLW1mYVRIcktrMUpwc1pPeDRGWk5hTWRuSkJXRVRZRm5lUmVNdUVqTHZNcnVhLUJjOVFQSDNiMzVzdnltZHZkU1IwWWRDRFFkWFN4N2t2VDdZczdmVzgzNTFxTWlyWFR2dFFWaFV5a0xqZ3VvcmpRaHdwOFhlVjRuTGVMb0Y3LU9oek94WnQzTHNCV2lHc3FaSzVPcFVPWWplUTFqWUlnWGZ3Q3AzalF2MjBSbVRmVlZn?oc=5",
+      "published": "2026-12-15T00:30:00Z"
+    },
+    {
+      "title": "Meta Says Outage Was Not a Cyberattack as Microsoft Azure Failure Hits IndiGo Flights",
+      "source": "Around Prague",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXp6ZWJXVGFXTTZEajl5S19LM0tNNTFKR2EwdV90ZUxyMEd3YUtMekxUVUdOWkNUR0djOURqQlRaMkdXcTZpUmp3UVRTTkgwR2ZYZ1ZFbVJGQUxOR2lJaVVkNnVLLXhPTzM0NmYxRUNHd2FrcWZvNkxJNmt5aEg5NjJjdDR4cjZvSXBCRjAtSzBoTHdqWTlEYnJoTjNDSTJRTnNQWG1rT1ZJQlg1d3Z1aVhlMkpKc1l1T0s1RA?oc=5",
+      "published": "2026-12-15T00:24:11Z"
+    },
+    {
+      "title": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXBIXzZUMlhpQkZTVHFmVFdrMGZEM2o5eUxiN0hmS2hxM2VUQkI5enRCTHpRUTU4aVdVb19OYkZUZXV1S2ltR1EwS01USDdrUXc5aU9iNWpVaU9yNnpENUw3dlBOWm1DNUFCdDB3UUJ3d0VCSXhVM0xNUjZhYlBxcVJPM0t1R3dfTmtaRldiaHZ6bHVaRVNrY3I3UDQ?oc=5",
+      "published": "2026-12-15T00:13:00Z"
     },
     {
       "title": "IndiGo ops crash after MS Azure outage disrupts hundreds of flights, hits over 50,000 passengers",
@@ -20,6 +38,12 @@
       "source": "Ticker News",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUVR5TFNFbjZiV2xqZzRVT0xtMlhaTTYxVGtqRkFCN0ZxQmFaalIwVHByUHY5eFRyS1RFb3FlWEtqLTJxTVNNVXZSb0FoaUV0endseU16eHRVTWJlUFVxcUI0OEJZc0N2c0lmWUxUV2J0akNzTWVMX1d4REtaYTdfR0ZfcVhOTnZaLXBR?oc=5",
       "published": "2026-12-14T23:33:04Z"
+    },
+    {
+      "title": "Azure outage exposes limits of geographic redundancy",
+      "source": "TechTarget",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRGxKSm1UYndiQ1ZIWjNFZG1pczV5RVVBbnZYQ3prbDFXM2FFeE5lM2hIZXdEdzZSZFFxSW55Y1QxSDRlc3NOVUFjbmd1ZURLcmE2eEsxYzJ3TmxNcDVZc21oWnNaVklxZ0NlMHJBbmpveldqZG9XcmNUU200eDU5LVd4NnhfMHBQbUdOZzBXZDk1NENpOXhV?oc=5",
+      "published": "2026-12-14T22:44:23Z"
     },
     {
       "title": "Microsoft outage sparks hundreds of flight cancellations",
@@ -68,34 +92,10 @@
       "source": "CEO Economy",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWhxQTBkanAzSnlRTFo2dWR2OVV6ZkdMbEhoQnBVMWJWbEpRM0tHWFhSSGpBaENoNlNQNF9zTGJyendHWXlNUE4weTRSM3lCbHBmUzN3V1h2SzV4U3gzNUdHeVZsUHFya3h6Vnd3TFRrUGcxYU1NcDJyZkVmVDNXai1kRlVkUWRXMVQxZDFzOGgwTHJVSUxnY09zdTF6aE5KM29F?oc=5",
       "published": "2026-12-14T19:34:59Z"
-    },
-    {
-      "title": "What caused the Microsoft 365 outage? An Azure DNS fault in West Europe, explained",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU5JTTRXSlc3NWxrWnA5MnhWUDJweUlNb1FxQ040Z0ZlWnBHY29OaVRHNk5NbzhFLWZqcHFRQm9NX3MyVzViSXhQNUk0aGhCUFU0bmZlUzBnQk1nZlVIS01GVm5SN0NsekZIMkdjQW4zQ0gtQk10SnpZSElDMW9GTkc4V0ZoZUhMYmkwT0JqeXAzT0k4cFJTS1pRUDFrNGZybjM4YWliMHdHTWF1NHNCRVFLcw?oc=5",
-      "published": "2026-12-14T19:34:35Z"
-    },
-    {
-      "title": "Microsoft's Azure outage joins a list of IT failures that hit airlines",
-      "source": "qz.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BbFFieUNMdFFUdVlHcjlNY0JQdVZ1OEtyczNRMGhIbjM3WF9WNk1Ocnc5NkFMZUlKUUttMnBqejJ4Yk9YV3ZDVk1wNWxaaVpNT2tTSnpvdGd2ek90NlVjQXhmcHdaeFZXUDVWTDZn?oc=5",
-      "published": "2026-12-14T19:02:48Z"
-    },
-    {
-      "title": "Azure Storage Outage: One Agent Failure, 11 Hours of Global Disruption",
-      "source": "Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkZqNnFRYWcyUVJVeHFlb3hfRWtETEJoM2F3aXE4dVNVVkpZWlpJUkNJNk1XQnNHWjdTLWtfeFdIWWVMRnJqaUkxWTZIX2VkS1k2WDRPQXJ4UmpVd21SbV8wTkVnLWVkZVREWEFPUTVPRWh1WGxmbkFDSFNqR2s1TGtvZ2cyLXBsOXlXb2hXMmI?oc=5",
-      "published": "2026-12-14T18:31:33Z"
-    },
-    {
-      "title": "Microsoft 365 outage over: Teams, OneDrive and SharePoint hit by a network fault in West Europe",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZWFvcXhNc3FPWkhVYW5VUkhaVUVrbXlscVVOcVUzMjRCYlVNZHo5SVc1c2lpNXY1djVxenBmWUtJMEEwRmNPWUM2LTRKRTVRVmpINlUwWl9ncTB0cmYzdm5ENWx6ZVBMdUtMdE9lZzFXVUtnRC1QRHduSTlBT0JvTDNPbEtwU1g5ck9vVWVvekwxZVpVT0w5eGRvMkRuUTZSWEVFUGtMQWhkRGZGY2VIa1lyQ1hyc00?oc=5",
-      "published": "2026-12-14T18:29:18Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T00:17:46Z",
+    "fetched_at": "2026-12-15T01:17:58Z",
     "items": [],
     "debug": {
       "bytes": 498,
