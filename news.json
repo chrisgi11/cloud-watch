@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-15T04:06:48Z",
+  "fetched_at": "2026-12-15T04:17:54Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Why did Microsoft Azure go down? 5 things to know about the major disruption",
+      "source": "The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGNjcXhxbWZrNWxDeThLVm0teEI2azZvM1NYZWV6a2hlY05xNUxPWS1LT0NsLWxwMU1XR3gzNVFZU0RZTDJucDRNcHpyZG9mRm0tdzNPb1ViN2stMXpQOTdkcXJxX3REVzNwaDNubmhlZnZDcGRDTE1qTWRscUVxMndBSjdzME1XQ0FxNXJsUUdwOVlxLVZjVGJ0ekZhTF80ek1WQWF6bjNfNVdQUVZuclJfZW9FQdIBvAFBVV95cUxNRUJ6aVdtNGM1cFdjSVpGRzNHdXp1eXZ2clBIMHlNTU12TElfMUljTXpDTG9tTnJraHc4em9iMk1DcHpUd09PSVJJbkFFVXFWSE5iZEwwbHNBS3hoZk83QWxLUmhtbXZxV0hLblMzNmVUMGlIaVo5VVBPM3Bocjl0UDJYcnp2YjRDTVY0OE9Hb3Jkb2VfcUVVWE5qNy1EcmQxaWFfYjJ1Mkx3U2xmZkZTZmJZSV9lZzdPOW5VNA?oc=5",
+      "published": "2026-12-15T03:58:42Z"
+    },
     {
       "title": "Microsoft Azure Troubles Continue: Second Outage Follows Storage Failure and Flight Chaos",
       "source": "Around Prague",
@@ -86,16 +92,10 @@
       "source": "Gulf Business",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFhISGhJamkybTNfNHd0SV9GdG0tYWdoRUdzajdjMzZOemRMZ19YLUhKelE1NEd0ODBCcGc0eUJZQmhkYnF1YUk1b3hEb3Y4U2JHX3hEOWhGcXlXX2Vod1ZYT3NHREdVMk5zUWRyb2M5SWNndGlQZnlheElpQWlwZHh6UEJhd29KRXVPNFM5Q3hzT0dEQ2tzR1EtUVlHV1hpR3JCT29HazN2VnlkeGRuMEVPRjVSNUZwblBqZk5fMA?oc=5",
       "published": "2026-12-14T20:58:50Z"
-    },
-    {
-      "title": "Microsoft outage sparks hundreds of flight cancellations",
-      "source": "The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHBuYmRFVFpYcFoteWdVM21PWGI5ZENZTnNRRjY4QlJRRUtUSTlQUkU0aElrZzY4MUE3dUVSOTR0QkdyREhtdmswRzI5S1hZeU55dG5iemFkXzdlX0VfeFJYX0FBU1NYd0ZTYnhERjNvMFl6enFNMVl5MlROYzMyWlM5TmoxNS0yOUE3NmdnbzZENTZa?oc=5",
-      "published": "2026-12-14T20:43:44Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T04:06:48Z",
+    "fetched_at": "2026-12-15T04:17:54Z",
     "items": [],
     "debug": {
       "bytes": 498,
