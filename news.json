@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-15T13:18:06Z",
+  "fetched_at": "2026-12-15T14:17:53Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Major tech outages in recent years",
-      "source": "The Standard (HK)",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT2NrRndmN0tsQUJ3SVBjSGt1T2g3cEkybWlUY3FsSXM3T29tNkwyenR6anQ4Uy1iSWhTMTZublNzZ2dBd2FoYjdvemxOSVRKM0NNemd6RTRFR19TUmR6Ums0LS1BeFVua0tDR2JTY2dBc3R1TV9PNHZJOWpCWWc1R19Gajk5ci12SWotMXZwWQ?oc=5",
-      "published": "2026-12-15T12:15:35Z"
+      "title": "Hundreds of Flights Cancelled After Yet Another Microsoft Outage",
+      "source": "Futurism",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT3oxNkp0Sl9QUnJvWkxXZGNBeHhJdDZEQ0c0dTdQNW9ZZXlEVUdVTi05eWJ6bXc4U2hQU3RSd1hNNTF4OGlPTU52OXYxR0IyVXNZSlNTQ2tFcFBfTVFrQkhPQlY0TWVIbmwxSmctNGxvWHoyUnhKMXhmVkJseWNkN0dtWUh0TWxEM3JvakFXNXpTTEttRlBEenhySkpZQ0lMS3c?oc=5",
+      "published": "2026-12-15T13:36:02Z"
+    },
+    {
+      "title": "Factbox-Major tech outages in recent years",
+      "source": "SRN News",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvWGZLTEQ2YVhFMUlXWlVwNU9vejNVZDU4eldyMkRFdVhmcG5xT2dNOURiY0hEQk45MUdSVm1vQm9wbHA2bXEyTkh5eXBVblhSX19FZ3pUd0V3T0hIMHhMV3ZXZjl4QlRWZFlLdm9uQklmMjA?oc=5",
+      "published": "2026-12-15T11:45:44Z"
     },
     {
       "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
       "source": "UG Diplomat",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEhHVmdOVkQ4WkdjMHo1QzZDMGNQM3U4WF8wUlpJd0FCblJ6bFN2UEw0amlYQkNCVFhlcmhvb3pycEw1RHAtcHJlY19SLVVGZnM1X2FxQzc2a1o4MWRlVVp2STJKSmd5U1hsYTdwcndxOXotNk9pWWJlTmxZTy1OQ2MyamxyaG9ZZkVaZGMtZFNtLTRPaFNPMG82NUdmalFYaUE?oc=5",
       "published": "2026-12-15T10:48:17Z"
-    },
-    {
-      "title": "Microsoft Restores Azure Services After Global Outage",
-      "source": "Limapagi",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40WEJwc1RIbTZMaFpEMmdCZzdlYngzalNPNGhTWnJSX3NUTkdwR1lpMXFGRHhlcGVGLXJVeFJ0bjdfWEowNXFkNU9RVmdic2dwRHhGeXFxRDJwdnpMVmNBNUpKLWpJN05KbVdQQlpFSnAwR1F0Y0E?oc=5",
-      "published": "2026-12-15T10:42:58Z"
     },
     {
       "title": "IndiGo Cancels 287 Flights After Azure Outage Despite Backup Check-In",
@@ -32,12 +32,6 @@
       "source": "Hardware Busters",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWJGMk1fMDhlMVM2cFAtVnJ0aEhoZzlsc1pnR1NnckFHZEJkbHNGVEcxM1NYZ29sYnJBNGtuTU9OSmVrVS1HUTNCRzZjenZ4djk1WGg5Rlo0eFJvYVIxMnRaNXVFb0ZVMm13V2xSYkxwOExHR2I3Z0NjNksxcHFESVVHaVlqdVBzQUhtRlQyTWFwQUlZdE1YY1JCYk93d2dGZHpuWG5LYnBIbDJtdzBHRFZ0UUxpMTdITFQwNGNubktoaHc?oc=5",
       "published": "2026-12-15T10:08:09Z"
-    },
-    {
-      "title": "Microsoft Azure outage forces IndiGo to cancel 287 flights",
-      "source": "Daily Voice Of Asia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY294NmxpRHI5R3VPNjlESUVHYlZIS2tkWVk0TmdGQzdZTnlXU0tEX0ZzcmNKREduQXZRbTZ2NVdmY0E0VGFZZHV2aVRsNnMwbE1ocl9LSnNCcmptczhmRElkSG1JbFZHZEZ2Yjdpb0RR?oc=5",
-      "published": "2026-12-15T09:25:32Z"
     },
     {
       "title": "Watch | How IndiGo outage exposes risks of India\u2019s dependence on global cloud giants",
@@ -76,6 +70,12 @@
       "published": "2026-12-15T07:04:11Z"
     },
     {
+      "title": "Microsoft Outages: IndiGo cancels 287 flights after Azure outage",
+      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NNmxsbHI4aGNoRW90R3laSjg4RG9EX2VZSHNScjM3dUNMZ0xWZWZ6RVhoQU5tWHJVZnlFLTV1UWFpWGNoQ01hQTd0RDFZckg5MGE4?oc=5",
+      "published": "2026-12-15T04:34:23Z"
+    },
+    {
       "title": "IndiGo works to restore normalcy after Microsoft Azure outage hits 51,000 passengers",
       "source": "Gulf News",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHFiRkJhend1bUNSdW1nU2FDU3F4b0xaWUdhV09vei1YVTVqT3lGQ21uNGEybnA5ZWJnMWN3X2c1cG9xSnUwd3ExRTFhb0lkUGVZOGNNTW5qU0trd01wZzZYTV81Q2RlaklOX3REVVk1Q2ZNclZSclZxNGtHbWVZU0FhN0pfUXEwZGJXZU1wZnV5U2dtb1QtTXZRUHdPLXhGbm81RW1CSUsyaDdfN2JyVl9qVHJ6M3JULXp5TWRDQ2dBRFlYT0lYcWNWVjZDSjjSAeIBQVVfeXFMTWh5U1EwZzJtOXhaYWRKY2cyQVdET1RwSVIyZjQzSFd1bGlEUGFQNWhybzhGX2pGMlExajdTeWNxNjVyYlpaNXE1aWFnNThvbHFpWFlpQmktbmlBb01DZzJicXNaak5vdzk3M3A4OEhLWGxJZF9UczhGek95VkdoM3dQM1N4WTZHQXF2eEtaUXRZc21iR2pvdTJ0My05LWZCb2NFRHY0QnBtNDR4NXlrcFlTU2ZkWk94c3dFYkdwTFN6bER2WDNqRURrRmx6Qk1LTWJ6WTBHdGl5bWpTZEowdnNqZw?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T13:18:07Z",
+    "fetched_at": "2026-12-15T14:17:53Z",
     "items": [],
     "debug": {
       "bytes": 498,
