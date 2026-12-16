@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-16T07:19:21Z",
+  "fetched_at": "2026-12-16T08:19:20Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Key facts: Microsoft Azure up 48%; outage canceled IndiGo flights; Australia flags gaps",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcnAxbzQzNFJVM1RoWVdCbFVGMHl5WEoxZnIxMy1oSTJtaUtuSkNGY081ODk5Y0E4bW5JOHpaVFNRQUYwOEFjNHZ0ZGdOai1Yd0RCX2lydmJMY2twbjcwWHZqdUF2dUFCcWpMUDVnWk94cjk3WElGMXJ4aXdWRzBMNzRiTU00Um5TX0x0MG9WQVJ2OWNla3I3aVZ1d0hDM1ZTZld4dVJaN3Z2VVRYTG8xNDlmUm1KalNOakliNXdMZWhoakV0VzM0aWgyTFJPQTRPeXIwZlFITUYzVDd2RXc?oc=5",
+      "published": "2026-12-16T08:00:00Z"
+    },
+    {
+      "title": "Azure Outage Exposes Cloud Vulnerabilities",
+      "source": "varindia",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jTjRVNVRwaHB1VGxkYzFWSVdBdjNLZTktTVN5akcwcXU5S2xna2lMdWZfMzVZOGozckxXbjdTbE4yNFZvOTJDWmpXU0ZhcFNXM2FUTFVaX2JZMkt2d0VpTjJmWjdaUl9fbXAxTTE2cURYWUp0WFhoN3lVQy0?oc=5",
+      "published": "2026-12-16T07:27:02Z"
+    },
+    {
       "title": "Microsoft Azure outage hits over 30 regions due to RDAgent failure",
       "source": "TechGig",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQby1RWjdkekZDbFh6ajQ1WkNPX3AwUm9ZekNRX2Y4QUtEZ2xmZEVCdTRveC1MM01EajZ1eUlxdXJDR01MWWswTDdWOERkY0MxZlBsYklYSnBya2pzWkJ3dW9aTy04WXJwOE5idW13S3dFU1lHU3FhZ3FGbU9CRUNDZmR5OTJ3MkVVempiM3lObEc2NExwYV9MbGRVVHF6SUJJUkxaX0Nsd3ZkMFB5MllwZkk5RFUwV0ZBUGRpdjZ6c9IBxAFBVV95cUxPSTJ5RjMtekdDX0VHYmdPSzZWQk1qUVhDcksxR3ZYZk5qT3pJNURiaVIwM0U2NG5qUHp1WFdkT1dFLTNSVmNqbGZGRG42RlZxNGVDeVFXOTYwUWIyTDF1ZlNZcm9oWHZabzJ4Zkh5cTAyNjRSSFNXRGxaNVNGci1aY2tRcjRPS2JRTkpPcmdkRVdtZkNtNS1wVjluWmg4aDRUc2dxSWtfczZ2SU4wUTJmSG54azFwNTI2bm1tdlNSS1VmWWFO?oc=5",
-      "published": "2026-12-16T05:15:00Z"
+      "published": "2026-12-16T05:22:42Z"
     },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
@@ -80,22 +92,10 @@
       "source": "WPDE",
       "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQ2hMWUdZc3p0WlMtb0FsdThQajlfdjRDUVJZNnB2dFNMNUxvSDNkbkp0YmR5WllzNWRBZjJCTUNiUUl3NGhIMkFVUHEyUUc0UGdTWGlIcnNDRk1qMTBpV1VHQ3p4eUhtajRPcUtlVUJJa1IxZWF2YTd2SVFjYXpWaXNPa0tWWkdOVi1JWnpZXzBCRWl0NDV2c3hiUUI1V1VGaXZybVBLLUZaZ01EUFNUVlAxdkNqNWZDRmd4WG12Vlh0UlVQWWNsb195Z1E5NkxfRVpCbUlmODZnX3hVcFdIbzlLNFJxcUFvRXdzY3ZjSjI3eEFrY3N6LUpMLXFLYkY3Nlhid2ZOdFUtT0FkSGREak5KbGNHdFlTaTZid1BlMW5DS2VXWnVr?oc=5",
       "published": "2026-12-15T14:30:24Z"
-    },
-    {
-      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
-      "published": "2026-12-15T13:59:00Z"
-    },
-    {
-      "title": "Hundreds of Flights Cancelled After Yet Another Microsoft Outage",
-      "source": "Futurism",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT3oxNkp0Sl9QUnJvWkxXZGNBeHhJdDZEQ0c0dTdQNW9ZZXlEVUdVTi05eWJ6bXc4U2hQU3RSd1hNNTF4OGlPTU52OXYxR0IyVXNZSlNTQ2tFcFBfTVFrQkhPQlY0TWVIbmwxSmctNGxvWHoyUnhKMXhmVkJseWNkN0dtWUh0TWxEM3JvakFXNXpTTEttRlBEenhySkpZQ0lMS3c?oc=5",
-      "published": "2026-12-15T13:36:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T07:19:21Z",
+    "fetched_at": "2026-12-16T08:19:20Z",
     "items": [],
     "debug": {
       "bytes": 498,
