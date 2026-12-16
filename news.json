@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T23:19:26Z",
+  "fetched_at": "2026-12-16T00:18:44Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -58,12 +58,6 @@
       "published": "2026-12-15T14:30:24Z"
     },
     {
-      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
-      "published": "2026-12-15T13:59:00Z"
-    },
-    {
       "title": "Hundreds of Flights Cancelled After Yet Another Microsoft Outage",
       "source": "Futurism",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT3oxNkp0Sl9QUnJvWkxXZGNBeHhJdDZEQ0c0dTdQNW9ZZXlEVUdVTi05eWJ6bXc4U2hQU3RSd1hNNTF4OGlPTU52OXYxR0IyVXNZSlNTQ2tFcFBfTVFrQkhPQlY0TWVIbmwxSmctNGxvWHoyUnhKMXhmVkJseWNkN0dtWUh0TWxEM3JvakFXNXpTTEttRlBEenhySkpZQ0lMS3c?oc=5",
@@ -92,10 +86,16 @@
       "source": "Meteora Web",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkZiQmpGdEN3bVpkR1RVUGFpWmdWVWlaZkVKWl82N1dkVmEyUWFkVWpMaVFldFEtSUdRNUpxb0ZFMHpMZjd0UGgwT29XT2dacE5DN1V6RnZNV0ZRZkFSMnVoc3ZHTExfc2FzVW4taWNkQllrNlRqOWZrSm15YVNxa0ZsMlJ2X3RZZS13YjdKUHhsWXhMQ3RrOWhfam4?oc=5",
       "published": "2026-12-15T07:04:11Z"
+    },
+    {
+      "title": "IndiGo works to restore normalcy after Microsoft Azure outage hits 51,000 passengers",
+      "source": "Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHFiRkJhend1bUNSdW1nU2FDU3F4b0xaWUdhV09vei1YVTVqT3lGQ21uNGEybnA5ZWJnMWN3X2c1cG9xSnUwd3ExRTFhb0lkUGVZOGNNTW5qU0trd01wZzZYTV81Q2RlaklOX3REVVk1Q2ZNclZSclZxNGtHbWVZU0FhN0pfUXEwZGJXZU1wZnV5U2dtb1QtTXZRUHdPLXhGbm81RW1CSUsyaDdfN2JyVl9qVHJ6M3JULXp5TWRDQ2dBRFlYT0lYcWNWVjZDSjjSAeIBQVVfeXFMTWh5U1EwZzJtOXhaYWRKY2cyQVdET1RwSVIyZjQzSFd1bGlEUGFQNWhybzhGX2pGMlExajdTeWNxNjVyYlpaNXE1aWFnNThvbHFpWFlpQmktbmlBb01DZzJicXNaak5vdzk3M3A4OEhLWGxJZF9UczhGek95VkdoM3dQM1N4WTZHQXF2eEtaUXRZc21iR2pvdTJ0My05LWZCb2NFRHY0QnBtNDR4NXlrcFlTU2ZkWk94c3dFYkdwTFN6bER2WDNqRURrRmx6Qk1LTWJ6WTBHdGl5bWpTZEowdnNqZw?oc=5",
+      "published": "2026-12-15T04:21:30Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-15T23:19:26Z",
+    "fetched_at": "2026-12-16T00:18:44Z",
     "items": [],
     "debug": {
       "bytes": 498,
