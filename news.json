@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T01:19:22Z",
+  "fetched_at": "2026-12-16T02:19:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -28,12 +28,6 @@
       "published": "2026-12-15T21:10:02Z"
     },
     {
-      "title": "Cloudflare Stock Up 6% on $8.6B AI Deal, $2.3B Upfront Cost",
-      "source": "FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcFpqeHJRTXYzbkw3cUJLSjdSUzhtOFdzRDhlclVSSnoxNGhWZGMtRVhxRWFMdXNyZjdnUmhyNlNLX3ZHR200VmxIcFRJX1p4anZrZkt0LWhabzhQc093b0NPVjNSTlhrR1hHQkxLMFljVDJuT1VmUXVlZnFmdw?oc=5",
-      "published": "2026-12-15T19:56:02Z"
-    },
-    {
       "title": "Tech Matters: Why so many online services went down this year",
       "source": "Standard-Examiner",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHAzQTl1WXNNQWt1TlhoVXc3TkgwQXY2Q0lJUjJEejRIcEt2UVdSNlBuQllyN0lwVVBCSlBMb2VHREZhX29RX3plMV9UM2Q3NXg0blNvY3I1T1FMVnFDQmFxN0VvbDZ5bjdWNE14UEdGV1k3YnhPMnNHTkJ1TG5qNXhyeVRvdGxTbXJVbXY5QmFmSl9uRGRhLWFKYlFTcFZxZkJGd3dSY0t2eFRTaUNVa3dmZDBkdkRxU0x2TXdrRkpUQQ?oc=5",
@@ -50,12 +44,6 @@
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1Vxc3BqVFR3THJCRENzSW9na0p4MUJvZkhVMnNtOUpaQ2NjeG1Mdm5TRjhldlpKYjN4QWdtM1JydEhTSy0xQlZzTUNSMHVfTXRKWjFmMmlvMVVuVFNzWm14RFdvYlI5b0xqci1rYkU0bUJNaXJIbHJkdkIzQzBqWVlhWWtGYkluMFJTci1uZkM5Qnl4anhVTmtCTjVQcHc5R1ZRMDJzWlpFZGtTZ202ZkhFaC1RVHY2MHc?oc=5",
       "published": "2026-12-15T15:08:00Z"
-    },
-    {
-      "title": "This Week in Service Management: Azure Fails, Ivanti Patches",
-      "source": "UC Today",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORTlmTEpYREFtdm5vNEIwU1RRaDgydHFxRzlMYy04OVE1U2Z1UDlMWmpwdEJrRDc0QzU3bG9LQ0hYc3RxbWViTjRjY1hpQUdrX3JaRkI2YUQ3SVNiNlpLV1VZX1Uzc25rR2JRTE1iY1JWT0lyY0x2QWl3TURnQ0htOGVtTGw?oc=5",
-      "published": "2026-12-15T15:03:23Z"
     },
     {
       "title": "Microsoft Azure Storage Outage: Disaster Recovery Lessons",
@@ -82,20 +70,32 @@
       "published": "2026-12-15T10:08:09Z"
     },
     {
-      "title": "IndiGo Restores Check-In Systems After Global Microsoft Azure Outage Disrupts Flights",
-      "source": "StratNews Global",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1RPbGc1WXdGU0lHQzNiUzRicXBpUVdkcWtNajNRbEJIUlJMeTljVW43aWM1RXpoV1p3X0RXQW1KS20xU0ROQTZFc2RKY3lqVVhZSHd2azNRR0Q1cC1OZFBzc01UNTk4eWJiMFFYcHB1b3RCTExxdVE0TE5OWk1Xenp2ZjlRcWs2ZVZiVTl2OWJZYVdyLW41c3hMaC1PS1g2eEI4cUNKYzNnUDZVdnFBWjMtYnczSkdFUnB0OGdYU3V1QlU?oc=5",
-      "published": "2026-12-15T08:13:59Z"
-    },
-    {
       "title": "IndiGo 'restores' systems after Microsoft Azure outage; says operations gradually stabilising",
       "source": "ET Infra",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZHp4WnM0RUFLQjE3Nk53cG54S1J5TXp1NzJNQjdFU2liTEFxbFhHVTQ5OGI2RndOclEybmVDeDJKOG9zdEE0X2pjdXZ1M1V5aU01ZUNEWmpsS1Y5YjU2RDAtUXpyQkVmbG45dXZ5M0paTWRNb0hvdUc2MHdEa0VnQkxtT0ozVWhjaHJFSnRzQWthci1nbVdhc2trRWtMampjOXBtNkxxMFhQOVRGSTVMNUxKN01ya2VtNXFFY2ZheDlSajhBWURhM0FIY1VWcS1qTGpaZjZJMVN2OHBMQ3ZvaWxQc0RDNTJVVWVKb21B0gHzAUFVX3lxTFBUaE1XUVFEb3ZURTN4Um1mcVdXVmJQMEtHQnBFNkh4ckltbXJzOTZDSFEydWhNMzRBeF8ybmg3enZNblJsbkVJUjNnM0QtbjlmZUdvcGJybG9GSUZwaU45eDZCU3kycXZhaGVqX0tCVHkzSWVyQXZUUy1KTl9vQm51MlRROGFUdHlVd3RiY2RNOEgwdnkxTVJmMHBudUhGVDEyUkFHeFdDUDNOX0lmNm4zb3ZNdk1EYzNiR3lyaFBkb3dtemRsVGxMYzVYcFJnV3N1YnNRNU8tdEd4OWFpMXZ3blB4Ym4xVE9hUWYzRmZyS2xBVQ?oc=5",
       "published": "2026-12-15T07:29:56Z"
+    },
+    {
+      "title": "Microsoft Azure outage on December 13 \u2013 11 hours down, then a new Microsoft 365 failure",
+      "source": "Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkZiQmpGdEN3bVpkR1RVUGFpWmdWVWlaZkVKWl82N1dkVmEyUWFkVWpMaVFldFEtSUdRNUpxb0ZFMHpMZjd0UGgwT29XT2dacE5DN1V6RnZNV0ZRZkFSMnVoc3ZHTExfc2FzVW4taWNkQllrNlRqOWZrSm15YVNxa0ZsMlJ2X3RZZS13YjdKUHhsWXhMQ3RrOWhfam4?oc=5",
+      "published": "2026-12-15T07:04:11Z"
+    },
+    {
+      "title": "Why did Microsoft Azure go down? 5 things to know about the major disruption",
+      "source": "The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGNjcXhxbWZrNWxDeThLVm0teEI2azZvM1NYZWV6a2hlY05xNUxPWS1LT0NsLWxwMU1XR3gzNVFZU0RZTDJucDRNcHpyZG9mRm0tdzNPb1ViN2stMXpQOTdkcXJxX3REVzNwaDNubmhlZnZDcGRDTE1qTWRscUVxMndBSjdzME1XQ0FxNXJsUUdwOVlxLVZjVGJ0ekZhTF80ek1WQWF6bjNfNVdQUVZuclJfZW9FQdIBvAFBVV95cUxNRUJ6aVdtNGM1cFdjSVpGRzNHdXp1eXZ2clBIMHlNTU12TElfMUljTXpDTG9tTnJraHc4em9iMk1DcHpUd09PSVJJbkFFVXFWSE5iZEwwbHNBS3hoZk83QWxLUmhtbXZxV0hLblMzNmVUMGlIaVo5VVBPM3Bocjl0UDJYcnp2YjRDTVY0OE9Hb3Jkb2VfcUVVWE5qNy1EcmQxaWFfYjJ1Mkx3U2xmZkZTZmJZSV9lZzdPOW5VNA?oc=5",
+      "published": "2026-12-15T03:58:00Z"
+    },
+    {
+      "title": "Microsoft investigates new outage affecting 365 services",
+      "source": "SC Media",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWkR3OS1ZZG1RXzFMSGVNbVhNNHJtanpxLWYtbXdrNGNmNHJUOFlIcHh4NFdQT1VsVU54MFhLOVpTZ1BiYjZmVElnTWdXaGNaVWVNaXhVSnVYaEo2MDlYeUdycDkxTDJzbHFQZTZBcFpRZlBhamdXRExEQmtxZTlFWUVabkNtemxIM1VQSWFhYw?oc=5",
+      "published": "2026-12-15T01:06:20Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T01:19:22Z",
+    "fetched_at": "2026-12-16T02:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
