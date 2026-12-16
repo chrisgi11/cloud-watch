@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-16T12:19:23Z",
+  "fetched_at": "2026-12-16T13:19:27Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Microsoft Azure outage disrupts IndiGo services; some flights rescheduled or cancelled",
+      "source": "News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnh2eGNOYmpEWHFzRlpTU1Z1RjkxNUlYNW9Lb20wVWhpSTFzQWw3VTlHSGxJa3MwTWN3d1FfM3B1YVVoRlAyWGxtdEVXYURtNnpBd2g1SjQ4OTJVYUlGc1A0eXR1WVUwTXNJWlhuaXJUWm9nY2dLVjBaVEpodVYzeDRQZTBkUTYzajhyNkdrNENxY2xsb0JvcUNPUjJuWS1HVWhvajZDeFo3d3U4Q2ZQVw?oc=5",
+      "published": "2026-12-16T13:13:28Z"
+    },
+    {
+      "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a headset outage",
+      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kdHVnTENOYldXTDFCRmYtbUE1V0Jlbk4wRjJHSUs1TXRhRUlIUUx3YjZzelFkVEdWVzdIU0VhcnVqMzdHeWRCdTJZdld6N0JiLVBF?oc=5",
+      "published": "2026-12-16T12:13:35Z"
+    },
+    {
       "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a league-wide headset outage",
       "source": "NBC News",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEVtY2tCbUZvMlhXVXN0X1FIQUdZVzFJRmlBX3RfVTU5YmFFRDBab3UzU2hmN1NpbUJBaWZRTEZ1TDlxbndWSkZ3RHFrUTdibG84S0tybzNRYXJEVDJ0SHZhY2JfMjVxUHFGYjBkMWtQTVFNUWhkTEYwNlJ1V1ZaV0I4QUlibHFtazhjMDgtbGFOUDcwNDZtNjJn?oc=5",
-      "published": "2026-12-16T11:14:00Z"
+      "published": "2026-12-16T11:14:41Z"
     },
     {
       "title": "Microsoft 365 outage cost UK firms GBP \u00a342,000 each",
@@ -80,22 +92,10 @@
       "source": "FinanceFeeds",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcFpqeHJRTXYzbkw3cUJLSjdSUzhtOFdzRDhlclVSSnoxNGhWZGMtRVhxRWFMdXNyZjdnUmhyNlNLX3ZHR200VmxIcFRJX1p4anZrZkt0LWhabzhQc093b0NPVjNSTlhrR1hHQkxLMFljVDJuT1VmUXVlZnFmdw?oc=5",
       "published": "2026-12-15T19:56:02Z"
-    },
-    {
-      "title": "Stress test: on India and the Azure outage",
-      "source": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5SEFURnoxZXhzeWVEbVpfcldyS1pZcTlDOHdQZ0pkejU1RmZJYTJuekFBN19jSmpZSUdoRHY3VXVLeU5ubENkVmlRTXNCQnItelhodHV1UnE0aF81bFdndWl4TUY1YWdweUx5V182RThhQUR0SGpjeDdmbDB6ZG1nMV91R2VpZDZabmVPckViUHlKd1NrZnlsNGl5RmJHVWNQcWlHWdIBrgFBVV95cUxQU1dHWTJ4OGZKMGJTMWI3eU5hQVJ5cTA5MnJNRFJrcUxlVHZsTWRTdVQ3MnZRRlpoY09RUW5vQVdNZDBtYUlfVE1aT0VyQTJlaXEyOWZvVzRZNGMyTDU0ZEd4amwwWTEtcG5FLTZwMVFRNm1Pc3g5S0wyMEhRZ251ejdrX1UzN0F6dnI4X0ZjNjVxVmprTDktalZBQkdJTF9Qdjl5a3hBNjNwbDR2b3c?oc=5",
-      "published": "2026-12-15T18:40:00Z"
-    },
-    {
-      "title": "IndiGo operations back to normal after Microsoft Azure outage, cause yet to be known | India News",
-      "source": "Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQllkX09NVFNpbk5ycm5Qb3Bvd0R6NzY0ZXlUdE5kSmVOcFpyVy1QcUFlczZZWDNtTkZGTGhKYkt2NnZfTWRVTm1kSXdkem1RN2dCWGwyWnVmOGRDWEdNcDhPMVEwMEcxb05xSFp5Z0NBQ0VoSjQ3Zjl0TEwxbXZTUW94ZjdTQUZTQUdreHRsNTRSZUdvajVkOWdwekMwQUxUY3Y3alU3WlNIMW5tR2xCZDh4ZFNSQ1djQWFVc0FtN0QxVFRQNXd3SU1aeEctelF0MjJkUzZBeDFGaVJCZDFR0gHkAUFVX3lxTFBDclU2bGN6MVpXdXU4VVZ1TWVNN19KS0NPMEVPRUlRWkFPcG92SDhkaWZqVzFic2VHRjdRSW9VRlNwemwzd3NIc1ZTbS1INFpzUmVQa09BX01lTTc0cjhKVnlzNWt0Z01zUmhGNjF2UWVsZkp0ckh4QUN2blJXY1FJakFBMkV3Y0ZSWmZKdzZZZWFwS2NQemtZbkkxV1FMenlkRmg5czVjRU42WEhESnNrSlZHV0RWa01VcEhPcUttWG9lbHNneTk4aldYdWRld2MxazFyRzVlOTBqUEdueDBhVVJLWQ?oc=5",
-      "published": "2026-12-15T18:11:01Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T12:19:24Z",
+    "fetched_at": "2026-12-16T13:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
