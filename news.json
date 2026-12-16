@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-16T10:19:20Z",
+  "fetched_at": "2026-12-16T11:19:17Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a league-wide headset outage",
+      "source": "NBC News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEVtY2tCbUZvMlhXVXN0X1FIQUdZVzFJRmlBX3RfVTU5YmFFRDBab3UzU2hmN1NpbUJBaWZRTEZ1TDlxbndWSkZ3RHFrUTdibG84S0tybzNRYXJEVDJ0SHZhY2JfMjVxUHFGYjBkMWtQTVFNUWhkTEYwNlJ1V1ZaV0I4QUlibHFtazhjMDgtbGFOUDcwNDZtNjJn?oc=5",
+      "published": "2026-12-16T11:14:00Z"
+    },
     {
       "title": "Microsoft 365 outage cost UK firms GBP \u00a342,000 each",
       "source": "IT Brief UK",
@@ -70,6 +76,12 @@
       "published": "2026-12-15T18:40:00Z"
     },
     {
+      "title": "IndiGo operations back to normal after Microsoft Azure outage, cause yet to be known | India News",
+      "source": "Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQllkX09NVFNpbk5ycm5Qb3Bvd0R6NzY0ZXlUdE5kSmVOcFpyVy1QcUFlczZZWDNtTkZGTGhKYkt2NnZfTWRVTm1kSXdkem1RN2dCWGwyWnVmOGRDWEdNcDhPMVEwMEcxb05xSFp5Z0NBQ0VoSjQ3Zjl0TEwxbXZTUW94ZjdTQUZTQUdreHRsNTRSZUdvajVkOWdwekMwQUxUY3Y3alU3WlNIMW5tR2xCZDh4ZFNSQ1djQWFVc0FtN0QxVFRQNXd3SU1aeEctelF0MjJkUzZBeDFGaVJCZDFR0gHkAUFVX3lxTFBDclU2bGN6MVpXdXU4VVZ1TWVNN19KS0NPMEVPRUlRWkFPcG92SDhkaWZqVzFic2VHRjdRSW9VRlNwemwzd3NIc1ZTbS1INFpzUmVQa09BX01lTTc0cjhKVnlzNWt0Z01zUmhGNjF2UWVsZkp0ckh4QUN2blJXY1FJakFBMkV3Y0ZSWmZKdzZZZWFwS2NQemtZbkkxV1FMenlkRmg5czVjRU42WEhESnNrSlZHV0RWa01VcEhPcUttWG9lbHNneTk4aldYdWRld2MxazFyRzVlOTBqUEdueDBhVVJLWQ?oc=5",
+      "published": "2026-12-15T18:11:01Z"
+    },
+    {
       "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1Vxc3BqVFR3THJCRENzSW9na0p4MUJvZkhVMnNtOUpaQ2NjeG1Mdm5TRjhldlpKYjN4QWdtM1JydEhTSy0xQlZzTUNSMHVfTXRKWjFmMmlvMVVuVFNzWm14RFdvYlI5b0xqci1rYkU0bUJNaXJIbHJkdkIzQzBqWVlhWWtGYkluMFJTci1uZkM5Qnl4anhVTmtCTjVQcHc5R1ZRMDJzWlpFZGtTZ202ZkhFaC1RVHY2MHc?oc=5",
@@ -80,22 +92,10 @@
       "source": "UC Today",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORTlmTEpYREFtdm5vNEIwU1RRaDgydHFxRzlMYy04OVE1U2Z1UDlMWmpwdEJrRDc0QzU3bG9LQ0hYc3RxbWViTjRjY1hpQUdrX3JaRkI2YUQ3SVNiNlpLV1VZX1Uzc25rR2JRTE1iY1JWT0lyY0x2QWl3TURnQ0htOGVtTGw?oc=5",
       "published": "2026-12-15T15:03:23Z"
-    },
-    {
-      "title": "Microsoft Azure Storage Outage: Disaster Recovery Lessons",
-      "source": "Technology Magazine",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHFEdDV0N2NmbGpVMWxxN1RRUFEwTW1HWmhRcV95QkUtOGRSRUlYdmNnV0hDendkLXlSTm1UejJxNzVZWUtKbE4yNmRUdGxqa256ejd0NS1XSlRJdHlrY2xNdmN6Tzlkam5GUlljbk1TcHpGb0FOdXB3ZUhLbXN6UzcxRVFVT1Z0ZmVxdXJuaTdHbE0wWnozRG13QQ?oc=5",
-      "published": "2026-12-15T14:53:45Z"
-    },
-    {
-      "title": "Microsoft 365 outage stemmed from network issue as Outlook and other services recover",
-      "source": "WPDE",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQ2hMWUdZc3p0WlMtb0FsdThQajlfdjRDUVJZNnB2dFNMNUxvSDNkbkp0YmR5WllzNWRBZjJCTUNiUUl3NGhIMkFVUHEyUUc0UGdTWGlIcnNDRk1qMTBpV1VHQ3p4eUhtajRPcUtlVUJJa1IxZWF2YTd2SVFjYXpWaXNPa0tWWkdOVi1JWnpZXzBCRWl0NDV2c3hiUUI1V1VGaXZybVBLLUZaZ01EUFNUVlAxdkNqNWZDRmd4WG12Vlh0UlVQWWNsb195Z1E5NkxfRVpCbUlmODZnX3hVcFdIbzlLNFJxcUFvRXdzY3ZjSjI3eEFrY3N6LUpMLXFLYkY3Nlhid2ZOdFUtT0FkSGREak5KbGNHdFlTaTZid1BlMW5DS2VXWnVr?oc=5",
-      "published": "2026-12-15T14:30:24Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T10:19:20Z",
+    "fetched_at": "2026-12-16T11:19:18Z",
     "items": [],
     "debug": {
       "bytes": 498,
