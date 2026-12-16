@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T18:19:17Z",
+  "fetched_at": "2026-12-16T19:19:22Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -38,6 +38,12 @@
       "source": "scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZF85c25xTU5td3NTLVlrNTBUd2I2OHNNR09NbUJ0VEVXTTNWR2xheGx1bXlYYjJscDRlOHFHemtsNmNrdmpIanJtd3NCQmxSNld6dGRraVJPYmlwUGJmRm9BYmRYS196ZXk3VkxRX2V1OGo0M3gyZ0Y1T213M21sVjJBSVlaemlKZ3F6X1NxTDkyZWxHSUpMY0hsRE9GQjIyNE9kaTd1WEZfYnZGVVJOcm9EVjVwakt5TUNB?oc=5",
       "published": "2026-12-16T12:48:09Z"
+    },
+    {
+      "title": "From FAA Groundings to Microsoft Azure Outage: 2026\u2019s Wave of Failures Exposes a New Fault Line in Cybersecurity",
+      "source": "NAI500",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZ0drVThjWl9WbDFtMHZjREl4S0RWVmJ0dVBfck82a2hZZ2o1VExmcl80UVZ5d0FtSTJCeF9TUUpRUDJzSWdPeW9zUFd5Wmh0LUJlay1XRlFVdHJjb2VUWVkybzNCdllzV0ZfTlVtWWNqVmRqdVRRWXZQVTRwdkIwUFllMEpVMmswTUdpZDd2VWF6d0thYUUycmVqc2puNC1iTTA5VGJVZUF2YnJRWHhRWXZ6OG1KYnd4bWxTUFIxdHU2c3EtVW4tQ3hMbDZscWZmUERWRjJWMjFjbkpfdEw5MHBDYlN0d0Z6Q25YZnJPZTZaY2Z0d2otWlQycGRPampDM0t3bVBtQnRGb3hHUGt6elRLQkNjSDlYNVFBdUJ2YV9sdlVTbWVtYmVZM09DbF9SQlE3YjVqLXJjWjJqU1Z6bVZhdVo1WFFLUkJPQ0doZ2taRjQ?oc=5",
+      "published": "2026-12-16T12:38:51Z"
     },
     {
       "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a headset outage",
@@ -86,16 +92,10 @@
       "source": "TechGig",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQby1RWjdkekZDbFh6ajQ1WkNPX3AwUm9ZekNRX2Y4QUtEZ2xmZEVCdTRveC1MM01EajZ1eUlxdXJDR01MWWswTDdWOERkY0MxZlBsYklYSnBya2pzWkJ3dW9aTy04WXJwOE5idW13S3dFU1lHU3FhZ3FGbU9CRUNDZmR5OTJ3MkVVempiM3lObEc2NExwYV9MbGRVVHF6SUJJUkxaX0Nsd3ZkMFB5MllwZkk5RFUwV0ZBUGRpdjZ6c9IBxAFBVV95cUxPSTJ5RjMtekdDX0VHYmdPSzZWQk1qUVhDcksxR3ZYZk5qT3pJNURiaVIwM0U2NG5qUHp1WFdkT1dFLTNSVmNqbGZGRG42RlZxNGVDeVFXOTYwUWIyTDF1ZlNZcm9oWHZabzJ4Zkh5cTAyNjRSSFNXRGxaNVNGci1aY2tRcjRPS2JRTkpPcmdkRVdtZkNtNS1wVjluWmg4aDRUc2dxSWtfczZ2SU4wUTJmSG54azFwNTI2bm1tdlNSS1VmWWFO?oc=5",
       "published": "2026-12-16T05:22:42Z"
-    },
-    {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-16T04:41:45Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T18:19:17Z",
+    "fetched_at": "2026-12-16T19:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
