@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:19:15Z",
+  "fetched_at": "2026-12-16T18:19:17Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "News On AIR",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbGItUUEyNDhOdF82YjFWTEJpYWhOUzdvTktCWXFJclBuanFfanBQMGJJZi1TSTU1Smh1WDNva1UxamNpNTBxR3pwSXlyLVVuMFM1VnM4eEpuQzFMeEZGbjJXejlNWFJFeWItSDhZWjZJMEo1QjBDVURwM3F3bWlqeTRNOWkzTVJFbEwtc2dSRmQyV3dWZFJnRUJoRmYzNXdRbGo3ck5oTWtqX2ZvTURRcHZ4dUx0ejVfeTU2RUM0TG9mRzRsOWYzY29qTnctWW1TdU1PdjhhQmJfNTQ1X0pocTVWdTk?oc=5",
       "published": "2026-12-16T15:25:07Z"
+    },
+    {
+      "title": "Coupa Down? Users Report Login and Access Issues Since 8:18 AM EST as Downdetector Tracks Elevated Complaints",
+      "source": "International Business Times Australia",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXdMZmV4UzNuSk9UdTZuRnF1WXkyeUFIOGs4dFg2Q0p2QUpRaTE2SzdZVDQ0a3hIMHM1UENOX2JsSHpPT3BHQk9YMU9xSDJtQjZVbC1SZ1hKTE5ha1JKUk9PTVdrbWVDcHZ2ZW5Rd282TVlldGhGME1sWDl6MGU4Wg?oc=5",
+      "published": "2026-12-16T15:12:35Z"
     },
     {
       "title": "Airfares jumped 400% to 600% after IndiGo cancelled 287 flights amid Microsoft Azure outage, alleges Mumb",
@@ -70,6 +76,12 @@
       "published": "2026-12-16T07:27:02Z"
     },
     {
+      "title": "Microsoft outages, cloud failures expose digital infrastructure risks in 2026",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTURwZWJTWjk5Rk5IQUdnSjRLeUROQ1g2d2hEYWgtSlNkM0RjaVpJTDJnZzN0aG9jQXdQeGFUQVNXc1pzQXNQVEJFbkpwandybV9HM05jUC1XYnRzVVVHc05oYVo5LXNldWNrWUh1NTRQbzZiWlV0Q2Y5NThrbG56bmpQandMVnBmMVdsUzA3bGFWZE04WWRicEJQWXFCUURDeFVPWER5cmdDcWdvVk1qUFNSWUdTb1R6LV94bkFBT1Azb0pZUHI1N21mcEZYZmc?oc=5",
+      "published": "2026-12-16T06:43:13Z"
+    },
+    {
       "title": "Microsoft Azure outage hits over 30 regions due to RDAgent failure",
       "source": "TechGig",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQby1RWjdkekZDbFh6ajQ1WkNPX3AwUm9ZekNRX2Y4QUtEZ2xmZEVCdTRveC1MM01EajZ1eUlxdXJDR01MWWswTDdWOERkY0MxZlBsYklYSnBya2pzWkJ3dW9aTy04WXJwOE5idW13S3dFU1lHU3FhZ3FGbU9CRUNDZmR5OTJ3MkVVempiM3lObEc2NExwYV9MbGRVVHF6SUJJUkxaX0Nsd3ZkMFB5MllwZkk5RFUwV0ZBUGRpdjZ6c9IBxAFBVV95cUxPSTJ5RjMtekdDX0VHYmdPSzZWQk1qUVhDcksxR3ZYZk5qT3pJNURiaVIwM0U2NG5qUHp1WFdkT1dFLTNSVmNqbGZGRG42RlZxNGVDeVFXOTYwUWIyTDF1ZlNZcm9oWHZabzJ4Zkh5cTAyNjRSSFNXRGxaNVNGci1aY2tRcjRPS2JRTkpPcmdkRVdtZkNtNS1wVjluWmg4aDRUc2dxSWtfczZ2SU4wUTJmSG54azFwNTI2bm1tdlNSS1VmWWFO?oc=5",
@@ -80,22 +92,10 @@
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
       "published": "2026-12-16T04:41:45Z"
-    },
-    {
-      "title": "Tech Matters: Why so many online services went down this year",
-      "source": "Standard-Examiner",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHAzQTl1WXNNQWt1TlhoVXc3TkgwQXY2Q0lJUjJEejRIcEt2UVdSNlBuQllyN0lwVVBCSlBMb2VHREZhX29RX3plMV9UM2Q3NXg0blNvY3I1T1FMVnFDQmFxN0VvbDZ5bjdWNE14UEdGV1k3YnhPMnNHTkJ1TG5qNXhyeVRvdGxTbXJVbXY5QmFmSl9uRGRhLWFKYlFTcFZxZkJGd3dSY0t2eFRTaUNVa3dmZDBkdkRxU0x2TXdrRkpUQQ?oc=5",
-      "published": "2026-12-16T02:51:21Z"
-    },
-    {
-      "title": "Microsoft Azure outage puts business continuity to test | Policy Circle",
-      "source": "Policy Circle",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQXNHS0o5SlV1V0dob3hpeERsWmxWamJUUEowSlRDTWpPcDBxdUg5RzBEb3lKOHgxallQRnpYb0tkTEZrd2c0bVpmVFFuanZWUzVoMUJnTWJwX1prendsdVZCZ242LTgxbEgtREJPV0doTWNE0gF6QVVfeXFMTUhhU3JfdnhhWndGRFVZSFd3cXFMX2xkWi1WOWJQdEE4cktiS2RzbnlCT3kxQkd5TVFidmxjU19NTTNqN0NZcnd5LTVGZDBGdTVFdVFmZ05scjhZZDZBZmlITlprbmExel9zNmZsczJIVjdvRF85cTREaWc?oc=5",
-      "published": "2026-12-16T01:35:53Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T17:19:15Z",
+    "fetched_at": "2026-12-16T18:19:17Z",
     "items": [],
     "debug": {
       "bytes": 498,
