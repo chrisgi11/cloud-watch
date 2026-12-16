@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-16T09:19:20Z",
+  "fetched_at": "2026-12-16T10:19:20Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft 365 outage cost UK firms GBP \u00a342,000 each",
+      "source": "IT Brief UK",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSThDb21RRWVRWHBncFA4cEJfTFN2am5iU2lELVdFZUZJalN1YmQtRTdyQ3dQcmF3R0lUY2kxb0Q4VW1LWDQ1cl9UeGtNQlJDRFlZNWowSXluNExIOVZmUnYzSXBBTTA2b1JqR3poUEtQeVBzT2I0QWtPR2g5aWhQamJ2TUI?oc=5",
+      "published": "2026-12-16T09:30:00Z"
+    },
     {
       "title": "Key facts: Microsoft Azure up 48%; outage canceled IndiGo flights; Australia flags gaps",
       "source": "TradingView",
@@ -58,12 +64,6 @@
       "published": "2026-12-15T21:10:02Z"
     },
     {
-      "title": "Cloudflare Stock Up 6% on $8.6B AI Deal, $2.3B Upfront Cost",
-      "source": "FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcFpqeHJRTXYzbkw3cUJLSjdSUzhtOFdzRDhlclVSSnoxNGhWZGMtRVhxRWFMdXNyZjdnUmhyNlNLX3ZHR200VmxIcFRJX1p4anZrZkt0LWhabzhQc093b0NPVjNSTlhrR1hHQkxLMFljVDJuT1VmUXVlZnFmdw?oc=5",
-      "published": "2026-12-15T19:56:02Z"
-    },
-    {
       "title": "Stress test: on India and the Azure outage",
       "source": "The Hindu",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5SEFURnoxZXhzeWVEbVpfcldyS1pZcTlDOHdQZ0pkejU1RmZJYTJuekFBN19jSmpZSUdoRHY3VXVLeU5ubENkVmlRTXNCQnItelhodHV1UnE0aF81bFdndWl4TUY1YWdweUx5V182RThhQUR0SGpjeDdmbDB6ZG1nMV91R2VpZDZabmVPckViUHlKd1NrZnlsNGl5RmJHVWNQcWlHWdIBrgFBVV95cUxQU1dHWTJ4OGZKMGJTMWI3eU5hQVJ5cTA5MnJNRFJrcUxlVHZsTWRTdVQ3MnZRRlpoY09RUW5vQVdNZDBtYUlfVE1aT0VyQTJlaXEyOWZvVzRZNGMyTDU0ZEd4amwwWTEtcG5FLTZwMVFRNm1Pc3g5S0wyMEhRZ251ejdrX1UzN0F6dnI4X0ZjNjVxVmprTDktalZBQkdJTF9Qdjl5a3hBNjNwbDR2b3c?oc=5",
@@ -82,7 +82,7 @@
       "published": "2026-12-15T15:03:23Z"
     },
     {
-      "title": "Behind Microsoft\u2019s 11-Hour Azure Storage Outage & Recovery",
+      "title": "Microsoft Azure Storage Outage: Disaster Recovery Lessons",
       "source": "Technology Magazine",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHFEdDV0N2NmbGpVMWxxN1RRUFEwTW1HWmhRcV95QkUtOGRSRUlYdmNnV0hDendkLXlSTm1UejJxNzVZWUtKbE4yNmRUdGxqa256ejd0NS1XSlRJdHlrY2xNdmN6Tzlkam5GUlljbk1TcHpGb0FOdXB3ZUhLbXN6UzcxRVFVT1Z0ZmVxdXJuaTdHbE0wWnozRG13QQ?oc=5",
       "published": "2026-12-15T14:53:45Z"
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T09:19:20Z",
+    "fetched_at": "2026-12-16T10:19:20Z",
     "items": [],
     "debug": {
       "bytes": 498,
