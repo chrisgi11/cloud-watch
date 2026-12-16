@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T19:19:22Z",
+  "fetched_at": "2026-12-16T20:19:24Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "International Business Times Australia",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVXdMZmV4UzNuSk9UdTZuRnF1WXkyeUFIOGs4dFg2Q0p2QUpRaTE2SzdZVDQ0a3hIMHM1UENOX2JsSHpPT3BHQk9YMU9xSDJtQjZVbC1SZ1hKTE5ha1JKUk9PTVdrbWVDcHZ2ZW5Rd282TVlldGhGME1sWDl6MGU4Wg?oc=5",
       "published": "2026-12-16T15:12:35Z"
+    },
+    {
+      "title": "Power outage hits Google Cloud, disrupts UK bankings",
+      "source": "New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcnB1MWk4QkV5c0pyQVlFSnV5bEd5QjRtWEJFdFJGOXZwR0I3Q1EyRTNZbG5UYXk4d19mX0JwRU1UYlQ5UkJLNWlkb3FCSGVFY05xWFVmZTdpUmNON3FKUnN3NUExTUZaOE9sNEl4ZUlSMnhmY2RIakZnalRRNlIyTw?oc=5",
+      "published": "2026-12-16T15:01:44Z"
     },
     {
       "title": "Airfares jumped 400% to 600% after IndiGo cancelled 287 flights amid Microsoft Azure outage, alleges Mumb",
@@ -44,12 +50,6 @@
       "source": "NAI500",
       "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZ0drVThjWl9WbDFtMHZjREl4S0RWVmJ0dVBfck82a2hZZ2o1VExmcl80UVZ5d0FtSTJCeF9TUUpRUDJzSWdPeW9zUFd5Wmh0LUJlay1XRlFVdHJjb2VUWVkybzNCdllzV0ZfTlVtWWNqVmRqdVRRWXZQVTRwdkIwUFllMEpVMmswTUdpZDd2VWF6d0thYUUycmVqc2puNC1iTTA5VGJVZUF2YnJRWHhRWXZ6OG1KYnd4bWxTUFIxdHU2c3EtVW4tQ3hMbDZscWZmUERWRjJWMjFjbkpfdEw5MHBDYlN0d0Z6Q25YZnJPZTZaY2Z0d2otWlQycGRPampDM0t3bVBtQnRGb3hHUGt6elRLQkNjSDlYNVFBdUJ2YV9sdlVTbWVtYmVZM09DbF9SQlE3YjVqLXJjWjJqU1Z6bVZhdVo1WFFLUkJPQ0doZ2taRjQ?oc=5",
       "published": "2026-12-16T12:38:51Z"
-    },
-    {
-      "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a headset outage",
-      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kdHVnTENOYldXTDFCRmYtbUE1V0Jlbk4wRjJHSUs1TXRhRUlIUUx3YjZzelFkVEdWVzdIU0VhcnVqMzdHeWRCdTJZdld6N0JiLVBF?oc=5",
-      "published": "2026-12-16T12:13:35Z"
     },
     {
       "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a league-wide headset outage",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T19:19:23Z",
+    "fetched_at": "2026-12-16T20:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
