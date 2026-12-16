@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T11:49:09Z",
+  "fetched_at": "2026-12-16T12:19:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -76,6 +76,12 @@
       "published": "2026-12-15T21:10:02Z"
     },
     {
+      "title": "Cloudflare Stock Up 6% on $8.6B AI Deal, $2.3B Upfront Cost",
+      "source": "FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcFpqeHJRTXYzbkw3cUJLSjdSUzhtOFdzRDhlclVSSnoxNGhWZGMtRVhxRWFMdXNyZjdnUmhyNlNLX3ZHR200VmxIcFRJX1p4anZrZkt0LWhabzhQc093b0NPVjNSTlhrR1hHQkxLMFljVDJuT1VmUXVlZnFmdw?oc=5",
+      "published": "2026-12-15T19:56:02Z"
+    },
+    {
       "title": "Stress test: on India and the Azure outage",
       "source": "The Hindu",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5SEFURnoxZXhzeWVEbVpfcldyS1pZcTlDOHdQZ0pkejU1RmZJYTJuekFBN19jSmpZSUdoRHY3VXVLeU5ubENkVmlRTXNCQnItelhodHV1UnE0aF81bFdndWl4TUY1YWdweUx5V182RThhQUR0SGpjeDdmbDB6ZG1nMV91R2VpZDZabmVPckViUHlKd1NrZnlsNGl5RmJHVWNQcWlHWdIBrgFBVV95cUxQU1dHWTJ4OGZKMGJTMWI3eU5hQVJ5cTA5MnJNRFJrcUxlVHZsTWRTdVQ3MnZRRlpoY09RUW5vQVdNZDBtYUlfVE1aT0VyQTJlaXEyOWZvVzRZNGMyTDU0ZEd4amwwWTEtcG5FLTZwMVFRNm1Pc3g5S0wyMEhRZ251ejdrX1UzN0F6dnI4X0ZjNjVxVmprTDktalZBQkdJTF9Qdjl5a3hBNjNwbDR2b3c?oc=5",
@@ -86,16 +92,10 @@
       "source": "Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQllkX09NVFNpbk5ycm5Qb3Bvd0R6NzY0ZXlUdE5kSmVOcFpyVy1QcUFlczZZWDNtTkZGTGhKYkt2NnZfTWRVTm1kSXdkem1RN2dCWGwyWnVmOGRDWEdNcDhPMVEwMEcxb05xSFp5Z0NBQ0VoSjQ3Zjl0TEwxbXZTUW94ZjdTQUZTQUdreHRsNTRSZUdvajVkOWdwekMwQUxUY3Y3alU3WlNIMW5tR2xCZDh4ZFNSQ1djQWFVc0FtN0QxVFRQNXd3SU1aeEctelF0MjJkUzZBeDFGaVJCZDFR0gHkAUFVX3lxTFBDclU2bGN6MVpXdXU4VVZ1TWVNN19KS0NPMEVPRUlRWkFPcG92SDhkaWZqVzFic2VHRjdRSW9VRlNwemwzd3NIc1ZTbS1INFpzUmVQa09BX01lTTc0cjhKVnlzNWt0Z01zUmhGNjF2UWVsZkp0ckh4QUN2blJXY1FJakFBMkV3Y0ZSWmZKdzZZZWFwS2NQemtZbkkxV1FMenlkRmg5czVjRU42WEhESnNrSlZHV0RWa01VcEhPcUttWG9lbHNneTk4aldYdWRld2MxazFyRzVlOTBqUEdueDBhVVJLWQ?oc=5",
       "published": "2026-12-15T18:11:01Z"
-    },
-    {
-      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
-      "source": "24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1Vxc3BqVFR3THJCRENzSW9na0p4MUJvZkhVMnNtOUpaQ2NjeG1Mdm5TRjhldlpKYjN4QWdtM1JydEhTSy0xQlZzTUNSMHVfTXRKWjFmMmlvMVVuVFNzWm14RFdvYlI5b0xqci1rYkU0bUJNaXJIbHJkdkIzQzBqWVlhWWtGYkluMFJTci1uZkM5Qnl4anhVTmtCTjVQcHc5R1ZRMDJzWlpFZGtTZ202ZkhFaC1RVHY2MHc?oc=5",
-      "published": "2026-12-15T15:08:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T11:49:10Z",
+    "fetched_at": "2026-12-16T12:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
