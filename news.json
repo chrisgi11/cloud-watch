@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-16T04:19:18Z",
+  "fetched_at": "2026-12-16T05:19:26Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Tech Matters: Why so many online services went down this year",
+      "source": "Standard-Examiner",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHAzQTl1WXNNQWt1TlhoVXc3TkgwQXY2Q0lJUjJEejRIcEt2UVdSNlBuQllyN0lwVVBCSlBMb2VHREZhX29RX3plMV9UM2Q3NXg0blNvY3I1T1FMVnFDQmFxN0VvbDZ5bjdWNE14UEdGV1k3YnhPMnNHTkJ1TG5qNXhyeVRvdGxTbXJVbXY5QmFmSl9uRGRhLWFKYlFTcFZxZkJGd3dSY0t2eFRTaUNVa3dmZDBkdkRxU0x2TXdrRkpUQQ?oc=5",
+      "published": "2026-12-16T02:51:21Z"
+    },
     {
       "title": "Microsoft Azure outage hits over 30 regions due to RDAgent failure",
       "source": "TechGig",
@@ -14,6 +20,12 @@
       "source": "Policy Circle",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQXNHS0o5SlV1V0dob3hpeERsWmxWamJUUEowSlRDTWpPcDBxdUg5RzBEb3lKOHgxallQRnpYb0tkTEZrd2c0bVpmVFFuanZWUzVoMUJnTWJwX1prendsdVZCZ242LTgxbEgtREJPV0doTWNE0gF6QVVfeXFMTUhhU3JfdnhhWndGRFVZSFd3cXFMX2xkWi1WOWJQdEE4cktiS2RzbnlCT3kxQkd5TVFidmxjU19NTTNqN0NZcnd5LTVGZDBGdTVFdVFmZ05scjhZZDZBZmlITlprbmExel9zNmZsczJIVjdvRF85cTREaWc?oc=5",
       "published": "2026-12-16T01:35:53Z"
+    },
+    {
+      "title": "Plans punctured: IndiGo flight cancellations after Microsoft Azure outage derail business trips, holidays",
+      "source": "Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcFplQl9ZSzNCVkUxSTF3bnVqVGd5YUZlSldJd19VZEVBcnBuWWFaTzIweXI0bWJnSmNXR2hHc2RVaVVuV2JjZWtBWVlrV0FLZ3JwUS02c3lPXzMxWFM0QkF5NmtFczdrU1owQU1TbjMwVkwzcVRHSDV2MDVqN3M0c2tKVWFNVlhjWHE4WGdOc3ZzUjdkSkZXd2pKaGtTRHMzbG4wQjdaYWE2MkVmSzlpZThLdktDWEVXRUlDeDYtRG5qQXExS2xrdUNtdkdSNnJFTXhqNjVVUXFPZU5fTmJkU3RlLU1uMzZOeXcxdDBYMjBtYzlkUmItX0d3SUtCaWth0gGGAkFVX3lxTE9LdkNScjRrbVpYaGpSaUt6SEZkejk2c3JqYVdCRVdURmM1LTAzVFFDbWZLaE1CWVhjQW8wWUtkUDhKS3lHc0ViX3Jid1V2STI1WFlLWnYycFRZUFQ0OUlFeHdjWENLN3FXTkNaMmwyQXZMT3ZQR1hCdUJZb3RUVWV2eWNOaVY1VU1HQzd6TXZleV9MclA5b1hXSWFSd0RCclBjV3VoOE9oWE5FV0dBQ2tidUJicnJxTk1FZ3p2MVpqUmpoV0ZXc1pEMExFZjRRNi10TXZ0Yk50UUxQdkRxX25sVEFEb3QyWmU2VENVc2pHdVJRWUdfOFNkOTNieVJ4TUVaZU5MTEE?oc=5",
+      "published": "2026-12-16T00:59:49Z"
     },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
@@ -44,18 +56,6 @@
       "source": "qz.com",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXlqQlBjX25uYnc2S1AwNzFLTkpXZ20wQ3F1V1ZOeTZqYkwxZW1FTHNIQUlaTUI3Mndxb0JPX19veHpFMW90cnZKTVpEeWNwb1o2emt6cWpKcUIyaGN3eWNqVkRveXdjZ3ZOcVFrSGxFd0tRMzhIa1lkSmM4UmtkeFo1cGhfZU92emJwcUtXZnB0QQ?oc=5",
       "published": "2026-12-15T21:10:02Z"
-    },
-    {
-      "title": "Cloudflare Stock Up 6% on $8.6B AI Deal, $2.3B Upfront Cost",
-      "source": "FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcFpqeHJRTXYzbkw3cUJLSjdSUzhtOFdzRDhlclVSSnoxNGhWZGMtRVhxRWFMdXNyZjdnUmhyNlNLX3ZHR200VmxIcFRJX1p4anZrZkt0LWhabzhQc093b0NPVjNSTlhrR1hHQkxLMFljVDJuT1VmUXVlZnFmdw?oc=5",
-      "published": "2026-12-15T19:56:02Z"
-    },
-    {
-      "title": "Tech Matters: Why so many online services went down this year",
-      "source": "Standard-Examiner",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHAzQTl1WXNNQWt1TlhoVXc3TkgwQXY2Q0lJUjJEejRIcEt2UVdSNlBuQllyN0lwVVBCSlBMb2VHREZhX29RX3plMV9UM2Q3NXg0blNvY3I1T1FMVnFDQmFxN0VvbDZ5bjdWNE14UEdGV1k3YnhPMnNHTkJ1TG5qNXhyeVRvdGxTbXJVbXY5QmFmSl9uRGRhLWFKYlFTcFZxZkJGd3dSY0t2eFRTaUNVa3dmZDBkdkRxU0x2TXdrRkpUQQ?oc=5",
-      "published": "2026-12-15T18:53:20Z"
     },
     {
       "title": "Stress test: on India and the Azure outage",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T04:19:18Z",
+    "fetched_at": "2026-12-16T05:19:26Z",
     "items": [],
     "debug": {
       "bytes": 498,
