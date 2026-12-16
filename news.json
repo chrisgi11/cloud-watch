@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-16T06:19:23Z",
+  "fetched_at": "2026-12-16T07:19:21Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Azure outage hits over 30 regions due to RDAgent failure",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQby1RWjdkekZDbFh6ajQ1WkNPX3AwUm9ZekNRX2Y4QUtEZ2xmZEVCdTRveC1MM01EajZ1eUlxdXJDR01MWWswTDdWOERkY0MxZlBsYklYSnBya2pzWkJ3dW9aTy04WXJwOE5idW13S3dFU1lHU3FhZ3FGbU9CRUNDZmR5OTJ3MkVVempiM3lObEc2NExwYV9MbGRVVHF6SUJJUkxaX0Nsd3ZkMFB5MllwZkk5RFUwV0ZBUGRpdjZ6c9IBxAFBVV95cUxPSTJ5RjMtekdDX0VHYmdPSzZWQk1qUVhDcksxR3ZYZk5qT3pJNURiaVIwM0U2NG5qUHp1WFdkT1dFLTNSVmNqbGZGRG42RlZxNGVDeVFXOTYwUWIyTDF1ZlNZcm9oWHZabzJ4Zkh5cTAyNjRSSFNXRGxaNVNGci1aY2tRcjRPS2JRTkpPcmdkRVdtZkNtNS1wVjluWmg4aDRUc2dxSWtfczZ2SU4wUTJmSG54azFwNTI2bm1tdlNSS1VmWWFO?oc=5",
+      "published": "2026-12-16T05:15:00Z"
+    },
     {
       "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
       "source": "Mashable",
@@ -16,12 +22,6 @@
       "published": "2026-12-16T02:51:21Z"
     },
     {
-      "title": "Microsoft Azure outage hits over 30 regions due to RDAgent failure",
-      "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSTJ5RjMtekdDX0VHYmdPSzZWQk1qUVhDcksxR3ZYZk5qT3pJNURiaVIwM0U2NG5qUHp1WFdkT1dFLTNSVmNqbGZGRG42RlZxNGVDeVFXOTYwUWIyTDF1ZlNZcm9oWHZabzJ4Zkh5cTAyNjRSSFNXRGxaNVNGci1aY2tRcjRPS2JRTkpPcmdkRVdtZkNtNS1wVjluWmg4aDRUc2dxSWtfczZ2SU4wUTJmSG54azFwNTI2bm1tdlNSS1VmWWFO0gHEAUFVX3lxTE9JMnlGMy16R0NfRUdiZ09LNlZCTWpRWENySzFHdlhmTmpPekk1RGJpUjAzRTY0bmpQenVYV2RPV0UtM1JWY2psZkZEbjZGVnE0ZUN5UVc5NjBRYjJMMXVmU1lyb2hYdlpvMnhmSHlxMDI2NFJIU1dEbFo1U0ZyLVpja1FyNE9LYlFOSk9yZ2RFV21mQ201LXBWOW5aaDhoNFRzZ3FJa19zNnZJTjBRMmZIbnhrMXA1MjZubW12U1JLVWZZYU4?oc=5",
-      "published": "2026-12-16T02:30:28Z"
-    },
-    {
       "title": "Microsoft Azure outage puts business continuity to test | Policy Circle",
       "source": "Policy Circle",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQXNHS0o5SlV1V0dob3hpeERsWmxWamJUUEowSlRDTWpPcDBxdUg5RzBEb3lKOHgxallQRnpYb0tkTEZrd2c0bVpmVFFuanZWUzVoMUJnTWJwX1prendsdVZCZ242LTgxbEgtREJPV0doTWNE0gF6QVVfeXFMTUhhU3JfdnhhWndGRFVZSFd3cXFMX2xkWi1WOWJQdEE4cktiS2RzbnlCT3kxQkd5TVFidmxjU19NTTNqN0NZcnd5LTVGZDBGdTVFdVFmZ05scjhZZDZBZmlITlprbmExel9zNmZsczJIVjdvRF85cTREaWc?oc=5",
@@ -31,7 +31,7 @@
       "title": "IndiGo Cancels 287 Flights After Azure Outage Despite Backup Check-In",
       "source": "eSecurity Planet",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXNpVjRKc0Ridm9lYUpIMDNrZHJQTmVPTE1nc3d1LS1DcVFqVHJTM2s1VENwWjBZMzNla1ZNdnBSYXowMHVfRXNNTTR5NUdrREo3cFY0QkthR2lPbjJfOVFwejlNSHZpbXpYNy0tdXBZTk1Ia2U5dENRbGlydmwwTGpBSk1UOHRhY0xDUE9pWmZKZ3p0VEtoSQ?oc=5",
-      "published": "2026-12-15T23:03:45Z"
+      "published": "2026-12-15T23:06:39Z"
     },
     {
       "title": "NFL investigating headset outage that affected Chiefs, other teams across the league",
@@ -50,12 +50,6 @@
       "source": "qz.com",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXlqQlBjX25uYnc2S1AwNzFLTkpXZ20wQ3F1V1ZOeTZqYkwxZW1FTHNIQUlaTUI3Mndxb0JPX19veHpFMW90cnZKTVpEeWNwb1o2emt6cWpKcUIyaGN3eWNqVkRveXdjZ3ZOcVFrSGxFd0tRMzhIa1lkSmM4UmtkeFo1cGhfZU92emJwcUtXZnB0QQ?oc=5",
       "published": "2026-12-15T21:10:02Z"
-    },
-    {
-      "title": "Cloudflare Stock Up 6% on $8.6B AI Deal, $2.3B Upfront Cost",
-      "source": "FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcFpqeHJRTXYzbkw3cUJLSjdSUzhtOFdzRDhlclVSSnoxNGhWZGMtRVhxRWFMdXNyZjdnUmhyNlNLX3ZHR200VmxIcFRJX1p4anZrZkt0LWhabzhQc093b0NPVjNSTlhrR1hHQkxLMFljVDJuT1VmUXVlZnFmdw?oc=5",
-      "published": "2026-12-15T19:56:02Z"
     },
     {
       "title": "Stress test: on India and the Azure outage",
@@ -92,10 +86,16 @@
       "source": "The New York Times",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
       "published": "2026-12-15T13:59:00Z"
+    },
+    {
+      "title": "Hundreds of Flights Cancelled After Yet Another Microsoft Outage",
+      "source": "Futurism",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT3oxNkp0Sl9QUnJvWkxXZGNBeHhJdDZEQ0c0dTdQNW9ZZXlEVUdVTi05eWJ6bXc4U2hQU3RSd1hNNTF4OGlPTU52OXYxR0IyVXNZSlNTQ2tFcFBfTVFrQkhPQlY0TWVIbmwxSmctNGxvWHoyUnhKMXhmVkJseWNkN0dtWUh0TWxEM3JvakFXNXpTTEttRlBEenhySkpZQ0lMS3c?oc=5",
+      "published": "2026-12-15T13:36:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T06:19:24Z",
+    "fetched_at": "2026-12-16T07:19:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
