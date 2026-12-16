@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-16T05:19:26Z",
+  "fetched_at": "2026-12-16T06:19:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+      "published": "2026-12-16T04:41:45Z"
+    },
     {
       "title": "Tech Matters: Why so many online services went down this year",
       "source": "Standard-Examiner",
@@ -20,18 +26,6 @@
       "source": "Policy Circle",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQXNHS0o5SlV1V0dob3hpeERsWmxWamJUUEowSlRDTWpPcDBxdUg5RzBEb3lKOHgxallQRnpYb0tkTEZrd2c0bVpmVFFuanZWUzVoMUJnTWJwX1prendsdVZCZ242LTgxbEgtREJPV0doTWNE0gF6QVVfeXFMTUhhU3JfdnhhWndGRFVZSFd3cXFMX2xkWi1WOWJQdEE4cktiS2RzbnlCT3kxQkd5TVFidmxjU19NTTNqN0NZcnd5LTVGZDBGdTVFdVFmZ05scjhZZDZBZmlITlprbmExel9zNmZsczJIVjdvRF85cTREaWc?oc=5",
       "published": "2026-12-16T01:35:53Z"
-    },
-    {
-      "title": "Plans punctured: IndiGo flight cancellations after Microsoft Azure outage derail business trips, holidays",
-      "source": "Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcFplQl9ZSzNCVkUxSTF3bnVqVGd5YUZlSldJd19VZEVBcnBuWWFaTzIweXI0bWJnSmNXR2hHc2RVaVVuV2JjZWtBWVlrV0FLZ3JwUS02c3lPXzMxWFM0QkF5NmtFczdrU1owQU1TbjMwVkwzcVRHSDV2MDVqN3M0c2tKVWFNVlhjWHE4WGdOc3ZzUjdkSkZXd2pKaGtTRHMzbG4wQjdaYWE2MkVmSzlpZThLdktDWEVXRUlDeDYtRG5qQXExS2xrdUNtdkdSNnJFTXhqNjVVUXFPZU5fTmJkU3RlLU1uMzZOeXcxdDBYMjBtYzlkUmItX0d3SUtCaWth0gGGAkFVX3lxTE9LdkNScjRrbVpYaGpSaUt6SEZkejk2c3JqYVdCRVdURmM1LTAzVFFDbWZLaE1CWVhjQW8wWUtkUDhKS3lHc0ViX3Jid1V2STI1WFlLWnYycFRZUFQ0OUlFeHdjWENLN3FXTkNaMmwyQXZMT3ZQR1hCdUJZb3RUVWV2eWNOaVY1VU1HQzd6TXZleV9MclA5b1hXSWFSd0RCclBjV3VoOE9oWE5FV0dBQ2tidUJicnJxTk1FZ3p2MVpqUmpoV0ZXc1pEMExFZjRRNi10TXZ0Yk50UUxQdkRxX25sVEFEb3QyWmU2VENVc2pHdVJRWUdfOFNkOTNieVJ4TUVaZU5MTEE?oc=5",
-      "published": "2026-12-16T00:59:49Z"
-    },
-    {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      "published": "2026-12-16T00:29:28Z"
     },
     {
       "title": "IndiGo Cancels 287 Flights After Azure Outage Despite Backup Check-In",
@@ -58,6 +52,12 @@
       "published": "2026-12-15T21:10:02Z"
     },
     {
+      "title": "Cloudflare Stock Up 6% on $8.6B AI Deal, $2.3B Upfront Cost",
+      "source": "FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcFpqeHJRTXYzbkw3cUJLSjdSUzhtOFdzRDhlclVSSnoxNGhWZGMtRVhxRWFMdXNyZjdnUmhyNlNLX3ZHR200VmxIcFRJX1p4anZrZkt0LWhabzhQc093b0NPVjNSTlhrR1hHQkxLMFljVDJuT1VmUXVlZnFmdw?oc=5",
+      "published": "2026-12-15T19:56:02Z"
+    },
+    {
       "title": "Stress test: on India and the Azure outage",
       "source": "The Hindu",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2k5SEFURnoxZXhzeWVEbVpfcldyS1pZcTlDOHdQZ0pkejU1RmZJYTJuekFBN19jSmpZSUdoRHY3VXVLeU5ubENkVmlRTXNCQnItelhodHV1UnE0aF81bFdndWl4TUY1YWdweUx5V182RThhQUR0SGpjeDdmbDB6ZG1nMV91R2VpZDZabmVPckViUHlKd1NrZnlsNGl5RmJHVWNQcWlHWdIBrgFBVV95cUxQU1dHWTJ4OGZKMGJTMWI3eU5hQVJ5cTA5MnJNRFJrcUxlVHZsTWRTdVQ3MnZRRlpoY09RUW5vQVdNZDBtYUlfVE1aT0VyQTJlaXEyOWZvVzRZNGMyTDU0ZEd4amwwWTEtcG5FLTZwMVFRNm1Pc3g5S0wyMEhRZ251ejdrX1UzN0F6dnI4X0ZjNjVxVmprTDktalZBQkdJTF9Qdjl5a3hBNjNwbDR2b3c?oc=5",
@@ -76,7 +76,7 @@
       "published": "2026-12-15T15:03:23Z"
     },
     {
-      "title": "Microsoft Azure Storage Outage: Disaster Recovery Lessons",
+      "title": "Behind Microsoft\u2019s 11-Hour Azure Storage Outage & Recovery",
       "source": "Technology Magazine",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHFEdDV0N2NmbGpVMWxxN1RRUFEwTW1HWmhRcV95QkUtOGRSRUlYdmNnV0hDendkLXlSTm1UejJxNzVZWUtKbE4yNmRUdGxqa256ejd0NS1XSlRJdHlrY2xNdmN6Tzlkam5GUlljbk1TcHpGb0FOdXB3ZUhLbXN6UzcxRVFVT1Z0ZmVxdXJuaTdHbE0wWnozRG13QQ?oc=5",
       "published": "2026-12-15T14:53:45Z"
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-16T05:19:26Z",
+    "fetched_at": "2026-12-16T06:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
