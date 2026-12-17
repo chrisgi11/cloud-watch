@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T08:19:16Z",
+  "fetched_at": "2026-12-17T09:19:26Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -42,8 +42,8 @@
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZlFoZTVSbE1FRWlPUm50dHgzZ1RiaXZfYndrSThQb09FRzVQWUk2SFhDOWpsN1pqekJmWk52aUdMSUNPOUhENUJZdmRGMzl4eWlHRjNRQkFWNTJZWVAxcDdfQjgyOWIwVTk3bmJfcjdZT3M?oc=5",
-      "published": "2026-12-16T23:34:09Z"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjQ2tuRnc1UmNJLW9yTmlOel9VQnh5YndRWEE5TUdjWWl3OGVWNnEwWEZNNHppMThSeGd6eXhrUGFrSkw3ZXNiZGtYQUxsb2xxbUNoa1V4QjZuU21aaDA2RlcxNDNCcWRnUTBBWnpDV2xyQmFvdi1rVG5R?oc=5",
+      "published": "2026-12-16T23:46:55Z"
     },
     {
       "title": "Microsoft 365 Network Issues After Azure Service Interruption",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T08:19:16Z",
+    "fetched_at": "2026-12-17T09:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
