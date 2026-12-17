@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-17T20:19:18Z",
+  "fetched_at": "2026-12-17T21:19:27Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft explains what caused weekend Azure outage | Mashable",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTdm9MS1lkSldCZ1pPeHd2dHFOWjlWN2UwbTJCWGR4LUtlZ2JqVHZRZnlxZVlCd0xzbFhj?oc=5",
+      "published": "2026-12-17T21:03:33Z"
+    },
     {
       "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
       "source": "Social News XYZ",
@@ -86,16 +92,10 @@
       "source": "RTV English",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGZvRFlWZFR6d0s3X0QzcG9vcTA0dDlpaEltSEZDTjduQTN1WUFZQnM5bTdTazVwU0RxZlZVdV85Y19CTEFpX00wYld0ZkF4NW1SUGZ2VFdGeXVmZWRyTklWYVpXUmozU3BiYVhEdktxSmI1Tlg5WDFyaEo3Y1RrcmE0Rms5eVZp?oc=5",
       "published": "2026-12-17T13:37:27Z"
-    },
-    {
-      "title": "Microsoft Ties Azure Storage Outage to Its Own Security Scan",
-      "source": "UC Today",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14dFpvY1pkT0E2NnJyeXc4VlNGZThqQ0EyTVg1VjJ0cWlmVHR2QTI0cWI4d1IzYVlua1RyYS1oRzNYX09RVkcyNU84ZzFLSGJ4YjNhZjVZSGh5RWRvSjY0dTZwMlNtVmFGYlpBSERRcC01ZU0?oc=5",
-      "published": "2026-12-17T13:31:54Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T20:19:19Z",
+    "fetched_at": "2026-12-17T21:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
