@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T22:19:48Z",
+  "fetched_at": "2026-12-17T22:58:36Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "Howl.Link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTdm9MS1lkSldCZ1pPeHd2dHFOWjlWN2UwbTJCWGR4LUtlZ2JqVHZRZnlxZVlCd0xzbFhj?oc=5",
       "published": "2026-12-17T21:03:33Z"
+    },
+    {
+      "title": "IndiGo cancels over 280 flights after Microsoft Azure outage disrupts operations",
+      "source": "Mid-Day",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHdzYkVCVjY3cjVrWFZTZFNXelE5NlJLa1o1QkxRaWFkNGtTTEVuUVNSM3A0bnc0eUhTTjJlNkI4dzVBREd4OC1SV2xNcXdCald1aE1aWG5YaktLU1RORkNqdFVNSHphUVRXd1JEQ1ZlLVFVN3hzVS16UG4tZkZCQm5YM0dzMzVqbF9YZHFPYzBSLUZsUG9pdWluUzBRYkw3Mmh1THVRc2tpaVZOS2cwREFqOF9ZRXFpeUNPOFAxRXZnQ3UzVG83ZUh0bkJ6TUNtT1lyaGFB?oc=5",
+      "published": "2026-12-17T20:54:52Z"
     },
     {
       "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
@@ -86,16 +92,10 @@
       "source": "Free Press Journal",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVGRZSGpERWZiMWpZNGpfUU9TYmoxYTAweVlZRFdkb0F5eFlwLTQzcFhtZ3lPNEg3MXFvZUN6cTlHUFhEOHdfNUZvbE1QbnFJR1hKaXN5Sy1QSVE1Zzc4YlowU2QwRmpuOEFUaFdsQzB1bktfdldUOXBSZWdPcHJrTTlVc2JSTllBVXdmaUVuYWg1bi0yV0NkeXFDM1NMTVdVNE54WGpYNUxIc1JMWFEwbEFiVGNJNFdEVW5tNU5mRDVQQWtZczRHWFI2Slp1Z21QMDhZT3NzUmE3QXN5RGZQbWlWUlhlN2U2RDRscnk3MkNndEFrRUw00gH8AUFVX3lxTFBRUkVhWHlEbEVLblk3cFFMd0R4dnVKNzRGRElDTmpDblNXVWxwZUE4aHZkSE13QUVwajRfMnB5dEp5M0ktQmIzNUdNU3JHZFNZSVVtcXh0VDhSdWRGRVFUeTBUZ2VTS0xHc2JUc3hmaDAxajBwVkFYNkV6UHNfWk1yZ2llWDZzY3kzd1FEMkl1YTZ1YVlpNy1tOFQtMFF1NGJza3VXS3FIM3NQNUtKbGV2TEp5T09KdWItNGctSGJ2Vl9NUEpFdENGWTNVdjd4YUlRNlBMM2hTcW1hellVYzNqdjFXdktDOThTSVdWeXZJcDJKaVptT1pNOVBEUg?oc=5",
       "published": "2026-12-17T13:40:10Z"
-    },
-    {
-      "title": "Microsoft 365 Outage Hits Outlook and Teams Sign-ins",
-      "source": "RTV English",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGZvRFlWZFR6d0s3X0QzcG9vcTA0dDlpaEltSEZDTjduQTN1WUFZQnM5bTdTazVwU0RxZlZVdV85Y19CTEFpX00wYld0ZkF4NW1SUGZ2VFdGeXVmZWRyTklWYVpXUmozU3BiYVhEdktxSmI1Tlg5WDFyaEo3Y1RrcmE0Rms5eVZp?oc=5",
-      "published": "2026-12-17T13:37:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T22:19:48Z",
+    "fetched_at": "2026-12-17T22:58:36Z",
     "items": [],
     "debug": {
       "bytes": 498,
