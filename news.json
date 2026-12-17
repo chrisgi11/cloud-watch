@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T19:19:39Z",
+  "fetched_at": "2026-12-17T19:22:18Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -58,12 +58,6 @@
       "published": "2026-12-17T14:59:26Z"
     },
     {
-      "title": "Microsoft 365 Outage: Login Problems Reported In Mumbai, Delhi, Bengaluru And Other Cities",
-      "source": "Lokmat Times",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9XQVRPbDZoWm4yOUtPdWJZOW9mbmtNLV8tV291NnVPRUdmNkRGZW5HTlRBVzZKT3JhXzdmT0JSZmlYRHZBbVBxaFhtUWZvMTFoM1ZWQllkTk5jWmNWamJQcjJqOXVkWWNjYWREN1BsTng3bE1ybzBOZXFPMndGQ3ZuZjhGaG5Lc0dfT21xaVFJUDgxYUlUaGl0VDFvbFQwcEtkSGprc0Z2WnphWTdPU3NZc3c3QVZDeE45N191SWx0WmdXcmZ3UXZ30gHPAUFVX3lxTE1ucm82SEI1OWZMS0NUZ3hpQkRXemYxaGFOdU9XT2tkeFJXb1VpVGRoTlVrTVRHY3drYjU5V01hNENDQW1zbTRwNWVvTmROTjFaYllYc28wdjMwbDNNcjR5MVZaSlpvYUF1ZnFmLVM2UjJyM1FoeFVqeXNjR001aVQ4S2FEcGtnNk1QLTlZQ1BnQWpPTzJXR2NXU0IwODVqalNNTEFuREV1WldiblN3amRJUWlkTDJaa3gyMlFVU2FGaUItS1U2emU4MkNzY2czZw?oc=5",
-      "published": "2026-12-17T14:31:47Z"
-    },
-    {
       "title": "Another Microsoft outage this week: Tech giant probes Microsoft 365 disruption, shares reference MO1596765",
       "source": "India.com",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXpMdFlBZlNJR0xQbnZFd3RSaXhRRWJuZ2xrY3ZmZEE0OWdqeWkxa1JBQThDeDZnR0dWY2lpUnk0SkxlXzhHN1B0UGgxa01QR0NjeFozOF90Xy1tMkxMWUdwTWhjUDVBbkptSUZEbEh0ajBoNG4yWTFVcFpNZ3lBV2ZuYXFxdnNLWGJZUko0elhQbkZNMnJOOC1zZ2ZRTE9IWWQzZkxTRHAxcjVOVUN6NW03bGh0ZkdNOFRmTGZRR0lVSGd3UlczNzQ2TWlhR05MZ042NUxQZVVBRHdZX09F0gHkAUFVX3lxTE5VT2FiN3Z1c1VjSFFWdVdSbWR3M0Fhbkl1VU5pdFZQbGg5R2NPYmFhTDlBUTdVc3c1MDJpY1d2TmRDTmtodDVDTWNHcFFxbmZNRk94SXoxT2VyOExheHJTYlgxN0UzRlBuVlhlU2diakhNR3ZMeld6YjIzaU4zSzJoUFdFVm5KdlljZlN3SkE2XzdFbzVSdnlFSWxDQTFkMnRiZkVzT2hDazFXMG05ZHF5NW1uWnFJNHg5d01aZ3NaMVczTThlTTRHSUlhajNOZnlFSUxwclJXR3BjbzFGTXFDbFRFdw?oc=5",
@@ -92,10 +86,16 @@
       "source": "UC Today",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14dFpvY1pkT0E2NnJyeXc4VlNGZThqQ0EyTVg1VjJ0cWlmVHR2QTI0cWI4d1IzYVlua1RyYS1oRzNYX09RVkcyNU84ZzFLSGJ4YjNhZjVZSGh5RWRvSjY0dTZwMlNtVmFGYlpBSERRcC01ZU0?oc=5",
       "published": "2026-12-17T13:31:54Z"
+    },
+    {
+      "title": "Microsoft 365 hit by third outage in a week, Teams and OneDrive users affected",
+      "source": "The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPclJrQ2ZTdE1FeTl0OGtnRTd4VXBBR0Z0cVhyZ3B6THJRX2FwNHg1WElQT2FPTExlNE5Sall2bUh2QW9HUGhNNGtWOG5lMFhjMEdCZmNnMFBfS3JmUjRHc1daQjFYblB1LVJhRUNOR3ozN1VMU29aMktaSzZmbW0yaVNsNzBucEh6Z0RqYXRNWUV2OVlrQlRjUlVMYWcxUllDX3AwODV3clF6ZTBJN1BBLTRXVmdtemdaVEdMb3M0clg0aWFxSERrY095QdIB0AFBVV95cUxPalNEZzUwNE8yVG5NMDcwa0RmdXNxbTVZWWUwYldYd2Y3ZDhTY25vSHlxSXdIR3BCVThaUzNmbTFQUVdMWndiYTJ2QnNlWHJhd0t1OE5pc1g4cXNLTmtjMXdfaFFGMTZmYVByMWhZSmQ2ZWZEcTlLMG5SN2lCSnBQWG9kT1ltVERfZi1HZmxia0Foak1vbG5fektiUzZHcHhWWlVwRXl6WVFVa1BFQXF2a1pybkd0RnA2U25pX0FfOXZ1aWdGOHpsS2pTYm9pRlcw?oc=5",
+      "published": "2026-12-17T13:26:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T19:19:39Z",
+    "fetched_at": "2026-12-17T19:22:18Z",
     "items": [],
     "debug": {
       "bytes": 498,
