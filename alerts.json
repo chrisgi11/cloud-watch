@@ -141,5 +141,16 @@
   "incident": "Some users may be unable to access the Microsoft 365 admin center or SharePoint Online",
   "url": "https://statusgator.com/services/microsoft-teams",
   "sent": true
+ },
+ {
+  "t": "2026-12-17T08:51:47+00:00",
+  "id": "teams",
+  "name": "Microsoft Teams",
+  "from": "up",
+  "to": "warn",
+  "text": "Minor Microsoft Teams outage",
+  "incident": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
+  "url": "https://statusgator.com/services/microsoft-teams",
+  "sent": true
  }
 ]
