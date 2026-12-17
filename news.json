@@ -1,8 +1,50 @@
 {
-  "fetched_at": "2026-12-17T13:19:24Z",
+  "fetched_at": "2026-12-17T14:19:39Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Another Microsoft outage this week: Tech giant probes Microsoft 365 disruption, shares reference MO1596765",
+      "source": "India.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXpMdFlBZlNJR0xQbnZFd3RSaXhRRWJuZ2xrY3ZmZEE0OWdqeWkxa1JBQThDeDZnR0dWY2lpUnk0SkxlXzhHN1B0UGgxa01QR0NjeFozOF90Xy1tMkxMWUdwTWhjUDVBbkptSUZEbEh0ajBoNG4yWTFVcFpNZ3lBV2ZuYXFxdnNLWGJZUko0elhQbkZNMnJOOC1zZ2ZRTE9IWWQzZkxTRHAxcjVOVUN6NW03bGh0ZkdNOFRmTGZRR0lVSGd3UlczNzQ2TWlhR05MZ042NUxQZVVBRHdZX09F0gHkAUFVX3lxTE5VT2FiN3Z1c1VjSFFWdVdSbWR3M0Fhbkl1VU5pdFZQbGg5R2NPYmFhTDlBUTdVc3c1MDJpY1d2TmRDTmtodDVDTWNHcFFxbmZNRk94SXoxT2VyOExheHJTYlgxN0UzRlBuVlhlU2diakhNR3ZMeld6YjIzaU4zSzJoUFdFVm5KdlljZlN3SkE2XzdFbzVSdnlFSWxDQTFkMnRiZkVzT2hDazFXMG05ZHF5NW1uWnFJNHg5d01aZ3NaMVczTThlTTRHSUlhajNOZnlFSUxwclJXR3BjbzFGTXFDbFRFdw?oc=5",
+      "published": "2026-12-17T13:58:14Z"
+    },
+    {
+      "title": "Microsoft 365 Services Fully Restored After Hours-Long Sign-In Outage, Says Company",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWgxZHRaU3VQWU45YmZTMlNCMElyQ0UxVHJWRFZtSHUyODV2ZkJ1aTVtaEF6aG52bU9fWmUyRmt6ZDR6dkthTk1TYTVudkhfNzN4ekdCX1kxWmMzcF9JTEZDWWY0UHRnMk1ZQkp3XzFKWkdsRW51YjlXbU1tQUpqUnZIV2JLVG1hZVdUcWpiczV5OUlMWFhjOFphTXQ3SGFLWERrOUZkUThONW5IWlJPekNyOHJCelltZXZjTzlrWGVFdHo3em1xSA?oc=5",
+      "published": "2026-12-17T13:45:46Z"
+    },
+    {
+      "title": "Microsoft 365 Outage Disrupts Access To Multiple Applications Days After Major Azure Storage Failure Affected",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVGRZSGpERWZiMWpZNGpfUU9TYmoxYTAweVlZRFdkb0F5eFlwLTQzcFhtZ3lPNEg3MXFvZUN6cTlHUFhEOHdfNUZvbE1QbnFJR1hKaXN5Sy1QSVE1Zzc4YlowU2QwRmpuOEFUaFdsQzB1bktfdldUOXBSZWdPcHJrTTlVc2JSTllBVXdmaUVuYWg1bi0yV0NkeXFDM1NMTVdVNE54WGpYNUxIc1JMWFEwbEFiVGNJNFdEVW5tNU5mRDVQQWtZczRHWFI2Slp1Z21QMDhZT3NzUmE3QXN5RGZQbWlWUlhlN2U2RDRscnk3MkNndEFrRUw00gH8AUFVX3lxTFBRUkVhWHlEbEVLblk3cFFMd0R4dnVKNzRGRElDTmpDblNXVWxwZUE4aHZkSE13QUVwajRfMnB5dEp5M0ktQmIzNUdNU3JHZFNZSVVtcXh0VDhSdWRGRVFUeTBUZ2VTS0xHc2JUc3hmaDAxajBwVkFYNkV6UHNfWk1yZ2llWDZzY3kzd1FEMkl1YTZ1YVlpNy1tOFQtMFF1NGJza3VXS3FIM3NQNUtKbGV2TEp5T09KdWItNGctSGJ2Vl9NUEpFdENGWTNVdjd4YUlRNlBMM2hTcW1hellVYzNqdjFXdktDOThTSVdWeXZJcDJKaVptT1pNOVBEUg?oc=5",
+      "published": "2026-12-17T13:40:10Z"
+    },
+    {
+      "title": "Microsoft 365 Outage Hits Outlook and Teams Sign-ins",
+      "source": "RTV English",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGZvRFlWZFR6d0s3X0QzcG9vcTA0dDlpaEltSEZDTjduQTN1WUFZQnM5bTdTazVwU0RxZlZVdV85Y19CTEFpX00wYld0ZkF4NW1SUGZ2VFdGeXVmZWRyTklWYVpXUmozU3BiYVhEdktxSmI1Tlg5WDFyaEo3Y1RrcmE0Rms5eVZp?oc=5",
+      "published": "2026-12-17T13:37:27Z"
+    },
+    {
+      "title": "Microsoft Ties Azure Storage Outage to Its Own Security Scan",
+      "source": "UC Today",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14dFpvY1pkT0E2NnJyeXc4VlNGZThqQ0EyTVg1VjJ0cWlmVHR2QTI0cWI4d1IzYVlua1RyYS1oRzNYX09RVkcyNU84ZzFLSGJ4YjNhZjVZSGh5RWRvSjY0dTZwMlNtVmFGYlpBSERRcC01ZU0?oc=5",
+      "published": "2026-12-17T13:31:54Z"
+    },
+    {
+      "title": "Microsoft 365 hit by third outage in a week, Teams and OneDrive users affected",
+      "source": "The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPclJrQ2ZTdE1FeTl0OGtnRTd4VXBBR0Z0cVhyZ3B6THJRX2FwNHg1WElQT2FPTExlNE5Sall2bUh2QW9HUGhNNGtWOG5lMFhjMEdCZmNnMFBfS3JmUjRHc1daQjFYblB1LVJhRUNOR3ozN1VMU29aMktaSzZmbW0yaVNsNzBucEh6Z0RqYXRNWUV2OVlrQlRjUlVMYWcxUllDX3AwODV3clF6ZTBJN1BBLTRXVmdtemdaVEdMb3M0clg0aWFxSERrY095QdIB0AFBVV95cUxPalNEZzUwNE8yVG5NMDcwa0RmdXNxbTVZWWUwYldYd2Y3ZDhTY25vSHlxSXdIR3BCVThaUzNmbTFQUVdMWndiYTJ2QnNlWHJhd0t1OE5pc1g4cXNLTmtjMXdfaFFGMTZmYVByMWhZSmQ2ZWZEcTlLMG5SN2lCSnBQWG9kT1ltVERfZi1HZmxia0Foak1vbG5fektiUzZHcHhWWlVwRXl6WVFVa1BFQXF2a1pybkd0RnA2U25pX0FfOXZ1aWdGOHpsS2pTYm9pRlcw?oc=5",
+      "published": "2026-12-17T13:26:00Z"
+    },
+    {
+      "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
+      "source": "MorungExpress",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc01CNWh2S1FPazJ0dG9MclFoZEd6YVVqUVAzZnNCSy1sSjJDd1NrQmdEQ1VrdldEeTVaeFE3SVZsUXpyV2gyN0ZfUldDVnBUc21odjIyOWExbHNkNDJRMjBSaEFQNkhlRDd5UHBGSGtNYXJ5bjU5dE14NVhDQ20zcXFfWHdyQzZ6STFSOVZNX09DTHdrVWZlWEpzMzQ?oc=5",
+      "published": "2026-12-17T13:18:56Z"
+    },
     {
       "title": "Microsoft 365 Outage Hits Users Globally With Login Loops and HTTP 503 Errors Again This Week",
       "source": "Jagran Josh",
@@ -10,10 +52,10 @@
       "published": "2026-12-17T13:03:15Z"
     },
     {
-      "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
-      "source": "Social News XYZ",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGhOeDVzejF1SkxTeHZvUS1qRlR2eUZkWGtMRjItR1J0R21nYkc3cHhsWTB5dVpFaXQ0S2FRVk5RcnVCYXN2bVRXZTJrdm44YkZ4Q3Juc1dDN2lRVndEc3NHUVlWSGl2ZFhTU1VuQnliN1p4RG9zc3pGbEN1ckUxNVBPUG1CS0tfQ09ZbkFVZmVJQXV5dDRZTmNQcFlBRkJtRzVvUk1jSTbSAagBQVVfeXFMUHhoTng1c3oxdUpMU3h2b1EtakZUdnlGZFhrTEYyLUdSdEdtZ2JHN3B4bFkweXVaRWl0NEthUVZOUXJ1QmFzdm1UV2Uya3ZuOGJGeENybnNXQzdpUVZ3RHNzR1FZVkhpdmRYU1NVbkJ5YjdaeERvc3N6RmxDdXJFMTVQT1BtQktLX0NPWW5BVWZlSUF1eXQ0WU5jUHBZQUZCbUc1b1JNY0k2?oc=5",
-      "published": "2026-12-17T13:03:02Z"
+      "title": "IndiGo and Microsoft's Disruption Exposes Risks of Cloud Dependence",
+      "source": "Frontline Magazine",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlI3MXRQTWRaTDlXUm1LSkk4UElSQTl1TzVZQmctNWhtdmxub2Y0djF0RW9MYWduQ2RBQjBEYkhlSUNzM3ZCNlAyTTJudnZ5VEpMT213cEljRjViVElRTDFPeHYzRnpZelhSblJfTC16aDVpV2JQUG9DeWFyTXBoRzZENmp1aEgxRUZhLXIwcFFpU0NEcnNnSGxJLTNjbkZM0gGnAUFVX3lxTE0wWXJ4ZC13Q0dyVTZfNlBXRHpsa2Y2WDFhY3dfZ2NMNjluTGtSU3NmUU1zbENVaThpaHFmaFVTaUNqd3RQM2JJTG0zRVRlUXZ4X0lGRlRId3BKLTdRbWtnMUFGaGRBVWR5V1dmZWxTSkdDX2lwSDlUU2lfSGozX3VjQ01CMlBkX3d6OGZ0bXoySnc1UUtjTGhueGNUSGZIeE9VeTBfeGlv?oc=5",
+      "published": "2026-12-17T13:02:54Z"
     },
     {
       "title": "Microsoft 365 Outage Eases, but Full Service Recovery Remains Unconfirmed",
@@ -22,9 +64,15 @@
       "published": "2026-12-17T13:00:37Z"
     },
     {
-      "title": "Microsoft 365 outage causes sign-in issues, triggering repeated login prompts and 503 errors across multiple apps",
+      "title": "Microsoft 365 hit by fresh outage, second disruption in three days",
+      "source": "National Herald",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2VpS2htSDllb0YtMnRzdkVwZHFtWWxfbmZRZUY0NkE3WWVibWk1Y19DTHNuTXUzMFZXMnROODAyX3JuZmRsbzJuTkloT1g5dllZekgtRWt5a0FDT3RPMFBoU0g2ZmdnVHpvdXMyTDlPUUNIMWxBa1lJQlpGX0hnR0hWMlhuSU5JUDRabElac29oZkhMRVRQV29RelFvWHFLTGfSAa8BQVVfeXFMTkNYZDJlZnJFb0JrbFFSSUpHajNZQTg4VWZtZWliSWdGcjZfVzFVWXpIeUR2QVBxZ1h1Q3AxcGNJNUhfZlo0WmtSdEJpU2hVUkFTYlJLUmxxQXQ0VXNLazFOUzhGVld5YnBLcFRNcUpmdk0taTNaeGJrX1VNc3A4eDJUelBBeVpid1dUUkhuYXRnZVB2Nlc5TzZJQm9NSUwxZGFoVzR1ZUlJQ1ZncXNodw?oc=5",
+      "published": "2026-12-17T12:57:59Z"
+    },
+    {
+      "title": "Today's Microsoft 365 outage causes sign-in issues, triggering repeated login prompts and 503 errors across multiple apps",
       "source": "Windows Report",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTVBRDlMTUF2ck5mcXVhMkdxWkVHRFh1SWRDNGYxY2dWbURxQm1LQ0FhbWFWdFliby01bW9YME9DamVzWExoWHFFN2p2U0dha09odmhQSFdFZm1HWEx6M21HUlZ3UUpCTnlOV0ltUjhid0xnNXphQU9WQ1lhM0lsd0FZN3I3eE12Q29oYnB5VklDS05mMTltaHppREZ4UnBwYzN3RkVVWVNva2dpQWN3TDEtU3RBT1d2MHBnT2FybS1VNDIwcjAxbW9yc1V5UnEweXNIYXNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU09ITHNoeVhNVzZPUGV5eW53aTlIT1FNTTREWmtpVlExUVduQTFobDB0RlZ1SVFTRHpLOHdndHhsb2w3MDlHdzRKOENTV2JYOFZ5TWd5Smx5d3Y4cERkS2t3M1pyeFBCOURCX3dxLWdZN0t6U2ltNzBTQko2REx0bEZuVTA2NFJVUzBkXzhmNzh0aDlzU0M2LVNUSGt5VGFlQUZiUVRFekJUOU5Wazg0UlZlV0toU3NhMkR4cUxuUGt6THNiajRFdzUwVnlleU9mX0JURkNZLXFfQkozcXc?oc=5",
       "published": "2026-12-17T12:41:14Z"
     },
     {
@@ -34,68 +82,20 @@
       "published": "2026-12-17T12:36:30Z"
     },
     {
+      "title": "Microsoft 365 outage leaves users struggling to sign in",
+      "source": "Kursiv Media \u0423\u0437\u0431\u0435\u043a\u0438\u0441\u0442\u0430\u043d",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OSUVSYm1kV1lqeUk1cHZYTjJmbE85M0JmVHBZZWNwNkhXVG51U3ZpZmQ1bGswdHJhYUJYalBuSkwwQ0pmazNhcDBBNzVkN0VOZ0FYcThlQWlKWWlESk1ma0JyemJQdTgtc3dmcHVXVy1pWEplcWZXVHlROHU?oc=5",
+      "published": "2026-12-17T12:29:29Z"
+    },
+    {
       "title": "Microsoft 365 Outage: Users Face Login Issues and HTTP 503 Errors",
       "source": "Dainik Jagran MP CG",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnNTZkU0dmtOanoyT1c2QU0yMWZsUFllVVdmRS10TnFQbGY1VEpkbEFKMkhyTUFtR1lHanRCRU51ZDVNWWhWZzZyR1ZXMjNWNm51YUZmRFJudmNhRlQ1enhWR1BuY3F0RUFNclhNd1ppcDBzWmxxRmhpQzJXWXhrQVFzWjdvRmh0ZlpKTnN6UzR3M0FhYVYxSzlhOUduYzlPdmZ1ZGs4bEF2YXVJSlBJRDJBT3RhZEhpS0FUTA?oc=5",
       "published": "2026-12-17T12:23:39Z"
-    },
-    {
-      "title": "Microsoft 365 Outage: Outlook and Teams users face sign-in problems",
-      "source": "The Hans India",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1pOVmpNN0JMN3F0SkZhTDNybGF5S2lDazJxZkwwY3lxVXZXX1dvYnlpR3ljTXpBZEF6b2hyTWtyWXFqLVQ0NU1OdWtHekVVWTRXVXZsdXBSSzlJWFN0UVA2NTlXYTZFVXJaaUl1QkJXRDJVd1BVYm9JZHJ6YU5EamtDdnpzUDN3U0tsT3liNFR3czNpNk5kX2NuSk9feXpWdnlJMDZqdE9SM1ZK0gGyAUFVX3lxTE9QbGMxYTRMLWoyc1c5SGZ1UFFpaUZqUjF6eHZUXzVZSHRGVEpjSWkzYzl4UldtVU82RzlaaHkwWnpuMHU3M1lXRXRpSFhKbU9CTWNCS1g0X1VPUlgxdGw3ZkxXMGdhYlU3N0trbFBIa24xY1ZXY3RaYlBhRlNBSWVDQWxSbHhRQ1R6OEo0OGstaHBGWDFNSXpmeGFjTHYxd2twQ3Bhelc3cURZNzJKQUE2UkE?oc=5",
-      "published": "2026-12-17T12:19:54Z"
-    },
-    {
-      "title": "Microsoft 365 outage: Login issues ease as recovery continues",
-      "source": "DQ",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYmNzU0xPWkI0eXRrLUtFNS1LQS1JS3NXOWNCRnlrVG1acy12YW96Y1dEUC14YnBlZmd3Z0pNUlRKcG1OZVBpR0pQR3owemlxQWtXMFYyWGI4RWdoWG1wQTJzcV9xd2xhVDh2RXdMLTJDdmtYNGtVMXFqTloxWnFzYlR5TWMyQ0Y1NTdtcmNZRFRTNGxNY3RYejM5eUQ5NjjSAZ8BQVVfeXFMTmJjc1NMT1pCNHl0ay1LRTUtS0EtSUtzVzljQkZ5a1RtWnMtdmFvemNXRFAteGJwZWZnd2dKTVJUSnBtTmVQaUdKUEd6MHppcUFrVzBWMlhiOEVnaFhtcEEyc3FfcXdsYVQ4dkV3TC0yQ3ZrWDRrVTFxak5aMVpxc2JUeU1jMkNGNTU3bXJjWURUUzRsTWN0WHozOXlEOTY4?oc=5",
-      "published": "2026-12-17T12:19:03Z"
-    },
-    {
-      "title": "Microsoft 365 outage: Global login errors hit users; service restoration underway",
-      "source": "Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2ZOV25XcHJESWQwc3NxVWFvSmoydlB6emhZZnh2cDhPS21nLVA3ZGVfc2pOTnZtTnlDZmd4NXhQOEt2SjRvanpNSTNJYzFFTkQxRlI4Y0pYb3RVdVJ5YlJXdW1xdklBTy1TLUtEY25QWWhSeHRCRS1rNjRVR0s0SmJZLUdUWm0xWlFZTnI0bFoySjktcTNRRldxVjctdjRoLW1CdW1XZllJdlNFUUxMMk0tUlJCZXNRcW83UnRGQ1VzYWRqclE?oc=5",
-      "published": "2026-12-17T12:18:03Z"
-    },
-    {
-      "title": "Microsoft 365 outage eases after login errors",
-      "source": "Cybernews",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMSkRQbnpIQk1VTUt6NW9NUXBqTmFhclNaRml0RG5CU0dpWHNVZUk5dnRNOEdFN1RqcjBQOWZWdTQ4U1lGR3BCNl9YNnFQUWdCYzdSLUxkODF3SzFlMzNkYWVaU19RMWVL?oc=5",
-      "published": "2026-12-17T12:11:15Z"
-    },
-    {
-      "title": "Microsoft 365 Hit by Another Outage as Login Attempts Fail",
-      "source": "ProPakistani",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2ExbGgwRGJaUXVMN1BDNFpfcDRvOExaVTNtU3phY21pSHc3QnVKcjRvQ3hKNWlUOUcwRG50MFhBemtmMndfdmZMOGVnYW9PZUtzbGZjR2JXV2c1TEZQLXNkU19HVUZKdDZNb1lDOElueFBKTm5NRmJXbFNoX3djaFM2ZVB4NkFDT3BBRmlLYjR0N0Y2azR5cnVR0gGfAUFVX3lxTE5XeVkzTFlxMUs0UEZKS0otdEJJYlhzTTlCeHlPWGlPUWd3OTZ4M0I4OThzTGxOSDlwdWZ4NVRuejNKVUdfdVg2T010blhjOXZ1S2xsU1BwTFN3Z0pXb1ZPTGZ3b3lqZ1V1c1QweERlalg1Q1hzUXV3cWJReGRGcXJQUHd6LXRWcExTZFBoMkZuTVVDMDFRYzJIejQwWFNudw?oc=5",
-      "published": "2026-12-17T12:07:40Z"
-    },
-    {
-      "title": "Microsoft 365 outage: Users report login errors, HTTP 503 issues",
-      "source": "The Federal",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWW5iUmRrN05IUUFSc2gyWjlxRmdxTUp1ejdYRjN4M2FydGszTTBpUWNEUUdoMGtwZG1NZlVCSWFBc3oyYjV4M0dIR1RmS29ENUh6dkV1LTR1cndZSlNlZVNndXJWd0laOEIxMDZVT3hjOWFVNDBtOHE2SUQ5MmRTQTNCZ3dweWppdHRqQlppckpiOW41RHY3QjBCcmw2RFJfLVl2NnRvV0lYdDJpRVlJ?oc=5",
-      "published": "2026-12-17T11:48:33Z"
-    },
-    {
-      "title": "Breaking...Microsoft 365 Suffers Fourth Outage",
-      "source": "Erithazhal News",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vbS12am5HRTRpNVZ0U2tJSzYwOHFzZWpKUHVwSlZNaG5Lb1A5YThDRnFVRXhIVUR0SXRNU1RGYmFLdWN1a3A1SHYybnZfWWRqdUgw?oc=5",
-      "published": "2026-12-17T11:41:06Z"
-    },
-    {
-      "title": "Microsoft 365 Outage: Company Confirms Login Issues, HTTP 503 Errors And AI-Powered Cyberattacks",
-      "source": "TimelineDaily",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQTh4bUdKcWtJQmI3S1EyQ3Z4aVhiTXhacGhLeUZDMTlJT2QzV3pDWlZ2bS15am1TQ2VDcGRZTU9Ca1NBRS1rZmQzajVGbFpZUUdsTnVZMEJmYmJ2ZjlPaVJvS18tZkxxb256MmFFV0tXbEVZMzZhY2daYjNvX1k0Ym9acjlieUYwMnRFMlM2S1ZMbldnc01pbUFmZmsyOUo1bWZPUU95dmFHNWdXQnIyS2MtQXZxempJOVFNcFNZSzdRMTdJRkIzc0xtYw?oc=5",
-      "published": "2026-12-17T11:35:57Z"
-    },
-    {
-      "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
-      "source": "News18",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGdCUkd2V25KdDBKY2M4UklETTJZV3lZT2s1R3NHR3o3QTNmaXNPNUlkNm9BV0JaQ1lfUHdyR2c1RnpUX1hEUktWd3NpSkl3cTMxY3hsZnNZQllJZXZRSnpudHplS3RHTzJiU05jVDBTMmxubjA4T0puOFZyQllHQWdVY2Jfd2p5ajJRRHViUHFRdEpJWFVFQXNxSnUyTm1Ed1JBX25lTlBJcUI5d2NvYWRGMUhPdXpjb3BF0gHAAUFVX3lxTE1IazFGWkZDRlNJa2EyQzVYSkJabTZzV1Z0LXNsZV96ZFRTQWZpSlQ2X0NGS1JCRmY5OXg4MWRIMDZYODBKeGZQQmxMYWhHdEZnbk9WOG9mLWtCNzNabU52ZGpRb3gycHVwOWYyVlM5a0RsOTFLemU2TFhSYU5HSUxFdTN6Mkd1Qm9DZWU4YXgwTnJ2QUdUaUQwUWVBa0FELVF6Y3RiZEhkWU5SNi1SdVpkREZjNGY4WlV4ZXNka1RkaA?oc=5",
-      "published": "2026-12-17T11:34:24Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T13:19:24Z",
+    "fetched_at": "2026-12-17T14:19:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
