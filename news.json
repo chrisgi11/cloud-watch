@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-17T14:19:39Z",
+  "fetched_at": "2026-12-17T14:39:47Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
+      "source": "IBTimes India",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZk9ob0theUNaQk0wcGVoN3J3YVBWTjFET3BiQ19DcjFMQVV0OERRN0FwLUdhVzhwWmdqRU1Zd1NQVUkzX2c0bWVPUmF2aVpTckdrVHFJSF9Mc1Q3VFpWMTVkblFseEt1cW51TWd1WF94em5rbjBiaExlamg2ZlU0a2I2azNoMXJXQTFRekhGc2ttaVdiUEFxSFZwSm50eS12?oc=5",
+      "published": "2026-12-17T14:26:14Z"
+    },
     {
       "title": "Another Microsoft outage this week: Tech giant probes Microsoft 365 disruption, shares reference MO1596765",
       "source": "India.com",
@@ -40,10 +46,10 @@
       "published": "2026-12-17T13:26:00Z"
     },
     {
-      "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
-      "source": "MorungExpress",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc01CNWh2S1FPazJ0dG9MclFoZEd6YVVqUVAzZnNCSy1sSjJDd1NrQmdEQ1VrdldEeTVaeFE3SVZsUXpyV2gyN0ZfUldDVnBUc21odjIyOWExbHNkNDJRMjBSaEFQNkhlRDd5UHBGSGtNYXJ5bjU5dE14NVhDQ20zcXFfWHdyQzZ6STFSOVZNX09DTHdrVWZlWEpzMzQ?oc=5",
-      "published": "2026-12-17T13:18:56Z"
+      "title": "Microsoft 365 Outage Disrupts Teams, Outlook&OneDrive Access",
+      "source": "NewsBricks",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnlxbi1mODNaY1NOYzVQXzUxY2czRW1tTlZ5ckRxOEVQVXdMVGlVRjVRN2VqTUtpUXUyeUl5VWtyQnRxclV4c1JrX21naDI4RnYzWDVlRkRUSThsNVlYbHV6QXkwand4aVphV2p5cXNIdmdMaHRwNUhfanIwY3NSZUk4emhUMEVpakZoTmVMbWNmUQ?oc=5",
+      "published": "2026-12-17T13:25:00Z"
     },
     {
       "title": "Microsoft 365 Outage Hits Users Globally With Login Loops and HTTP 503 Errors Again This Week",
@@ -86,16 +92,10 @@
       "source": "Kursiv Media \u0423\u0437\u0431\u0435\u043a\u0438\u0441\u0442\u0430\u043d",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OSUVSYm1kV1lqeUk1cHZYTjJmbE85M0JmVHBZZWNwNkhXVG51U3ZpZmQ1bGswdHJhYUJYalBuSkwwQ0pmazNhcDBBNzVkN0VOZ0FYcThlQWlKWWlESk1ma0JyemJQdTgtc3dmcHVXVy1pWEplcWZXVHlROHU?oc=5",
       "published": "2026-12-17T12:29:29Z"
-    },
-    {
-      "title": "Microsoft 365 Outage: Users Face Login Issues and HTTP 503 Errors",
-      "source": "Dainik Jagran MP CG",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnNTZkU0dmtOanoyT1c2QU0yMWZsUFllVVdmRS10TnFQbGY1VEpkbEFKMkhyTUFtR1lHanRCRU51ZDVNWWhWZzZyR1ZXMjNWNm51YUZmRFJudmNhRlQ1enhWR1BuY3F0RUFNclhNd1ppcDBzWmxxRmhpQzJXWXhrQVFzWjdvRmh0ZlpKTnN6UzR3M0FhYVYxSzlhOUduYzlPdmZ1ZGs4bEF2YXVJSlBJRDJBT3RhZEhpS0FUTA?oc=5",
-      "published": "2026-12-17T12:23:39Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T14:19:40Z",
+    "fetched_at": "2026-12-17T14:39:47Z",
     "items": [],
     "debug": {
       "bytes": 498,
