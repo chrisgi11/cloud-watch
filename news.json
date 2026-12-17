@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T04:19:17Z",
+  "fetched_at": "2026-12-17T05:19:18Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -18,14 +18,8 @@
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZlFoZTVSbE1FRWlPUm50dHgzZ1RiaXZfYndrSThQb09FRzVQWUk2SFhDOWpsN1pqekJmWk52aUdMSUNPOUhENUJZdmRGMzl4eWlHRjNRQkFWNTJZWVAxcDdfQjgyOWIwVTk3bmJfcjdZT3M?oc=5",
-      "published": "2026-12-16T23:34:09Z"
-    },
-    {
-      "title": "Microsoft update on Outlook outage: 'Gradual recovery to mail flow'",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jLWRxXzh6M2J0akVMMXFLbjgxdXNYS3l2aHZRcHdpVFBqQVcyYlR6eW51UWlPU29OX3hVTEVNdFY3Nmw3S2lXb2h5ajNvZU9NVkVqbnZ0Mm9NMDY1eEsyMWF0c3U?oc=5",
-      "published": "2026-12-16T23:20:43Z"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nZGtXWXVXM0ItWlRwM0JJZmJnMW4tVjVnNXRwdnVfMV9VVmNIWnVaR0JZZjBsbmR4OUpRQzdBOXBfTUJVOWtZdGUtLTNHZ3NXMzRqNmNtcDJYbjc2aDNUMF84OG85YWttX1E2ZmphaDJ4QQ?oc=5",
+      "published": "2026-12-16T18:33:35Z"
     },
     {
       "title": "Microsoft Azure outage highlights India\u2019s cloud risks",
@@ -46,22 +40,16 @@
       "published": "2026-12-16T15:12:35Z"
     },
     {
-      "title": "Power outage hits Google Cloud, disrupts UK bankings",
-      "source": "New Age BD",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcnB1MWk4QkV5c0pyQVlFSnV5bEd5QjRtWEJFdFJGOXZwR0I3Q1EyRTNZbG5UYXk4d19mX0JwRU1UYlQ5UkJLNWlkb3FCSGVFY05xWFVmZTdpUmNON3FKUnN3NUExTUZaOE9sNEl4ZUlSMnhmY2RIakZnalRRNlIyTw?oc=5",
-      "published": "2026-12-16T15:01:44Z"
+      "title": "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVkczSWdMZ0hPZzV0Qmh5MHNobktrU0JPQU45TElmVllrY2Y4d0Q3aFh5dFd6ajVwdlJLOHE5WHk5VmU0SkNfVkoxRzc1R2p6VWphV0hVdXdHMWpyNUZaTHJJaVNsazdSUkZiR2o3N0VrVFdWQVYzRmVtRERrWWZFbjBoTnBDQkswRDBYOEg1QVZMUDFPWmpEVUk2U3lOODRIQ1FaTlpCaWVhcWdDeHc?oc=5",
+      "published": "2026-12-16T14:25:56Z"
     },
     {
       "title": "Airfares jumped 400% to 600% after IndiGo cancelled 287 flights amid Microsoft Azure outage, alleges Mumb",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUVg3R2xtZWEwVUFvZ3NvWXhWbVgwT29Ga2FsUTdWWkZxZFFlZkp0U25Qdk1LcU1pbERwTWZMeFBKai1WSFQ1SmFUUWZ5WXVDWmxNOUE3R0Nad1dETlc1VHN2S3MxU2QtWDJkRG5xUXU5Uk5DSnNTVkFEeGVaaXF1dC1WOGZfZUdPNXVRMmNhU1NhVlR2eTVYYWF4am5iRHpTVktPcUxINWpQS2tIMHI3RWRHTEx5amJWRFdWRUtSRnUtR3RXZmgzTDVEZ3o0QnFpV0VRM0dnYzZhYzJpNnIwYXV5aHJ1V0ZoU2lGUjBPNUF1c21pN0M5dVhITnJoZlNncjVSaW5iR00zMU9FRnBYYXBnM2FCUEdEU2Y2VE1yUDhvLVMycGkxVnVyNlZFUWxTcThjaUI2c1pxd2VKOE9pMFFVYmlTSHRYNFlSVjdtQ2RfOFVqZ1ZSVXlLLUZuRXJyc1p4aVhYZXQ3LTdYUjVfTVh4UlF0S1IyejhxWDdMV1jSAYYDQVVfeXFMTmhITjVlNWI2ZFh1alJyd3hBVG4xVTZmMzdEQ0JpODR2cDNRZDdOSWZ3LXVxdlJEVTlaWDNSRVQ2dUNlakVGczh5ajN5SWdOWlpFdU5YbVF1SXl5NS00OUoyclpFZFNkTEk1OXlXUXdlQlFPNFJBaWFnOWluU3BJV1hIa2p2endIOG5oT3U5Wl9SVGdraDlzOGxDV3FNeVZuSjJOSkl3ZXJCTFhHdkpQWnBxVmplT0l6a1FkU3JKM3ZkWTlNbEVFejJNUGMySW1WUzVJY3Iwa1BXejN0dDVKcXJwWEw1OVVOOG5oSnh0c0NGaWdDeGdodl9JQU9aR3VYZTJfTl94X3dvWkpDazFTU3lfWTdJcEtESUNQOWN0VWpLSkk2bkpQSFM0VGFfaVR0NEhWeUhxbHdTTGd4di16MV9kX184X2JNWERXX3dMOEdTSXY0VHRKUkRPc2h0OUtrV2tOT0t0S1VRWWZ6WVMzdThiTXR3aWNPUHNfQWE1TTFYYzA0YXRn?oc=5",
       "published": "2026-12-16T13:42:00Z"
-    },
-    {
-      "title": "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZnVCQ1Q1REN0WVAzemt1dXVsZXBUSmRPT3cxNlczaWN3ZEw0bVFBR1ZZVlhTMk1pZ2x5LWVxQ3pqNk5JbXAzQ0s1OXY4OXpIZE10R0NIN0lELU0zM3d5QWlwZGxtNS1KX1JhellXS2pXYXF5eDFRZWlxYWdZemN5RlpMZjhjUGNyR1FuRk5DQnlBTmlZV1hrQ00xUm0?oc=5",
-      "published": "2026-12-16T13:20:52Z"
     },
     {
       "title": "Microsoft Azure outage disrupts IndiGo services; some flights rescheduled or cancelled",
@@ -92,10 +80,22 @@
       "source": "Odisha Bytes",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT3V6U1BKNGF2R1ItVmoyYUdhSF9ld25IS0xzdXpVQkp3M0ROWjRjRGpVQlFxMFVuX3FyZ1FmUnI2bTNsdkFPc2pwelhwQkd1eHAzSi1scExyTnVNUEpyUjVObjFTVENvM25QWXJMNUxDMm5KbDlOUU9QWmpUQVBTM0hka29WNE0zWm1WZDFHeGYxV1BURUVFc2lITdIBoAFBVV95cUxOMmdSeUdtaXhoaGk3UHBIQS1CTjQ0Wlp6UTlyYmJrQzZXRDBaR1BNeWoza3ZMNUJBcXZ1NlhmZU16X3FSMFZLUV9kRk42VVkwVmRMVGktTVZVdWhGTjh3Tjlla2pnWi1xdmI4VDlxOWFiNzNHTG96Q2x3NVRRbWxDWmtlUE9QbmVtNDNGOThDVHdHRlAzVVZHZFRkLU1tU1lk?oc=5",
       "published": "2026-12-16T11:59:59Z"
+    },
+    {
+      "title": "NFL investigates coach headset outage that hit Chiefs and other teams",
+      "source": "\u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02Ykw1cWlLVTdvejZPQU1wMXp4RFU3NEZBRWRBOTZNdkFlWVBKeEM3bWlMenBNemQtWWZtNW1OQkV5ZlNNcGxTQ0pqWUt6eEk?oc=5",
+      "published": "2026-12-16T11:36:00Z"
+    },
+    {
+      "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a league-wide headset outage",
+      "source": "NBC News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEVtY2tCbUZvMlhXVXN0X1FIQUdZVzFJRmlBX3RfVTU5YmFFRDBab3UzU2hmN1NpbUJBaWZRTEZ1TDlxbndWSkZ3RHFrUTdibG84S0tybzNRYXJEVDJ0SHZhY2JfMjVxUHFGYjBkMWtQTVFNUWhkTEYwNlJ1V1ZaV0I4QUlibHFtazhjMDgtbGFOUDcwNDZtNjJn?oc=5",
+      "published": "2026-12-16T11:14:41Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T04:19:17Z",
+    "fetched_at": "2026-12-17T05:19:18Z",
     "items": [],
     "debug": {
       "bytes": 498,
