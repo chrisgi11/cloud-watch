@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-17T14:39:47Z",
+  "fetched_at": "2026-12-17T15:19:25Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft 365 outage fixed; company confirms no impact on Indian users",
+      "source": "FlipItMoney",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkhrMVJ4MVE1ZFNDOE5JVEdrRXpEY2xuMUdSQ0VjUDlKSlpFVGtBVGxHSDR1SlJabGNIclpVb0dKSUdCX05mXzlTbV9ybTVGdGtPTUl3cFJvMWZFdEVheFdzQng5M3h3d1ZvMmh2dGJRRGdrTjNHSnFjRl9KUERGbFB5R3dKM0p3a000ZFRWSHhRRHpNUmRwTHBIdGc?oc=5",
+      "published": "2026-12-17T14:59:26Z"
+    },
     {
       "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
       "source": "IBTimes India",
@@ -82,20 +88,14 @@
       "published": "2026-12-17T12:41:14Z"
     },
     {
-      "title": "Microsoft 365 Sees Another Global Outage, Third Within A Week",
-      "source": "Inc42",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWh1NTFqR0xCcG1qOWlGMDI5VnE3bTNxLTQ5d2cwbEVpTmxwSGNUNmw3SHJUMG5jNlUyUDNiVkg0VXBsRldXZkFVWnY2YzVoTG8wSFNOdVBubEFUeVBUWFFGNGllckJWblJjLWd1UDU2ZVBldXRHQ1BsVEIxY0U0UjRNQUM1MGV6QnlyWg?oc=5",
-      "published": "2026-12-17T12:36:30Z"
-    },
-    {
-      "title": "Microsoft 365 outage leaves users struggling to sign in",
-      "source": "Kursiv Media \u0423\u0437\u0431\u0435\u043a\u0438\u0441\u0442\u0430\u043d",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OSUVSYm1kV1lqeUk1cHZYTjJmbE85M0JmVHBZZWNwNkhXVG51U3ZpZmQ1bGswdHJhYUJYalBuSkwwQ0pmazNhcDBBNzVkN0VOZ0FYcThlQWlKWWlESk1ma0JyemJQdTgtc3dmcHVXVy1pWEplcWZXVHlROHU?oc=5",
-      "published": "2026-12-17T12:29:29Z"
+      "title": "Another day, another outage: Microsoft 365 users unable to sign in to apps",
+      "source": "ET Enterprise AI",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFFCc25QWjRSWXAtOElQVkJza1JKVE5RNHV2c1EwUENTNkE4WDgzVzFLQ3JrdEZYbDlZT2NqVEhUdk9YaGhja3c4Zlk2OEdJYjB5ZzlkNS1ra3p0d2dHUTRsMDdhM1BraEl1ajFGMEQ1aEtxdVdGYzFLZk1aQnFaYTZFM3c0SU1hc0VYa01nczl1UE9LcF9YMkNQZmZySU8xTEJLaU96cjRybVZ0YU5xekhOQXhRYk9BRHFvR3ZwYk1DM2VsN0tTMnh3YTl2ZDZ4Ty1UTlh3Zy1lNzQzcUtZ0gHkAUFVX3lxTE52ZXpxN0tfcHl1RzNBWEw3N2JqVTZJbTdpd0pxUEplWjJiMlFxdUdaNFdETm9FTUNXanJhNk8ydzRCUkFHV3pkTlJodXJDcHJpeDhYOGdxZndxRk9KbjhUaUdnTVhKbklwYW1rM0dZVm5tMi02MzNlaWF4eVp0a2ViQ1JGY0dleHVRYzBfb1R2Yy1tRXRLTFl2b1c3RHYwblh2TFZ4azFLeWJyQzNhdDJiYzdZTVZzQmpxek1PZFptbXFZTEZSeFl4dERMbTN1OFNUUkVPdHM3VFV0UlFXS0ZHMWtkUA?oc=5",
+      "published": "2026-12-17T12:38:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T14:39:47Z",
+    "fetched_at": "2026-12-17T15:19:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
