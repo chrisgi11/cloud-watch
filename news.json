@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-17T15:19:25Z",
+  "fetched_at": "2026-12-17T16:19:27Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft investigates fresh disruption affecting Microsoft 365 applications",
+      "source": "Telangana Today",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHdfcGtFVlFZUldYOU9MWTdkUjMyX0hqTThFaWdrM3ZxYjI1dlZybkpjaURwZzk3MmJMU1pINFZEQVJVYlFNMFRZbVRXVXloRHpTYXVObkR2RFRHYV9ONnplTVFDeHlnZ1gtUG5fdHl6aVJvYzEzZXZYUzFhRU55dXFPN1AzcWZ2SUpHNDVOVnZ1U1VKS1pMa0NWdDc3RlY2cHFXeXdB?oc=5",
+      "published": "2026-12-17T15:55:59Z"
+    },
+    {
+      "title": "Microsoft dropping Legacy BIOS 2027: Could your Windows 11 PC stop booting as tech giant warns users amid",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOS05uZHJaT1VfMlBuSlllNktIcTJuN25SdXVuS24td2wzdzUycE11X1QwOTQ0eXA2ZFM0TmFySXpBcGlrQlhmLUZ6ZlB0dERGeFZFZ19tR0RTbHdJSjBtVndnc1llUEI1MXFneVJwX1RBZnFNTkpja1R0aDl5d09ON0QyQUx5SlIyd1Vlci1uakhTU2IxdW5NWGRKaEN5Y1VWUHZESWhJMkQxdnhFWkVCdFVhVXBkQ2pDVHRPcE1melVWTXVTeW1YZV9ldzYyRThiOW4zcFpXQ0JWNVllM2tQVUdlNW1sTmZrVVJSazRtYXhIRkFzZUozWjlFWjhuQkEweERpUHFZZmlGMzR4SExHMDc3VmtRUWEtTU4yREJ2YkRzV0ZLYjNBV0k4aHJHdHNnY0N5Y21KNm9XR2tvaEhVNEZDSko5OGliSkFnX2Y1Y1hERmF6bmwwci1fSmhIT2ZtbnfSAecCQVVfeXFMTW9fQTBXZThNQzJYQ1BTTUhISkcxbEpJYi02OWpVYkZfem9vZEhqZEx1VE93eXNBZ3B1MTNUaWo0QkhRQ2pZNWVka1RjSjlfNG43T0ZBeWZmVm1NSVQtNTl1anliOFBvZlNfMF81TFRqNlVGbnR3a3VzRXVFVy10aDhDQnlZUExlUnd3cEpWT0JKTDdNR3daQ2pyN0hxZWVSU1lUd0Zmc2NrMkQtSjVPQkxxNDRac3habEZxS2NGSGI0MnM3bWZSQkZubTczcXFJRk9fV1NCYkgzVi1VSEZac3lGdWVVUi1CM2JySWpsX2I4NFUyaG9CbkRtX2xELTFzMm81eG9ORHdGNDR2Ym54OE5rRFZVazRtbjAxNTRiemVRVW8tOVUweDZIY0tSR2laajhJV2ZFSFk1ai1lLVJWcTRmWG1kS3Bndm5tcXVEX2ViYUo3akM3b01HZWJFTEV3VmhQMEVJZ0k?oc=5",
+      "published": "2026-12-17T15:03:52Z"
+    },
     {
       "title": "Microsoft 365 outage fixed; company confirms no impact on Indian users",
       "source": "FlipItMoney",
@@ -10,10 +22,10 @@
       "published": "2026-12-17T14:59:26Z"
     },
     {
-      "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
-      "source": "IBTimes India",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZk9ob0theUNaQk0wcGVoN3J3YVBWTjFET3BiQ19DcjFMQVV0OERRN0FwLUdhVzhwWmdqRU1Zd1NQVUkzX2c0bWVPUmF2aVpTckdrVHFJSF9Mc1Q3VFpWMTVkblFseEt1cW51TWd1WF94em5rbjBiaExlamg2ZlU0a2I2azNoMXJXQTFRekhGc2ttaVdiUEFxSFZwSm50eS12?oc=5",
-      "published": "2026-12-17T14:26:14Z"
+      "title": "Microsoft 365 Outage: Login Problems Reported In Mumbai, Delhi, Bengaluru And Other Cities",
+      "source": "Lokmat Times",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9XQVRPbDZoWm4yOUtPdWJZOW9mbmtNLV8tV291NnVPRUdmNkRGZW5HTlRBVzZKT3JhXzdmT0JSZmlYRHZBbVBxaFhtUWZvMTFoM1ZWQllkTk5jWmNWamJQcjJqOXVkWWNjYWREN1BsTng3bE1ybzBOZXFPMndGQ3ZuZjhGaG5Lc0dfT21xaVFJUDgxYUlUaGl0VDFvbFQwcEtkSGprc0Z2WnphWTdPU3NZc3c3QVZDeE45N191SWx0WmdXcmZ3UXZ30gHPAUFVX3lxTE1ucm82SEI1OWZMS0NUZ3hpQkRXemYxaGFOdU9XT2tkeFJXb1VpVGRoTlVrTVRHY3drYjU5V01hNENDQW1zbTRwNWVvTmROTjFaYllYc28wdjMwbDNNcjR5MVZaSlpvYUF1ZnFmLVM2UjJyM1FoeFVqeXNjR001aVQ4S2FEcGtnNk1QLTlZQ1BnQWpPTzJXR2NXU0IwODVqalNNTEFuREV1WldiblN3amRJUWlkTDJaa3gyMlFVU2FGaUItS1U2emU4MkNzY2czZw?oc=5",
+      "published": "2026-12-17T14:31:47Z"
     },
     {
       "title": "Another Microsoft outage this week: Tech giant probes Microsoft 365 disruption, shares reference MO1596765",
@@ -76,26 +88,14 @@
       "published": "2026-12-17T13:00:37Z"
     },
     {
-      "title": "Microsoft 365 hit by fresh outage, second disruption in three days",
-      "source": "National Herald",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2VpS2htSDllb0YtMnRzdkVwZHFtWWxfbmZRZUY0NkE3WWVibWk1Y19DTHNuTXUzMFZXMnROODAyX3JuZmRsbzJuTkloT1g5dllZekgtRWt5a0FDT3RPMFBoU0g2ZmdnVHpvdXMyTDlPUUNIMWxBa1lJQlpGX0hnR0hWMlhuSU5JUDRabElac29oZkhMRVRQV29RelFvWHFLTGfSAa8BQVVfeXFMTkNYZDJlZnJFb0JrbFFSSUpHajNZQTg4VWZtZWliSWdGcjZfVzFVWXpIeUR2QVBxZ1h1Q3AxcGNJNUhfZlo0WmtSdEJpU2hVUkFTYlJLUmxxQXQ0VXNLazFOUzhGVld5YnBLcFRNcUpmdk0taTNaeGJrX1VNc3A4eDJUelBBeVpid1dUUkhuYXRnZVB2Nlc5TzZJQm9NSUwxZGFoVzR1ZUlJQ1ZncXNodw?oc=5",
-      "published": "2026-12-17T12:57:59Z"
-    },
-    {
-      "title": "Today's Microsoft 365 outage causes sign-in issues, triggering repeated login prompts and 503 errors across multiple apps",
-      "source": "Windows Report",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU09ITHNoeVhNVzZPUGV5eW53aTlIT1FNTTREWmtpVlExUVduQTFobDB0RlZ1SVFTRHpLOHdndHhsb2w3MDlHdzRKOENTV2JYOFZ5TWd5Smx5d3Y4cERkS2t3M1pyeFBCOURCX3dxLWdZN0t6U2ltNzBTQko2REx0bEZuVTA2NFJVUzBkXzhmNzh0aDlzU0M2LVNUSGt5VGFlQUZiUVRFekJUOU5Wazg0UlZlV0toU3NhMkR4cUxuUGt6THNiajRFdzUwVnlleU9mX0JURkNZLXFfQkozcXc?oc=5",
-      "published": "2026-12-17T12:41:14Z"
-    },
-    {
-      "title": "Another day, another outage: Microsoft 365 users unable to sign in to apps",
-      "source": "ET Enterprise AI",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFFCc25QWjRSWXAtOElQVkJza1JKVE5RNHV2c1EwUENTNkE4WDgzVzFLQ3JrdEZYbDlZT2NqVEhUdk9YaGhja3c4Zlk2OEdJYjB5ZzlkNS1ra3p0d2dHUTRsMDdhM1BraEl1ajFGMEQ1aEtxdVdGYzFLZk1aQnFaYTZFM3c0SU1hc0VYa01nczl1UE9LcF9YMkNQZmZySU8xTEJLaU96cjRybVZ0YU5xekhOQXhRYk9BRHFvR3ZwYk1DM2VsN0tTMnh3YTl2ZDZ4Ty1UTlh3Zy1lNzQzcUtZ0gHkAUFVX3lxTE52ZXpxN0tfcHl1RzNBWEw3N2JqVTZJbTdpd0pxUEplWjJiMlFxdUdaNFdETm9FTUNXanJhNk8ydzRCUkFHV3pkTlJodXJDcHJpeDhYOGdxZndxRk9KbjhUaUdnTVhKbklwYW1rM0dZVm5tMi02MzNlaWF4eVp0a2ViQ1JGY0dleHVRYzBfb1R2Yy1tRXRLTFl2b1c3RHYwblh2TFZ4azFLeWJyQzNhdDJiYzdZTVZzQmpxek1PZFptbXFZTEZSeFl4dERMbTN1OFNUUkVPdHM3VFV0UlFXS0ZHMWtkUA?oc=5",
-      "published": "2026-12-17T12:38:02Z"
+      "title": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update",
+      "source": "Storyboard18",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTG9NTExmbDEzbWN0Wll1RFpnRTE5WkVnNnA5Q0Jkc0hLR25DVkJrNnhMTXdSbXpDdUxFZ0xyOVlGTEJsSVJqQ0J1SExMaTZ1aHg5SWRXSGdBZmVMbHV2a1NvUVNYaTNnWXhCemNqZ3I5SWlDOS1hbmNPeFYwMUQ0SnNvQTUyYzhOWGRqY1k0WWpIRHI0WjdFRDBDdkVxMUREbEJydmpDdHFSdGRWLTVVcXlXNHVnZTkxTXV2c29jRVBMZ0IwNVFtOFlLbEE0Unh2QnfSAdIBQVVfeXFMTkxvTUxMZmwxM21jdFpZdURaZ0UxOVpFZzZwOUNCZHNIS0duQ1ZCazZ4TE13Um16Q3VMRWdMcjlZRkxCbElSakNCdUhMTGk2dWh4OUlkV0hnQWZlTGx1dmtTb1FTWGkzZ1l4QnpjamdyOUlpQzktYW5jT3hWMDFENEpzb0E1MmM4TlhkamNZNFlqSERyNFo3RUQwQ3ZFcTFERGxCcnZqQ3RxUnRkVi01VXF5VzR1Z2U5MU11dnNvY0VQTGdCMDVRbThZS2xBNFJ4dkJ3?oc=5",
+      "published": "2026-12-17T12:59:46Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T15:19:25Z",
+    "fetched_at": "2026-12-17T16:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
