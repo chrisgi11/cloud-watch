@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-17T01:33:29Z",
+  "fetched_at": "2026-12-17T02:19:27Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft\u2019s Massive Outage Cripples India\u2019s Biggest Airline",
+      "source": "https://travelhost.com/",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEhxQ1NWRXllQi1oWUExT2FwNFR4cHVvbzRmX1RfQjhUYzhoSGxLX21yR2dBVEk0VFhMbDZHVXMxekNlTndCWl9rTlIxLUpXNWY5dHhPLVRIQ0tUcE1lSlI5UGRpXzVhbnROQ09Kc05rUGE1SUhCaGlRMUM3eXl5azJ4SHJhUGJHbGI5MExCZUk0cmowMVBF?oc=5",
+      "published": "2026-12-17T01:33:00Z"
+    },
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
@@ -82,20 +88,14 @@
       "published": "2026-12-16T12:13:35Z"
     },
     {
-      "title": "NFL investigates coach headset outage that hit Chiefs and other teams",
-      "source": "\u61c2\u7403\u5e1d",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02Ykw1cWlLVTdvejZPQU1wMXp4RFU3NEZBRWRBOTZNdkFlWVBKeEM3bWlMenBNemQtWWZtNW1OQkV5ZlNNcGxTQ0pqWUt6eEk?oc=5",
-      "published": "2026-12-16T11:36:00Z"
-    },
-    {
-      "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a league-wide headset outage",
-      "source": "NBC News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEVtY2tCbUZvMlhXVXN0X1FIQUdZVzFJRmlBX3RfVTU5YmFFRDBab3UzU2hmN1NpbUJBaWZRTEZ1TDlxbndWSkZ3RHFrUTdibG84S0tybzNRYXJEVDJ0SHZhY2JfMjVxUHFGYjBkMWtQTVFNUWhkTEYwNlJ1V1ZaV0I4QUlibHFtazhjMDgtbGFOUDcwNDZtNjJn?oc=5",
-      "published": "2026-12-16T11:14:41Z"
+      "title": "4 IndiGo Flights Cancelled In Bhubaneswar After Microsoft Azure Outage",
+      "source": "Odisha Bytes",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT3V6U1BKNGF2R1ItVmoyYUdhSF9ld25IS0xzdXpVQkp3M0ROWjRjRGpVQlFxMFVuX3FyZ1FmUnI2bTNsdkFPc2pwelhwQkd1eHAzSi1scExyTnVNUEpyUjVObjFTVENvM25QWXJMNUxDMm5KbDlOUU9QWmpUQVBTM0hka29WNE0zWm1WZDFHeGYxV1BURUVFc2lITdIBoAFBVV95cUxOMmdSeUdtaXhoaGk3UHBIQS1CTjQ0Wlp6UTlyYmJrQzZXRDBaR1BNeWoza3ZMNUJBcXZ1NlhmZU16X3FSMFZLUV9kRk42VVkwVmRMVGktTVZVdWhGTjh3Tjlla2pnWi1xdmI4VDlxOWFiNzNHTG96Q2x3NVRRbWxDWmtlUE9QbmVtNDNGOThDVHdHRlAzVVZHZFRkLU1tU1lk?oc=5",
+      "published": "2026-12-16T11:59:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T01:33:29Z",
+    "fetched_at": "2026-12-17T02:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
