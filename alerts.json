@@ -152,5 +152,16 @@
   "incident": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
   "url": "https://statusgator.com/services/microsoft-teams",
   "sent": true
+ },
+ {
+  "t": "2026-12-17T15:19:35+00:00",
+  "id": "exchange",
+  "name": "Exchange Online",
+  "from": "up",
+  "to": "warn",
+  "text": "Minor Exchange Online outage",
+  "incident": "",
+  "url": "https://statusgator.com/services/exchange-online",
+  "sent": true
  }
 ]
