@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T07:45:03Z",
+  "fetched_at": "2026-12-17T08:19:16Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -40,16 +40,22 @@
       "published": "2026-12-17T01:33:00Z"
     },
     {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZlFoZTVSbE1FRWlPUm50dHgzZ1RiaXZfYndrSThQb09FRzVQWUk2SFhDOWpsN1pqekJmWk52aUdMSUNPOUhENUJZdmRGMzl4eWlHRjNRQkFWNTJZWVAxcDdfQjgyOWIwVTk3bmJfcjdZT3M?oc=5",
+      "published": "2026-12-16T23:34:09Z"
+    },
+    {
       "title": "Microsoft 365 Network Issues After Azure Service Interruption",
       "source": "RS Web Solutions",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXpvYkNwbDBVN1hKRTFfNm1aS0ZCaGlKa1RFQkhMenBsRXZzeExhV1UtQ1RtTVpucjEtLXRLaDJnajBPZWczODJHNEN1ZmlKWlRFVi1RMkhiOTVIajdNU3RRSWE5RTlvaGJSSzV6N2hnT1ZBZzZOdUV5LWZiMDN4Um5XUFBrSTh4VExuUGNOV0s2VDhqb3M2MkowZjBfU0pPZDNNR0NwdkkyR1FGUFE?oc=5",
       "published": "2026-12-16T19:00:00Z"
     },
     {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nZGtXWXVXM0ItWlRwM0JJZmJnMW4tVjVnNXRwdnVfMV9VVmNIWnVaR0JZZjBsbmR4OUpRQzdBOXBfTUJVOWtZdGUtLTNHZ3NXMzRqNmNtcDJYbjc2aDNUMF84OG85YWttX1E2ZmphaDJ4QQ?oc=5",
-      "published": "2026-12-16T18:33:35Z"
+      "title": "Microsoft Outage: Is Corporate India Prepared and Adequately Insured for the New Age of Cyber Risks?",
+      "source": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ3NUaEpuOVdSQ1RNc3BpSTQ1bXNGakdKMzFCUzVSdVo5M3FSWlZhaDdaNlJiNVB4MERnNWRqb0phWmRGdXFBWEV1LWt3bHBrbThKUVl5cF9ZS0pseEdVSmpERTNybThLSFFiMkwtYV95aktUb2dCNDllSE1qYnQ5dW9TeUJsQmUteDJ0eDlPOVZTTE9admxBX2VKRlB0MnZDWWFUdDJVaXhET04yd0JEbUVWdlZhM0VsNm9xaTRFQjQ3SkZRNTJHbmVzUjBpdGZuR1dBcDJSNNIB5AFBVV95cUxOV1pTbUtlNzdPX0xlNy1ERTBlc0VjSExlZ3Jmd2k0ZFU5cklDVF9EODZwVnVUR2FJeTE1R1FDNEpkeE1BQWZzUktucEtOZ1BUa0xJNVg1R2pBU1ZNaE1zaTBpbmstVldFM0tnbWFNMHNMc010RUM3bkhROVE3QmdUSGtmZ05XZEFteXFyeXA5ME05bzlPN2xyWWhlZG9GdjI5MFh4Z1lIY0tieGtXODZUbWFxOFlHc09GTi1rRkVCdmtqZGVIWGhSSkMtSEFyVmFNbUZhOGlySG05d09FX0piQW5DYkQ?oc=5",
+      "published": "2026-12-16T17:30:00Z"
     },
     {
       "title": "Microsoft Azure outage highlights India\u2019s cloud risks",
@@ -86,16 +92,10 @@
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQUVg3R2xtZWEwVUFvZ3NvWXhWbVgwT29Ga2FsUTdWWkZxZFFlZkp0U25Qdk1LcU1pbERwTWZMeFBKai1WSFQ1SmFUUWZ5WXVDWmxNOUE3R0Nad1dETlc1VHN2S3MxU2QtWDJkRG5xUXU5Uk5DSnNTVkFEeGVaaXF1dC1WOGZfZUdPNXVRMmNhU1NhVlR2eTVYYWF4am5iRHpTVktPcUxINWpQS2tIMHI3RWRHTEx5amJWRFdWRUtSRnUtR3RXZmgzTDVEZ3o0QnFpV0VRM0dnYzZhYzJpNnIwYXV5aHJ1V0ZoU2lGUjBPNUF1c21pN0M5dVhITnJoZlNncjVSaW5iR00zMU9FRnBYYXBnM2FCUEdEU2Y2VE1yUDhvLVMycGkxVnVyNlZFUWxTcThjaUI2c1pxd2VKOE9pMFFVYmlTSHRYNFlSVjdtQ2RfOFVqZ1ZSVXlLLUZuRXJyc1p4aVhYZXQ3LTdYUjVfTVh4UlF0S1IyejhxWDdMV1jSAYYDQVVfeXFMTmhITjVlNWI2ZFh1alJyd3hBVG4xVTZmMzdEQ0JpODR2cDNRZDdOSWZ3LXVxdlJEVTlaWDNSRVQ2dUNlakVGczh5ajN5SWdOWlpFdU5YbVF1SXl5NS00OUoyclpFZFNkTEk1OXlXUXdlQlFPNFJBaWFnOWluU3BJV1hIa2p2endIOG5oT3U5Wl9SVGdraDlzOGxDV3FNeVZuSjJOSkl3ZXJCTFhHdkpQWnBxVmplT0l6a1FkU3JKM3ZkWTlNbEVFejJNUGMySW1WUzVJY3Iwa1BXejN0dDVKcXJwWEw1OVVOOG5oSnh0c0NGaWdDeGdodl9JQU9aR3VYZTJfTl94X3dvWkpDazFTU3lfWTdJcEtESUNQOWN0VWpLSkk2bkpQSFM0VGFfaVR0NEhWeUhxbHdTTGd4di16MV9kX184X2JNWERXX3dMOEdTSXY0VHRKUkRPc2h0OUtrV2tOT0t0S1VRWWZ6WVMzdThiTXR3aWNPUHNfQWE1TTFYYzA0YXRn?oc=5",
       "published": "2026-12-16T13:42:00Z"
-    },
-    {
-      "title": "Microsoft Azure outage disrupts IndiGo services; some flights rescheduled or cancelled",
-      "source": "News On AIR",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnh2eGNOYmpEWHFzRlpTU1Z1RjkxNUlYNW9Lb20wVWhpSTFzQWw3VTlHSGxJa3MwTWN3d1FfM3B1YVVoRlAyWGxtdEVXYURtNnpBd2g1SjQ4OTJVYUlGc1A0eXR1WVUwTXNJWlhuaXJUWm9nY2dLVjBaVEpodVYzeDRQZTBkUTYzajhyNkdrNENxY2xsb0JvcUNPUjJuWS1HVWhvajZDeFo3d3U4Q2ZQVw?oc=5",
-      "published": "2026-12-16T13:13:28Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T07:45:03Z",
+    "fetched_at": "2026-12-17T08:19:16Z",
     "items": [],
     "debug": {
       "bytes": 498,
