@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T14:19:35Z",
+  "fetched_at": "2026-12-18T14:58:55Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,12 +34,6 @@
       "published": "2026-12-18T04:09:56Z"
     },
     {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OZHV0Um4yZTB4WnRGMVVLbFplMGg3bW1yUC1zTjZlVi1XcnU0a3RNbHdUaGpXenpnOGRtWkthWkw5azBoRHBkVWY1WWxnSnZZWmpQenhpNDNuOHVuc2psYk1zRDdGMGZDVHRpeHdOT0wzQQ?oc=5",
-      "published": "2026-12-18T03:39:40Z"
-    },
-    {
       "title": "Key facts: IndiGo cancels flights after Azure outage; Noida disrupts flights; shares fall 2.1%",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnBEbzFFSGFlcmxzVlVHMTkzWDRMeEVQTHhkaWIzUmtsNUQweklTekxWc216Q09KdHZkTmRNZ0x5ZGVBNC05VW5qS3Z3NC11ckJzRlVQdUpVTl8yakYtUWpKTVNYY2tuWDRlTnNHU1BSckhIVkxsWl8zNktJR1AybmM2Z1NjbE1FcEY3YmJtNHFDNWRtTHlBWmlFZXdkM3l0S3VTWDRaTldTRGVPVU9IeTF2cEJ0cG5VNl8yWlpxZG1ILUZSck1nbGV2WHVqelR6Z3lrWlZLSFhfSVZ3UUdCcGNyaGhRZG8?oc=5",
@@ -56,6 +50,12 @@
       "source": "Social News XYZ",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGhOeDVzejF1SkxTeHZvUS1qRlR2eUZkWGtMRjItR1J0R21nYkc3cHhsWTB5dVpFaXQ0S2FRVk5RcnVCYXN2bVRXZTJrdm44YkZ4Q3Juc1dDN2lRVndEc3NHUVlWSGl2ZFhTU1VuQnliN1p4RG9zc3pGbEN1ckUxNVBPUG1CS0tfQ09ZbkFVZmVJQXV5dDRZTmNQcFlBRkJtRzVvUk1jSTbSAagBQVVfeXFMUHhoTng1c3oxdUpMU3h2b1EtakZUdnlGZFhrTEYyLUdSdEdtZ2JHN3B4bFkweXVaRWl0NEthUVZOUXJ1QmFzdm1UV2Uya3ZuOGJGeENybnNXQzdpUVZ3RHNzR1FZVkhpdmRYU1NVbkJ5YjdaeERvc3N6RmxDdXJFMTVQT1BtQktLX0NPWW5BVWZlSUF1eXQ0WU5jUHBZQUZCbUc1b1JNY0k2?oc=5",
       "published": "2026-12-18T01:03:02Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSnUzblFxamhocmFGNWdXX2hBSWxQdjdmQjFQbmV1cHp0UTdYVmZXbjEwUTlqWkl3d2dZTTRjWW9oR3kzR3hNNFFWQmVkRExmTkUzZUNDMFVYdGVxVTAzS0xnU2N5Q1UySnNZRFZDTjUydw?oc=5",
+      "published": "2026-12-17T21:17:02Z"
     },
     {
       "title": "Microsoft explains what caused weekend Azure outage",
@@ -84,8 +84,8 @@
     {
       "title": "Microsoft Outage Hits Teams and OneDrive With Repeated Login Errors",
       "source": "Coinpedia",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTdsYnlTTEtKS1gweWk5bnFRbk1yRmxNVE5vQ1NNYkUxX3d5SGlNSi10c3JxS0Z4THhBYU9oaEltWXhiaWthZVl6cWVTZWFGN3NmNkc1TGVMU3pTOTBOMHZtVlNGN2JBc1EzMGoxczdrOU1HUFdkcF9ZVmhpbTl2Wk5JbkpadXZnX3o1V0NzYXhHNkxoaUlCaVVwc2NhMzIzOEVDbC04U2wzN3fSAecBQVVfeXFMTm1TTDV2dnZ6NDctYXdpaV9SQmRPUkU3NXk1OXAyRWQ2TW83dXI5S29Vcm5VR2o3dFNiZ0hzTWhnWTBKQkMwMFFwVVJmU296VTlabXhzUFRVdnc2SFJUUk0tN2ZGWnlWZ1BCb0R1TFRWM0ktYXNqa0dTNjhLQ0NEZnEzSHVRODhvb0NMUEJyaHBUMUYzZGRRZG93ZXVzTloyZW1OQlozNXc5RzNLYmk3b0ViRnloWU5WMGtSV2Z2aHk5Z0R2Q01SRUxIcXlhNWc3V0tpZDdFemFILXk4WXVuTmEtd24yelFF?oc=5",
-      "published": "2026-12-17T15:40:00Z"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVNIBsAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVA?oc=5",
+      "published": "2026-12-17T16:19:54Z"
     },
     {
       "title": "Microsoft dropping Legacy BIOS 2027: Could your Windows 11 PC stop booting as tech giant warns users amid",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T14:19:35Z",
+    "fetched_at": "2026-12-18T14:58:55Z",
     "items": [],
     "debug": {
       "bytes": 498,
