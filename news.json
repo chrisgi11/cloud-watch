@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T06:19:23Z",
+  "fetched_at": "2026-12-18T07:19:26Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -20,12 +20,6 @@
       "source": "Social News XYZ",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGhOeDVzejF1SkxTeHZvUS1qRlR2eUZkWGtMRjItR1J0R21nYkc3cHhsWTB5dVpFaXQ0S2FRVk5RcnVCYXN2bVRXZTJrdm44YkZ4Q3Juc1dDN2lRVndEc3NHUVlWSGl2ZFhTU1VuQnliN1p4RG9zc3pGbEN1ckUxNVBPUG1CS0tfQ09ZbkFVZmVJQXV5dDRZTmNQcFlBRkJtRzVvUk1jSTbSAagBQVVfeXFMUHhoTng1c3oxdUpMU3h2b1EtakZUdnlGZFhrTEYyLUdSdEdtZ2JHN3B4bFkweXVaRWl0NEthUVZOUXJ1QmFzdm1UV2Uya3ZuOGJGeENybnNXQzdpUVZ3RHNzR1FZVkhpdmRYU1NVbkJ5YjdaeERvc3N6RmxDdXJFMTVQT1BtQktLX0NPWW5BVWZlSUF1eXQ0WU5jUHBZQUZCbUc1b1JNY0k2?oc=5",
       "published": "2026-12-18T01:03:02Z"
-    },
-    {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSnUzblFxamhocmFGNWdXX2hBSWxQdjdmQjFQbmV1cHp0UTdYVmZXbjEwUTlqWkl3d2dZTTRjWW9oR3kzR3hNNFFWQmVkRExmTkUzZUNDMFVYdGVxVTAzS0xnU2N5Q1UySnNZRFZDTjUydw?oc=5",
-      "published": "2026-12-17T21:17:02Z"
     },
     {
       "title": "Microsoft explains what caused weekend Azure outage | Mashable",
@@ -88,6 +82,12 @@
       "published": "2026-12-17T14:59:26Z"
     },
     {
+      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
+      "published": "2026-12-17T14:35:35Z"
+    },
+    {
       "title": "Microsoft 365 Outage: Login Problems Reported In Mumbai, Delhi, Bengaluru And Other Cities",
       "source": "Lokmat Times",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9XQVRPbDZoWm4yOUtPdWJZOW9mbmtNLV8tV291NnVPRUdmNkRGZW5HTlRBVzZKT3JhXzdmT0JSZmlYRHZBbVBxaFhtUWZvMTFoM1ZWQllkTk5jWmNWamJQcjJqOXVkWWNjYWREN1BsTng3bE1ybzBOZXFPMndGQ3ZuZjhGaG5Lc0dfT21xaVFJUDgxYUlUaGl0VDFvbFQwcEtkSGprc0Z2WnphWTdPU3NZc3c3QVZDeE45N191SWx0WmdXcmZ3UXZ30gHPAUFVX3lxTE1ucm82SEI1OWZMS0NUZ3hpQkRXemYxaGFOdU9XT2tkeFJXb1VpVGRoTlVrTVRHY3drYjU5V01hNENDQW1zbTRwNWVvTmROTjFaYllYc28wdjMwbDNNcjR5MVZaSlpvYUF1ZnFmLVM2UjJyM1FoeFVqeXNjR001aVQ4S2FEcGtnNk1QLTlZQ1BnQWpPTzJXR2NXU0IwODVqalNNTEFuREV1WldiblN3amRJUWlkTDJaa3gyMlFVU2FGaUItS1U2emU4MkNzY2czZw?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T06:19:23Z",
+    "fetched_at": "2026-12-18T07:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
