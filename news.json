@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T23:19:33Z",
+  "fetched_at": "2026-12-18T00:19:22Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "Howl.Link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTdm9MS1lkSldCZ1pPeHd2dHFOWjlWN2UwbTJCWGR4LUtlZ2JqVHZRZnlxZVlCd0xzbFhj?oc=5",
       "published": "2026-12-17T21:03:33Z"
-    },
-    {
-      "title": "IndiGo cancels over 280 flights after Microsoft Azure outage disrupts operations",
-      "source": "Mid-Day",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHdzYkVCVjY3cjVrWFZTZFNXelE5NlJLa1o1QkxRaWFkNGtTTEVuUVNSM3A0bnc0eUhTTjJlNkI4dzVBREd4OC1SV2xNcXdCald1aE1aWG5YaktLU1RORkNqdFVNSHphUVRXd1JEQ1ZlLVFVN3hzVS16UG4tZkZCQm5YM0dzMzVqbF9YZHFPYzBSLUZsUG9pdWluUzBRYkw3Mmh1THVRc2tpaVZOS2cwREFqOF9ZRXFpeUNPOFAxRXZnQ3UzVG83ZUh0bkJ6TUNtT1lyaGFB?oc=5",
-      "published": "2026-12-17T20:54:52Z"
     },
     {
       "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
@@ -70,12 +64,6 @@
       "published": "2026-12-17T14:59:26Z"
     },
     {
-      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
-      "published": "2026-12-17T14:35:35Z"
-    },
-    {
       "title": "Microsoft 365 Outage: Login Problems Reported In Mumbai, Delhi, Bengaluru And Other Cities",
       "source": "Lokmat Times",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9XQVRPbDZoWm4yOUtPdWJZOW9mbmtNLV8tV291NnVPRUdmNkRGZW5HTlRBVzZKT3JhXzdmT0JSZmlYRHZBbVBxaFhtUWZvMTFoM1ZWQllkTk5jWmNWamJQcjJqOXVkWWNjYWREN1BsTng3bE1ybzBOZXFPMndGQ3ZuZjhGaG5Lc0dfT21xaVFJUDgxYUlUaGl0VDFvbFQwcEtkSGprc0Z2WnphWTdPU3NZc3c3QVZDeE45N191SWx0WmdXcmZ3UXZ30gHPAUFVX3lxTE1ucm82SEI1OWZMS0NUZ3hpQkRXemYxaGFOdU9XT2tkeFJXb1VpVGRoTlVrTVRHY3drYjU5V01hNENDQW1zbTRwNWVvTmROTjFaYllYc28wdjMwbDNNcjR5MVZaSlpvYUF1ZnFmLVM2UjJyM1FoeFVqeXNjR001aVQ4S2FEcGtnNk1QLTlZQ1BnQWpPTzJXR2NXU0IwODVqalNNTEFuREV1WldiblN3amRJUWlkTDJaa3gyMlFVU2FGaUItS1U2emU4MkNzY2czZw?oc=5",
@@ -92,10 +80,22 @@
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWgxZHRaU3VQWU45YmZTMlNCMElyQ0UxVHJWRFZtSHUyODV2ZkJ1aTVtaEF6aG52bU9fWmUyRmt6ZDR6dkthTk1TYTVudkhfNzN4ekdCX1kxWmMzcF9JTEZDWWY0UHRnMk1ZQkp3XzFKWkdsRW51YjlXbU1tQUpqUnZIV2JLVG1hZVdUcWpiczV5OUlMWFhjOFphTXQ3SGFLWERrOUZkUThONW5IWlJPekNyOHJCelltZXZjTzlrWGVFdHo3em1xSA?oc=5",
       "published": "2026-12-17T13:45:46Z"
+    },
+    {
+      "title": "Microsoft 365 Outage Disrupts Access To Multiple Applications Days After Major Azure Storage Failure Affected",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVGRZSGpERWZiMWpZNGpfUU9TYmoxYTAweVlZRFdkb0F5eFlwLTQzcFhtZ3lPNEg3MXFvZUN6cTlHUFhEOHdfNUZvbE1QbnFJR1hKaXN5Sy1QSVE1Zzc4YlowU2QwRmpuOEFUaFdsQzB1bktfdldUOXBSZWdPcHJrTTlVc2JSTllBVXdmaUVuYWg1bi0yV0NkeXFDM1NMTVdVNE54WGpYNUxIc1JMWFEwbEFiVGNJNFdEVW5tNU5mRDVQQWtZczRHWFI2Slp1Z21QMDhZT3NzUmE3QXN5RGZQbWlWUlhlN2U2RDRscnk3MkNndEFrRUw00gH8AUFVX3lxTFBRUkVhWHlEbEVLblk3cFFMd0R4dnVKNzRGRElDTmpDblNXVWxwZUE4aHZkSE13QUVwajRfMnB5dEp5M0ktQmIzNUdNU3JHZFNZSVVtcXh0VDhSdWRGRVFUeTBUZ2VTS0xHc2JUc3hmaDAxajBwVkFYNkV6UHNfWk1yZ2llWDZzY3kzd1FEMkl1YTZ1YVlpNy1tOFQtMFF1NGJza3VXS3FIM3NQNUtKbGV2TEp5T09KdWItNGctSGJ2Vl9NUEpFdENGWTNVdjd4YUlRNlBMM2hTcW1hellVYzNqdjFXdktDOThTSVdWeXZJcDJKaVptT1pNOVBEUg?oc=5",
+      "published": "2026-12-17T13:40:10Z"
+    },
+    {
+      "title": "Microsoft 365 Outage Hits Outlook and Teams Sign-ins",
+      "source": "RTV English",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGZvRFlWZFR6d0s3X0QzcG9vcTA0dDlpaEltSEZDTjduQTN1WUFZQnM5bTdTazVwU0RxZlZVdV85Y19CTEFpX00wYld0ZkF4NW1SUGZ2VFdGeXVmZWRyTklWYVpXUmozU3BiYVhEdktxSmI1Tlg5WDFyaEo3Y1RrcmE0Rms5eVZp?oc=5",
+      "published": "2026-12-17T13:37:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-17T23:19:33Z",
+    "fetched_at": "2026-12-18T00:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
