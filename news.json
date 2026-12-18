@@ -1,19 +1,13 @@
 {
-  "fetched_at": "2026-12-18T21:19:37Z",
+  "fetched_at": "2026-12-18T22:19:21Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Microsoft explains what caused weekend Azure outage",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
-      "published": "2026-12-18T18:45:44Z"
-    },
-    {
-      "title": "Cloudflare and RIPE NCC Trace Thousands of Invalid BGP Routes Exposed During November RPKI Outage",
+      "title": "Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
-      "published": "2026-12-18T17:26:10Z"
+      "published": "2026-12-18T17:31:04Z"
     },
     {
       "title": "Microsoft Azure outage exposes India\u2019s single-cloud risk",
@@ -92,10 +86,16 @@
       "source": "The Pioneer",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlJYTEVNeHJ4bGtMRzNWWUlnX050V2oxLTFWdUdSVHg0Y3NKN3FYTVBlWUtmNkJhenhDekZjY29ZMHdZbU5wUC1PYnJTN3huWnJBWHYxU054aUxfeGZBeHMycm44YVNmbFdBTHlJZ1J1MXJfbEhtZ1dWVjVMSlREZk9YMmhyQUli0gGWAUFVX3lxTE54c0NPOUZqRG5oS0d4VXgyak9MU09lMG5FeU9feERKcWd5NFV5SmRmSk1hMkdNanNKdm1ma0tpVUZsSzdBbzlrWEhaeE5xYjFiRGQyM0lUZjNSbnlKTXBlQkNzRl95WGNtNnBqUE90ZFFKUkp1N1N0c1F2WkZnYVlaNll1Y3BlSUZDUGUyY3ZrdlhUWDhIUQ?oc=5",
       "published": "2026-12-18T04:09:56Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OZHV0Um4yZTB4WnRGMVVLbFplMGg3bW1yUC1zTjZlVi1XcnU0a3RNbHdUaGpXenpnOGRtWkthWkw5azBoRHBkVWY1WWxnSnZZWmpQenhpNDNuOHVuc2psYk1zRDdGMGZDVHRpeHdOT0wzQQ?oc=5",
+      "published": "2026-12-18T03:39:40Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T21:19:37Z",
+    "fetched_at": "2026-12-18T22:19:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
