@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T20:19:39Z",
+  "fetched_at": "2026-12-18T21:19:37Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
       "published": "2026-12-18T18:45:44Z"
-    },
-    {
-      "title": "Miami International Airport reports network outage, long lines",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRndhVTZGYkRHSy1CeDM4eFJuSTlHZ1RqQU5PZC1nbHB2LTI0N0hnb2RTVU0yTXhfc2RET3VWY2ZBYU9sa0lMVzZuOHNKd0I4NHhOR0p5RHpWaFdYWmk5VVQ2S0d5NGZkZE5wT29WSzF5ZnZiVjB0bkd3V1JPRTBVMVNDb1VTRW9MbVh5SDk5eXdTSDBjdVdISG9rV29ib3E4?oc=5",
-      "published": "2026-12-18T18:39:43Z"
     },
     {
       "title": "Cloudflare and RIPE NCC Trace Thousands of Invalid BGP Routes Exposed During November RPKI Outage",
@@ -31,7 +25,7 @@
       "title": "Observing BGP during an RPKI outage",
       "source": "Cloudflare Blog",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SVVxWU1fUjhqcTRZR2h1emJBeTNESnpOd2FieFRROU0yRUtKRS1VRlp2bFNPdDBlSFh3Rks5QjYzYmVBU2l2ei0zOE5zXzlmZEJwU08wQjZSS1NndzBTbw?oc=5",
-      "published": "2026-12-18T16:52:30Z"
+      "published": "2026-12-18T16:52:55Z"
     },
     {
       "title": "Microsoft Azure outage cancels 287 IndiGo flights, strands 51,000 passengers",
@@ -92,10 +86,16 @@
       "source": "SecNews.gr",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54ZG1fNThWZFNZOGQ2c1VYbUlsVmlyLVdtdlhrcTlKby1NNURWcXdDYWFMdTB2c25PdVBoR190Y29TVmU5M3VUdUlrTURha1ZoWjNlUXUwVkN5ZzBlZHV2OFBnamd0cDRQUF9BM3hwU1ZpZ1FIX052THZKTQ?oc=5",
       "published": "2026-12-18T04:55:21Z"
+    },
+    {
+      "title": "Microsoft restores 365 services after login outage",
+      "source": "The Pioneer",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlJYTEVNeHJ4bGtMRzNWWUlnX050V2oxLTFWdUdSVHg0Y3NKN3FYTVBlWUtmNkJhenhDekZjY29ZMHdZbU5wUC1PYnJTN3huWnJBWHYxU054aUxfeGZBeHMycm44YVNmbFdBTHlJZ1J1MXJfbEhtZ1dWVjVMSlREZk9YMmhyQUli0gGWAUFVX3lxTE54c0NPOUZqRG5oS0d4VXgyak9MU09lMG5FeU9feERKcWd5NFV5SmRmSk1hMkdNanNKdm1ma0tpVUZsSzdBbzlrWEhaeE5xYjFiRGQyM0lUZjNSbnlKTXBlQkNzRl95WGNtNnBqUE90ZFFKUkp1N1N0c1F2WkZnYVlaNll1Y3BlSUZDUGUyY3ZrdlhUWDhIUQ?oc=5",
+      "published": "2026-12-18T04:09:56Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T20:19:39Z",
+    "fetched_at": "2026-12-18T21:19:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
