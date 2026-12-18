@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-18T18:19:23Z",
+  "fetched_at": "2026-12-18T19:19:30Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Miami International Airport reports network outage, long lines",
+      "source": "WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRndhVTZGYkRHSy1CeDM4eFJuSTlHZ1RqQU5PZC1nbHB2LTI0N0hnb2RTVU0yTXhfc2RET3VWY2ZBYU9sa0lMVzZuOHNKd0I4NHhOR0p5RHpWaFdYWmk5VVQ2S0d5NGZkZE5wT29WSzF5ZnZiVjB0bkd3V1JPRTBVMVNDb1VTRW9MbVh5SDk5eXdTSDBjdVdISG9rV29ib3E4?oc=5",
+      "published": "2026-12-18T18:39:43Z"
+    },
     {
       "title": "Cloudflare and RIPE NCC Trace Thousands of Invalid BGP Routes Exposed During November RPKI Outage",
       "source": "MLQ.ai",
@@ -32,6 +38,12 @@
       "source": "Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFhFNl9wcTNJa2w0UlZMLTNOTDkwdHBuQ0poZVNLeUJVc2hoVlMwbEdEMkQxZm44SmJkSTZxQmxBa2tsdzNSek9MM283aFV5UlExQ1Z5RzRMdzFiVEhwakg4blJ3aGQ0QlB5TGx3U0JWWWlnSERjLU5yMC1JdEVWRXJLV0x0ajg3b3A3T3l3SnNEQW5rVWxzSHg4SHRzVnBzeE1Xa2RWLXJPQXJBNmVj0gG0AUFVX3lxTE4xQmw4dE50NUVvTWRXWHR0X1lzUlNuUl9BSGdCYXJENkJNYjZUOHM2WkdWeHYzRkg2TTdrX2dRSDNBenBHT3lxLWRMdHZiQ29DOXNpTWR3Z2cwQ1gtVmI2S3ZPbndWWGZkSnZXR1lVSkNwVEQ5OWI4a2dSbWFPM29PYXdKWE1helNRb0p0STdyZEREWmtHbDhnbW03dzc5VFZpb3V4RVc0UkRHUXROZnpUOW52MA?oc=5",
       "published": "2026-12-18T16:34:24Z"
+    },
+    {
+      "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
+      "source": "Sydney Times",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
+      "published": "2026-12-18T16:16:46Z"
     },
     {
       "title": "Microsoft Says Security Scan Triggered 11-hour Azure Outage",
@@ -70,32 +82,20 @@
       "published": "2026-12-18T07:59:00Z"
     },
     {
+      "title": "Azure Storage: 11-hour outage due to Microsoft's internal security scan",
+      "source": "SecNews.gr",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54ZG1fNThWZFNZOGQ2c1VYbUlsVmlyLVdtdlhrcTlKby1NNURWcXdDYWFMdTB2c25PdVBoR190Y29TVmU5M3VUdUlrTURha1ZoWjNlUXUwVkN5ZzBlZHV2OFBnamd0cDRQUF9BM3hwU1ZpZ1FIX052THZKTQ?oc=5",
+      "published": "2026-12-18T04:55:21Z"
+    },
+    {
       "title": "Microsoft restores 365 services after login outage",
       "source": "The Pioneer",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlJYTEVNeHJ4bGtMRzNWWUlnX050V2oxLTFWdUdSVHg0Y3NKN3FYTVBlWUtmNkJhenhDekZjY29ZMHdZbU5wUC1PYnJTN3huWnJBWHYxU054aUxfeGZBeHMycm44YVNmbFdBTHlJZ1J1MXJfbEhtZ1dWVjVMSlREZk9YMmhyQUli0gGWAUFVX3lxTE54c0NPOUZqRG5oS0d4VXgyak9MU09lMG5FeU9feERKcWd5NFV5SmRmSk1hMkdNanNKdm1ma0tpVUZsSzdBbzlrWEhaeE5xYjFiRGQyM0lUZjNSbnlKTXBlQkNzRl95WGNtNnBqUE90ZFFKUkp1N1N0c1F2WkZnYVlaNll1Y3BlSUZDUGUyY3ZrdlhUWDhIUQ?oc=5",
       "published": "2026-12-18T04:09:56Z"
-    },
-    {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OZHV0Um4yZTB4WnRGMVVLbFplMGg3bW1yUC1zTjZlVi1XcnU0a3RNbHdUaGpXenpnOGRtWkthWkw5azBoRHBkVWY1WWxnSnZZWmpQenhpNDNuOHVuc2psYk1zRDdGMGZDVHRpeHdOT0wzQQ?oc=5",
-      "published": "2026-12-18T03:39:40Z"
-    },
-    {
-      "title": "Key facts: IndiGo cancels flights after Azure outage; Noida disrupts flights; shares fall 2.1%",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnBEbzFFSGFlcmxzVlVHMTkzWDRMeEVQTHhkaWIzUmtsNUQweklTekxWc216Q09KdHZkTmRNZ0x5ZGVBNC05VW5qS3Z3NC11ckJzRlVQdUpVTl8yakYtUWpKTVNYY2tuWDRlTnNHU1BSckhIVkxsWl8zNktJR1AybmM2Z1NjbE1FcEY3YmJtNHFDNWRtTHlBWmlFZXdkM3l0S3VTWDRaTldTRGVPVU9IeTF2cEJ0cG5VNl8yWlpxZG1ILUZSck1nbGV2WHVqelR6Z3lrWlZLSFhfSVZ3UUdCcGNyaGhRZG8?oc=5",
-      "published": "2026-12-18T02:00:00Z"
-    },
-    {
-      "title": "Satin Creditcare reschedules investor meet to Dec 21 after Azure outage",
-      "source": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZF85c25xTU5td3NTLVlrNTBUd2I2OHNNR09NbUJ0VEVXTTNWR2xheGx1bXlYYjJscDRlOHFHemtsNmNrdmpIanJtd3NCQmxSNld6dGRraVJPYmlwUGJmRm9BYmRYS196ZXk3VkxRX2V1OGo0M3gyZ0Y1T213M21sVjJBSVlaemlKZ3F6X1NxTDkyZWxHSUpMY0hsRE9GQjIyNE9kaTd1WEZfYnZGVVJOcm9EVjVwakt5TUNB?oc=5",
-      "published": "2026-12-18T01:57:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T18:19:23Z",
+    "fetched_at": "2026-12-18T19:19:31Z",
     "items": [],
     "debug": {
       "bytes": 498,
