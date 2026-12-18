@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-18T08:07:21Z",
+  "fetched_at": "2026-12-18T08:19:20Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "IndiGo Cancels 269 Flights After Microsoft Azure Outage Disrupts Airline Systems",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVNPYUZvbEdoMkxaaU9rSGtPXzhKQ2FVc3p3bG51ZVRidE11NmlJTzVaZ1Yyc01EZ3E4dVN6UEw0NnpZS1V1MzFyaWgxc1ExMUtzZG44Z2xvUWZKQnc2dHNBOHVkYW9TeUhKNjBhZDY3Nkc0MHZTOTVHTlVuZ1pRMDdZdUdoQjlDbzhKZ3ZFZm9COFZvNVAtT2dtZHFTbUxJYXI3MjR6OW9HWUtFWFNuYTNmbENieU00U2ctT1FWVTFsYm9odlZkVW5LVUlTTXpqNHc0?oc=5",
+      "published": "2026-12-18T07:59:00Z"
+    },
     {
       "title": "Microsoft restores 365 services after login outage",
       "source": "The Pioneer",
@@ -58,12 +64,6 @@
       "published": "2026-12-17T17:28:11Z"
     },
     {
-      "title": "IndiGo Cancels 269 Flights After Microsoft Azure Outage Disrupts Airline Systems",
-      "source": "BW Businessworld",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNnB4bDd6aVdsUTFRNEFwWDltZFlVUHJKQ1RJWS11LU9nQ0MyUWxCU2JNUkFQYWJ1NTcxMkpFVVNXTk9tWHA5WXlyUHoxNHpmd2VOdllqZDV0NHZnMTltSkkxY0JVcDdXTUFkVHpKTVM5M3BZcVdYS1g1VkhEVXBjdWJMOHpPdnBZV2hhMmF3czNfOVRvMmFESlBYV2tLekxIcmlZT25UbWdjNEdOTGM2RUcyQk94ekZrdS1zMVZld0VNZw?oc=5",
-      "published": "2026-12-17T17:24:02Z"
-    },
-    {
       "title": "Microsoft Outage Hits Teams and OneDrive With Repeated Login Errors",
       "source": "Coinpedia",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVNIBsAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVA?oc=5",
@@ -82,20 +82,20 @@
       "published": "2026-12-17T14:59:26Z"
     },
     {
+      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
+      "published": "2026-12-17T14:35:35Z"
+    },
+    {
       "title": "Microsoft 365 Outage: Login Problems Reported In Mumbai, Delhi, Bengaluru And Other Cities",
       "source": "Lokmat Times",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9XQVRPbDZoWm4yOUtPdWJZOW9mbmtNLV8tV291NnVPRUdmNkRGZW5HTlRBVzZKT3JhXzdmT0JSZmlYRHZBbVBxaFhtUWZvMTFoM1ZWQllkTk5jWmNWamJQcjJqOXVkWWNjYWREN1BsTng3bE1ybzBOZXFPMndGQ3ZuZjhGaG5Lc0dfT21xaVFJUDgxYUlUaGl0VDFvbFQwcEtkSGprc0Z2WnphWTdPU3NZc3c3QVZDeE45N191SWx0WmdXcmZ3UXZ30gHPAUFVX3lxTE1ucm82SEI1OWZMS0NUZ3hpQkRXemYxaGFOdU9XT2tkeFJXb1VpVGRoTlVrTVRHY3drYjU5V01hNENDQW1zbTRwNWVvTmROTjFaYllYc28wdjMwbDNNcjR5MVZaSlpvYUF1ZnFmLVM2UjJyM1FoeFVqeXNjR001aVQ4S2FEcGtnNk1QLTlZQ1BnQWpPTzJXR2NXU0IwODVqalNNTEFuREV1WldiblN3amRJUWlkTDJaa3gyMlFVU2FGaUItS1U2emU4MkNzY2czZw?oc=5",
       "published": "2026-12-17T14:31:47Z"
-    },
-    {
-      "title": "Another Microsoft outage this week: Tech giant probes Microsoft 365 disruption, shares reference MO1596765",
-      "source": "India.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXpMdFlBZlNJR0xQbnZFd3RSaXhRRWJuZ2xrY3ZmZEE0OWdqeWkxa1JBQThDeDZnR0dWY2lpUnk0SkxlXzhHN1B0UGgxa01QR0NjeFozOF90Xy1tMkxMWUdwTWhjUDVBbkptSUZEbEh0ajBoNG4yWTFVcFpNZ3lBV2ZuYXFxdnNLWGJZUko0elhQbkZNMnJOOC1zZ2ZRTE9IWWQzZkxTRHAxcjVOVUN6NW03bGh0ZkdNOFRmTGZRR0lVSGd3UlczNzQ2TWlhR05MZ042NUxQZVVBRHdZX09F0gHkAUFVX3lxTE5VT2FiN3Z1c1VjSFFWdVdSbWR3M0Fhbkl1VU5pdFZQbGg5R2NPYmFhTDlBUTdVc3c1MDJpY1d2TmRDTmtodDVDTWNHcFFxbmZNRk94SXoxT2VyOExheHJTYlgxN0UzRlBuVlhlU2diakhNR3ZMeld6YjIzaU4zSzJoUFdFVm5KdlljZlN3SkE2XzdFbzVSdnlFSWxDQTFkMnRiZkVzT2hDazFXMG05ZHF5NW1uWnFJNHg5d01aZ3NaMVczTThlTTRHSUlhajNOZnlFSUxwclJXR3BjbzFGTXFDbFRFdw?oc=5",
-      "published": "2026-12-17T13:58:14Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T08:07:21Z",
+    "fetched_at": "2026-12-18T08:19:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
