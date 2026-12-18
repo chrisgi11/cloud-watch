@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-18T14:58:55Z",
+  "fetched_at": "2026-12-18T15:19:22Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Backs Voluntary AI Safeguards as Azure Outage Traced to Routine Security Scan",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVXMwbmk0WlV1X3R5ek5TWXJSaHRtN2VpZHQ1bmtxa01fOERwREltc1lxSk1oX25KWDBvUjloQi1sWmNic3U3SjFlYXRUUXhDY3BEZFpNT3hZYlVJMGRnVHVoUmhqMUx3cXR2QmRyTUxvWU4tSHhRcXNoQmZwNzVnMmNTTThPb21sQ0RnTDBTa0RwT3VkQmlURWFmWnlsaGhoenoyUW1DN29vTHhja20tS2d4QzNmMEIxbjNwNm5MR054RmQwbDJyT3BjZEZLcDlqaUJtemZzLVhxb1ZEVGVseEt2d203VjE0NG16Sl92V3Y?oc=5",
+      "published": "2026-12-18T15:03:23Z"
+    },
     {
       "title": "Microsoft Security Scan Triggered Major Azure Outage",
       "source": "SecurityWeek",
@@ -34,6 +40,12 @@
       "published": "2026-12-18T04:09:56Z"
     },
     {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OZHV0Um4yZTB4WnRGMVVLbFplMGg3bW1yUC1zTjZlVi1XcnU0a3RNbHdUaGpXenpnOGRtWkthWkw5azBoRHBkVWY1WWxnSnZZWmpQenhpNDNuOHVuc2psYk1zRDdGMGZDVHRpeHdOT0wzQQ?oc=5",
+      "published": "2026-12-18T03:39:40Z"
+    },
+    {
       "title": "Key facts: IndiGo cancels flights after Azure outage; Noida disrupts flights; shares fall 2.1%",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnBEbzFFSGFlcmxzVlVHMTkzWDRMeEVQTHhkaWIzUmtsNUQweklTekxWc216Q09KdHZkTmRNZ0x5ZGVBNC05VW5qS3Z3NC11ckJzRlVQdUpVTl8yakYtUWpKTVNYY2tuWDRlTnNHU1BSckhIVkxsWl8zNktJR1AybmM2Z1NjbE1FcEY3YmJtNHFDNWRtTHlBWmlFZXdkM3l0S3VTWDRaTldTRGVPVU9IeTF2cEJ0cG5VNl8yWlpxZG1ILUZSck1nbGV2WHVqelR6Z3lrWlZLSFhfSVZ3UUdCcGNyaGhRZG8?oc=5",
@@ -50,12 +62,6 @@
       "source": "Social News XYZ",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGhOeDVzejF1SkxTeHZvUS1qRlR2eUZkWGtMRjItR1J0R21nYkc3cHhsWTB5dVpFaXQ0S2FRVk5RcnVCYXN2bVRXZTJrdm44YkZ4Q3Juc1dDN2lRVndEc3NHUVlWSGl2ZFhTU1VuQnliN1p4RG9zc3pGbEN1ckUxNVBPUG1CS0tfQ09ZbkFVZmVJQXV5dDRZTmNQcFlBRkJtRzVvUk1jSTbSAagBQVVfeXFMUHhoTng1c3oxdUpMU3h2b1EtakZUdnlGZFhrTEYyLUdSdEdtZ2JHN3B4bFkweXVaRWl0NEthUVZOUXJ1QmFzdm1UV2Uya3ZuOGJGeENybnNXQzdpUVZ3RHNzR1FZVkhpdmRYU1NVbkJ5YjdaeERvc3N6RmxDdXJFMTVQT1BtQktLX0NPWW5BVWZlSUF1eXQ0WU5jUHBZQUZCbUc1b1JNY0k2?oc=5",
       "published": "2026-12-18T01:03:02Z"
-    },
-    {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSnUzblFxamhocmFGNWdXX2hBSWxQdjdmQjFQbmV1cHp0UTdYVmZXbjEwUTlqWkl3d2dZTTRjWW9oR3kzR3hNNFFWQmVkRExmTkUzZUNDMFVYdGVxVTAzS0xnU2N5Q1UySnNZRFZDTjUydw?oc=5",
-      "published": "2026-12-17T21:17:02Z"
     },
     {
       "title": "Microsoft explains what caused weekend Azure outage",
@@ -84,18 +90,12 @@
     {
       "title": "Microsoft Outage Hits Teams and OneDrive With Repeated Login Errors",
       "source": "Coinpedia",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVNIBsAFBVV95cUxNeTc0NjFQVHRQQ3ZjSklBb0twZEFfYi0tYkNEVEhrdXE2N2dOSC02Sl9nTGNWTWhYd0FNU0g5dkZldk1pTnVXdTAwdGFMRFJnQ01VVGZMX1YxZjJQUS1QR3M5dlVLSkNrbnJMS3dLem9uWEFsM0xNTTZfQkxXSzNBMTVhRUpPYlY5Nl96VGQwandURUlXWHJISVFJTnEzb0cxRE45WHlVQWR0S1d0YjlHVA?oc=5",
-      "published": "2026-12-17T16:19:54Z"
-    },
-    {
-      "title": "Microsoft dropping Legacy BIOS 2027: Could your Windows 11 PC stop booting as tech giant warns users amid",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOS05uZHJaT1VfMlBuSlllNktIcTJuN25SdXVuS24td2wzdzUycE11X1QwOTQ0eXA2ZFM0TmFySXpBcGlrQlhmLUZ6ZlB0dERGeFZFZ19tR0RTbHdJSjBtVndnc1llUEI1MXFneVJwX1RBZnFNTkpja1R0aDl5d09ON0QyQUx5SlIyd1Vlci1uakhTU2IxdW5NWGRKaEN5Y1VWUHZESWhJMkQxdnhFWkVCdFVhVXBkQ2pDVHRPcE1melVWTXVTeW1YZV9ldzYyRThiOW4zcFpXQ0JWNVllM2tQVUdlNW1sTmZrVVJSazRtYXhIRkFzZUozWjlFWjhuQkEweERpUHFZZmlGMzR4SExHMDc3VmtRUWEtTU4yREJ2YkRzV0ZLYjNBV0k4aHJHdHNnY0N5Y21KNm9XR2tvaEhVNEZDSko5OGliSkFnX2Y1Y1hERmF6bmwwci1fSmhIT2ZtbnfSAecCQVVfeXFMTW9fQTBXZThNQzJYQ1BTTUhISkcxbEpJYi02OWpVYkZfem9vZEhqZEx1VE93eXNBZ3B1MTNUaWo0QkhRQ2pZNWVka1RjSjlfNG43T0ZBeWZmVm1NSVQtNTl1anliOFBvZlNfMF81TFRqNlVGbnR3a3VzRXVFVy10aDhDQnlZUExlUnd3cEpWT0JKTDdNR3daQ2pyN0hxZWVSU1lUd0Zmc2NrMkQtSjVPQkxxNDRac3habEZxS2NGSGI0MnM3bWZSQkZubTczcXFJRk9fV1NCYkgzVi1VSEZac3lGdWVVUi1CM2JySWpsX2I4NFUyaG9CbkRtX2xELTFzMm81eG9ORHdGNDR2Ym54OE5rRFZVazRtbjAxNTRiemVRVW8tOVUweDZIY0tSR2laajhJV2ZFSFk1ai1lLVJWcTRmWG1kS3Bndm5tcXVEX2ViYUo3akM3b01HZWJFTEV3VmhQMEVJZ0k?oc=5",
-      "published": "2026-12-17T15:03:52Z"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTdsYnlTTEtKS1gweWk5bnFRbk1yRmxNVE5vQ1NNYkUxX3d5SGlNSi10c3JxS0Z4THhBYU9oaEltWXhiaWthZVl6cWVTZWFGN3NmNkc1TGVMU3pTOTBOMHZtVlNGN2JBc1EzMGoxczdrOU1HUFdkcF9ZVmhpbTl2Wk5JbkpadXZnX3o1V0NzYXhHNkxoaUlCaVVwc2NhMzIzOEVDbC04U2wzN3fSAecBQVVfeXFMTm1TTDV2dnZ6NDctYXdpaV9SQmRPUkU3NXk1OXAyRWQ2TW83dXI5S29Vcm5VR2o3dFNiZ0hzTWhnWTBKQkMwMFFwVVJmU296VTlabXhzUFRVdnc2SFJUUk0tN2ZGWnlWZ1BCb0R1TFRWM0ktYXNqa0dTNjhLQ0NEZnEzSHVRODhvb0NMUEJyaHBUMUYzZGRRZG93ZXVzTloyZW1OQlozNXc5RzNLYmk3b0ViRnloWU5WMGtSV2Z2aHk5Z0R2Q01SRUxIcXlhNWc3V0tpZDdFemFILXk4WXVuTmEtd24yelFF?oc=5",
+      "published": "2026-12-17T15:40:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T14:58:55Z",
+    "fetched_at": "2026-12-18T15:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
