@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T04:19:25Z",
+  "fetched_at": "2026-12-18T05:19:25Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -32,6 +32,12 @@
       "source": "Mid-Day",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHdzYkVCVjY3cjVrWFZTZFNXelE5NlJLa1o1QkxRaWFkNGtTTEVuUVNSM3A0bnc0eUhTTjJlNkI4dzVBREd4OC1SV2xNcXdCald1aE1aWG5YaktLU1RORkNqdFVNSHphUVRXd1JEQ1ZlLVFVN3hzVS16UG4tZkZCQm5YM0dzMzVqbF9YZHFPYzBSLUZsUG9pdWluUzBRYkw3Mmh1THVRc2tpaVZOS2cwREFqOF9ZRXFpeUNPOFAxRXZnQ3UzVG83ZUh0bkJ6TUNtT1lyaGFB?oc=5",
       "published": "2026-12-17T20:54:52Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCODM1ek1fZDdmQzZtWVlBbU16Y1p4cl9BVGVsVnFRX1NraDFfanQ2RG9VbDIydzl4LTAyUV9NdDBVVnNUUHdQSEk1WF93MEpRQ1MwODQ4anh3NEJMSlg1TjROcmE1V3AtenZDeWk3OElmcTA0ZXFz?oc=5",
+      "published": "2026-12-17T20:26:46Z"
     },
     {
       "title": "Microsoft explains what caused weekend Azure outage",
@@ -86,16 +92,10 @@
       "source": "India.com",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXpMdFlBZlNJR0xQbnZFd3RSaXhRRWJuZ2xrY3ZmZEE0OWdqeWkxa1JBQThDeDZnR0dWY2lpUnk0SkxlXzhHN1B0UGgxa01QR0NjeFozOF90Xy1tMkxMWUdwTWhjUDVBbkptSUZEbEh0ajBoNG4yWTFVcFpNZ3lBV2ZuYXFxdnNLWGJZUko0elhQbkZNMnJOOC1zZ2ZRTE9IWWQzZkxTRHAxcjVOVUN6NW03bGh0ZkdNOFRmTGZRR0lVSGd3UlczNzQ2TWlhR05MZ042NUxQZVVBRHdZX09F0gHkAUFVX3lxTE5VT2FiN3Z1c1VjSFFWdVdSbWR3M0Fhbkl1VU5pdFZQbGg5R2NPYmFhTDlBUTdVc3c1MDJpY1d2TmRDTmtodDVDTWNHcFFxbmZNRk94SXoxT2VyOExheHJTYlgxN0UzRlBuVlhlU2diakhNR3ZMeld6YjIzaU4zSzJoUFdFVm5KdlljZlN3SkE2XzdFbzVSdnlFSWxDQTFkMnRiZkVzT2hDazFXMG05ZHF5NW1uWnFJNHg5d01aZ3NaMVczTThlTTRHSUlhajNOZnlFSUxwclJXR3BjbzFGTXFDbFRFdw?oc=5",
       "published": "2026-12-17T13:58:14Z"
-    },
-    {
-      "title": "Microsoft 365 Services Fully Restored After Hours-Long Sign-In Outage, Says Company",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWgxZHRaU3VQWU45YmZTMlNCMElyQ0UxVHJWRFZtSHUyODV2ZkJ1aTVtaEF6aG52bU9fWmUyRmt6ZDR6dkthTk1TYTVudkhfNzN4ekdCX1kxWmMzcF9JTEZDWWY0UHRnMk1ZQkp3XzFKWkdsRW51YjlXbU1tQUpqUnZIV2JLVG1hZVdUcWpiczV5OUlMWFhjOFphTXQ3SGFLWERrOUZkUThONW5IWlJPekNyOHJCelltZXZjTzlrWGVFdHo3em1xSA?oc=5",
-      "published": "2026-12-17T13:45:46Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T04:19:25Z",
+    "fetched_at": "2026-12-18T05:19:26Z",
     "items": [],
     "debug": {
       "bytes": 498,
