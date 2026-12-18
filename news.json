@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T09:19:24Z",
+  "fetched_at": "2026-12-18T10:19:18Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -22,6 +22,12 @@
       "published": "2026-12-18T02:00:00Z"
     },
     {
+      "title": "Satin Creditcare reschedules investor meet to Dec 21 after Azure outage",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZF85c25xTU5td3NTLVlrNTBUd2I2OHNNR09NbUJ0VEVXTTNWR2xheGx1bXlYYjJscDRlOHFHemtsNmNrdmpIanJtd3NCQmxSNld6dGRraVJPYmlwUGJmRm9BYmRYS196ZXk3VkxRX2V1OGo0M3gyZ0Y1T213M21sVjJBSVlaemlKZ3F6X1NxTDkyZWxHSUpMY0hsRE9GQjIyNE9kaTd1WEZfYnZGVVJOcm9EVjVwakt5TUNB?oc=5",
+      "published": "2026-12-18T01:57:00Z"
+    },
+    {
       "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
       "source": "Social News XYZ",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGhOeDVzejF1SkxTeHZvUS1qRlR2eUZkWGtMRjItR1J0R21nYkc3cHhsWTB5dVpFaXQ0S2FRVk5RcnVCYXN2bVRXZTJrdm44YkZ4Q3Juc1dDN2lRVndEc3NHUVlWSGl2ZFhTU1VuQnliN1p4RG9zc3pGbEN1ckUxNVBPUG1CS0tfQ09ZbkFVZmVJQXV5dDRZTmNQcFlBRkJtRzVvUk1jSTbSAagBQVVfeXFMUHhoTng1c3oxdUpMU3h2b1EtakZUdnlGZFhrTEYyLUdSdEdtZ2JHN3B4bFkweXVaRWl0NEthUVZOUXJ1QmFzdm1UV2Uya3ZuOGJGeENybnNXQzdpUVZ3RHNzR1FZVkhpdmRYU1NVbkJ5YjdaeERvc3N6RmxDdXJFMTVQT1BtQktLX0NPWW5BVWZlSUF1eXQ0WU5jUHBZQUZCbUc1b1JNY0k2?oc=5",
@@ -36,8 +42,8 @@
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCODM1ek1fZDdmQzZtWVlBbU16Y1p4cl9BVGVsVnFRX1NraDFfanQ2RG9VbDIydzl4LTAyUV9NdDBVVnNUUHdQSEk1WF93MEpRQ1MwODQ4anh3NEJMSlg1TjROcmE1V3AtenZDeWk3OElmcTA0ZXFz?oc=5",
-      "published": "2026-12-17T20:26:46Z"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRlM0UHVtZ0QzMjFyMlQtcTFaYVZIR2Q5Y3ZkUjE3M2RuSWhnM0lWSGJkUXJoTGtOOG1iWmFONlJSWmplYTQ3ak13YVMzelFXLVptWmsya1VJNW1ONGV2ZFJMSFdIYlZucEVZamVnUXQ?oc=5",
+      "published": "2026-12-17T20:42:03Z"
     },
     {
       "title": "Microsoft explains what caused weekend Azure outage",
@@ -86,16 +92,10 @@
       "source": "Digg",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
       "published": "2026-12-17T14:35:35Z"
-    },
-    {
-      "title": "Microsoft 365 Outage: Login Problems Reported In Mumbai, Delhi, Bengaluru And Other Cities",
-      "source": "Lokmat Times",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9XQVRPbDZoWm4yOUtPdWJZOW9mbmtNLV8tV291NnVPRUdmNkRGZW5HTlRBVzZKT3JhXzdmT0JSZmlYRHZBbVBxaFhtUWZvMTFoM1ZWQllkTk5jWmNWamJQcjJqOXVkWWNjYWREN1BsTng3bE1ybzBOZXFPMndGQ3ZuZjhGaG5Lc0dfT21xaVFJUDgxYUlUaGl0VDFvbFQwcEtkSGprc0Z2WnphWTdPU3NZc3c3QVZDeE45N191SWx0WmdXcmZ3UXZ30gHPAUFVX3lxTE1ucm82SEI1OWZMS0NUZ3hpQkRXemYxaGFOdU9XT2tkeFJXb1VpVGRoTlVrTVRHY3drYjU5V01hNENDQW1zbTRwNWVvTmROTjFaYllYc28wdjMwbDNNcjR5MVZaSlpvYUF1ZnFmLVM2UjJyM1FoeFVqeXNjR001aVQ4S2FEcGtnNk1QLTlZQ1BnQWpPTzJXR2NXU0IwODVqalNNTEFuREV1WldiblN3amRJUWlkTDJaa3gyMlFVU2FGaUItS1U2emU4MkNzY2czZw?oc=5",
-      "published": "2026-12-17T14:31:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T09:19:24Z",
+    "fetched_at": "2026-12-18T10:19:18Z",
     "items": [],
     "debug": {
       "bytes": 498,
