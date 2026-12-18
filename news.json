@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T05:19:25Z",
+  "fetched_at": "2026-12-18T06:19:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -22,6 +22,12 @@
       "published": "2026-12-18T01:03:02Z"
     },
     {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSnUzblFxamhocmFGNWdXX2hBSWxQdjdmQjFQbmV1cHp0UTdYVmZXbjEwUTlqWkl3d2dZTTRjWW9oR3kzR3hNNFFWQmVkRExmTkUzZUNDMFVYdGVxVTAzS0xnU2N5Q1UySnNZRFZDTjUydw?oc=5",
+      "published": "2026-12-17T21:17:02Z"
+    },
+    {
       "title": "Microsoft explains what caused weekend Azure outage | Mashable",
       "source": "Howl.Link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTdm9MS1lkSldCZ1pPeHd2dHFOWjlWN2UwbTJCWGR4LUtlZ2JqVHZRZnlxZVlCd0xzbFhj?oc=5",
@@ -34,12 +40,6 @@
       "published": "2026-12-17T20:54:52Z"
     },
     {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCODM1ek1fZDdmQzZtWVlBbU16Y1p4cl9BVGVsVnFRX1NraDFfanQ2RG9VbDIydzl4LTAyUV9NdDBVVnNUUHdQSEk1WF93MEpRQ1MwODQ4anh3NEJMSlg1TjROcmE1V3AtenZDeWk3OElmcTA0ZXFz?oc=5",
-      "published": "2026-12-17T20:26:46Z"
-    },
-    {
       "title": "Microsoft explains what caused weekend Azure outage",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
@@ -50,6 +50,12 @@
       "source": "The American Bazaar",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeS1LSzFqNkdONHBNNktPS2ppYkdPX001MjF4VWs1MWJWMjFwR25MaXNmMlc5aDREdzVzT2Y1ekIxaWFnR1hteEtXWG44UGZIVHhuTDN3Z1VjSEloa2djVmlSZ1VPamlsQzhzZndDcWYtRXZLZkJrVFZkX0hMOFNzbnBsQWF6cU5iNmlNbmpIcTgzMXB4VnVjSGtlblM1aWFvT21TbUNyS1JpNC1z?oc=5",
       "published": "2026-12-17T17:45:18Z"
+    },
+    {
+      "title": "Microsoft confirms incident MO1596765 as fresh 365 service disruption locks out Indian cloud users",
+      "source": "prameyanews.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSGdNLUVfbC1WSzFfRFB0bmZOQm1KUFF3d2RPang2cjA4M1RnRllFYnJlcS1Lcm1UZFZ3LXhJT2l6Y2Q0TzJqdTRHTkVXa2VSUWVJbGdMQmZJYl9rSXFPMUUyTXhBbWxtUnVzdHRVZ3Zwb3JFa1ZMQ0ZzclAzZkRHbXUySHYxSmZRSkxacW8wUFhHaEg2U0FVSWlyV245NFRHVFVBbG9iZ09yRXVJdmplQVBkNFNvenhka0U5TloxRUh5RDNk?oc=5",
+      "published": "2026-12-17T17:29:57Z"
     },
     {
       "title": "Datanomics: Microsoft Azure outage exposes India's Cloud infra gap",
@@ -86,16 +92,10 @@
       "source": "Lokmat Times",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9XQVRPbDZoWm4yOUtPdWJZOW9mbmtNLV8tV291NnVPRUdmNkRGZW5HTlRBVzZKT3JhXzdmT0JSZmlYRHZBbVBxaFhtUWZvMTFoM1ZWQllkTk5jWmNWamJQcjJqOXVkWWNjYWREN1BsTng3bE1ybzBOZXFPMndGQ3ZuZjhGaG5Lc0dfT21xaVFJUDgxYUlUaGl0VDFvbFQwcEtkSGprc0Z2WnphWTdPU3NZc3c3QVZDeE45N191SWx0WmdXcmZ3UXZ30gHPAUFVX3lxTE1ucm82SEI1OWZMS0NUZ3hpQkRXemYxaGFOdU9XT2tkeFJXb1VpVGRoTlVrTVRHY3drYjU5V01hNENDQW1zbTRwNWVvTmROTjFaYllYc28wdjMwbDNNcjR5MVZaSlpvYUF1ZnFmLVM2UjJyM1FoeFVqeXNjR001aVQ4S2FEcGtnNk1QLTlZQ1BnQWpPTzJXR2NXU0IwODVqalNNTEFuREV1WldiblN3amRJUWlkTDJaa3gyMlFVU2FGaUItS1U2emU4MkNzY2czZw?oc=5",
       "published": "2026-12-17T14:31:47Z"
-    },
-    {
-      "title": "Another Microsoft outage this week: Tech giant probes Microsoft 365 disruption, shares reference MO1596765",
-      "source": "India.com",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXpMdFlBZlNJR0xQbnZFd3RSaXhRRWJuZ2xrY3ZmZEE0OWdqeWkxa1JBQThDeDZnR0dWY2lpUnk0SkxlXzhHN1B0UGgxa01QR0NjeFozOF90Xy1tMkxMWUdwTWhjUDVBbkptSUZEbEh0ajBoNG4yWTFVcFpNZ3lBV2ZuYXFxdnNLWGJZUko0elhQbkZNMnJOOC1zZ2ZRTE9IWWQzZkxTRHAxcjVOVUN6NW03bGh0ZkdNOFRmTGZRR0lVSGd3UlczNzQ2TWlhR05MZ042NUxQZVVBRHdZX09F0gHkAUFVX3lxTE5VT2FiN3Z1c1VjSFFWdVdSbWR3M0Fhbkl1VU5pdFZQbGg5R2NPYmFhTDlBUTdVc3c1MDJpY1d2TmRDTmtodDVDTWNHcFFxbmZNRk94SXoxT2VyOExheHJTYlgxN0UzRlBuVlhlU2diakhNR3ZMeld6YjIzaU4zSzJoUFdFVm5KdlljZlN3SkE2XzdFbzVSdnlFSWxDQTFkMnRiZkVzT2hDazFXMG05ZHF5NW1uWnFJNHg5d01aZ3NaMVczTThlTTRHSUlhajNOZnlFSUxwclJXR3BjbzFGTXFDbFRFdw?oc=5",
-      "published": "2026-12-17T13:58:14Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T05:19:26Z",
+    "fetched_at": "2026-12-18T06:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
