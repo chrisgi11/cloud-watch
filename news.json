@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-18T10:19:18Z",
+  "fetched_at": "2026-12-18T11:19:46Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "IndiGo check-in systems restored after global Microsoft Azure outage; 287 flights cancelled",
+      "source": "DD India",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObFA5dDRXVFNkRVFwOVlYcFRpOVVSclEzZjNYZEFpWnhEcEJGczJjd3dNM29XXzhrZndnblN0LXJmU2pTcFU5WFY1QkNvUjZtSUVrMndLZmNNdkdlcFUycHhhcGpkVDliVWY1d0RzRUtUX1FyUHNPXzVmWUhwdHBYcjhKTUU5T2N5MEx0R3hqZzl5U0c1Z0cwalk3OU5OdmhOZHZwcjRHTFBZTnctMXZFZ2tNMmhGM1FfNWYwUlRB?oc=5",
+      "published": "2026-12-18T10:28:47Z"
+    },
+    {
+      "title": "Microsoft explains what caused weekend Azure outage",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
+      "published": "2026-12-18T10:05:43Z"
+    },
     {
       "title": "IndiGo Cancels 269 Flights After Microsoft Azure Outage Disrupts Airline Systems",
       "source": "TradingView",
@@ -34,22 +46,16 @@
       "published": "2026-12-18T01:03:02Z"
     },
     {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSnUzblFxamhocmFGNWdXX2hBSWxQdjdmQjFQbmV1cHp0UTdYVmZXbjEwUTlqWkl3d2dZTTRjWW9oR3kzR3hNNFFWQmVkRExmTkUzZUNDMFVYdGVxVTAzS0xnU2N5Q1UySnNZRFZDTjUydw?oc=5",
+      "published": "2026-12-17T21:17:02Z"
+    },
+    {
       "title": "IndiGo cancels over 280 flights after Microsoft Azure outage disrupts operations",
       "source": "Mid-Day",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHdzYkVCVjY3cjVrWFZTZFNXelE5NlJLa1o1QkxRaWFkNGtTTEVuUVNSM3A0bnc0eUhTTjJlNkI4dzVBREd4OC1SV2xNcXdCald1aE1aWG5YaktLU1RORkNqdFVNSHphUVRXd1JEQ1ZlLVFVN3hzVS16UG4tZkZCQm5YM0dzMzVqbF9YZHFPYzBSLUZsUG9pdWluUzBRYkw3Mmh1THVRc2tpaVZOS2cwREFqOF9ZRXFpeUNPOFAxRXZnQ3UzVG83ZUh0bkJ6TUNtT1lyaGFB?oc=5",
       "published": "2026-12-17T20:54:52Z"
-    },
-    {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlRlM0UHVtZ0QzMjFyMlQtcTFaYVZIR2Q5Y3ZkUjE3M2RuSWhnM0lWSGJkUXJoTGtOOG1iWmFONlJSWmplYTQ3ak13YVMzelFXLVptWmsya1VJNW1ONGV2ZFJMSFdIYlZucEVZamVnUXQ?oc=5",
-      "published": "2026-12-17T20:42:03Z"
-    },
-    {
-      "title": "Microsoft explains what caused weekend Azure outage",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
-      "published": "2026-12-17T18:18:40Z"
     },
     {
       "title": "Microsoft 365 outage disrupts sign-ins, services restored after hours",
@@ -86,16 +92,10 @@
       "source": "FlipItMoney",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkhrMVJ4MVE1ZFNDOE5JVEdrRXpEY2xuMUdSQ0VjUDlKSlpFVGtBVGxHSDR1SlJabGNIclpVb0dKSUdCX05mXzlTbV9ybTVGdGtPTUl3cFJvMWZFdEVheFdzQng5M3h3d1ZvMmh2dGJRRGdrTjNHSnFjRl9KUERGbFB5R3dKM0p3a000ZFRWSHhRRHpNUmRwTHBIdGc?oc=5",
       "published": "2026-12-17T14:59:26Z"
-    },
-    {
-      "title": "Microsoft\u2019s reported \u2018Code Red\u2019 follows a day-long outage\u2014and 11 very busy Teams chats",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ETENqTjFXZmdza09CalpfZDBDOS1fdFJLamwyUU03VTFqUk90cDBST0hrZm1vcFZFVWZVOU9ldVNCUWhq?oc=5",
-      "published": "2026-12-17T14:35:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T10:19:18Z",
+    "fetched_at": "2026-12-18T11:19:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
