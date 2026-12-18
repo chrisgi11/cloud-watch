@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-18T17:19:24Z",
+  "fetched_at": "2026-12-18T18:19:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Cloudflare and RIPE NCC Trace Thousands of Invalid BGP Routes Exposed During November RPKI Outage",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
+      "published": "2026-12-18T17:26:10Z"
+    },
     {
       "title": "Microsoft Azure outage exposes India\u2019s single-cloud risk",
       "source": "Urban Acres",
@@ -86,16 +92,10 @@
       "source": "scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZF85c25xTU5td3NTLVlrNTBUd2I2OHNNR09NbUJ0VEVXTTNWR2xheGx1bXlYYjJscDRlOHFHemtsNmNrdmpIanJtd3NCQmxSNld6dGRraVJPYmlwUGJmRm9BYmRYS196ZXk3VkxRX2V1OGo0M3gyZ0Y1T213M21sVjJBSVlaemlKZ3F6X1NxTDkyZWxHSUpMY0hsRE9GQjIyNE9kaTd1WEZfYnZGVVJOcm9EVjVwakt5TUNB?oc=5",
       "published": "2026-12-18T01:57:00Z"
-    },
-    {
-      "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
-      "source": "Social News XYZ",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGhOeDVzejF1SkxTeHZvUS1qRlR2eUZkWGtMRjItR1J0R21nYkc3cHhsWTB5dVpFaXQ0S2FRVk5RcnVCYXN2bVRXZTJrdm44YkZ4Q3Juc1dDN2lRVndEc3NHUVlWSGl2ZFhTU1VuQnliN1p4RG9zc3pGbEN1ckUxNVBPUG1CS0tfQ09ZbkFVZmVJQXV5dDRZTmNQcFlBRkJtRzVvUk1jSTbSAagBQVVfeXFMUHhoTng1c3oxdUpMU3h2b1EtakZUdnlGZFhrTEYyLUdSdEdtZ2JHN3B4bFkweXVaRWl0NEthUVZOUXJ1QmFzdm1UV2Uya3ZuOGJGeENybnNXQzdpUVZ3RHNzR1FZVkhpdmRYU1NVbkJ5YjdaeERvc3N6RmxDdXJFMTVQT1BtQktLX0NPWW5BVWZlSUF1eXQ0WU5jUHBZQUZCbUc1b1JNY0k2?oc=5",
-      "published": "2026-12-18T01:03:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-18T17:19:24Z",
+    "fetched_at": "2026-12-18T18:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
