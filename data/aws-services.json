@@ -1,0 +1,4472 @@
+{
+ "generated_at": "2026-12-19T20:43:17Z",
+ "regions": [
+  "Calgary",
+  "Canada-Central",
+  "Mexico-Central",
+  "N. California",
+  "N. Virginia",
+  "Ohio",
+  "Oregon"
+ ],
+ "services": [
+  {
+   "name": "Amazon API Gateway",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "apigateway-us-east-2",
+    "apigateway-us-east-1",
+    "apigateway-us-west-2",
+    "apigateway-mx-central-1",
+    "apigateway-us-west-1",
+    "apigateway-ca-central-1",
+    "apigateway-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon AppFlow",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "appflow-us-east-2",
+    "appflow-us-east-1",
+    "appflow-us-west-2",
+    "appflow-us-west-1",
+    "appflow-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Athena",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "athena-us-east-2",
+    "athena-us-east-1",
+    "athena-us-west-2",
+    "athena-mx-central-1",
+    "athena-us-west-1",
+    "athena-ca-central-1",
+    "athena-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Augmented AI",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "augmentedai-us-east-2",
+    "augmentedai-us-east-1",
+    "augmentedai-us-west-2",
+    "augmentedai-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Aurora DSQL Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "dsql-us-east-2",
+    "dsql-us-east-1",
+    "dsql-us-west-2",
+    "dsql-ca-central-1",
+    "dsql-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Bedrock",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "bedrock-us-east-2",
+    "bedrock-us-east-1",
+    "bedrock-us-west-2",
+    "bedrock-mx-central-1",
+    "bedrock-us-west-1",
+    "bedrock-ca-central-1",
+    "bedrock-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Braket",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "N. California"
+   ],
+   "keys": [
+    "braket-us-east-1",
+    "braket-us-west-2",
+    "braket-us-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Chime",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "chime"
+   ]
+  },
+  {
+   "name": "Amazon Cloud Directory",
+   "regions": [
+    "Canada-Central",
+    "N. Virginia",
+    "Ohio",
+    "Oregon"
+   ],
+   "keys": [
+    "clouddirectory-ca-central-1",
+    "clouddirectory-us-east-1",
+    "clouddirectory-us-east-2",
+    "clouddirectory-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon CloudFront",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "cloudfront"
+   ]
+  },
+  {
+   "name": "Amazon CloudSearch",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "N. California"
+   ],
+   "keys": [
+    "cloudsearch-us-east-1",
+    "cloudsearch-us-west-2",
+    "cloudsearch-us-west-1"
+   ]
+  },
+  {
+   "name": "Amazon CloudWatch",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "cloudwatch-us-east-2",
+    "cloudwatch-us-east-1",
+    "cloudwatch-us-west-2",
+    "cloudwatch-mx-central-1",
+    "cloudwatch-us-west-1",
+    "cloudwatch-ca-central-1",
+    "cloudwatch-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon CloudWatch Application Insights",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "applicationinsights-us-east-2",
+    "applicationinsights-us-east-1",
+    "applicationinsights-us-west-2",
+    "applicationinsights-us-west-1",
+    "applicationinsights-ca-central-1",
+    "applicationinsights-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon CloudWatch Evidently",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "evidently-us-east-2",
+    "evidently-us-east-1",
+    "evidently-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon CloudWatch Internet Monitor",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "internetmonitor-us-east-2",
+    "internetmonitor-us-east-1",
+    "internetmonitor-us-west-2",
+    "internetmonitor-us-west-1",
+    "internetmonitor-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon CloudWatch RUM",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "rum-us-east-2",
+    "rum-us-east-1",
+    "rum-us-west-2",
+    "rum-mx-central-1",
+    "rum-us-west-1",
+    "rum-ca-central-1",
+    "rum-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon CloudWatch Synthetics",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "cloudwatchsynthetics-us-east-2",
+    "cloudwatchsynthetics-us-east-1",
+    "cloudwatchsynthetics-us-west-2",
+    "cloudwatchsynthetics-mx-central-1",
+    "cloudwatchsynthetics-us-west-1",
+    "cloudwatchsynthetics-ca-central-1",
+    "cloudwatchsynthetics-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon CodeCatalyst",
+   "regions": [
+    "Oregon"
+   ],
+   "keys": [
+    "codecatalyst-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon CodeGuru Profiler",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "codeguru-profiler-us-east-2",
+    "codeguru-profiler-us-east-1",
+    "codeguru-profiler-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon CodeGuru Reviewer",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "codeguru-reviewer-us-east-2",
+    "codeguru-reviewer-us-east-1",
+    "codeguru-reviewer-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Cognito",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "cognito-us-east-2",
+    "cognito-us-east-1",
+    "cognito-us-west-2",
+    "cognito-mx-central-1",
+    "cognito-us-west-1",
+    "cognito-ca-central-1",
+    "cognito-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Comprehend",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "comprehend-us-east-2",
+    "comprehend-us-east-1",
+    "comprehend-us-west-2",
+    "comprehend-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Comprehend Medical",
+   "regions": [
+    "Canada-Central",
+    "N. Virginia",
+    "Ohio",
+    "Oregon"
+   ],
+   "keys": [
+    "comprehendmedical-ca-central-1",
+    "comprehendmedical-us-east-1",
+    "comprehendmedical-us-east-2",
+    "comprehendmedical-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Connect",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "connect-us-east-1",
+    "connect-us-west-2",
+    "connect-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Connect Health",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "health-agent-us-east-1",
+    "health-agent-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Data Firehose",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "firehose-us-east-2",
+    "firehose-us-east-1",
+    "firehose-us-west-2",
+    "firehose-mx-central-1",
+    "firehose-us-west-1",
+    "firehose-ca-central-1",
+    "firehose-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Data Lifecycle Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "dlm-us-east-2",
+    "dlm-us-east-1",
+    "dlm-us-west-2",
+    "dlm-mx-central-1",
+    "dlm-us-west-1",
+    "dlm-ca-central-1",
+    "dlm-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon DataZone",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "datazone-us-east-2",
+    "datazone-us-east-1",
+    "datazone-us-west-2",
+    "datazone-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Detective",
+   "regions": [
+    "Canada-Central",
+    "N. Virginia",
+    "Ohio",
+    "N. California",
+    "Oregon"
+   ],
+   "keys": [
+    "detective-ca-central-1",
+    "detective-us-east-1",
+    "detective-us-east-2",
+    "detective-us-west-1",
+    "detective-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon DevOps Guru",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "devops-guru-us-east-2",
+    "devops-guru-us-east-1",
+    "devops-guru-us-west-2",
+    "devops-guru-us-west-1",
+    "devops-guru-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon DocumentDB",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "docdb-us-east-2",
+    "docdb-us-east-1",
+    "docdb-us-west-2",
+    "docdb-mx-central-1",
+    "docdb-ca-central-1",
+    "docdb-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon DynamoDB",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "dynamodb-us-east-2",
+    "dynamodb-us-east-1",
+    "dynamodb-us-west-2",
+    "dynamodb-mx-central-1",
+    "dynamodb-us-west-1",
+    "dynamodb-ca-central-1",
+    "dynamodb-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon EC2 Instance Connect",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "managedssh-us-east-2",
+    "managedssh-us-east-1",
+    "managedssh-us-west-2",
+    "managedssh-mx-central-1",
+    "managedssh-us-west-1",
+    "managedssh-ca-central-1",
+    "managedssh-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Elastic Compute Cloud",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ec2-us-east-2",
+    "ec2-us-east-1",
+    "ec2-us-west-2",
+    "ec2-mx-central-1",
+    "ec2-us-west-1",
+    "ec2-ca-central-1",
+    "ec2-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Elastic Container Registry",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ecr-us-east-2",
+    "ecr-us-east-1",
+    "ecr-us-west-2",
+    "ecr-mx-central-1",
+    "ecr-us-west-1",
+    "ecr-ca-central-1",
+    "ecr-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Elastic Container Registry Public",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "spencer"
+   ]
+  },
+  {
+   "name": "Amazon Elastic Container Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ecs-us-east-2",
+    "ecs-us-east-1",
+    "ecs-us-west-2",
+    "ecs-mx-central-1",
+    "ecs-us-west-1",
+    "ecs-ca-central-1",
+    "ecs-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Elastic File System",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "elasticfilesystem-us-east-2",
+    "elasticfilesystem-us-east-1",
+    "elasticfilesystem-us-west-2",
+    "elasticfilesystem-mx-central-1",
+    "elasticfilesystem-us-west-1",
+    "elasticfilesystem-ca-central-1",
+    "elasticfilesystem-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Elastic Kubernetes Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "eks-us-east-2",
+    "eks-us-east-1",
+    "eks-us-west-2",
+    "eks-mx-central-1",
+    "eks-us-west-1",
+    "eks-ca-central-1",
+    "eks-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Elastic Load Balancing",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "elb-us-east-2",
+    "elb-us-east-1",
+    "elb-us-west-2",
+    "elb-mx-central-1",
+    "elb-us-west-1",
+    "elb-ca-central-1",
+    "elb-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Elastic MapReduce",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "emr-us-east-2",
+    "emr-us-east-1",
+    "emr-us-west-2",
+    "emr-mx-central-1",
+    "emr-us-west-1",
+    "emr-ca-central-1",
+    "emr-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon ElastiCache",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "elasticache-us-east-2",
+    "elasticache-us-east-1",
+    "elasticache-us-west-2",
+    "elasticache-mx-central-1",
+    "elasticache-us-west-1",
+    "elasticache-ca-central-1",
+    "elasticache-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon EMR Serverless",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "emrserverless-us-east-2",
+    "emrserverless-us-east-1",
+    "emrserverless-us-west-2",
+    "emrserverless-mx-central-1",
+    "emrserverless-us-west-1",
+    "emrserverless-ca-central-1",
+    "emrserverless-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon EventBridge",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "events-us-east-2",
+    "events-us-east-1",
+    "events-us-west-2",
+    "events-mx-central-1",
+    "events-us-west-1",
+    "events-ca-central-1",
+    "events-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon EventBridge Scheduler",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "scheduler-us-east-2",
+    "scheduler-us-east-1",
+    "scheduler-us-west-2",
+    "scheduler-mx-central-1",
+    "scheduler-us-west-1",
+    "scheduler-ca-central-1",
+    "scheduler-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon FinSpace",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "finspace-us-east-2",
+    "finspace-us-east-1",
+    "finspace-us-west-2",
+    "finspace-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Forecast",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "amazonforecast-us-east-2",
+    "amazonforecast-us-east-1",
+    "amazonforecast-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Fraud Detector",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "frauddetector-us-east-2",
+    "frauddetector-us-east-1",
+    "frauddetector-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon FreeRTOS",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "freertos-us-east-2",
+    "freertos-us-east-1",
+    "freertos-us-west-2",
+    "freertos-us-west-1",
+    "freertos-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon FSx",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "fsx-us-east-2",
+    "fsx-us-east-1",
+    "fsx-us-west-2",
+    "fsx-mx-central-1",
+    "fsx-us-west-1",
+    "fsx-ca-central-1",
+    "fsx-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon GameLift Servers",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "gamelift-us-east-2",
+    "gamelift-us-east-1",
+    "gamelift-us-west-2",
+    "gamelift-mx-central-1",
+    "gamelift-us-west-1",
+    "gamelift-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon GameLift Streams",
+   "regions": [
+    "Ohio",
+    "Oregon"
+   ],
+   "keys": [
+    "gameliftstreams-us-east-2",
+    "gameliftstreams-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Glacier",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "glacier-us-east-2",
+    "glacier-us-east-1",
+    "glacier-us-west-2",
+    "glacier-us-west-1",
+    "glacier-ca-central-1",
+    "glacier-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon GuardDuty",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "guardduty-us-east-2",
+    "guardduty-us-east-1",
+    "guardduty-us-west-2",
+    "guardduty-mx-central-1",
+    "guardduty-us-west-1",
+    "guardduty-ca-central-1",
+    "guardduty-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Inspector",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "inspector-us-east-2",
+    "inspector-us-east-1",
+    "inspector-us-west-2",
+    "inspector-mx-central-1",
+    "inspector-us-west-1",
+    "inspector-ca-central-1",
+    "inspector-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Interactive Video Service",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "ivs-us-east-1",
+    "ivs-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Kendra",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "kendra-us-east-2",
+    "kendra-us-east-1",
+    "kendra-us-west-2",
+    "kendra-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Kendra Intelligent Ranking",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "kendraranking-us-east-2",
+    "kendraranking-us-east-1",
+    "kendraranking-us-west-2",
+    "kendraranking-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Keyspaces",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "cassandra-us-east-2",
+    "cassandra-us-east-1",
+    "cassandra-us-west-2",
+    "cassandra-us-west-1",
+    "cassandra-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Kinesis Data Streams",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "kinesis-us-east-2",
+    "kinesis-us-east-1",
+    "kinesis-us-west-2",
+    "kinesis-mx-central-1",
+    "kinesis-us-west-1",
+    "kinesis-ca-central-1",
+    "kinesis-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Kinesis Video Streams",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "kinesisvideo-us-east-2",
+    "kinesisvideo-us-east-1",
+    "kinesisvideo-us-west-2",
+    "kinesisvideo-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Lex",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "lex-us-east-1",
+    "lex-us-west-2",
+    "lex-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Lightsail",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "lightsail-us-east-2",
+    "lightsail-us-east-1",
+    "lightsail-us-west-2",
+    "lightsail-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Location Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "locationservice-us-east-2",
+    "locationservice-us-east-1",
+    "locationservice-us-west-2",
+    "locationservice-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Machine Learning",
+   "regions": [
+    "N. Virginia"
+   ],
+   "keys": [
+    "aml-us-east-1"
+   ]
+  },
+  {
+   "name": "Amazon Macie",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "macie-us-east-2",
+    "macie-us-east-1",
+    "macie-us-west-2",
+    "macie-us-west-1",
+    "macie-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Managed Blockchain",
+   "regions": [
+    "N. Virginia"
+   ],
+   "keys": [
+    "managedblockchain-us-east-1"
+   ]
+  },
+  {
+   "name": "Amazon Managed Grafana",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "grafana-us-east-2",
+    "grafana-us-east-1",
+    "grafana-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Managed Service for Apache Flink",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "kinesisanalytics-us-east-2",
+    "kinesisanalytics-us-east-1",
+    "kinesisanalytics-us-west-2",
+    "kinesisanalytics-mx-central-1",
+    "kinesisanalytics-us-west-1",
+    "kinesisanalytics-ca-central-1",
+    "kinesisanalytics-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Managed Service for Prometheus",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "aps-us-east-2",
+    "aps-us-east-1",
+    "aps-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Managed Streaming for Apache Kafka",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "kafka-us-east-2",
+    "kafka-us-east-1",
+    "kafka-us-west-2",
+    "kafka-mx-central-1",
+    "kafka-us-west-1",
+    "kafka-ca-central-1",
+    "kafka-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Managed Workflows for Apache Airflow",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "airflow-us-east-2",
+    "airflow-us-east-1",
+    "airflow-us-west-2",
+    "airflow-mx-central-1",
+    "airflow-us-west-1",
+    "airflow-ca-central-1",
+    "airflow-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon MemoryDB for Redis",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "memorydb-us-east-2",
+    "memorydb-us-east-1",
+    "memorydb-us-west-2",
+    "memorydb-us-west-1",
+    "memorydb-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Monitron",
+   "regions": [
+    "N. Virginia"
+   ],
+   "keys": [
+    "monitron-us-east-1"
+   ]
+  },
+  {
+   "name": "Amazon MQ",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "mq-us-east-2",
+    "mq-us-east-1",
+    "mq-us-west-2",
+    "mq-mx-central-1",
+    "mq-us-west-1",
+    "mq-ca-central-1",
+    "mq-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Neptune",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "neptune-db-us-east-2",
+    "neptune-db-us-east-1",
+    "neptune-db-us-west-2",
+    "neptune-db-us-west-1",
+    "neptune-db-ca-central-1",
+    "neptune-db-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon OpenSearch Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "elasticsearch-us-east-2",
+    "elasticsearch-us-east-1",
+    "elasticsearch-us-west-2",
+    "elasticsearch-mx-central-1",
+    "elasticsearch-us-west-1",
+    "elasticsearch-ca-central-1",
+    "elasticsearch-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Personalize",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "personalize-us-east-2",
+    "personalize-us-east-1",
+    "personalize-us-west-2",
+    "personalize-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Pinpoint",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "pinpoint-us-east-2",
+    "pinpoint-us-east-1",
+    "pinpoint-us-west-2",
+    "pinpoint-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Polly",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "polly-us-east-2",
+    "polly-us-east-1",
+    "polly-us-west-2",
+    "polly-us-west-1",
+    "polly-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Q Apps",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "qapps-us-east-1",
+    "qapps-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Q Business",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "qbusiness-us-east-1",
+    "qbusiness-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Redshift",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "redshift-us-east-2",
+    "redshift-us-east-1",
+    "redshift-us-west-2",
+    "redshift-mx-central-1",
+    "redshift-us-west-1",
+    "redshift-ca-central-1",
+    "redshift-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Rekognition",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "rekognition-us-east-2",
+    "rekognition-us-east-1",
+    "rekognition-us-west-2",
+    "rekognition-us-west-1",
+    "rekognition-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Relational Database Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "rds-us-east-2",
+    "rds-us-east-1",
+    "rds-us-west-2",
+    "rds-mx-central-1",
+    "rds-us-west-1",
+    "rds-ca-central-1",
+    "rds-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Route 53",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "route53"
+   ]
+  },
+  {
+   "name": "Amazon Route 53 Application Recovery Controller",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "route53apprecoverycontroller"
+   ]
+  },
+  {
+   "name": "Amazon Route 53 Domain Registration",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "route53domainregistration"
+   ]
+  },
+  {
+   "name": "Amazon Route 53 Global Resolver",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "route53globalresolver"
+   ]
+  },
+  {
+   "name": "Amazon Route 53 Private DNS",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "route53privatedns-us-east-2",
+    "route53privatedns-us-east-1",
+    "route53privatedns-us-west-2",
+    "route53privatedns-mx-central-1",
+    "route53privatedns-us-west-1",
+    "route53privatedns-ca-central-1",
+    "route53privatedns-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Route 53 Resolver",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "route53resolver-us-east-2",
+    "route53resolver-us-east-1",
+    "route53resolver-us-west-2",
+    "route53resolver-mx-central-1",
+    "route53resolver-us-west-1",
+    "route53resolver-ca-central-1",
+    "route53resolver-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon S3 Replication Time Control",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "s3rtc-us-east-2",
+    "s3rtc-us-east-1",
+    "s3rtc-us-west-2",
+    "s3rtc-us-west-1",
+    "s3rtc-ca-central-1",
+    "s3rtc-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon SageMaker",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "sagemaker-us-east-2",
+    "sagemaker-us-east-1",
+    "sagemaker-us-west-2",
+    "sagemaker-mx-central-1",
+    "sagemaker-us-west-1",
+    "sagemaker-ca-central-1",
+    "sagemaker-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Security Lake",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "securitylake-us-east-2",
+    "securitylake-us-east-1",
+    "securitylake-us-west-2",
+    "securitylake-us-west-1",
+    "securitylake-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Simple Email Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ses-us-east-2",
+    "ses-us-east-1",
+    "ses-us-west-2",
+    "ses-mx-central-1",
+    "ses-us-west-1",
+    "ses-ca-central-1",
+    "ses-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Simple Notification Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "sns-us-east-2",
+    "sns-us-east-1",
+    "sns-us-west-2",
+    "sns-mx-central-1",
+    "sns-us-west-1",
+    "sns-ca-central-1",
+    "sns-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Simple Queue Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "sqs-us-east-2",
+    "sqs-us-east-1",
+    "sqs-us-west-2",
+    "sqs-mx-central-1",
+    "sqs-us-west-1",
+    "sqs-ca-central-1",
+    "sqs-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Simple Storage Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "s3-us-east-2",
+    "s3-us-east-1",
+    "s3-us-west-2",
+    "s3-mx-central-1",
+    "s3-us-west-1",
+    "s3-ca-central-1",
+    "s3-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Simple Workflow Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "swf-us-east-2",
+    "swf-us-east-1",
+    "swf-us-west-2",
+    "swf-mx-central-1",
+    "swf-us-west-1",
+    "swf-ca-central-1",
+    "swf-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon SimpleDB",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "N. California"
+   ],
+   "keys": [
+    "simpledb-us-east-1",
+    "simpledb-us-west-2",
+    "simpledb-us-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Textract",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "textract-us-east-2",
+    "textract-us-east-1",
+    "textract-us-west-2",
+    "textract-us-west-1",
+    "textract-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Timestream",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "timestream-us-east-2",
+    "timestream-us-east-1",
+    "timestream-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon Transcribe",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "transcribe-us-east-2",
+    "transcribe-us-east-1",
+    "transcribe-us-west-2",
+    "transcribe-us-west-1",
+    "transcribe-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Translate",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "translate-us-east-2",
+    "translate-us-east-1",
+    "translate-us-west-2",
+    "translate-us-west-1",
+    "translate-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon Verified Permissions",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "verifiedpermissions-us-east-2",
+    "verifiedpermissions-us-east-1",
+    "verifiedpermissions-us-west-2",
+    "verifiedpermissions-mx-central-1",
+    "verifiedpermissions-us-west-1",
+    "verifiedpermissions-ca-central-1",
+    "verifiedpermissions-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon Virtual Private Cloud",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "vpc-us-east-2",
+    "vpc-us-east-1",
+    "vpc-us-west-2",
+    "vpc-mx-central-1",
+    "vpc-us-west-1",
+    "vpc-ca-central-1",
+    "vpc-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon VPC IP Address Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ipam-us-east-2",
+    "ipam-us-east-1",
+    "ipam-us-west-2",
+    "ipam-mx-central-1",
+    "ipam-us-west-1",
+    "ipam-ca-central-1",
+    "ipam-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon VPC Lattice",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "vpclattice-us-east-2",
+    "vpclattice-us-east-1",
+    "vpclattice-us-west-2",
+    "vpclattice-mx-central-1",
+    "vpclattice-us-west-1",
+    "vpclattice-ca-central-1",
+    "vpclattice-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon WorkMail",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "workmail-us-east-1",
+    "workmail-us-west-2"
+   ]
+  },
+  {
+   "name": "Amazon WorkSpaces",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "workspaces-us-east-2",
+    "workspaces-us-east-1",
+    "workspaces-us-west-2",
+    "workspaces-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon WorkSpaces Applications",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "appstream2-us-east-2",
+    "appstream2-us-east-1",
+    "appstream2-us-west-2",
+    "appstream2-ca-central-1",
+    "appstream2-ca-west-1"
+   ]
+  },
+  {
+   "name": "Amazon WorkSpaces Secure Browser",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "workspacesweb-us-east-1",
+    "workspacesweb-us-west-2",
+    "workspacesweb-ca-central-1"
+   ]
+  },
+  {
+   "name": "Amazon WorkSpaces Thin Client",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "thinclient-us-east-1",
+    "thinclient-us-west-2",
+    "thinclient-ca-central-1"
+   ]
+  },
+  {
+   "name": "Auto Scaling",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "autoscaling-us-east-2",
+    "autoscaling-us-east-1",
+    "autoscaling-us-west-2",
+    "autoscaling-mx-central-1",
+    "autoscaling-us-west-1",
+    "autoscaling-ca-central-1",
+    "autoscaling-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Abuse Signal API",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "abuse-signal-api-us-east-1",
+    "abuse-signal-api-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Account Management",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "account"
+   ]
+  },
+  {
+   "name": "AWS Activate Console",
+   "regions": [
+    "Oregon"
+   ],
+   "keys": [
+    "activateconsole-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Agent Registry",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "agent-registry-us-east-2",
+    "agent-registry-us-east-1",
+    "agent-registry-us-west-2",
+    "agent-registry-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Amplify",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "amplify-us-east-2",
+    "amplify-us-east-1",
+    "amplify-us-west-2",
+    "amplify-us-west-1",
+    "amplify-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Amplify Admin",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "amplifyadmin-us-east-2",
+    "amplifyadmin-us-east-1",
+    "amplifyadmin-us-west-2",
+    "amplifyadmin-us-west-1",
+    "amplifyadmin-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Amplify Gen 3",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "amplifygen3-us-east-2",
+    "amplifygen3-us-east-1",
+    "amplifygen3-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS App Mesh",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "appmesh-us-east-2",
+    "appmesh-us-east-1",
+    "appmesh-us-west-2",
+    "appmesh-us-west-1",
+    "appmesh-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS App Monetization",
+   "regions": [
+    "Ohio"
+   ],
+   "keys": [
+    "appmonetization-us-east-2"
+   ]
+  },
+  {
+   "name": "AWS App Runner",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "apprunner-us-east-2",
+    "apprunner-us-east-1",
+    "apprunner-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS App Studio",
+   "regions": [
+    "Oregon"
+   ],
+   "keys": [
+    "appstudio-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS AppConfig",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "appconfig-us-east-2",
+    "appconfig-us-east-1",
+    "appconfig-us-west-2",
+    "appconfig-mx-central-1",
+    "appconfig-us-west-1",
+    "appconfig-ca-central-1",
+    "appconfig-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS AppFabric",
+   "regions": [
+    "N. Virginia"
+   ],
+   "keys": [
+    "appfabric-us-east-1"
+   ]
+  },
+  {
+   "name": "AWS Application Discovery Service",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "applicationdiscoveryservice-us-east-1",
+    "applicationdiscoveryservice-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Application Migration Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "mgn-us-east-2",
+    "mgn-us-east-1",
+    "mgn-us-west-2",
+    "mgn-mx-central-1",
+    "mgn-us-west-1",
+    "mgn-ca-central-1",
+    "mgn-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS AppSync",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "appsync-us-east-2",
+    "appsync-us-east-1",
+    "appsync-us-west-2",
+    "appsync-us-west-1",
+    "appsync-ca-central-1",
+    "appsync-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Artifact",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "artifact"
+   ]
+  },
+  {
+   "name": "AWS Assurance",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "assurance-us-east-1",
+    "assurance-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Audit Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "auditmanager-us-east-2",
+    "auditmanager-us-east-1",
+    "auditmanager-us-west-2",
+    "auditmanager-us-west-1",
+    "auditmanager-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS B2B Data Interchange",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "b2bi-us-east-2",
+    "b2bi-us-east-1",
+    "b2bi-us-west-2",
+    "b2bi-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Backup",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "backup-us-east-2",
+    "backup-us-east-1",
+    "backup-us-west-2",
+    "backup-mx-central-1",
+    "backup-us-west-1",
+    "backup-ca-central-1",
+    "backup-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Batch",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "batch-us-east-2",
+    "batch-us-east-1",
+    "batch-us-west-2",
+    "batch-mx-central-1",
+    "batch-us-west-1",
+    "batch-ca-central-1",
+    "batch-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Billing Console",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "billingconsole"
+   ]
+  },
+  {
+   "name": "AWS Certificate Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "certificatemanager-us-east-2",
+    "certificatemanager-us-east-1",
+    "certificatemanager-us-west-2",
+    "certificatemanager-mx-central-1",
+    "certificatemanager-us-west-1",
+    "certificatemanager-ca-central-1",
+    "certificatemanager-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Chatbot",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "chatbot"
+   ]
+  },
+  {
+   "name": "AWS Clean Rooms",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "cleanrooms-us-east-2",
+    "cleanrooms-us-east-1",
+    "cleanrooms-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Client VPN",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "clientvpn-us-east-2",
+    "clientvpn-us-east-1",
+    "clientvpn-us-west-2",
+    "clientvpn-mx-central-1",
+    "clientvpn-us-west-1",
+    "clientvpn-ca-central-1",
+    "clientvpn-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Cloud Map",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "servicediscovery-us-east-2",
+    "servicediscovery-us-east-1",
+    "servicediscovery-us-west-2",
+    "servicediscovery-mx-central-1",
+    "servicediscovery-us-west-1",
+    "servicediscovery-ca-central-1",
+    "servicediscovery-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Cloud WAN",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "cloudwan"
+   ]
+  },
+  {
+   "name": "AWS Cloud9",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "cloud9-us-east-2",
+    "cloud9-us-east-1",
+    "cloud9-us-west-2",
+    "cloud9-us-west-1",
+    "cloud9-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS CloudFormation",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "cloudformation-us-east-2",
+    "cloudformation-us-east-1",
+    "cloudformation-us-west-2",
+    "cloudformation-mx-central-1",
+    "cloudformation-us-west-1",
+    "cloudformation-ca-central-1",
+    "cloudformation-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS CloudHSM",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "cloudhsm-us-east-2",
+    "cloudhsm-us-east-1",
+    "cloudhsm-us-west-2",
+    "cloudhsm-mx-central-1",
+    "cloudhsm-us-west-1",
+    "cloudhsm-ca-central-1",
+    "cloudhsm-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS CloudShell",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "cloudshell-us-east-2",
+    "cloudshell-us-east-1",
+    "cloudshell-us-west-2",
+    "cloudshell-us-west-1",
+    "cloudshell-ca-central-1",
+    "cloudshell-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS CloudTrail",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "cloudtrail-us-east-2",
+    "cloudtrail-us-east-1",
+    "cloudtrail-us-west-2",
+    "cloudtrail-mx-central-1",
+    "cloudtrail-us-west-1",
+    "cloudtrail-ca-central-1",
+    "cloudtrail-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS CodeArtifact",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "codeartifact-us-east-2",
+    "codeartifact-us-east-1",
+    "codeartifact-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS CodeBuild",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "codebuild-us-east-2",
+    "codebuild-us-east-1",
+    "codebuild-us-west-2",
+    "codebuild-us-west-1",
+    "codebuild-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS CodeCommit",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "codecommit-us-east-2",
+    "codecommit-us-east-1",
+    "codecommit-us-west-2",
+    "codecommit-us-west-1",
+    "codecommit-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS CodeDeploy",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "codedeploy-us-east-2",
+    "codedeploy-us-east-1",
+    "codedeploy-us-west-2",
+    "codedeploy-mx-central-1",
+    "codedeploy-us-west-1",
+    "codedeploy-ca-central-1",
+    "codedeploy-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS CodePipeline",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "codepipeline-us-east-2",
+    "codepipeline-us-east-1",
+    "codepipeline-us-west-2",
+    "codepipeline-us-west-1",
+    "codepipeline-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Compute Optimizer",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "computeoptimizer-us-east-2",
+    "computeoptimizer-us-east-1",
+    "computeoptimizer-us-west-2",
+    "computeoptimizer-us-west-1",
+    "computeoptimizer-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Config",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "config-us-east-2",
+    "config-us-east-1",
+    "config-us-west-2",
+    "config-mx-central-1",
+    "config-us-west-1",
+    "config-ca-central-1",
+    "config-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Console Mobile App",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "consolemobileapp-us-east-2",
+    "consolemobileapp-us-east-1",
+    "consolemobileapp-us-west-2",
+    "consolemobileapp-us-west-1",
+    "consolemobileapp-ca-central-1",
+    "consolemobileapp-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Context",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "context-us-east-1",
+    "context-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Control Tower",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "controltower-us-east-2",
+    "controltower-us-east-1",
+    "controltower-us-west-2",
+    "controltower-mx-central-1",
+    "controltower-us-west-1",
+    "controltower-ca-central-1",
+    "controltower-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Data Exchange",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California"
+   ],
+   "keys": [
+    "dataexchange-us-east-2",
+    "dataexchange-us-east-1",
+    "dataexchange-us-west-2",
+    "dataexchange-us-west-1"
+   ]
+  },
+  {
+   "name": "AWS Data Pipeline",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "datapipeline-us-east-1",
+    "datapipeline-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Database Migration Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "dms-us-east-2",
+    "dms-us-east-1",
+    "dms-us-west-2",
+    "dms-mx-central-1",
+    "dms-us-west-1",
+    "dms-ca-central-1",
+    "dms-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS DataSync",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "datasync-us-east-2",
+    "datasync-us-east-1",
+    "datasync-us-west-2",
+    "datasync-mx-central-1",
+    "datasync-us-west-1",
+    "datasync-ca-central-1",
+    "datasync-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Deadline Cloud",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "deadline-us-east-2",
+    "deadline-us-east-1",
+    "deadline-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Device Farm",
+   "regions": [
+    "Oregon"
+   ],
+   "keys": [
+    "devicefarm-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS DevOps Agent",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "devops-agent-us-east-2",
+    "devops-agent-us-east-1",
+    "devops-agent-us-west-2",
+    "devops-agent-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Direct Connect",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "directconnect-us-east-2",
+    "directconnect-us-east-1",
+    "directconnect-us-west-2",
+    "directconnect-mx-central-1",
+    "directconnect-us-west-1",
+    "directconnect-ca-central-1",
+    "directconnect-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Directory Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "directoryservice-us-east-2",
+    "directoryservice-us-east-1",
+    "directoryservice-us-west-2",
+    "directoryservice-mx-central-1",
+    "directoryservice-us-west-1",
+    "directoryservice-ca-central-1",
+    "directoryservice-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Elastic Beanstalk",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "elasticbeanstalk-us-east-2",
+    "elasticbeanstalk-us-east-1",
+    "elasticbeanstalk-us-west-2",
+    "elasticbeanstalk-us-west-1",
+    "elasticbeanstalk-ca-central-1",
+    "elasticbeanstalk-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Elastic Disaster Recovery",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "drs-us-east-2",
+    "drs-us-east-1",
+    "drs-us-west-2",
+    "drs-mx-central-1",
+    "drs-us-west-1",
+    "drs-ca-central-1",
+    "drs-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Elastic VMWare Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "evs-us-east-2",
+    "evs-us-east-1",
+    "evs-us-west-2",
+    "evs-mx-central-1",
+    "evs-us-west-1",
+    "evs-ca-central-1",
+    "evs-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Elemental",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "elemental-us-east-2",
+    "elemental-us-east-1",
+    "elemental-us-west-2",
+    "elemental-us-west-1",
+    "elemental-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS End User Messaging",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "endusermessaging-us-east-2",
+    "endusermessaging-us-east-1",
+    "endusermessaging-us-west-2",
+    "endusermessaging-mx-central-1",
+    "endusermessaging-us-west-1",
+    "endusermessaging-ca-central-1",
+    "endusermessaging-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Entity Resolution",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "entityresolution-us-east-2",
+    "entityresolution-us-east-1",
+    "entityresolution-us-west-2",
+    "entityresolution-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Fargate",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "fargate-us-east-2",
+    "fargate-us-east-1",
+    "fargate-us-west-2",
+    "fargate-mx-central-1",
+    "fargate-us-west-1",
+    "fargate-ca-central-1",
+    "fargate-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Fault Injection Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "fis-us-east-2",
+    "fis-us-east-1",
+    "fis-us-west-2",
+    "fis-us-west-1",
+    "fis-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Firewall Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "fms-us-east-2",
+    "fms-us-east-1",
+    "fms-us-west-2",
+    "fms-mx-central-1",
+    "fms-us-west-1",
+    "fms-ca-central-1",
+    "fms-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Global Accelerator",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "globalaccelerator"
+   ]
+  },
+  {
+   "name": "AWS Glue",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "glue-us-east-2",
+    "glue-us-east-1",
+    "glue-us-west-2",
+    "glue-mx-central-1",
+    "glue-us-west-1",
+    "glue-ca-central-1",
+    "glue-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Glue DataBrew",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "aws-glue-us-east-2",
+    "aws-glue-us-east-1",
+    "aws-glue-us-west-2",
+    "aws-glue-us-west-1",
+    "aws-glue-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Ground Station",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "groundstation-us-east-2",
+    "groundstation-us-east-1",
+    "groundstation-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Health",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "health"
+   ]
+  },
+  {
+   "name": "AWS HealthImaging",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "healthimaging-us-east-1",
+    "healthimaging-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS HealthLake",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "healthlake-us-east-2",
+    "healthlake-us-east-1",
+    "healthlake-us-west-2",
+    "healthlake-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS HealthOmics",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "omics-us-east-2",
+    "omics-us-east-1",
+    "omics-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "iamidentitycenter-us-east-2",
+    "iamidentitycenter-us-east-1",
+    "iamidentitycenter-us-west-2",
+    "iamidentitycenter-mx-central-1",
+    "iamidentitycenter-us-west-1",
+    "iamidentitycenter-ca-central-1",
+    "iamidentitycenter-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Identity and Access Management",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "iam"
+   ]
+  },
+  {
+   "name": "AWS Identity and Access Management Roles Anywhere",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "iamrolesanywhere-us-east-2",
+    "iamrolesanywhere-us-east-1",
+    "iamrolesanywhere-us-west-2",
+    "iamrolesanywhere-mx-central-1",
+    "iamrolesanywhere-us-west-1",
+    "iamrolesanywhere-ca-central-1",
+    "iamrolesanywhere-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Import/Export",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "import-export"
+   ]
+  },
+  {
+   "name": "AWS Internet Connectivity",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "internetconnectivity-us-east-2",
+    "internetconnectivity-us-east-1",
+    "internetconnectivity-us-west-2",
+    "internetconnectivity-mx-central-1",
+    "internetconnectivity-us-west-1",
+    "internetconnectivity-ca-central-1",
+    "internetconnectivity-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS IoT Core",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "awsiot-us-east-2",
+    "awsiot-us-east-1",
+    "awsiot-us-west-2",
+    "awsiot-us-west-1",
+    "awsiot-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS IoT Device Defender",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "iotdevicedefender-us-east-2",
+    "iotdevicedefender-us-east-1",
+    "iotdevicedefender-us-west-2",
+    "iotdevicedefender-us-west-1",
+    "iotdevicedefender-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS IoT Device Management",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "awsiotdevicemanagement-us-east-2",
+    "awsiotdevicemanagement-us-east-1",
+    "awsiotdevicemanagement-us-west-2",
+    "awsiotdevicemanagement-us-west-1",
+    "awsiotdevicemanagement-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS IoT FleetWise",
+   "regions": [
+    "N. Virginia"
+   ],
+   "keys": [
+    "iotfleetwise-us-east-1"
+   ]
+  },
+  {
+   "name": "AWS IoT Greengrass",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "awsgreengrass-us-east-2",
+    "awsgreengrass-us-east-1",
+    "awsgreengrass-us-west-2",
+    "awsgreengrass-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS IoT SiteWise",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "iotsitewise-us-east-2",
+    "iotsitewise-us-east-1",
+    "iotsitewise-us-west-2",
+    "iotsitewise-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS IoT TwinMaker",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "iottwinmaker-us-east-1",
+    "iottwinmaker-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Key Management Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "kms-us-east-2",
+    "kms-us-east-1",
+    "kms-us-west-2",
+    "kms-mx-central-1",
+    "kms-us-west-1",
+    "kms-ca-central-1",
+    "kms-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Lake Formation",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "lakeformation-us-east-2",
+    "lakeformation-us-east-1",
+    "lakeformation-us-west-2",
+    "lakeformation-mx-central-1",
+    "lakeformation-us-west-1",
+    "lakeformation-ca-central-1",
+    "lakeformation-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Lambda",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "lambda-us-east-2",
+    "lambda-us-east-1",
+    "lambda-us-west-2",
+    "lambda-mx-central-1",
+    "lambda-us-west-1",
+    "lambda-ca-central-1",
+    "lambda-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Launch Wizard",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "appwizard-us-east-2",
+    "appwizard-us-east-1",
+    "appwizard-us-west-2",
+    "appwizard-us-west-1",
+    "appwizard-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS License Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "licensemanager-us-east-2",
+    "licensemanager-us-east-1",
+    "licensemanager-us-west-2",
+    "licensemanager-mx-central-1",
+    "licensemanager-us-west-1",
+    "licensemanager-ca-central-1",
+    "licensemanager-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Mainframe Modernization",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "m2-us-east-2",
+    "m2-us-east-1",
+    "m2-us-west-2",
+    "m2-us-west-1",
+    "m2-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Management Console",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "management-console"
+   ]
+  },
+  {
+   "name": "AWS Marketplace",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "marketplace"
+   ]
+  },
+  {
+   "name": "AWS MCP Server",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "aws-mcp-us-east-1",
+    "aws-mcp-us-west-2",
+    "aws-mcp-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Migration Hub",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "migrationhub-us-east-1",
+    "migrationhub-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Migration Hub Journeys",
+   "regions": [
+    "Ohio",
+    "N. Virginia"
+   ],
+   "keys": [
+    "migops-us-east-2",
+    "migops-us-east-1"
+   ]
+  },
+  {
+   "name": "AWS Migration Hub Orchestrator",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "migrationhuborchestrator-us-east-1",
+    "migrationhuborchestrator-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Migration Hub Strategy Recommendations",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "migrationhubstrategy-us-east-1",
+    "migrationhubstrategy-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS NAT Gateway",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "natgateway-us-east-2",
+    "natgateway-us-east-1",
+    "natgateway-us-west-2",
+    "natgateway-mx-central-1",
+    "natgateway-us-west-1",
+    "natgateway-ca-central-1",
+    "natgateway-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Network Firewall",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "networkfirewall-us-east-2",
+    "networkfirewall-us-east-1",
+    "networkfirewall-us-west-2",
+    "networkfirewall-mx-central-1",
+    "networkfirewall-us-west-1",
+    "networkfirewall-ca-central-1",
+    "networkfirewall-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Organizations",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "organizations"
+   ]
+  },
+  {
+   "name": "AWS Outposts",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "outposts-us-east-2",
+    "outposts-us-east-1",
+    "outposts-us-west-2",
+    "outposts-mx-central-1",
+    "outposts-us-west-1",
+    "outposts-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Parallel Computing Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "pcs-us-east-2",
+    "pcs-us-east-1",
+    "pcs-us-west-2",
+    "pcs-us-west-1",
+    "pcs-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Partner Central",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "aws-partner-central"
+   ]
+  },
+  {
+   "name": "AWS Payment Cryptography",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "paymentcryptography-us-east-2",
+    "paymentcryptography-us-east-1",
+    "paymentcryptography-us-west-2",
+    "paymentcryptography-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Price List Service",
+   "regions": [
+    "N. Virginia"
+   ],
+   "keys": [
+    "apipricing-us-east-1"
+   ]
+  },
+  {
+   "name": "AWS Private CA Connector for Active Directory",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "pcaconnectorad-us-east-2",
+    "pcaconnectorad-us-east-1",
+    "pcaconnectorad-us-west-2",
+    "pcaconnectorad-mx-central-1",
+    "pcaconnectorad-us-west-1",
+    "pcaconnectorad-ca-central-1",
+    "pcaconnectorad-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Private CA Connector for SCEP",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "pca-connector-scep-us-east-2",
+    "pca-connector-scep-us-east-1",
+    "pca-connector-scep-us-west-2",
+    "pca-connector-scep-mx-central-1",
+    "pca-connector-scep-us-west-1",
+    "pca-connector-scep-ca-central-1",
+    "pca-connector-scep-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Private Certificate Authority",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "acm-pca-us-east-2",
+    "acm-pca-us-east-1",
+    "acm-pca-us-west-2",
+    "acm-pca-mx-central-1",
+    "acm-pca-us-west-1",
+    "acm-pca-ca-central-1",
+    "acm-pca-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Proton",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "proton-us-east-2",
+    "proton-us-east-1",
+    "proton-us-west-2",
+    "proton-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Quick",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "quicksight-us-east-2",
+    "quicksight-us-east-1",
+    "quicksight-us-west-2",
+    "quicksight-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS re:Post Private",
+   "regions": [
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "repostspace-us-east-1",
+    "repostspace-us-west-2",
+    "repostspace-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Resilience Hub",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "resiliencehub-us-east-2",
+    "resiliencehub-us-east-1",
+    "resiliencehub-us-west-2",
+    "resiliencehub-us-west-1",
+    "resiliencehub-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Resource Access Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ram-us-east-2",
+    "ram-us-east-1",
+    "ram-us-west-2",
+    "ram-mx-central-1",
+    "ram-us-west-1",
+    "ram-ca-central-1",
+    "ram-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Resource Explorer",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "resourceexplorer-us-east-2",
+    "resourceexplorer-us-east-1",
+    "resourceexplorer-us-west-2",
+    "resourceexplorer-mx-central-1",
+    "resourceexplorer-us-west-1",
+    "resourceexplorer-ca-central-1",
+    "resourceexplorer-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Resource Groups",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "resourcegroups-us-east-2",
+    "resourcegroups-us-east-1",
+    "resourcegroups-us-west-2",
+    "resourcegroups-mx-central-1",
+    "resourcegroups-us-west-1",
+    "resourcegroups-ca-central-1",
+    "resourcegroups-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Resource Groups Tagging API",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "resourcegroupstaggingapi-us-east-2",
+    "resourcegroupstaggingapi-us-east-1",
+    "resourcegroupstaggingapi-us-west-2",
+    "resourcegroupstaggingapi-mx-central-1",
+    "resourcegroupstaggingapi-us-west-1",
+    "resourcegroupstaggingapi-ca-central-1",
+    "resourcegroupstaggingapi-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS RTB Fabric",
+   "regions": [
+    "N. Virginia",
+    "Oregon"
+   ],
+   "keys": [
+    "rtbfabric-us-east-1",
+    "rtbfabric-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Secrets Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "secretsmanager-us-east-2",
+    "secretsmanager-us-east-1",
+    "secretsmanager-us-west-2",
+    "secretsmanager-mx-central-1",
+    "secretsmanager-us-west-1",
+    "secretsmanager-ca-central-1",
+    "secretsmanager-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Security Agent",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "securityagent-us-east-2",
+    "securityagent-us-east-1",
+    "securityagent-us-west-2",
+    "securityagent-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Security Hub",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "securityhub-us-east-2",
+    "securityhub-us-east-1",
+    "securityhub-us-west-2",
+    "securityhub-mx-central-1",
+    "securityhub-us-west-1",
+    "securityhub-ca-central-1",
+    "securityhub-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Security Incident Response",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "security-ir-us-east-2",
+    "security-ir-us-east-1",
+    "security-ir-us-west-2",
+    "security-ir-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Security Token Service",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "sts-us-east-2",
+    "sts-us-east-1",
+    "sts-us-west-2",
+    "sts-mx-central-1",
+    "sts-us-west-1",
+    "sts-ca-central-1",
+    "sts-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Serverless Application Repository",
+   "regions": [
+    "Canada-Central",
+    "N. Virginia",
+    "Ohio",
+    "N. California",
+    "Oregon"
+   ],
+   "keys": [
+    "serverlessrepo-ca-central-1",
+    "serverlessrepo-us-east-1",
+    "serverlessrepo-us-east-2",
+    "serverlessrepo-us-west-1",
+    "serverlessrepo-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Service Catalog",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "servicecatalog-us-east-2",
+    "servicecatalog-us-east-1",
+    "servicecatalog-us-west-2",
+    "servicecatalog-us-west-1",
+    "servicecatalog-ca-central-1",
+    "servicecatalog-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Service Quotas",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "servicequotas-us-east-2",
+    "servicequotas-us-east-1",
+    "servicequotas-us-west-2",
+    "servicequotas-mx-central-1",
+    "servicequotas-us-west-1",
+    "servicequotas-ca-central-1",
+    "servicequotas-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Sign Up",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "signup"
+   ]
+  },
+  {
+   "name": "AWS Sign-In",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "signin-us-east-2",
+    "signin-us-east-1",
+    "signin-us-west-2",
+    "signin-mx-central-1",
+    "signin-us-west-1",
+    "signin-ca-central-1",
+    "signin-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Site-to-Site VPN",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "vpnvpc-us-east-2",
+    "vpnvpc-us-east-1",
+    "vpnvpc-us-west-2",
+    "vpnvpc-mx-central-1",
+    "vpnvpc-us-west-1",
+    "vpnvpc-ca-central-1",
+    "vpnvpc-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Step Functions",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "state-us-east-2",
+    "state-us-east-1",
+    "state-us-west-2",
+    "state-mx-central-1",
+    "state-us-west-1",
+    "state-ca-central-1",
+    "state-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Storage Gateway",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "storagegateway-us-east-2",
+    "storagegateway-us-east-1",
+    "storagegateway-us-west-2",
+    "storagegateway-mx-central-1",
+    "storagegateway-us-west-1",
+    "storagegateway-ca-central-1",
+    "storagegateway-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Support API",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "supportapi"
+   ]
+  },
+  {
+   "name": "AWS Support Center",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "supportcenter"
+   ]
+  },
+  {
+   "name": "AWS Sustainability",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "sustainability"
+   ]
+  },
+  {
+   "name": "AWS Systems Manager",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ec2systemsmanager-us-east-2",
+    "ec2systemsmanager-us-east-1",
+    "ec2systemsmanager-us-west-2",
+    "ec2systemsmanager-mx-central-1",
+    "ec2systemsmanager-us-west-1",
+    "ec2systemsmanager-ca-central-1",
+    "ec2systemsmanager-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Systems Manager for SAP",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "ssmsap-us-east-2",
+    "ssmsap-us-east-1",
+    "ssmsap-us-west-2",
+    "ssmsap-us-west-1",
+    "ssmsap-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Transfer Family",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "transfer-us-east-2",
+    "transfer-us-east-1",
+    "transfer-us-west-2",
+    "transfer-mx-central-1",
+    "transfer-us-west-1",
+    "transfer-ca-central-1",
+    "transfer-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Transform",
+   "regions": [
+    "N. Virginia",
+    "Canada-Central"
+   ],
+   "keys": [
+    "transform-us-east-1",
+    "transform-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS Transit Gateway",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "transitgateway-us-east-2",
+    "transitgateway-us-east-1",
+    "transitgateway-us-west-2",
+    "transitgateway-mx-central-1",
+    "transitgateway-us-west-1",
+    "transitgateway-ca-central-1",
+    "transitgateway-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Trusted Advisor",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "trustedadvisor"
+   ]
+  },
+  {
+   "name": "AWS User Notifications",
+   "regions": [
+    "Global"
+   ],
+   "keys": [
+    "notifications"
+   ]
+  },
+  {
+   "name": "AWS Verified Access",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "verifiedaccess-us-east-2",
+    "verifiedaccess-us-east-1",
+    "verifiedaccess-us-west-2",
+    "verifiedaccess-us-west-1",
+    "verifiedaccess-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS VPCE PrivateLink",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "privatelink-us-east-2",
+    "privatelink-us-east-1",
+    "privatelink-us-west-2",
+    "privatelink-mx-central-1",
+    "privatelink-us-west-1",
+    "privatelink-ca-central-1",
+    "privatelink-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS WAF",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "awswaf-us-east-2",
+    "awswaf-us-east-1",
+    "awswaf-us-west-2",
+    "awswaf-mx-central-1",
+    "awswaf-us-west-1",
+    "awswaf-ca-central-1",
+    "awswaf-ca-west-1"
+   ]
+  },
+  {
+   "name": "AWS Well-Architected Tool",
+   "regions": [
+    "Canada-Central",
+    "N. Virginia",
+    "Ohio",
+    "N. California",
+    "Oregon"
+   ],
+   "keys": [
+    "wellarchitected-ca-central-1",
+    "wellarchitected-us-east-1",
+    "wellarchitected-us-east-2",
+    "wellarchitected-us-west-1",
+    "wellarchitected-us-west-2"
+   ]
+  },
+  {
+   "name": "AWS Wickr",
+   "regions": [
+    "N. Virginia",
+    "Canada-Central"
+   ],
+   "keys": [
+    "wickr-us-east-1",
+    "wickr-ca-central-1"
+   ]
+  },
+  {
+   "name": "AWS X-Ray",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "xray-us-east-2",
+    "xray-us-east-1",
+    "xray-us-west-2",
+    "xray-mx-central-1",
+    "xray-us-west-1",
+    "xray-ca-central-1",
+    "xray-ca-west-1"
+   ]
+  },
+  {
+   "name": "Bedrock AgentCore",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "bedrock-agentcore-us-east-2",
+    "bedrock-agentcore-us-east-1",
+    "bedrock-agentcore-us-west-2",
+    "bedrock-agentcore-us-west-1",
+    "bedrock-agentcore-ca-central-1"
+   ]
+  },
+  {
+   "name": "Control Catalog",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "controlcatalog-us-east-2",
+    "controlcatalog-us-east-1",
+    "controlcatalog-us-west-2",
+    "controlcatalog-mx-central-1",
+    "controlcatalog-us-west-1",
+    "controlcatalog-ca-central-1",
+    "controlcatalog-ca-west-1"
+   ]
+  },
+  {
+   "name": "EC2 Image Builder",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "imagebuilder-us-east-2",
+    "imagebuilder-us-east-1",
+    "imagebuilder-us-west-2",
+    "imagebuilder-mx-central-1",
+    "imagebuilder-us-west-1",
+    "imagebuilder-ca-central-1",
+    "imagebuilder-ca-west-1"
+   ]
+  },
+  {
+   "name": "EC2 Serial Console",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "ec2serialconsole-us-east-2",
+    "ec2serialconsole-us-east-1",
+    "ec2serialconsole-us-west-2",
+    "ec2serialconsole-mx-central-1",
+    "ec2serialconsole-us-west-1",
+    "ec2serialconsole-ca-central-1",
+    "ec2serialconsole-ca-west-1"
+   ]
+  },
+  {
+   "name": "Infrastructure Performance",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "infrastructureperformance-us-east-2",
+    "infrastructureperformance-us-east-1",
+    "infrastructureperformance-us-west-2",
+    "infrastructureperformance-us-west-1",
+    "infrastructureperformance-ca-central-1"
+   ]
+  },
+  {
+   "name": "Kiro",
+   "regions": [
+    "N. Virginia"
+   ],
+   "keys": [
+    "kiro-us-east-1"
+   ]
+  },
+  {
+   "name": "Multiple services",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "multipleservices-us-east-2",
+    "multipleservices-us-east-1",
+    "multipleservices-us-west-2",
+    "multipleservices-mx-central-1",
+    "multipleservices-us-west-1",
+    "multipleservices-ca-central-1",
+    "multipleservices-ca-west-1"
+   ]
+  },
+  {
+   "name": "Network Access Analyzer",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "networkaccessanalyzer-us-east-2",
+    "networkaccessanalyzer-us-east-1",
+    "networkaccessanalyzer-us-west-2",
+    "networkaccessanalyzer-us-west-1",
+    "networkaccessanalyzer-ca-central-1"
+   ]
+  },
+  {
+   "name": "Reachability Analyzer",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "N. California",
+    "Canada-Central"
+   ],
+   "keys": [
+    "reachabilityanalyzer-us-east-2",
+    "reachabilityanalyzer-us-east-1",
+    "reachabilityanalyzer-us-west-2",
+    "reachabilityanalyzer-us-west-1",
+    "reachabilityanalyzer-ca-central-1"
+   ]
+  },
+  {
+   "name": "SageMaker Unified Studio",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Canada-Central"
+   ],
+   "keys": [
+    "sagemaker-unified-studio-us-east-2",
+    "sagemaker-unified-studio-us-east-1",
+    "sagemaker-unified-studio-us-west-2",
+    "sagemaker-unified-studio-ca-central-1"
+   ]
+  },
+  {
+   "name": "Traffic Mirroring",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "trafficmirroring-us-east-2",
+    "trafficmirroring-us-east-1",
+    "trafficmirroring-us-west-2",
+    "trafficmirroring-mx-central-1",
+    "trafficmirroring-us-west-1",
+    "trafficmirroring-ca-central-1",
+    "trafficmirroring-ca-west-1"
+   ]
+  },
+  {
+   "name": "VM Import/Export",
+   "regions": [
+    "Ohio",
+    "N. Virginia",
+    "Oregon",
+    "Mexico-Central",
+    "N. California",
+    "Canada-Central",
+    "Calgary"
+   ],
+   "keys": [
+    "vmimportexport-us-east-2",
+    "vmimportexport-us-east-1",
+    "vmimportexport-us-west-2",
+    "vmimportexport-mx-central-1",
+    "vmimportexport-us-west-1",
+    "vmimportexport-ca-central-1",
+    "vmimportexport-ca-west-1"
+   ]
+  }
+ ]
+}
