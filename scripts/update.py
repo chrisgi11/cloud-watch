@@ -228,6 +228,58 @@ def merge_vendor(path, now, previous):
     return out
 
 
+UPTIME = ROOT / "data" / "uptime.json"
+UPTIME_WINDOWS = {"24h": 1, "7d": 7, "30d": 30}
+MAX_HOLD = timedelta(hours=5)   # a status counts until the next check, at most this long (longest schedule gap is 4 h)
+
+
+def write_uptime(now, services):
+    """Time-weighted share of each status per service and for the core services combined.
+    Uptime = share of time fully 'up'; 'warn' and 'down' both count against it.
+    Time with no data (failed fetch or a gap longer than MAX_HOLD) is left out and reported."""
+    rows = []
+    for f in sorted(ARCHIVE_DIR.glob("*.csv"))[-2:]:
+        with f.open(newline="") as fh:
+            rows += list(csv.DictReader(fh))
+    by_id = {}
+    for r in rows:
+        by_id.setdefault(r["id"], []).append(
+            (datetime.fromisoformat(r["t"].replace("Z", "+00:00")), r["status"]))
+    first = min((pts[0][0] for pts in (sorted(v) for v in by_id.values())), default=now)
+
+    def split(ids, days):
+        start = now - timedelta(days=days)
+        tot = {"up": 0.0, "warn": 0.0, "down": 0.0}
+        for sid in ids:
+            pts = sorted(by_id.get(sid, []))
+            for i, (t, st) in enumerate(pts):
+                end = min(pts[i + 1][0] if i + 1 < len(pts) else now, t + MAX_HOLD)
+                a, b = max(t, start), end
+                if b <= a:
+                    continue
+                key = "up" if st == "up" else "down" if st == "down" else "warn" if st == "warn" else None
+                if key:   # maintenance / unknown: not counted either way
+                    tot[key] += (b - a).total_seconds()
+        known = sum(tot.values())
+        if not known:
+            return None
+        pct = {k: 100 * v / known for k, v in tot.items()}
+        return {k: round(v, 2) for k, v in pct.items()}
+
+    core = [s["id"] for s in services if s.get("critical")]
+    out = {"generated_at": now.isoformat().replace("+00:00", "Z"),
+           "data_since": first.isoformat().replace("+00:00", "Z"),
+           "core_ids": core, "windows": {}}
+    for label, days in UPTIME_WINDOWS.items():
+        out["windows"][label] = {
+            "days": days,
+            "full": (now - first) >= timedelta(days=days),
+            "core": split(core, days),
+            "services": {s["id"]: split([s["id"]], days) for s in services},
+        }
+    UPTIME.write_text(json.dumps(out, indent=1) + "\n")
+
+
 def main():
     if len(sys.argv) not in (2, 3):
         sys.exit("usage: update.py results.json [vendor.json]")
@@ -289,6 +341,7 @@ def main():
 
     archive_checks(now, out)
     log_incidents(now_iso, out)
+    write_uptime(now, services)
 
     for rec in out:
         flag = "" if rec["fetch_ok"] else "  (FETCH FAILED: %s)" % rec["fetch_error"]

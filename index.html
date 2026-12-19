@@ -60,6 +60,22 @@
     background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring);
     border-left: 4px solid var(--warning);
   }
+  .uptime { margin: 0 0 18px; }
+  .uptime h2 { font-size: 15px; font-weight: 650; margin: 0 0 8px; }
+  .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .tile { padding: 10px 12px; border-radius: 8px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring); }
+  .tile .lbl { font-size: 12px; font-weight: 600; color: var(--text-2); }
+  .tile .big { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1.15; margin: 2px 0 8px; }
+  .split { display: flex; gap: 2px; height: 10px; }
+  .split span { border-radius: 4px; min-width: 4px; position: relative; }
+  .split span::after { content: ""; position: absolute; inset: -6px 0; }
+  .split .up { background: var(--good); }
+  .split .warn { background: var(--warning); }
+  .split .down { background: var(--critical); }
+  .tile .parts { display: flex; flex-wrap: wrap; gap: 2px 10px; margin-top: 6px; font-size: 12px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+  .tile .parts i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
+  .tile .cov { font-size: 11px; color: var(--text-3); margin-top: 4px; }
+  .upnote { font-size: 12px; color: var(--text-3); margin-top: 6px; }
   .wrap { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; min-width: 520px; }
   th {
@@ -134,6 +150,10 @@
   /* Phones and narrow embeds: each service becomes a card instead of a wide table. */
   @media (max-width: 720px) {
     body { padding: 12px; }
+    .tiles { gap: 6px; }
+    .tile { padding: 8px; }
+    .tile .big { font-size: 22px; }
+    .tile .parts { flex-direction: column; }
     h1, .news h2#newsh { font-size: 19px; }
     header { gap: 4px 12px; grid-template-columns: 1fr; }
     header .meta { grid-column: 1; grid-row: 3; }
@@ -171,7 +191,7 @@
     position: fixed; pointer-events: none; z-index: 10; display: none;
     background: var(--surface); color: var(--text); font-size: 12px;
     padding: 6px 8px; border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,.18), 0 0 0 1px var(--ring);
-    white-space: nowrap;
+    white-space: pre-line;
   }
 </style>
 </head>
@@ -182,6 +202,11 @@
   <span id="updated" class="meta"></span>
 </header>
 <div id="banner" class="banner" hidden></div>
+<section id="uptime" class="uptime" hidden aria-labelledby="uph">
+  <h2 id="uph">Core services uptime</h2>
+  <div class="tiles" id="tiles"></div>
+  <div class="upnote" id="upnote"></div>
+</section>
 <div class="wrap">
   <table aria-describedby="srcnote">
     <thead>
@@ -352,6 +377,45 @@ function render(status, history) {
   } else banner.hidden = true;
 }
 
+// Uptime = share of time fully Up; Warn and Down both count against it.
+function pct(v) {
+  if (v >= 100) return "100%";
+  if (v <= 0) return "0%";
+  const r = Math.round(v * 10) / 10;
+  return (r >= 100 ? 99.9 : r <= 0 ? 0.1 : r).toFixed(1) + "%";
+}
+const WIN_LABEL = { "24h": "Past 24 hours", "7d": "Past 7 days", "30d": "Past 30 days" };
+function renderUptime(u, status) {
+  const box = document.getElementById("uptime");
+  if (!u || !u.windows) { box.hidden = true; return; }
+  const names = Object.fromEntries((status.services || []).map(s => [s.id, s.name]));
+  const since = new Date(u.data_since).toLocaleDateString([], { month: "short", day: "numeric" });
+  document.getElementById("tiles").innerHTML = Object.entries(u.windows).map(([k, w]) => {
+    const c = w.core;
+    if (!c) return `<div class="tile"><div class="lbl">${WIN_LABEL[k] || k}</div><div class="big muted">—</div></div>`;
+    const per = (u.core_ids || []).map(id => {
+      const x = w.services && w.services[id];
+      return `${names[id] || id}: ${x ? pct(x.up) : "no data"}`;
+    }).join("\n");
+    const seg = (key, label) => c[key] > 0
+      ? `<span class="${key}" style="flex:${c[key]} 1 0" data-tip="${label} ${pct(c[key])}"></span>` : "";
+    const parts = [["up", "Up", "var(--good)"], ["warn", "Warn", "var(--warning)"], ["down", "Down", "var(--critical)"]]
+      .filter(([key]) => key === "up" || c[key] > 0)
+      .map(([key, label, col]) => `<span><i style="background:${col}"></i>${label} ${pct(c[key])}</span>`).join("");
+    return `<div class="tile" data-tip="${esc(per)}">
+      <div class="lbl">${WIN_LABEL[k] || k}</div>
+      <div class="big">${pct(c.up)}</div>
+      <div class="split" role="img" aria-label="Up ${pct(c.up)}, Warn ${pct(c.warn)}, Down ${pct(c.down)}">${seg("up", "Up")}${seg("warn", "Warn")}${seg("down", "Down")}</div>
+      <div class="parts">${parts}</div>
+      ${w.full ? "" : `<div class="cov">Based on data since ${esc(since)}</div>`}
+    </div>`;
+  }).join("");
+  const core = (u.core_ids || []).map(id => names[id] || id).join(", ");
+  document.getElementById("upnote").textContent =
+    `Share of time each core service (${core}) was fully Up, combined. Warn and Down both count against uptime. Source: StatusGator status at each check.`;
+  box.hidden = false;
+}
+
 function newsItems(items) {
   return items.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>
         <div class="by">${esc(n.source || "")}${n.source ? " · " : ""}${esc(ago(n.published))}</div></li>`).join("");
@@ -384,12 +448,14 @@ function renderNews(news) {
 async function load() {
   try {
     const bust = "?t=" + Date.now();
-    const [status, history, news] = await Promise.all([
+    const [status, history, news, uptime] = await Promise.all([
       fetch("status.json" + bust).then(r => r.json()),
       fetch("history.json" + bust).then(r => r.ok ? r.json() : []).catch(() => []),
-      fetch("news.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null)
+      fetch("news.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch("data/uptime.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null)
     ]);
     render(status, history);
+    renderUptime(uptime, status);
     renderNews(news);
   } catch (e) {
     document.getElementById("summary").textContent = "Could not load status data";
