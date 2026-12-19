@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-19T17:19:21Z",
+  "fetched_at": "2026-12-19T17:55:49Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Shibariumscan Faces Another Cloudflare Outage as SHIB Forms Hourly Golden Cross",
+      "source": "Hokanews",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHNveWphbDFnOUhpVzk0VVlKa2NPSFBXQ09jLUdXT0tsdFFmWFZsaXFfajFjSFNiLV80UzdqUTBfRE9NdmVkWEZCZjJRWXAxelVSc3BQUDVEWUcyMmdKTmNGUHJsN0FJY1JYcDd0WEoya3k4SGdWbG1MR3dwTjBhcklB?oc=5",
+      "published": "2026-12-19T17:47:00Z"
+    },
     {
       "title": "UAE companies betting big on business continuity following Microsoft outage",
       "source": "Arabian Business",
@@ -34,6 +40,12 @@
       "published": "2026-12-19T10:16:20Z"
     },
     {
+      "title": "Microsoft Declares \u2018Code Red\u2019 After Historic 24-Hour Global Outage",
+      "source": "UG Diplomat",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9yaTI3dmFfTkVOYlVKNHh6bm1ndnNRRUt5SFBEemNwNEFlY2dSTG5ReWlZX21qUzlwNmZxNFBtdVUtZS1iWmlaeWI3TGVxYS1OR0pzWmZuSGh2S21KNm9vbEkwZlN4bjViUTBLT3FlSDNscWNjekVKcDZEQlQ3Q01GVG1vQ0VMWjVBMzducTlHWTRWZjh2XzFUR1pIY2c?oc=5",
+      "published": "2026-12-19T09:12:13Z"
+    },
+    {
       "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
       "source": "GBHackers News",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
@@ -60,8 +72,8 @@
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsUzgxaUJjWEtwcTdhOEJiWHdFelVESjAtbHZvRkRvR0NhdkI3OEVfV1cwWU83UXFmb0tpbXRIRWUzYmh0SEZUQWF6amdfcnBvVFVJUjVQXzBnZGdLRDZiUjVpc0FaOFRlU1htdktZTFAxQVNraTZBTQ?oc=5",
-      "published": "2026-12-19T00:06:48Z"
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdE5FMzJVcWhiUjhHcjd6eWVfWHJDNjNaUXRfMEtPN1FuN0lDYjlsQVlPTDhjRk51d3QyMkIwTXVMbGdTV3N2UHBGVi14MGFELWhSR1dRNnhvWHZoM0xCcTI0d1dsb3YtRm9qakcxVmN3MVk?oc=5",
+      "published": "2026-12-19T00:19:39Z"
     },
     {
       "title": "Is Grok down? Users report outage with X AI bot",
@@ -80,22 +92,10 @@
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
       "published": "2026-12-18T21:38:21Z"
-    },
-    {
-      "title": "Miami International Airport reports network outage, long lines",
-      "source": "WPLG Local 10",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRndhVTZGYkRHSy1CeDM4eFJuSTlHZ1RqQU5PZC1nbHB2LTI0N0hnb2RTVU0yTXhfc2RET3VWY2ZBYU9sa0lMVzZuOHNKd0I4NHhOR0p5RHpWaFdYWmk5VVQ2S0d5NGZkZE5wT29WSzF5ZnZiVjB0bkd3V1JPRTBVMVNDb1VTRW9MbVh5SDk5eXdTSDBjdVdISG9rV29ib3E4?oc=5",
-      "published": "2026-12-18T18:39:43Z"
-    },
-    {
-      "title": "Security incident at major payment vendor disrupts ISP billing, equipment activations and online portals",
-      "source": "Valley News",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa0ZUSzZDX3RSZV9ISjQ4czdmOFU2RDBmNzFYTHZCRUplREtvYlNTQ3NxbzlpYm54YmVBVGtTck83TnZyWjBIaG1RVklFVGFJTGQwUjRpUzYtS0JhU2dsY3hOcThoUzhFWmN1STQ5UFRqYjNwd1dVUy1yZUxDd3VlblpSOHlaTEhrMFRTaUo5Vm5reWJMNm5XZXJRaXJyaDhHRl9Md05xR0FqQVl5WDN4cDJPa3p2cUdCa3h6LTNSSDh5aE51b1ZHcEFsVE5JbUpxQjJCRVBZNGhELUxuZ1E?oc=5",
-      "published": "2026-12-18T18:17:53Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T17:19:21Z",
+    "fetched_at": "2026-12-19T17:55:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
