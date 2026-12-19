@@ -1,16 +1,35 @@
 {
-  "generated_at": "2026-12-19T18:38:01Z",
+  "generated_at": "2026-12-19T18:51:56Z",
   "source": "StatusGator public service pages",
   "services": [
+    {
+      "id": "exchange",
+      "name": "Exchange Online",
+      "covers": "Outlook / Exchange Online mail",
+      "url": "https://statusgator.com/services/exchange-online",
+      "group": "Microsoft 365 and Azure",
+      "critical": true,
+      "status": "up",
+      "status_text": "Exchange Online is up",
+      "sg_last_checked": "December 19, 2026 at 6:48 PM UTC",
+      "reports_24h": 0,
+      "active_incident": null,
+      "latest_incident": null,
+      "fetched_at": "2026-12-19T18:51:56Z",
+      "fetch_ok": true,
+      "fetch_error": null,
+      "scope": null
+    },
     {
       "id": "teams",
       "name": "Microsoft Teams",
       "covers": "Teams chat, calls, meetings",
       "url": "https://statusgator.com/services/microsoft-teams",
       "group": "Microsoft 365 and Azure",
+      "critical": true,
       "status": "up",
       "status_text": "Microsoft Teams is up",
-      "sg_last_checked": "December 19, 2026 at 6:36 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 6:46 PM UTC",
       "reports_24h": 2,
       "active_incident": null,
       "latest_incident": {
@@ -19,66 +38,10 @@
         "severity": "Warn",
         "duration": "1h 19m"
       },
-      "fetched_at": "2026-12-19T18:38:01Z",
+      "fetched_at": "2026-12-19T18:51:56Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
-    },
-    {
-      "id": "exchange",
-      "name": "Exchange Online",
-      "covers": "Outlook / Exchange Online mail",
-      "url": "https://statusgator.com/services/exchange-online",
-      "group": "Microsoft 365 and Azure",
-      "status": "up",
-      "status_text": "Exchange Online is up",
-      "sg_last_checked": "December 19, 2026 at 6:33 PM UTC",
-      "reports_24h": 0,
-      "active_incident": null,
-      "latest_incident": null,
-      "fetched_at": "2026-12-19T18:38:01Z",
-      "fetch_ok": true,
-      "fetch_error": null,
-      "scope": null
-    },
-    {
-      "id": "m365-apps",
-      "name": "Microsoft 365 apps",
-      "covers": "SharePoint Online, OneDrive and other M365 cloud services",
-      "url": "https://statusgator.com/services/microsoft-365-apps",
-      "group": "Microsoft 365 and Azure",
-      "status": "warn",
-      "status_text": "Minor Microsoft 365 apps outage",
-      "sg_last_checked": "December 19, 2026 at 6:37 PM UTC",
-      "reports_24h": null,
-      "active_incident": null,
-      "latest_incident": null,
-      "fetched_at": "2026-12-19T18:38:01Z",
-      "fetch_ok": true,
-      "fetch_error": null,
-      "scope": null
-    },
-    {
-      "id": "m365-suite",
-      "name": "Microsoft 365 suite",
-      "covers": "Cross-service M365 incidents, admin center, Office.com",
-      "url": "https://statusgator.com/services/microsoft-365-suite",
-      "group": "Microsoft 365 and Azure",
-      "status": "warn",
-      "status_text": "Minor Microsoft 365 suite outage",
-      "sg_last_checked": "December 19, 2026 at 6:34 PM UTC",
-      "reports_24h": null,
-      "active_incident": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
-      "latest_incident": {
-        "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
-        "start": "Dec 17, 2026 8:20 AM",
-        "severity": "Warn",
-        "duration": "3h 57m"
-      },
-      "fetched_at": "2026-12-19T18:38:01Z",
-      "fetch_ok": true,
-      "fetch_error": null,
-      "scope": "elsewhere"
     },
     {
       "id": "azure",
@@ -86,13 +49,14 @@
       "covers": "Azure platform",
       "url": "https://statusgator.com/services/azure",
       "group": "Microsoft 365 and Azure",
+      "critical": true,
       "status": "up",
       "status_text": "Azure is up",
-      "sg_last_checked": "December 19, 2026 at 6:35 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 6:50 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T18:38:01Z",
+      "fetched_at": "2026-12-19T18:51:56Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -103,9 +67,10 @@
       "covers": "Entra ID sign-in and identity",
       "url": "https://statusgator.com/services/microsoft-entra",
       "group": "Microsoft 365 and Azure",
+      "critical": false,
       "status": "up",
       "status_text": "Microsoft Entra is up",
-      "sg_last_checked": "December 19, 2026 at 6:33 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 6:48 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -114,7 +79,48 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-12-19T18:38:01Z",
+      "fetched_at": "2026-12-19T18:51:56Z",
+      "fetch_ok": true,
+      "fetch_error": null,
+      "scope": null
+    },
+    {
+      "id": "m365-suite",
+      "name": "Microsoft 365 suite",
+      "covers": "Cross-service M365 incidents, admin center, Office.com",
+      "url": "https://statusgator.com/services/microsoft-365-suite",
+      "group": "Microsoft 365 and Azure",
+      "critical": false,
+      "status": "warn",
+      "status_text": "Minor Microsoft 365 suite outage",
+      "sg_last_checked": "December 19, 2026 at 6:49 PM UTC",
+      "reports_24h": null,
+      "active_incident": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
+      "latest_incident": {
+        "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
+        "start": "Dec 17, 2026 8:20 AM",
+        "severity": "Warn",
+        "duration": "3h 57m"
+      },
+      "fetched_at": "2026-12-19T18:51:56Z",
+      "fetch_ok": true,
+      "fetch_error": null,
+      "scope": "elsewhere"
+    },
+    {
+      "id": "m365-apps",
+      "name": "Microsoft 365 apps",
+      "covers": "SharePoint Online, OneDrive and other M365 cloud services",
+      "url": "https://statusgator.com/services/microsoft-365-apps",
+      "group": "Microsoft 365 and Azure",
+      "critical": false,
+      "status": "warn",
+      "status_text": "Minor Microsoft 365 apps outage",
+      "sg_last_checked": "December 19, 2026 at 6:47 PM UTC",
+      "reports_24h": null,
+      "active_incident": null,
+      "latest_incident": null,
+      "fetched_at": "2026-12-19T18:51:56Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -125,9 +131,10 @@
       "covers": "Power Automate, Power Apps",
       "url": "https://statusgator.com/services/power-platform",
       "group": "Microsoft 365 and Azure",
+      "critical": false,
       "status": "up",
       "status_text": "Power Platform is up",
-      "sg_last_checked": "December 19, 2026 at 6:35 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 6:50 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -136,7 +143,7 @@
         "severity": "Unconfirmed",
         "duration": "43m"
       },
-      "fetched_at": "2026-12-19T18:38:01Z",
+      "fetched_at": "2026-12-19T18:51:56Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -147,13 +154,14 @@
       "covers": "AWS platform (all regions and services)",
       "url": "https://statusgator.com/services/amazon-web-services",
       "group": "Amazon Web Services",
+      "critical": false,
       "status": "warn",
       "status_text": "Minor Amazon Web Services outage",
-      "sg_last_checked": "December 19, 2026 at 6:37 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 6:47 PM UTC",
       "reports_24h": 4,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T18:38:01Z",
+      "fetched_at": "2026-12-19T18:51:56Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -164,13 +172,14 @@
       "covers": "Google Cloud services",
       "url": "https://statusgator.com/services/google-cloud",
       "group": "Google Cloud Platform",
+      "critical": false,
       "status": "up",
       "status_text": "Google Cloud is up",
-      "sg_last_checked": "December 19, 2026 at 6:34 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 6:49 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T18:38:01Z",
+      "fetched_at": "2026-12-19T18:51:56Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -187,7 +196,7 @@
       "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T18:38:01Z"
+      "fetched_at": "2026-12-19T18:51:56Z"
     },
     {
       "vendor": "microsoft",
@@ -199,7 +208,7 @@
       "message": "No Azure issues detected at this time. For more details, please visit the link below.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T18:38:01Z"
+      "fetched_at": "2026-12-19T18:51:56Z"
     },
     {
       "vendor": "microsoft",
@@ -211,7 +220,7 @@
       "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T18:38:01Z"
+      "fetched_at": "2026-12-19T18:51:56Z"
     },
     {
       "vendor": "aws",
@@ -225,7 +234,7 @@
       "elsewhere": 2,
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T18:38:01Z"
+      "fetched_at": "2026-12-19T18:51:56Z"
     },
     {
       "vendor": "google",
@@ -239,7 +248,7 @@
       "elsewhere": 0,
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T18:38:01Z"
+      "fetched_at": "2026-12-19T18:51:56Z"
     }
   ]
 }
