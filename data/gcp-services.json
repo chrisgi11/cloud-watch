@@ -1,0 +1,731 @@
+{
+ "generated_at": "2026-12-19T20:55:46Z",
+ "services": [
+  {
+   "name": "Access Approval"
+  },
+  {
+   "name": "Access Context Manager"
+  },
+  {
+   "name": "Access Transparency"
+  },
+  {
+   "name": "Agent Assist"
+  },
+  {
+   "name": "Agent Endpoint"
+  },
+  {
+   "name": "Agent Gateway"
+  },
+  {
+   "name": "Agent Platform Batch Inference"
+  },
+  {
+   "name": "Agent Platform Feature Store"
+  },
+  {
+   "name": "Agent Platform Managed Training"
+  },
+  {
+   "name": "Agent Platform ML Metadata"
+  },
+  {
+   "name": "Agent Platform Model Garden"
+  },
+  {
+   "name": "Agent Platform Online Inference"
+  },
+  {
+   "name": "Agent Platform Pipelines"
+  },
+  {
+   "name": "Agent Platform Tensor Board"
+  },
+  {
+   "name": "Agent Platform Workbench Instances"
+  },
+  {
+   "name": "Agent Registry"
+  },
+  {
+   "name": "Agent Search on Agent Platform"
+  },
+  {
+   "name": "Agent Studio on Agent Platform"
+  },
+  {
+   "name": "Agents on Gemini platform"
+  },
+  {
+   "name": "AI Commerce Search"
+  },
+  {
+   "name": "AI Platform Prediction"
+  },
+  {
+   "name": "AI Platform Training"
+  },
+  {
+   "name": "AlloyDB for PostgreSQL"
+  },
+  {
+   "name": "Anthos Service Mesh"
+  },
+  {
+   "name": "API Gateway"
+  },
+  {
+   "name": "Apigee"
+  },
+  {
+   "name": "Apigee Edge Private Cloud"
+  },
+  {
+   "name": "Apigee Edge Public Cloud"
+  },
+  {
+   "name": "Apigee Hybrid"
+  },
+  {
+   "name": "Apigee X"
+  },
+  {
+   "name": "App Hub"
+  },
+  {
+   "name": "App Lifecycle Manager"
+  },
+  {
+   "name": "Application Integration"
+  },
+  {
+   "name": "AppSheet"
+  },
+  {
+   "name": "Artifact Analysis"
+  },
+  {
+   "name": "Artifact Registry"
+  },
+  {
+   "name": "Assured Workloads"
+  },
+  {
+   "name": "Audit Manager"
+  },
+  {
+   "name": "AutoML Natural Language"
+  },
+  {
+   "name": "AutoML Tables"
+  },
+  {
+   "name": "AutoML Translation"
+  },
+  {
+   "name": "AutoML Video"
+  },
+  {
+   "name": "AutoML Vision"
+  },
+  {
+   "name": "Backup and DR"
+  },
+  {
+   "name": "Backup for GKE"
+  },
+  {
+   "name": "Bare Metal Solution"
+  },
+  {
+   "name": "Batch"
+  },
+  {
+   "name": "BeyondCorp Enterprise"
+  },
+  {
+   "name": "BigQuery Data Transfer Service"
+  },
+  {
+   "name": "Binary Authorization"
+  },
+  {
+   "name": "Certificate Authority Service"
+  },
+  {
+   "name": "Certificate Manager"
+  },
+  {
+   "name": "Chronicle Security"
+  },
+  {
+   "name": "Chronicle SOAR"
+  },
+  {
+   "name": "Claude Models Google-Managed"
+  },
+  {
+   "name": "Cloud Armor"
+  },
+  {
+   "name": "Cloud Asset Inventory"
+  },
+  {
+   "name": "Cloud Billing"
+  },
+  {
+   "name": "Cloud Build"
+  },
+  {
+   "name": "Cloud CDN"
+  },
+  {
+   "name": "Cloud Data Fusion"
+  },
+  {
+   "name": "Cloud Data Loss Prevention"
+  },
+  {
+   "name": "Cloud Debugger"
+  },
+  {
+   "name": "Cloud Developer Tools"
+  },
+  {
+   "name": "Cloud Domains"
+  },
+  {
+   "name": "Cloud Endpoints"
+  },
+  {
+   "name": "Cloud External Key Manager"
+  },
+  {
+   "name": "Cloud Filestore"
+  },
+  {
+   "name": "Cloud Firestore"
+  },
+  {
+   "name": "Cloud Healthcare"
+  },
+  {
+   "name": "Cloud HSM"
+  },
+  {
+   "name": "Cloud IDS"
+  },
+  {
+   "name": "Cloud Key Management Service"
+  },
+  {
+   "name": "Cloud Load Balancing"
+  },
+  {
+   "name": "Cloud Logging"
+  },
+  {
+   "name": "Cloud Machine Learning"
+  },
+  {
+   "name": "Cloud Memorystore"
+  },
+  {
+   "name": "Cloud Monitoring"
+  },
+  {
+   "name": "Cloud Multicast"
+  },
+  {
+   "name": "Cloud NAT"
+  },
+  {
+   "name": "Cloud Natural Language API"
+  },
+  {
+   "name": "Cloud Network Insights"
+  },
+  {
+   "name": "Cloud Profiler"
+  },
+  {
+   "name": "Cloud Run"
+  },
+  {
+   "name": "Cloud SDK - Client Libraries"
+  },
+  {
+   "name": "Cloud SDK - Google Cloud CLI"
+  },
+  {
+   "name": "Cloud Security Command Center"
+  },
+  {
+   "name": "Cloud Shell"
+  },
+  {
+   "name": "Cloud Source Repositories"
+  },
+  {
+   "name": "Cloud Spanner"
+  },
+  {
+   "name": "Cloud Storage for Firebase"
+  },
+  {
+   "name": "Cloud Talent Solution - Job Search"
+  },
+  {
+   "name": "Cloud Trace"
+  },
+  {
+   "name": "Cloud Translation"
+  },
+  {
+   "name": "Cloud Vision"
+  },
+  {
+   "name": "Cloud Workflows"
+  },
+  {
+   "name": "Cloud Workstations"
+  },
+  {
+   "name": "Colab Enterprise"
+  },
+  {
+   "name": "Contact Center AI Platform"
+  },
+  {
+   "name": "Contact Center Insights"
+  },
+  {
+   "name": "Container Registry"
+  },
+  {
+   "name": "Customer Experience Agent Studio"
+  },
+  {
+   "name": "Data Catalog"
+  },
+  {
+   "name": "Database Center"
+  },
+  {
+   "name": "Database Migration Service"
+  },
+  {
+   "name": "Dataform"
+  },
+  {
+   "name": "Dataplex"
+  },
+  {
+   "name": "Dataproc Metastore"
+  },
+  {
+   "name": "Datastream"
+  },
+  {
+   "name": "Developer Connect"
+  },
+  {
+   "name": "DevSite"
+  },
+  {
+   "name": "Dialogflow CX"
+  },
+  {
+   "name": "Dialogflow ES"
+  },
+  {
+   "name": "Document AI"
+  },
+  {
+   "name": "Document AI Warehouse"
+  },
+  {
+   "name": "Eventarc"
+  },
+  {
+   "name": "Financial Research agent in Gemini Enterprise"
+  },
+  {
+   "name": "Firebase AI Logic"
+  },
+  {
+   "name": "Firebase App Check"
+  },
+  {
+   "name": "Firebase App Hosting"
+  },
+  {
+   "name": "Firebase Authentication"
+  },
+  {
+   "name": "Firebase Hosting"
+  },
+  {
+   "name": "Firebase Phone Number Verification"
+  },
+  {
+   "name": "Firebase SQL Connect"
+  },
+  {
+   "name": "Firebase Test Lab"
+  },
+  {
+   "name": "Food Ordering AI Agent"
+  },
+  {
+   "name": "Game Servers"
+  },
+  {
+   "name": "Gemini Code Assist"
+  },
+  {
+   "name": "Gemini Data Analytics"
+  },
+  {
+   "name": "Gemini Enterprise"
+  },
+  {
+   "name": "Gemini in BigQuery"
+  },
+  {
+   "name": "Gemini Live Translate"
+  },
+  {
+   "name": "Gemini Notebook for business"
+  },
+  {
+   "name": "Gemini on Agent Platform"
+  },
+  {
+   "name": "Gemini Transcribe"
+  },
+  {
+   "name": "GKE fleet management"
+  },
+  {
+   "name": "Google Antigravity for enterprises"
+  },
+  {
+   "name": "Google App Engine"
+  },
+  {
+   "name": "Google BigQuery"
+  },
+  {
+   "name": "Google Cloud Android App"
+  },
+  {
+   "name": "Google Cloud Bigtable"
+  },
+  {
+   "name": "Google Cloud Console"
+  },
+  {
+   "name": "Google Cloud Dataflow"
+  },
+  {
+   "name": "Google Cloud Dataproc"
+  },
+  {
+   "name": "Google Cloud Datastore"
+  },
+  {
+   "name": "Google Cloud Deploy"
+  },
+  {
+   "name": "Google Cloud DNS"
+  },
+  {
+   "name": "Google Cloud Functions"
+  },
+  {
+   "name": "Google Cloud Identity-Aware Proxy"
+  },
+  {
+   "name": "Google Cloud Infrastructure Components"
+  },
+  {
+   "name": "Google Cloud iOS App"
+  },
+  {
+   "name": "Google Cloud IoT"
+  },
+  {
+   "name": "Google Cloud Marketplace"
+  },
+  {
+   "name": "Google Cloud Migration Center"
+  },
+  {
+   "name": "Google Cloud NetApp Volumes"
+  },
+  {
+   "name": "Google Cloud Networking"
+  },
+  {
+   "name": "Google Cloud Pub/Sub"
+  },
+  {
+   "name": "Google Cloud Scheduler"
+  },
+  {
+   "name": "Google Cloud SQL"
+  },
+  {
+   "name": "Google Cloud Storage"
+  },
+  {
+   "name": "Google Cloud Support"
+  },
+  {
+   "name": "Google Cloud Tasks"
+  },
+  {
+   "name": "Google Compute Engine"
+  },
+  {
+   "name": "Google Distributed Cloud Edge"
+  },
+  {
+   "name": "Google Kubernetes Engine"
+  },
+  {
+   "name": "Hybrid Connectivity"
+  },
+  {
+   "name": "Identity and Access Management"
+  },
+  {
+   "name": "Identity Platform"
+  },
+  {
+   "name": "Imagen on Agent Platform"
+  },
+  {
+   "name": "Infrastructure Manager"
+  },
+  {
+   "name": "Integration Connectors"
+  },
+  {
+   "name": "Key Access Justifications"
+  },
+  {
+   "name": "Lending DocAI"
+  },
+  {
+   "name": "Looker (Google Cloud core)"
+  },
+  {
+   "name": "Looker Studio"
+  },
+  {
+   "name": "M4N"
+  },
+  {
+   "name": "Managed Airflow"
+  },
+  {
+   "name": "Managed Lustre"
+  },
+  {
+   "name": "Managed Service for Apache Kafka"
+  },
+  {
+   "name": "Managed Service for Microsoft Active Directory (AD)"
+  },
+  {
+   "name": "Mandiant Attack Surface Management"
+  },
+  {
+   "name": "Mandiant Hunt for Chronicle"
+  },
+  {
+   "name": "Mandiant Managed Defense"
+  },
+  {
+   "name": "Mandiant Security Validation"
+  },
+  {
+   "name": "Mandiant Threat Intelligence"
+  },
+  {
+   "name": "Media CDN"
+  },
+  {
+   "name": "Memorystore for Memcached"
+  },
+  {
+   "name": "Memorystore for Redis"
+  },
+  {
+   "name": "Memorystore for Redis Cluster"
+  },
+  {
+   "name": "Memorystore for Valkey"
+  },
+  {
+   "name": "Migrate to Virtual Machines"
+  },
+  {
+   "name": "Model Armor"
+  },
+  {
+   "name": "Model Monitoring on Agent Platform"
+  },
+  {
+   "name": "Model Registry on Agent Platform"
+  },
+  {
+   "name": "Network Connectivity Center"
+  },
+  {
+   "name": "Network Intelligence Center"
+  },
+  {
+   "name": "Network Security Integration"
+  },
+  {
+   "name": "Network Telemetry"
+  },
+  {
+   "name": "Operations"
+  },
+  {
+   "name": "Oracle Database@Google Cloud"
+  },
+  {
+   "name": "Parallelstore"
+  },
+  {
+   "name": "Partner Cross-Cloud Interconnect"
+  },
+  {
+   "name": "Payment Gateway"
+  },
+  {
+   "name": "Persistent Disk"
+  },
+  {
+   "name": "Personalized Service Health"
+  },
+  {
+   "name": "Private Service Connect"
+  },
+  {
+   "name": "Procurement DocAI"
+  },
+  {
+   "name": "Provisioned Throughput"
+  },
+  {
+   "name": "Pub/Sub Lite"
+  },
+  {
+   "name": "RAG Engine on Agent Platform"
+  },
+  {
+   "name": "reCAPTCHA Enterprise"
+  },
+  {
+   "name": "Recommendation AI"
+  },
+  {
+   "name": "Recommender"
+  },
+  {
+   "name": "Resource Manager API"
+  },
+  {
+   "name": "Secret Manager"
+  },
+  {
+   "name": "Secure Source Manager"
+  },
+  {
+   "name": "Secure Web Proxy"
+  },
+  {
+   "name": "Service Directory"
+  },
+  {
+   "name": "Service Extensions"
+  },
+  {
+   "name": "Spectrum Access System"
+  },
+  {
+   "name": "Speech-to-Text"
+  },
+  {
+   "name": "Storage Transfer Service"
+  },
+  {
+   "name": "Text-to-Speech"
+  },
+  {
+   "name": "Traffic Director"
+  },
+  {
+   "name": "Transcoder API"
+  },
+  {
+   "name": "Unified Maintenance"
+  },
+  {
+   "name": "Veo on Agent Platform"
+  },
+  {
+   "name": "Vertex AI AutoML Image"
+  },
+  {
+   "name": "Vertex AI AutoML Tabular"
+  },
+  {
+   "name": "Vertex AI AutoML Text"
+  },
+  {
+   "name": "Vertex AI AutoML Video"
+  },
+  {
+   "name": "Vertex AI Data Labeling"
+  },
+  {
+   "name": "Vertex AI Explainable AI"
+  },
+  {
+   "name": "Vertex AI Managed Datasets"
+  },
+  {
+   "name": "Vertex AI Matching Engine"
+  },
+  {
+   "name": "Vertex AI Vizier"
+  },
+  {
+   "name": "Video Intelligence API"
+  },
+  {
+   "name": "Video Stitcher API"
+  },
+  {
+   "name": "Virtual Private Cloud (VPC)"
+  },
+  {
+   "name": "VMWare engine"
+  },
+  {
+   "name": "VPC Service Controls"
+  },
+  {
+   "name": "Web Risk"
+  }
+ ]
+}
