@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T17:55:49Z",
+  "fetched_at": "2026-12-19T18:19:24Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -26,12 +26,6 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFLbHJUY25XRXh0RUk0cnRjZ3lMZTRDOHgxd09VLTlYNHZ6b0xETHVIdXZUYktISWlqX0d2NUx2ZjMxYm9kbVo2M3lFVGdXcFh5NXJDdzUyRU00OXpuamJYZnRMbkV3eXZJVmZTZzdEYUtYVzlEQzFjWEZuTkxHemNmYmZ0ZGRTd0Zj?oc=5",
       "published": "2026-12-19T10:48:13Z"
-    },
-    {
-      "title": "Microsoft explains what caused weekend Azure outage",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
-      "published": "2026-12-19T10:21:26Z"
     },
     {
       "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
@@ -92,10 +86,16 @@
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
       "published": "2026-12-18T21:38:21Z"
+    },
+    {
+      "title": "LyondellBasell fire clouds PE, PP price outlook",
+      "source": "Plastics News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEN2UDFpZU9sckVxUV9Xd2Y4bWVXNU1wcGhYbjIwbGIyTjdWVVhrcVlGUUV0RXZkUzFudmhnM2V5OXNvdlp4dHhmTG1iVXBLTUgwQ3JIV1hQY25fQ0JYa3dpTmRJUnFTSHZvQTJJaUZITEplMjM4THRTMVhNNmNlSmpTbmk3bWdEX3ZLRURXazlkYVZTaUJ5aFRGeXJjeGcwOXJGcGtJVldzTFdWN3c?oc=5",
+      "published": "2026-12-18T20:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T17:55:49Z",
+    "fetched_at": "2026-12-19T18:19:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
