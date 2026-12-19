@@ -295,16 +295,20 @@ function sgStale(text) {
 }
 
 // Each vendor's own public status page, shown on its group's header row.
+// Microsoft publishes one status for all of business Microsoft 365; it is labeled with the
+// core workloads it covers. Azure and Power Platform are still saved, just not shown.
+const VENDOR_LABEL = { "microsoft:m365": "Microsoft 365 (Exchange Online, Teams, Entra)" };
+const VENDOR_HIDE = { microsoft: ["azure", "power-platform"] };
 const VENDOR_GROUP = { microsoft: "Microsoft 365", aws: "Amazon Web Services", google: "Google Cloud Platform" };
 function vendorLine(vendor, group) {
-  const recs = (vendor || []).filter(v => VENDOR_GROUP[v.vendor] === group);
+  const recs = (vendor || []).filter(v => VENDOR_GROUP[v.vendor] === group && !(VENDOR_HIDE[v.vendor] || []).includes(v.id));
   if (!recs.length) return "";
   const items = recs.map(v => {
     const s = v.status || "unknown";
     const tipText = v.fetch_ok === false ? "Could not read the vendor page on the last check"
       : [v.raw_status, v.title].filter(Boolean).join(" — ");
     const regional = typeof v.ours === "number";
-    const label = esc(v.name.replace(/ \(.*\)$/, "")) + (regional ? " (North America)" : "");
+    const label = esc(VENDOR_LABEL[v.vendor + ":" + v.id] || v.name.replace(/ \(.*\)$/, "")) + (regional ? " (North America)" : "");
     let html = `<span class="vitem s-${s}" data-tip="${esc(tipText)}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${label}</span>`;
     if (regional && v.fetch_ok !== false && v.elsewhere > 0) {
       html += `<span class="velse" data-tip="${esc(v.elsewhere_detail || "")}">${v.elsewhere} open elsewhere</span>`;
