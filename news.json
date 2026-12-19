@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:19:24Z",
+  "fetched_at": "2026-12-19T19:19:22Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,18 @@
       "source": "Hokanews",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHNveWphbDFnOUhpVzk0VVlKa2NPSFBXQ09jLUdXT0tsdFFmWFZsaXFfajFjSFNiLV80UzdqUTBfRE9NdmVkWEZCZjJRWXAxelVSc3BQUDVEWUcyMmdKTmNGUHJsN0FJY1JYcDd0WEoya3k4SGdWbG1MR3dwTjBhcklB?oc=5",
       "published": "2026-12-19T17:47:00Z"
+    },
+    {
+      "title": "NFL Reportedly Explains Cause of League-Wide Headset Issues in Memo After Week 14 Outage",
+      "source": "Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEJRMlFLbVZ5TFZjVUtXbm9ya0VZMGpETVJ6dERqbXplTm85Y1dvdWczZmgzczJhbjVaQWFTeVd2aUZnVUN0aU12cXY2RWJxSkVjcWFKRWVKYVo2blA0NUUwU3VUREdzb0ozM1ZwMWZZc0QtRmFrYzh5TjZxOTNZdWUzZkpUWUp5WEtGdC0weUlOOWRSb3NOR09vV2dJUmxMU3Y2a2tfMWxXMTVUTkhuVjM2VE1NTUVmWmV5SWc5WFFQQnFSV2c?oc=5",
+      "published": "2026-12-19T16:49:35Z"
+    },
+    {
+      "title": "Shibariumscan Displays Cloudflare Error, Blocking Explorer Access",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMnVjSW9aYXBYY0VOVDVVQk5YQTMtb0xkTWcxVkFkaHpfUnpVcHhRUXR6VVNMRVRzcFJsTG0xVnFFejI4S2lwUkZwMUZJSC1WM05hN3RxLVU5OHc?oc=5",
+      "published": "2026-12-19T15:35:08Z"
     },
     {
       "title": "UAE companies betting big on business continuity following Microsoft outage",
@@ -34,12 +46,6 @@
       "published": "2026-12-19T10:16:20Z"
     },
     {
-      "title": "Microsoft Declares \u2018Code Red\u2019 After Historic 24-Hour Global Outage",
-      "source": "UG Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9yaTI3dmFfTkVOYlVKNHh6bm1ndnNRRUt5SFBEemNwNEFlY2dSTG5ReWlZX21qUzlwNmZxNFBtdVUtZS1iWmlaeWI3TGVxYS1OR0pzWmZuSGh2S21KNm9vbEkwZlN4bjViUTBLT3FlSDNscWNjekVKcDZEQlQ3Q01GVG1vQ0VMWjVBMzducTlHWTRWZjh2XzFUR1pIY2c?oc=5",
-      "published": "2026-12-19T09:12:13Z"
-    },
-    {
       "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
       "source": "GBHackers News",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
@@ -50,6 +56,12 @@
       "source": "Forbes India",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlOLVI1N3RDUDR5TUh2WjlQamh5RG9DREFTRGUzNXpRblNhSF9ndnlnVlcyek5yb29ZekFGTWNSSVQyMHJzemF0NEk1VDVMVVhFTndyODNWNnFPUU1PeVc1ejVzUXRSOWRHSWtNaWFrZWgzSjhyZ0FYREhzZmJhS3FGemxEYVVqcmJBM2RKZTBJdXB0ckkwWHBjWDZFUnkxbG1nSlQwNWFMRFFyejlyTGN6SXlGSzBVZUVhVkhDM2xRa0Nmb2ZMekNMUTNpam44SG50QXYtRHRxaWM?oc=5",
       "published": "2026-12-19T04:28:57Z"
+    },
+    {
+      "title": "Microsoft & Amazon Reaffirm $68.5 Billion Bet On India, AI & Data Centres Fuel Tech Ambitions",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFJ3dUlDQUNkVXZ5YnlVc2x6THpPckNrdjNXaVFkMmF6akxrbXJ3MW1ESHNyd0lYSFRDOVFvZklNR3NaRDc2RXluak0xN29Ud0hkbVpkSjJ1aDVMcEhZODlPaUNEUGNlcTJ3bTNWc0VRZUNUdENIYVNEU3ZMRld5V0plSDhJaFlCcnhxbHRWeE9fNEdMM3I3M29uWkhya3NmY0RJLUV6R2FESFhZOXFSS2R3dHYtT2hoTlhJNjgzTkVsZWw0bkHSAcsBQVVfeXFMTWxXNlB1d3UtRndsX1U1elRaN2NIbFB2RlhZX21tX2ZoUFVNVjJrUlBSdV9jZ1NWaFJLTEU5WG4xcUNFUzBtb090ckNlSXZ3ZW9VS3pvQXlvWERLOWFwXzBQWHFNdjVnNVZ3bjdEWlZaSk8yX1JWMTRxWjRMUTNkcXowdmRFd204eEJ6TGFDQThfTC1hblNUYWx5M0cxLWNiTnJ5Y0hsSWpsbVFJa1czcVl1anRZMk50NllvaTNhSV9LQmZVczFjODBoWTQ?oc=5",
+      "published": "2026-12-19T04:10:16Z"
     },
     {
       "title": "Microsoft Azure outage took out software used by Taney County ambulance dispatchers",
@@ -66,8 +78,8 @@
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdE5FMzJVcWhiUjhHcjd6eWVfWHJDNjNaUXRfMEtPN1FuN0lDYjlsQVlPTDhjRk51d3QyMkIwTXVMbGdTV3N2UHBGVi14MGFELWhSR1dRNnhvWHZoM0xCcTI0d1dsb3YtRm9qakcxVmN3MVk?oc=5",
-      "published": "2026-12-19T00:19:39Z"
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsUzgxaUJjWEtwcTdhOEJiWHdFelVESjAtbHZvRkRvR0NhdkI3OEVfV1cwWU83UXFmb0tpbXRIRWUzYmh0SEZUQWF6amdfcnBvVFVJUjVQXzBnZGdLRDZiUjVpc0FaOFRlU1htdktZTFAxQVNraTZBTQ?oc=5",
+      "published": "2026-12-19T00:06:48Z"
     },
     {
       "title": "Is Grok down? Users report outage with X AI bot",
@@ -80,22 +92,10 @@
       "source": "Magzter",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR3RzUWoyR2xnd2Ixa0V2T196V3R5TWdRTFVDeGlvRUxoM09JUjloSi1BSGtVOW1vNEJ5bDZ4bjc4dXhzR1FoMks5SzAtVEhWNW05VHBTM2E0ajVubUgydXNmOXV1bGZHWWdZTnk2RFJyb0V2TGlxTjhlWkt1NXNRSnVXa1haTkU3TEZHSWhjOHRLMXZBSjN0LXVnaXlhQmRPMGlBck5qVVFkWS1yQXluTFhDdGNpR28?oc=5",
       "published": "2026-12-18T21:58:58Z"
-    },
-    {
-      "title": "NBC 6. . Miami airport outage causes long lines, baggage delays amid holiday travel rush.\n\nA network outage at Miami International Airport (MIA) is disrupting operations, including baggage handling, leaving travelers facing longer lines and delays during the busy holiday travel season. American Airlines confirmed its baggage claim system was also affected but restored around noon. Airport officials are urging passengers to allow extra time.\n\n#Miami #AmericanAirlines #Airport #Delays #Travel",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
-      "published": "2026-12-18T21:38:21Z"
-    },
-    {
-      "title": "LyondellBasell fire clouds PE, PP price outlook",
-      "source": "Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEN2UDFpZU9sckVxUV9Xd2Y4bWVXNU1wcGhYbjIwbGIyTjdWVVhrcVlGUUV0RXZkUzFudmhnM2V5OXNvdlp4dHhmTG1iVXBLTUgwQ3JIV1hQY25fQ0JYa3dpTmRJUnFTSHZvQTJJaUZITEplMjM4THRTMVhNNmNlSmpTbmk3bWdEX3ZLRURXazlkYVZTaUJ5aFRGeXJjeGcwOXJGcGtJVldzTFdWN3c?oc=5",
-      "published": "2026-12-18T20:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T18:19:25Z",
+    "fetched_at": "2026-12-19T19:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
