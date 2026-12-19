@@ -75,6 +75,9 @@
   tr.grp td { padding: 30px 10px 8px; font-weight: 700; font-size: 19px; letter-spacing: -0.01em; border-bottom: 2px solid var(--text); }
   tbody tr.grp:first-child td { padding-top: 14px; }
   .grphead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+  .summary { flex-wrap: wrap; border-radius: 12px; padding: 4px 10px; }
+  .sumline { display: flex; gap: 6px; align-items: flex-start; flex: 0 0 100%; }
+  .sumother { flex: 0 0 100%; padding-left: 22px; font-weight: 500; font-size: 12px; color: var(--text-2); }
   .vendor { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 12px; font-weight: 500; letter-spacing: 0; color: var(--text-2); text-decoration: none; }
   .vendor:hover .vlabel { text-decoration: underline; }
   .vitem { display: inline-flex; align-items: center; gap: 4px; }
@@ -272,7 +275,7 @@ function vendorLine(vendor, group) {
     }
     return html;
   }).join("");
-  return `<a class="vendor" href="${esc(recs[0].url)}" target="_blank" rel="noopener"><span class="vlabel">Vendor's own status page:</span>${items}</a>`;
+  return `<a class="vendor" href="${esc(recs[0].url)}" target="_blank" rel="noopener"><span class="vlabel">Vendor's status:</span>${items}</a>`;
 }
 
 function stripFor(id, history) {
@@ -317,17 +320,27 @@ function render(status, history) {
   }).join("");
   document.getElementById("rows").innerHTML = rows;
 
-  const bad = status.services.filter(x => x.status === "warn" || x.status === "down");
+  const isBad = x => x.status === "warn" || x.status === "down";
+  const crit = status.services.filter(x => x.critical);
+  const critBad = crit.filter(isBad), otherBad = status.services.filter(x => !x.critical && isBad(x));
   const sum = document.getElementById("summary");
-  if (bad.length === 0) {
-    sum.innerHTML = `<span class="status s-up"><span class="dot" aria-hidden="true">✓</span></span>All ${status.services.length} services up`;
+  const dot = st => `<span class="status s-${st}"><span class="dot" aria-hidden="true">${ICON[st]}</span></span>`;
+  const worstOf = list => list.some(x => x.status === "down") ? "down" : "warn";
+  let html;
+  if (!crit.length) {
+    const bad = status.services.filter(isBad);
+    html = bad.length ? `${dot(worstOf(bad))}${bad.length} of ${status.services.length} with issues: ${esc(bad.map(x => x.name).join(", "))}`
+                      : `${dot("up")}All ${status.services.length} services up`;
   } else {
-    const worst = bad.some(x => x.status === "down") ? "down" : "warn";
-    sum.innerHTML = `<span class="status s-${worst}"><span class="dot" aria-hidden="true">${ICON[worst]}</span></span>${bad.length} of ${status.services.length} with issues: ${esc(bad.map(x => x.name).join(", "))}`;
+    html = critBad.length
+      ? `<span class="sumline">${dot(worstOf(critBad))}<span>Core services: ${esc(critBad.map(x => x.name).join(", "))} reporting issues</span></span>`
+      : `<span class="sumline">${dot("up")}<span>Core services up (${esc(crit.map(x => x.name).join(", "))})</span></span>`;
+    if (otherBad.length) html += `<span class="sumother">${otherBad.length} other${otherBad.length > 1 ? "s" : ""} with issues: ${esc(otherBad.map(x => x.name).join(", "))}</span>`;
   }
+  sum.innerHTML = html;
   const sgTimes = status.services.map(x => sgDate(x.sg_last_checked)).filter(Boolean).sort((a, b) => a - b);
   document.getElementById("sgnote").textContent = sgTimes.length
-    ? `Service status from StatusGator's public pages (their checks ${fmtTime(sgTimes[0].toISOString())} to ${fmtTime(sgTimes[sgTimes.length - 1].toISOString())}). Group headers show each vendor's own public status page.`
+    ? `Service status from StatusGator's public pages (their checks ${fmtTime(sgTimes[0].toISOString())} to ${fmtTime(sgTimes[sgTimes.length - 1].toISOString())}). Group headers show each vendor's status.`
     : "";
   document.getElementById("updated").textContent = `Updated ${new Date(status.generated_at).toLocaleDateString([], { weekday: "short" })} ${fmtTime(status.generated_at)} (${ago(status.generated_at)})`;
 
