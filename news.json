@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T13:39:12Z",
+  "fetched_at": "2026-12-19T14:19:36Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "Arabian Business",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldDc05hY3FDbWszRnNDa21HeXpZZ3NudXBieVhBT0Vqcy1RT09oRzBnSTFCeDJTeHZ1UURDNi1VT0VUYjdJbU1odHVpS21jX28yaENGdW0xSUprd0pCcUp5d1dJdkRVdmY1UXV1X2ZzYUp2eFRPSnc4OE8teGt4ZjVGMVBvVlZHUjB5ckZacXpzdjFKeU90bW5lZU5hc3RxeUhSY204YTctbnVMZWItM3FkZGc0RVRnb3FtdGxKVG1EYzdqc2c?oc=5",
       "published": "2026-12-19T12:23:20Z"
+    },
+    {
+      "title": "Dealing with widespread tech outages in the workplace",
+      "source": "Dallas News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
+      "published": "2026-12-19T12:10:16Z"
     },
     {
       "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
@@ -40,10 +46,16 @@
       "published": "2026-12-19T01:56:24Z"
     },
     {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsUzgxaUJjWEtwcTdhOEJiWHdFelVESjAtbHZvRkRvR0NhdkI3OEVfV1cwWU83UXFmb0tpbXRIRWUzYmh0SEZUQWF6amdfcnBvVFVJUjVQXzBnZGdLRDZiUjVpc0FaOFRlU1htdktZTFAxQVNraTZBTQ?oc=5",
-      "published": "2026-12-19T00:06:48Z"
+      "title": "Is Grok down? Users report outage with X AI bot",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Zy12Y1hYY0VfeDVUMXU5VGZhbndxNUVvcWxwMU1RRW1WaFNIMVpsMFlveE5Yck5KS2UyajNIakhRV2sxSktDR1VfX2pLSi1Ec09FTDdZNTU2Vnl5SzlUTUFB?oc=5",
+      "published": "2026-12-18T22:19:32Z"
+    },
+    {
+      "title": "NBC 6. . Miami airport outage causes long lines, baggage delays amid holiday travel rush.\n\nA network outage at Miami International Airport (MIA) is disrupting operations, including baggage handling, leaving travelers facing longer lines and delays during the busy holiday travel season. American Airlines confirmed its baggage claim system was also affected but restored around noon. Airport officials are urging passengers to allow extra time.\n\n#Miami #AmericanAirlines #Airport #Delays #Travel",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
+      "published": "2026-12-18T21:38:21Z"
     },
     {
       "title": "Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage",
@@ -80,22 +92,10 @@
       "source": "NewsBytes",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2F3b1BhanJlUmNWUXZXMFJ0alNXRzZLSk1XaUhkaXQzVEQ3aFhKYmxqSVVHOTJkZmNreDZFSVItZGEyNGEydUptNUFjQmFaenU2N2g1WDdRRG1IZ3ozemZqNTRMQVJzTFhJSk9WTFdmSlc5eTlyMzItTmVYVE1Rdm1NcVpVWU1yS0tDOGhTbFhtYTFwSTNFRHNaM0VmcjJkdjU0RnpiYi1jQThNYUlZNTU3TjNvNWxIMHE4VEFB?oc=5",
       "published": "2026-12-18T16:50:05Z"
-    },
-    {
-      "title": "Who pays for the Microsoft Azure outage? | Mumbai news",
-      "source": "Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFhFNl9wcTNJa2w0UlZMLTNOTDkwdHBuQ0poZVNLeUJVc2hoVlMwbEdEMkQxZm44SmJkSTZxQmxBa2tsdzNSek9MM283aFV5UlExQ1Z5RzRMdzFiVEhwakg4blJ3aGQ0QlB5TGx3U0JWWWlnSERjLU5yMC1JdEVWRXJLV0x0ajg3b3A3T3l3SnNEQW5rVWxzSHg4SHRzVnBzeE1Xa2RWLXJPQXJBNmVj0gG0AUFVX3lxTE4xQmw4dE50NUVvTWRXWHR0X1lzUlNuUl9BSGdCYXJENkJNYjZUOHM2WkdWeHYzRkg2TTdrX2dRSDNBenBHT3lxLWRMdHZiQ29DOXNpTWR3Z2cwQ1gtVmI2S3ZPbndWWGZkSnZXR1lVSkNwVEQ5OWI4a2dSbWFPM29PYXdKWE1helNRb0p0STdyZEREWmtHbDhnbW03dzc5VFZpb3V4RVc0UkRHUXROZnpUOW52MA?oc=5",
-      "published": "2026-12-18T16:34:24Z"
-    },
-    {
-      "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
-      "source": "Sydney Times",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
-      "published": "2026-12-18T16:16:46Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T13:39:12Z",
+    "fetched_at": "2026-12-19T14:19:36Z",
     "items": [],
     "debug": {
       "bytes": 498,
