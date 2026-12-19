@@ -343,7 +343,7 @@ function vendorDetail(vendorKey, vendor, catalog, label) {
     html += `<ul class="iss">` + issues.map(i => `<li data-tip="${esc(i.message || "")}">
       <span class="status s-${ISS_CLASS[i.status] || "warn"}"><span class="dot" aria-hidden="true">${ISS_ICON[i.status] || "!"}</span></span>
       <span><span class="n">${esc(i.service)}</span> (${esc(i.region)}) — ${esc(i.level_text)}${i.event ? " · " + esc(i.event) : ""}
-      <div class="m">Since ${esc(when(i.since))}${i.updated ? " · update " + esc(when(i.updated)) : ""}</div></span></li>`).join("") + `</ul>`;
+      <div class="m">${[i.since && "Since " + when(i.since), i.updated && "update " + when(i.updated)].filter(Boolean).map(esc).join(" · ")}</div></span></li>`).join("") + `</ul>`;
   }
   if (catalog && Array.isArray(catalog.services)) {
     const worst = {};

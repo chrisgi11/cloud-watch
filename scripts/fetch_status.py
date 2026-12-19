@@ -1,6 +1,6 @@
 """Fetch StatusGator public pages and run update.py. Runs in GitHub Actions.
 Usage: fetch_status.py [--force]   (without --force, obeys the Central-time schedule)"""
-import json, re, html, subprocess, sys, urllib.request
+import json, re, html, html.parser, subprocess, sys, urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -249,9 +249,83 @@ def google_detail(open_na):
             if name not in issues or rank[issues[name]["status"]] < rank[st]:
                 issues[name] = item
     names = sorted(set(title.values()), key=str.lower)
-    json.dump({"generated_at": datetime.now(ZoneInfo("UTC")).isoformat(timespec="seconds").replace("+00:00", "Z"),
-               "services": [{"name": n} for n in names]}, open("data/gcp-services.json", "w"), indent=1)
-    return {"issues": sorted(issues.values(), key=lambda x: (-rank[x["status"]], x["service"])), "service_count": len(names)}
+    grid = None
+    try:
+        grid = google_grid()
+    except Exception as e:
+        print("Google Americas grid failed:", f"{type(e).__name__}: {e}"[:150])
+    out = {"generated_at": datetime.now(ZoneInfo("UTC")).isoformat(timespec="seconds").replace("+00:00", "Z")}
+    services = []
+    for n in names:
+        s = {"name": n}
+        if grid and n in grid["products"]:
+            cells = grid["products"][n]
+            s["regions"] = [grid["regions"][r] for r in cells]
+            for r, st in cells.items():                  # grid shows a problem in a Region: list it if no incident did
+                if st in ("warn", "down") and (n not in issues or rank[issues[n]["status"]] < rank[st]):
+                    issues[n] = {"service": n, "region": grid["regions"][r], "status": st,
+                                 "level_text": "Outage" if st == "down" else "Disruption",
+                                 "event": "Shown on Google's Americas status grid", "since": None, "updated": None, "message": None}
+        services.append(s)
+    out["services"] = services
+    if grid:
+        out["regions"] = list(grid["regions"].values())
+    json.dump(out, open("data/gcp-services.json", "w"), indent=1)
+    res = {"issues": sorted(issues.values(), key=lambda x: (-rank[x["status"]], x["service"])), "service_count": len(names)}
+    if grid:
+        res["region_count"] = len(grid["regions"])
+    return res
+
+class _GridParser(html.parser.HTMLParser):
+    """Collects table rows as lists of cells; each cell keeps its text and all attribute values."""
+    def __init__(self):
+        super().__init__(); self.rows, self.row, self.cell = [], None, None
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr": self.row = []
+        elif tag in ("td", "th") and self.row is not None: self.cell = {"text": "", "attrs": ""}
+        if self.cell is not None:
+            self.cell["attrs"] += " " + " ".join(v or "" for _, v in attrs)
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self.cell is not None and self.row is not None:
+            self.row.append(self.cell); self.cell = None
+        elif tag == "tr" and self.row is not None:
+            self.rows.append(self.row); self.row = None
+    def handle_data(self, data):
+        if self.cell is not None: self.cell["text"] += " " + data
+
+def google_grid():
+    """Google's Americas product x Region grid (status.cloud.google.com/regional/americas), North America only.
+    Undocumented page layout: if it changes this raises and the dashboard keeps the product list and incidents."""
+    p = _GridParser()
+    p.feed(get("https://status.cloud.google.com/regional/americas", accept="text/html").decode("utf-8", "replace"))
+    head = next((r for r in p.rows if any(re.search(r"\bus-central1\b", c["text"]) for c in r)), None)
+    if not head:
+        raise ValueError("no Region header row in page")
+    cols = {}
+    for i, c in enumerate(head):
+        m = re.search(r"\b((?:us|northamerica)-[a-z]+\d+)\s*(.*)", re.sub(r"\s+", " ", c["text"]).strip())
+        if m:
+            cols[i] = (m.group(1), m.group(2).strip() or m.group(1))
+    products = {}
+    for r in p.rows:
+        if r is head or len(r) != len(head):
+            continue
+        name = re.sub(r"\s+", " ", r[0]["text"]).strip()
+        if not name:
+            continue
+        cells = {}
+        for i, (rid, _) in cols.items():
+            blob = (r[i]["attrs"] + " " + r[i]["text"]).lower()
+            if "outage" in blob: cells[rid] = "down"
+            elif "disruption" in blob: cells[rid] = "warn"
+            elif "available" in blob: cells[rid] = "up"
+        if cells:
+            products[name] = cells
+    if len(products) < 50:
+        raise ValueError(f"only {len(products)} products parsed")
+    regions = {rid: f"{label} ({rid})" for rid, label in cols.values()}
+    print(f"Google grid: {len(products)} products, {len(regions)} North America Regions")
+    return {"regions": regions, "products": products}
 
 def fetch_vendor(aws_ev=None, aws_det=None):
     return fetch_microsoft() + fetch_aws(aws_ev, aws_det) + fetch_google()
