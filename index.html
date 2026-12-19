@@ -198,6 +198,21 @@
     .legend { gap: 4px 12px; }
     #tip { white-space: normal; max-width: 70vw; }
   }
+  .awsd td { padding-top: 0; }
+  .awsd .iss { list-style: none; margin: 0 0 6px; padding: 0; }
+  .awsd .iss li { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; border-bottom: 1px dashed var(--grid); }
+  .awsd .iss li:last-child { border-bottom: 0; }
+  .awsd .iss .dot { width: 12px; height: 12px; font-size: 8px; flex: 0 0 auto; transform: translateY(1px); }
+  .awsd .iss .n { font-weight: 600; }
+  .awsd .iss .m { color: var(--text-3); font-size: 12px; }
+  .awsd details { font-size: 13px; }
+  .awsd summary { cursor: pointer; color: var(--text-2); font-weight: 600; font-size: 12px; padding: 2px 0; }
+  .awsgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2px 14px; margin-top: 6px; font-size: 12px; }
+  .awsgrid span { display: flex; gap: 6px; align-items: center; padding: 2px 0; color: var(--text-2); }
+  .awsgrid i { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; background: var(--good); }
+  .awsgrid .warn i { background: var(--warning); } .awsgrid .down i { background: var(--critical); }
+  .awsgrid .warn, .awsgrid .down { color: var(--text); font-weight: 600; }
+  @media (max-width: 720px) { .awsd { padding-top: 6px; } .awsgrid { grid-template-columns: 1fr; } }
   #tip {
     position: fixed; pointer-events: none; z-index: 10; display: none;
     background: var(--surface); color: var(--text); font-size: 12px;
@@ -318,6 +333,30 @@ function vendorLine(vendor, group) {
   return `<a class="vendor" href="${esc(recs[0].url)}" target="_blank" rel="noopener"><span class="vlabel">Vendor's status:</span>${items}</a>`;
 }
 
+// AWS detail under the AWS row: each North America service AWS marks as not fully up, then the full service list.
+const AWS_RANK = { down: 2, warn: 1 };
+function awsDetail(vendor, catalog) {
+  const v = (vendor || []).find(x => x.vendor === "aws");
+  const issues = (v && v.issues) || [];
+  const fmtEpoch = e => e ? fmtTime(new Date(e * 1000).toISOString()) : "";
+  let html = "";
+  if (issues.length) {
+    html += `<ul class="iss">` + issues.map(i => `<li data-tip="${esc(i.message || "")}">
+      <span class="status s-${i.status}"><span class="dot" aria-hidden="true">${ICON[i.status]}</span></span>
+      <span><span class="n">${esc(i.service)}</span> (${esc(i.region)}) — ${esc(i.level_text)}${i.event ? " · " + esc(i.event) : ""}
+      <div class="m">Since ${esc(fmtEpoch(i.since))}${i.updated ? " · AWS update " + esc(fmtEpoch(i.updated)) : ""}</div></span></li>`).join("") + `</ul>`;
+  }
+  if (catalog && Array.isArray(catalog.services)) {
+    const worst = {};
+    for (const i of issues) if ((AWS_RANK[i.status] || 0) > (AWS_RANK[worst[i.service]] || 0)) worst[i.service] = i.status;
+    const list = catalog.services.slice().sort((a, b) => (AWS_RANK[worst[b.name]] || 0) - (AWS_RANK[worst[a.name]] || 0) || a.name.localeCompare(b.name));
+    const bad = Object.keys(worst).length;
+    html += `<details><summary>All ${list.length} AWS services in North America (${catalog.regions.length} Regions)${bad ? ` — ${bad} with issues` : " — all operational"}</summary>
+      <div class="awsgrid">${list.map(s => `<span class="${worst[s.name] || "up"}" data-tip="${esc(s.regions.join(", "))}"><i></i>${esc(s.name)}</span>`).join("")}</div></details>`;
+  }
+  return html ? `<tr class="awsd"><td colspan="4">${html}</td></tr>` : "";
+}
+
 function stripFor(id, history) {
   const pts = history.filter(p => p.s && id in p.s).slice(-STRIP_POINTS);
   const pad = STRIP_POINTS - pts.length;
@@ -341,7 +380,7 @@ function incidentCell(svc) {
   return `<div class="inc"><div class="t">${esc(li.title)}</div><div class="d">${esc(bits.join(" · "))}</div></div>`;
 }
 
-function render(status, history) {
+function render(status, history, awsCatalog) {
   let lastGroup = null;
   const rows = status.services.map(svc => {
     const s = svc.status || "unknown";
@@ -356,7 +395,7 @@ function render(status, history) {
       <td data-label="Status"><span class="status s-${s}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${LABEL[s]}</span>${fetchNote}</td>
       <td class="stack" data-label="Active / latest official incident">${incidentCell(svc)}</td>
       <td class="stack hist" data-label="Last 24 checks">${stripFor(svc.id, history)}</td>
-    </tr>`;
+    </tr>` + (svc.id === "aws" ? awsDetail(status.vendor, awsCatalog) : "");
   }).join("");
   document.getElementById("rows").innerHTML = rows;
 
@@ -378,9 +417,9 @@ function render(status, history) {
     if (otherBad.length) html += `<span class="sumother">${otherBad.length} other${otherBad.length > 1 ? "s" : ""} with issues: ${esc(otherBad.map(x => x.name).join(", "))}</span>`;
   }
   sum.innerHTML = html;
-  const sgTimes = status.services.map(x => sgDate(x.sg_last_checked)).filter(Boolean).sort((a, b) => a - b);
+  const sgTimes = status.services.filter(x => /statusgator\.com/.test(x.url || "")).map(x => sgDate(x.sg_last_checked)).filter(Boolean).sort((a, b) => a - b);
   document.getElementById("sgnote").textContent = sgTimes.length
-    ? `Service status from StatusGator's public pages (their checks ${fmtTime(sgTimes[0].toISOString())} to ${fmtTime(sgTimes[sgTimes.length - 1].toISOString())}). Group headers show each vendor's status.`
+    ? `Service status from StatusGator's public pages (their checks ${fmtTime(sgTimes[0].toISOString())} to ${fmtTime(sgTimes[sgTimes.length - 1].toISOString())}), except Amazon Web Services, which comes from AWS's own Health Dashboard for North American Regions. Group headers show each vendor's status.`
     : "";
   document.getElementById("updated").textContent = `Updated ${new Date(status.generated_at).toLocaleDateString([], { weekday: "short" })} ${fmtTime(status.generated_at)} (${ago(status.generated_at)})`;
 
@@ -481,13 +520,14 @@ function renderNews(news) {
 async function load() {
   try {
     const bust = "?t=" + Date.now();
-    const [status, history, news, uptime] = await Promise.all([
+    const [status, history, news, uptime, awsCatalog] = await Promise.all([
       fetch("status.json" + bust).then(r => r.json()),
       fetch("history.json" + bust).then(r => r.ok ? r.json() : []).catch(() => []),
       fetch("news.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch("data/uptime.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null)
+      fetch("data/uptime.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch("data/aws-services.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null)
     ]);
-    render(status, history);
+    render(status, history, awsCatalog);
     renderUptime(uptime, status);
     renderNews(news);
   } catch (e) {

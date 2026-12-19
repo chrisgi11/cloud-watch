@@ -97,12 +97,91 @@ def aws_region(ev):
         m = re.search(r"arn:aws:health:([a-z]+-[a-z]+-\d)", ev.get("arn", ""))
     return m.group(1) if m else None
 
-def fetch_aws():
+def aws_events():
+    b = get("https://health.aws.amazon.com/public/currentevents")
+    txt = b.decode("utf-16") if b[:2] in (b"\xfe\xff", b"\xff\xfe") else b.decode("utf-8-sig")
+    return json.loads(txt or "[]")
+
+# AWS's own service catalog (the file its Health Dashboard loads): one entry per service per Region,
+# keyed the same way as impacted_services in the events feed (e.g. "ec2-us-east-1", or "cloudfront" for global).
+AWS_CATALOG = "https://servicedata-us-west-2-prod.s3.amazonaws.com/services.json"
+AWS_LEVEL = {1: "warn", 2: "warn", 3: "down"}       # 1 informational, 2 degraded, 3 disrupted; 0 = resolved
+AWS_LEVEL_TEXT = {1: "Informational", 2: "Degraded", 3: "Disrupted"}
+KEY_REGION = re.compile(r"-((?:us|ca|mx|eu|ap|sa|me|af|il|cn)-[a-z]+-\d)$")
+
+def aws_detail(events):
+    """North America view of AWS: the service list from AWS's catalog, and every service there
+    that an open AWS event marks as not fully up, with Region, level, event title and latest update."""
+    cat = json.loads(get(AWS_CATALOG).decode("utf-8-sig"))
+    now = datetime.now(ZoneInfo("UTC")).timestamp()
+    na = [c for c in cat if "NA" in (c.get("locale") or []) and (c.get("launch_date") or 0) <= now]
+    by_key = {c["service"]: c for c in na}
+    na_regions = {c["region_id"]: c["region_name"] for c in na if c.get("region_id")}
+    services = {}
+    for c in na:
+        s = services.setdefault(c["service_name"].strip(), {"name": c["service_name"].strip(), "regions": [], "keys": []})
+        s["keys"].append(c["service"])
+        s["regions"].append(c.get("region_name") or "Global")
+    issues, elsewhere = {}, {}
+    for ev in events:
+        if str(ev.get("status", "")) == "0":          # resolved ("recent") events
+            continue
+        ev_reg = aws_region(ev)
+        imp = ev.get("impacted_services") or {ev.get("service", ""): {"service_name": ev.get("service_name"), "current": ev.get("status")}}
+        changes = ev.get("impacted_service_status_changes") or []
+        log = sorted(ev.get("event_log") or [], key=lambda x: x.get("timestamp") or 0)
+        last = log[-1] if log else {}
+        for key, v in imp.items():
+            try: lvl = int(v.get("current") or 0)
+            except ValueError: lvl = 0
+            if lvl <= 0:
+                continue
+            m = KEY_REGION.search(key)
+            reg = m.group(1) if m else ev_reg       # a global key inside a regional event belongs to that Region
+            name = (v.get("service_name") or ev.get("service_name") or key).strip()
+            if reg is None or reg in na_regions:
+                since = max((c["timestamp"] // 1000 for c in changes if c.get("service") == key), default=int(ev.get("date") or 0))
+                item = {"service": name, "key": key, "region_id": reg,
+                        "region": na_regions.get(reg) or (by_key.get(key) or {}).get("region_name") or ("Global" if reg is None else reg),
+                        "level": lvl, "status": AWS_LEVEL.get(lvl, "warn"), "level_text": AWS_LEVEL_TEXT.get(lvl, str(lvl)),
+                        "event": ev.get("summary"), "since": since, "updated": last.get("timestamp"),
+                        "message": re.sub(r"\s+", " ", last.get("message") or "")[:500] or None}
+                if key not in issues or issues[key]["level"] < lvl:
+                    issues[key] = item
+            else:
+                elsewhere.setdefault(ev.get("region_name") or reg, set()).add(name)
+    issues = sorted(issues.values(), key=lambda x: (-x["level"], x["service"], x["region"]))
+    return {"services": sorted(services.values(), key=lambda s: s["name"].lower()),
+            "regions": sorted(na_regions.values()),
+            "issues": issues,
+            "elsewhere": {r: len(n) for r, n in sorted(elsewhere.items())}}
+
+def aws_row(detail):
+    """The AWS row's status, from AWS's own feed, North America only."""
+    issues = detail["issues"]
+    n = len(detail["services"])
+    stamp = datetime.now(ZoneInfo("UTC")).strftime("%B %-d, %Y at %-I:%M %p UTC")
+    if not issues:
+        return {"status": "up", "status_text": f"All {n} AWS services in North America operational",
+                "last_checked": stamp, "reports_24h": None, "active_incident": None, "latest_incident": None}
+    worst = "down" if any(i["status"] == "down" for i in issues) else "warn"
+    names = sorted({i["service"] for i in issues})
+    return {"status": worst,
+            "status_text": f"{len(names)} of {n} AWS services in North America with issues",
+            "last_checked": stamp, "reports_24h": None,
+            "active_incident": "; ".join(f"{i['service']} ({i['region']}): {i['event']}" for i in issues)[:400],
+            "latest_incident": None}
+
+def fetch_aws(events=None, detail=None):
     rec = {"vendor": "aws", "id": "aws", "name": "AWS", "url": "https://health.aws.amazon.com/health/status"}
     try:
-        b = get("https://health.aws.amazon.com/public/currentevents")
-        txt = b.decode("utf-16") if b[:2] in (b"\xfe\xff", b"\xff\xfe") else b.decode("utf-8-sig")
-        events = json.loads(txt or "[]")
+        if events is None:
+            events = aws_events()
+        if detail:
+            rec["issues"] = detail["issues"]
+            rec["service_count"] = len(detail["services"])
+            rec["region_count"] = len(detail["regions"])
+            rec["elsewhere_services"] = detail["elsewhere"]
         ours, elsewhere = [], []
         for ev in events:
             reg = aws_region(ev)
@@ -143,14 +222,30 @@ def fetch_google():
         rec.update({"fetch_ok": False, "error": f"{type(e).__name__}: {e}"[:150]})
     return [rec]
 
-def fetch_vendor():
-    return fetch_microsoft() + fetch_aws() + fetch_google()
+def fetch_vendor(aws_ev=None, aws_det=None):
+    return fetch_microsoft() + fetch_aws(aws_ev, aws_det) + fetch_google()
 
 def main():
     if "--force" not in sys.argv and not due(datetime.now(ZoneInfo("America/Chicago"))):
         print("not due"); return
     res = {}
+    aws_ev = aws_det = None
+    try:
+        aws_ev = aws_events()
+        aws_det = aws_detail(aws_ev)
+        json.dump({"generated_at": datetime.now(ZoneInfo("UTC")).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                   "regions": aws_det["regions"], "services": aws_det["services"]},
+                  open("data/aws-services.json", "w"), indent=1)
+    except Exception as e:
+        aws_err = f"{type(e).__name__}: {e}"[:150]
+        print("AWS feed failed:", aws_err)
     for s in json.load(open("services.json")):
+        if s.get("source") == "aws":                  # this row comes from AWS's own feed, not StatusGator
+            if aws_det:
+                r = aws_row(aws_det); r["name"] = s["name"]; res[s["id"]] = r
+            else:
+                res[s["id"]] = {"error": "AWS Health feed: " + aws_err}
+            continue
         url = "https://statusgator.com/services/" + s["slug"]
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
@@ -159,7 +254,7 @@ def main():
         except Exception as e:
             res[s["id"]] = {"error": f"{type(e).__name__}: {e}"[:150]}
     json.dump(res, open("/tmp/results.json", "w"))
-    json.dump(fetch_vendor(), open("/tmp/vendor.json", "w"))
+    json.dump(fetch_vendor(aws_ev, aws_det), open("/tmp/vendor.json", "w"))
     print(json.dumps(res, indent=1)[:1500])
     if all("error" in v for v in res.values()):
         print("ALL FAILED; leaving data untouched"); sys.exit(1)

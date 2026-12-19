@@ -6,6 +6,6 @@
   {"id": "m365-suite", "name": "Microsoft 365 suite", "slug": "microsoft-365-suite", "covers": "Cross-service M365 incidents, admin center, Office.com", "group": "Microsoft 365"},
   {"id": "m365-apps", "name": "Microsoft 365 apps", "slug": "microsoft-365-apps", "covers": "SharePoint Online, OneDrive and other M365 cloud services", "group": "Microsoft 365"},
   {"id": "power-platform", "name": "Power Platform", "slug": "power-platform", "covers": "Power Automate, Power Apps", "group": "Microsoft 365"},
-  {"id": "aws", "name": "Amazon Web Services", "slug": "amazon-web-services", "covers": "AWS platform (all regions and services)", "group": "Amazon Web Services"},
+  {"id": "aws", "name": "Amazon Web Services", "slug": "amazon-web-services", "source": "aws", "url": "https://health.aws.amazon.com/health/status", "covers": "All AWS services in North American Regions, from AWS's own Health Dashboard", "group": "Amazon Web Services"},
   {"id": "gcp", "name": "Google Cloud Platform", "slug": "google-cloud", "covers": "Google Cloud services", "group": "Google Cloud Platform"}
 ]

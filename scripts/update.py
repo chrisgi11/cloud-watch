@@ -166,6 +166,24 @@ def log_incidents(now_iso, out):
 
 
 VENDOR_DIR = ROOT / "data" / "vendor"
+AWS_ISSUES_DIR = ROOT / "data" / "aws"   # permanent: one row per North America AWS service issue per run
+AWS_ISSUE_FIELDS = ["t", "service", "key", "region", "status", "level_text", "event", "since"]
+
+
+def archive_aws_issues(now_iso, now, recs):
+    rec = next((r for r in recs if r.get("vendor") == "aws" and r.get("fetch_ok") and "issues" in r), None)
+    if not rec:
+        return
+    AWS_ISSUES_DIR.mkdir(parents=True, exist_ok=True)
+    f = AWS_ISSUES_DIR / f"{now:%Y-%m}.csv"
+    new = not f.exists()
+    with f.open("a", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=AWS_ISSUE_FIELDS, extrasaction="ignore")
+        if new:
+            w.writeheader()
+        for i in rec["issues"]:
+            w.writerow({**i, "t": now_iso,
+                        "since": datetime.fromtimestamp(i["since"], timezone.utc).isoformat().replace("+00:00", "Z") if i.get("since") else ""})
 VENDOR_FIELDS = ["t", "vendor", "id", "status", "raw_status", "title", "ours", "elsewhere", "elsewhere_detail", "fetch_ok"]
 
 
@@ -225,6 +243,7 @@ def merge_vendor(path, now, previous):
                         "elsewhere": r.get("elsewhere", "") if r.get("fetch_ok") else "",
                         "elsewhere_detail": (r.get("elsewhere_detail") or "") if r.get("fetch_ok") else "",
                         "fetch_ok": "1" if r.get("fetch_ok") else "0"})
+    archive_aws_issues(now_iso, now, out)
     return out
 
 
@@ -293,7 +312,7 @@ def main():
     out, snapshot, failures = [], {}, []
     for svc in services:
         sid = svc["id"]
-        url = f"https://statusgator.com/services/{svc['slug']}"
+        url = svc.get("url") or f"https://statusgator.com/services/{svc['slug']}"
         r = results.get(sid)
         base = {"id": sid, "name": svc["name"], "covers": svc["covers"], "url": url, "group": svc.get("group", ""),
                 "critical": bool(svc.get("critical"))}
