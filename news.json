@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-19T23:19:34Z",
+  "fetched_at": "2026-12-19T23:50:50Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Unpacking NFL's memo on Week 14 headset outage",
+      "source": "NBC Sports",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkhnNHhGU3NBWER5ZERnZUt6OTRxS3VBRGk5enJidlFaV0tEcTRQaUwzMGhGN3Y0LWRBZElHdE43eEN2LUM3RjJjOXZiMklXRWhaSW9xMWtNSWUwWU5Nc3V3TnNiZGEzaC0yand5TEhpN0ZnQTJLZUw4VmNFMG51enZHRnZfSUNfRWpOcFo3QkNfYlJRY2lvUWVBY3Vpdlg3YjhDMEw3dWJIcjgyWGtUVjhGVWs4NzhVWllv?oc=5",
+      "published": "2026-12-19T22:20:46Z"
+    },
     {
       "title": "NFL Blames Verizon Software Issue for Headset Outage",
       "source": "Front Office Sports",
@@ -86,16 +92,10 @@
       "source": "KY3",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0o3UVZMbVZ6UGtpNnFjZ3JYVnpKRWt0OWw4MGYwdUFYZ3Yzb0YtSVF0dnE3dUUyQUZxYVR5Q3NHN3BQcXNheDJkSlhialF0aGlIanFxRi03YVVBNnVxVHZsTmxGZklEMlp6M2tQMzZuSzZISEVyeGM4LVJoY0htVHAyZXRVLTV2MDhXNU1aSUhFY3hSbTMteUNTR29wbGFveVdwZnhwNVJEOTNfSzBybkdnV3I5UdIBygFBVV95cUxPNHU1S0x4SVlCS08yRFl3TEtpZnh6RzZLUzBacDk5QndqNGlaNUlQZ0hnbmJ0aG05WTM4VC1ialBtUjlKZ21CSVEtNzdnbnhiZUZEblBYQkg0c0ZVeGVxN082bDVHM2doUUNBQjJ2Z0t4Y0c0Z09uWktFU3g1X2JSdEVTM2UtVDlhZ2FfVHhFNENicXhGTVNOMC1jYWd4c0FwUGkwR1pOR2NUbUJfRjBnSUJWME1lNlZ1VjVJX3Etb0ttQWI0TC11aGNn?oc=5",
       "published": "2026-12-19T03:41:00Z"
-    },
-    {
-      "title": "Microsoft identifies internal security scan as cause of Azure outage",
-      "source": "SC Media",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
-      "published": "2026-12-19T01:56:24Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T23:19:34Z",
+    "fetched_at": "2026-12-19T23:50:50Z",
     "items": [],
     "debug": {
       "bytes": 498,
