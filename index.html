@@ -350,7 +350,7 @@ function vendorDetail(vendorKey, vendor, catalog, label) {
     for (const i of issues) if ((ISS_RANK[i.status] || 0) > (ISS_RANK[worst[i.service]] || 0)) worst[i.service] = i.status;
     const list = catalog.services.slice().sort((a, b) => (ISS_RANK[worst[b.name]] || 0) - (ISS_RANK[worst[a.name]] || 0) || a.name.localeCompare(b.name));
     const bad = Object.values(worst).filter(s => s !== "info").length;
-    const regions = catalog.regions ? ` in North America (${catalog.regions.length} Regions)` : "";
+    const regions = catalog.regions ? ` (${catalog.regions.length} North American Regions)` : "";
     html += `<details><summary>All ${list.length} ${label}${regions}${bad ? ` — ${bad} with issues in North America` : " — no issues in North America"}</summary>
       <div class="awsgrid">${list.map(s => `<span class="${ISS_CLASS[worst[s.name]] || "up"}"${s.regions ? ` data-tip="${esc(s.regions.join(", "))}"` : ""}><i></i>${esc(s.name)}</span>`).join("")}</div></details>`;
   }
