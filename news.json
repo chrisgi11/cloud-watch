@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-19T12:19:38Z",
+  "fetched_at": "2026-12-19T13:19:27Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "UAE companies betting big on business continuity following Microsoft outage",
+      "source": "Arabian Business",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldDc05hY3FDbWszRnNDa21HeXpZZ3NudXBieVhBT0Vqcy1RT09oRzBnSTFCeDJTeHZ1UURDNi1VT0VUYjdJbU1odHVpS21jX28yaENGdW0xSUprd0pCcUp5d1dJdkRVdmY1UXV1X2ZzYUp2eFRPSnc4OE8teGt4ZjVGMVBvVlZHUjB5ckZacXpzdjFKeU90bW5lZU5hc3RxeUhSY204YTctbnVMZWItM3FkZGc0RVRnb3FtdGxKVG1EYzdqc2c?oc=5",
+      "published": "2026-12-19T12:23:20Z"
+    },
     {
       "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
       "source": "CyberSecurityNews",
@@ -34,22 +40,16 @@
       "published": "2026-12-19T01:56:24Z"
     },
     {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdE5FMzJVcWhiUjhHcjd6eWVfWHJDNjNaUXRfMEtPN1FuN0lDYjlsQVlPTDhjRk51d3QyMkIwTXVMbGdTV3N2UHBGVi14MGFELWhSR1dRNnhvWHZoM0xCcTI0d1dsb3YtRm9qakcxVmN3MVk?oc=5",
-      "published": "2026-12-19T00:19:39Z"
-    },
-    {
-      "title": "LyondellBasell fire clouds PE, PP price outlook",
-      "source": "Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEN2UDFpZU9sckVxUV9Xd2Y4bWVXNU1wcGhYbjIwbGIyTjdWVVhrcVlGUUV0RXZkUzFudmhnM2V5OXNvdlp4dHhmTG1iVXBLTUgwQ3JIV1hQY25fQ0JYa3dpTmRJUnFTSHZvQTJJaUZITEplMjM4THRTMVhNNmNlSmpTbmk3bWdEX3ZLRURXazlkYVZTaUJ5aFRGeXJjeGcwOXJGcGtJVldzTFdWN3c?oc=5",
-      "published": "2026-12-18T20:00:00Z"
-    },
-    {
       "title": "Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
       "published": "2026-12-18T17:31:04Z"
+    },
+    {
+      "title": "Microsoft Declares \u2018Code Red\u2019 After Historic 24-Hour Global Outage",
+      "source": "UG Diplomat",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVRiYmNlWWxrU3JQZVY0X3FuYXNla1RzdzEzQ2lHTVhaaS1NRzZuZGZ4RjY1SUdSQldKR2J4R05ZNE9wd21DYkxhQ2tUSW8tdHFVM3hKTVlNbTJGd2V6blZVWGpVdko3N2s2SE1VcE56bzY0ZEFIN1dVdThwSUpCTVBnUTkybUxQY2JkVElibGZCZEFrZmlJNmk0d0FUMTQ?oc=5",
+      "published": "2026-12-18T17:08:16Z"
     },
     {
       "title": "Microsoft Azure outage exposes India\u2019s single-cloud risk",
@@ -76,6 +76,12 @@
       "published": "2026-12-18T16:34:24Z"
     },
     {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11RFVRV2xyT0dkY2VOdWE0RXFFQXNoaUpoWkJEbG1SdmV6bHpTY2FvNjNva1J3cUxKN193UUQ2c0d4SHpPb1V1LWtqWDZ0eXA2QkhweFFkd18zdTZ3T0QtN2pHSlM5WUEwNTNCUTRYajdEUQ?oc=5",
+      "published": "2026-12-18T16:17:27Z"
+    },
+    {
       "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
       "source": "Sydney Times",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
@@ -86,16 +92,10 @@
       "source": "Dataconomy",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjZvc0ZucFRPVTViN19rZ3l5a05xaFlzdURGLUsyekJpTjdSRXd1VVA0WTVIYmt6SEhMREFlbnlhWXdMRWVIdjltRzg2SUFITllLMXJ1c3k2NkhzT0hYRzV0RTRzZ0tXZ0xtMnZBaHRSN291cGNtOXRjeFk5WFJPMjJLY09aWXJCV2JSLU1CMXFMajRWQ1o1RzVB?oc=5",
       "published": "2026-12-18T15:47:53Z"
-    },
-    {
-      "title": "Microsoft Backs Voluntary AI Safeguards as Azure Outage Traced to Routine Security Scan",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVXMwbmk0WlV1X3R5ek5TWXJSaHRtN2VpZHQ1bmtxa01fOERwREltc1lxSk1oX25KWDBvUjloQi1sWmNic3U3SjFlYXRUUXhDY3BEZFpNT3hZYlVJMGRnVHVoUmhqMUx3cXR2QmRyTUxvWU4tSHhRcXNoQmZwNzVnMmNTTThPb21sQ0RnTDBTa0RwT3VkQmlURWFmWnlsaGhoenoyUW1DN29vTHhja20tS2d4QzNmMEIxbjNwNm5MR054RmQwbDJyT3BjZEZLcDlqaUJtemZzLVhxb1ZEVGVseEt2d203VjE0NG16Sl92V3Y?oc=5",
-      "published": "2026-12-18T15:03:23Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T12:19:39Z",
+    "fetched_at": "2026-12-19T13:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
