@@ -295,7 +295,7 @@ function sgStale(text) {
 }
 
 // Each vendor's own public status page, shown on its group's header row.
-const VENDOR_GROUP = { microsoft: "Microsoft 365 and Azure", aws: "Amazon Web Services", google: "Google Cloud Platform" };
+const VENDOR_GROUP = { microsoft: "Microsoft 365", aws: "Amazon Web Services", google: "Google Cloud Platform" };
 function vendorLine(vendor, group) {
   const recs = (vendor || []).filter(v => VENDOR_GROUP[v.vendor] === group);
   if (!recs.length) return "";
