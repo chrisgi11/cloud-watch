@@ -1,0 +1,4 @@
+t,vendor,id,status,raw_status,title,fetch_ok
+2026-12-19T18:30:47Z,microsoft,m365,up,Available,,1
+2026-12-19T18:30:47Z,microsoft,azure,up,Available,,1
+2026-12-19T18:30:47Z,microsoft,power-platform,up,Available,,1
