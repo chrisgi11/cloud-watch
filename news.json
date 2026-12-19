@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T21:19:30Z",
+  "fetched_at": "2026-12-19T22:19:33Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -88,14 +88,14 @@
       "published": "2026-12-19T01:56:24Z"
     },
     {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsUzgxaUJjWEtwcTdhOEJiWHdFelVESjAtbHZvRkRvR0NhdkI3OEVfV1cwWU83UXFmb0tpbXRIRWUzYmh0SEZUQWF6amdfcnBvVFVJUjVQXzBnZGdLRDZiUjVpc0FaOFRlU1htdktZTFAxQVNraTZBTQ?oc=5",
-      "published": "2026-12-19T00:06:48Z"
+      "title": "Network outage at Miami International impacts travel operations: MIA",
+      "source": "WFLX",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEY4bER0WnZzTF85bFVRY3FMa3M0RkFPd0s5MkxlazVsOFpiRklYNW5mZ2o3bVBPWWFTUFZPT2Z2aFY1REFiTnVTX3dWcVNHWllWbzF1LXlUZTU0M3JzUWJ6R2FmbEU5bU53cVdxRlUwemFiblowVlUyb3NJSkhrRGMtblNjbnBfUWFuaEg5NzdXTzktdFhCQ2k5RTI4UQ?oc=5",
+      "published": "2026-12-19T00:46:58Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T21:19:30Z",
+    "fetched_at": "2026-12-19T22:19:33Z",
     "items": [],
     "debug": {
       "bytes": 498,
