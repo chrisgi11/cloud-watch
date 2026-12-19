@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T02:10:17Z",
+  "fetched_at": "2026-12-19T02:19:26Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -52,6 +52,12 @@
       "published": "2026-12-18T16:34:24Z"
     },
     {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11RFVRV2xyT0dkY2VOdWE0RXFFQXNoaUpoWkJEbG1SdmV6bHpTY2FvNjNva1J3cUxKN193UUQ2c0d4SHpPb1V1LWtqWDZ0eXA2QkhweFFkd18zdTZ3T0QtN2pHSlM5WUEwNTNCUTRYajdEUQ?oc=5",
+      "published": "2026-12-18T16:17:27Z"
+    },
+    {
       "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
       "source": "Sydney Times",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
@@ -86,16 +92,10 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVNPYUZvbEdoMkxaaU9rSGtPXzhKQ2FVc3p3bG51ZVRidE11NmlJTzVaZ1Yyc01EZ3E4dVN6UEw0NnpZS1V1MzFyaWgxc1ExMUtzZG44Z2xvUWZKQnc2dHNBOHVkYW9TeUhKNjBhZDY3Nkc0MHZTOTVHTlVuZ1pRMDdZdUdoQjlDbzhKZ3ZFZm9COFZvNVAtT2dtZHFTbUxJYXI3MjR6OW9HWUtFWFNuYTNmbENieU00U2ctT1FWVTFsYm9odlZkVW5LVUlTTXpqNHc0?oc=5",
       "published": "2026-12-18T07:59:00Z"
-    },
-    {
-      "title": "Azure Storage: 11-hour outage due to Microsoft's internal security scan",
-      "source": "SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54ZG1fNThWZFNZOGQ2c1VYbUlsVmlyLVdtdlhrcTlKby1NNURWcXdDYWFMdTB2c25PdVBoR190Y29TVmU5M3VUdUlrTURha1ZoWjNlUXUwVkN5ZzBlZHV2OFBnamd0cDRQUF9BM3hwU1ZpZ1FIX052THZKTQ?oc=5",
-      "published": "2026-12-18T04:55:21Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T02:10:17Z",
+    "fetched_at": "2026-12-19T02:19:26Z",
     "items": [],
     "debug": {
       "bytes": 498,
