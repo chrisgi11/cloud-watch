@@ -441,9 +441,10 @@ function renderUptime(u, status) {
       ${w.full ? "" : `<div class="cov">Based on data since ${esc(since)}</div>`}
     </div>`;
   }).join("");
-  const core = (u.core_ids || []).map(id => names[id] || id).join(", ");
+  const coreNames = (u.core_ids || []).map(id => names[id] || id);
+  const core = coreNames.length > 1 ? coreNames.slice(0, -1).join(", ") + ", and " + coreNames[coreNames.length - 1] : coreNames.join("");
   document.getElementById("upnote").textContent =
-    `Share of time each core service (${core}) was fully Up, combined. Warn and Down both count against uptime. Source: StatusGator status at each check.`;
+    `Combined percentage of time ${core} was up. Warn and Down statuses count against uptime. Source: StatusGator.`;
   box.hidden = false;
 }
 
