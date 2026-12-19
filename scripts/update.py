@@ -166,12 +166,12 @@ def log_incidents(now_iso, out):
 
 
 VENDOR_DIR = ROOT / "data" / "vendor"
-VENDOR_FIELDS = ["t", "vendor", "id", "status", "raw_status", "title", "fetch_ok"]
+VENDOR_FIELDS = ["t", "vendor", "id", "status", "raw_status", "title", "ours", "elsewhere", "elsewhere_detail", "fetch_ok"]
 
 
 def vendor_status(raw):
     s = str(raw or "").strip().lower()
-    if s in ("available", "operational", "healthy", "good"):
+    if s in ("available", "operational", "healthy", "good", "no issues in north america", "information notice"):
         return "up"
     if not s:
         return "unknown"
@@ -203,6 +203,14 @@ def merge_vendor(path, now, previous):
         out.append(r)
     VENDOR_DIR.mkdir(parents=True, exist_ok=True)
     f = VENDOR_DIR / f"{now:%Y-%m}.csv"
+    if f.exists():
+        with f.open(newline="") as fh:
+            rows = list(csv.DictReader(fh))
+        if rows and list(rows[0].keys()) != VENDOR_FIELDS:
+            with f.open("w", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=VENDOR_FIELDS, restval="", extrasaction="ignore")
+                w.writeheader()
+                w.writerows(rows)
     new = not f.exists()
     with f.open("a", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=VENDOR_FIELDS, extrasaction="ignore")
@@ -213,6 +221,9 @@ def merge_vendor(path, now, previous):
                         "status": r["status"] if r.get("fetch_ok") else "unknown",
                         "raw_status": r.get("raw_status") if r.get("fetch_ok") else "",
                         "title": (r.get("title") or "") if r.get("fetch_ok") else "",
+                        "ours": r.get("ours", "") if r.get("fetch_ok") else "",
+                        "elsewhere": r.get("elsewhere", "") if r.get("fetch_ok") else "",
+                        "elsewhere_detail": (r.get("elsewhere_detail") or "") if r.get("fetch_ok") else "",
                         "fetch_ok": "1" if r.get("fetch_ok") else "0"})
     return out
 

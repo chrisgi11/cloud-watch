@@ -78,6 +78,7 @@
   .vendor { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 12px; font-weight: 500; letter-spacing: 0; color: var(--text-2); text-decoration: none; }
   .vendor:hover .vlabel { text-decoration: underline; }
   .vitem { display: inline-flex; align-items: center; gap: 4px; }
+  .velse { color: var(--text-3); }
   .vitem .dot { width: 12px; height: 12px; font-size: 8px; }
   .vitem.s-up .dot { background: var(--good); }
   .vitem.s-warn .dot { background: var(--warning); color: #0b0b0b; }
@@ -255,7 +256,7 @@ function sgStale(text) {
 }
 
 // Each vendor's own public status page, shown on its group's header row.
-const VENDOR_GROUP = { microsoft: "Microsoft 365 and Azure" };
+const VENDOR_GROUP = { microsoft: "Microsoft 365 and Azure", aws: "Amazon Web Services", google: "Google Cloud Platform" };
 function vendorLine(vendor, group) {
   const recs = (vendor || []).filter(v => VENDOR_GROUP[v.vendor] === group);
   if (!recs.length) return "";
@@ -263,7 +264,13 @@ function vendorLine(vendor, group) {
     const s = v.status || "unknown";
     const tipText = v.fetch_ok === false ? "Could not read the vendor page on the last check"
       : [v.raw_status, v.title].filter(Boolean).join(" — ");
-    return `<span class="vitem s-${s}" data-tip="${esc(tipText)}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${esc(v.name.replace(/ \(.*\)$/, ""))}</span>`;
+    const regional = typeof v.ours === "number";
+    const label = esc(v.name.replace(/ \(.*\)$/, "")) + (regional ? " (North America)" : "");
+    let html = `<span class="vitem s-${s}" data-tip="${esc(tipText)}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${label}</span>`;
+    if (regional && v.fetch_ok !== false && v.elsewhere > 0) {
+      html += `<span class="velse" data-tip="${esc(v.elsewhere_detail || "")}">${v.elsewhere} open elsewhere</span>`;
+    }
+    return html;
   }).join("");
   return `<a class="vendor" href="${esc(recs[0].url)}" target="_blank" rel="noopener"><span class="vlabel">Vendor's own status page:</span>${items}</a>`;
 }

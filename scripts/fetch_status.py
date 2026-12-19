@@ -59,30 +59,92 @@ def parse(body):
             "reports_24h": reports, "active_incident": (latest or {}).get("title") if st != "up" else None,
             "latest_incident": latest}
 
-# Microsoft's own public status page (status.cloud.microsoft). It has one status per product
-# family, not per workload. Microsoft says the M365 entry is updated only when issues stop
-# tenant admins from reaching Service health in the admin center.
+# ---- Vendors' own public status pages -------------------------------------------------
+# Each returns records: {vendor, id, name, url, raw_status, title, message, ours, elsewhere, fetch_ok}
+# "ours" / "elsewhere" count open events in North America (or global / no region) vs other regions.
+
+# Microsoft (status.cloud.microsoft): one status per product family, no regions. Microsoft says the
+# M365 entry is updated only when issues stop tenant admins from reaching Service health.
 MS_PUBLIC = [("m365", "Microsoft 365 (Business/Enterprise)", "mac"),
              ("azure", "Azure", "azure"),
              ("power-platform", "Power Platform", "ppac")]
+NA_REGION = re.compile(r"^(us|ca|mx|northamerica|global)\b|^(us|global)$", re.I)
 
-def fetch_vendor():
+def get(url, accept="application/json"):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
+    return urllib.request.urlopen(req, timeout=30).read()
+
+def fetch_microsoft():
     out = []
     for key, name, path in MS_PUBLIC:
         rec = {"vendor": "microsoft", "id": key, "name": name, "url": "https://status.cloud.microsoft/"}
         try:
-            req = urllib.request.Request("https://status.cloud.microsoft/api/posts/" + path,
-                                         headers={"User-Agent": UA, "Accept": "application/json"})
-            d = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace"))
+            d = json.loads(get("https://status.cloud.microsoft/api/posts/" + path).decode("utf-8", "replace"))
             if isinstance(d, list):
                 d = d[0] if d else {}
             rec.update({"raw_status": d.get("Status"), "title": d.get("Title") or None,
-                        "message": re.sub(r"<[^>]+>", " ", html.unescape(d.get("Message") or "")).strip()[:400] or None,
-                        "vendor_updated": d.get("LastUpdatedTime"), "fetch_ok": True})
+                        "message": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(d.get("Message") or ""))).strip()[:400] or None,
+                        "fetch_ok": True})
         except Exception as e:
             rec.update({"fetch_ok": False, "error": f"{type(e).__name__}: {e}"[:150]})
         out.append(rec)
     return out
+
+def aws_region(ev):
+    """Region code from the event's service key (e.g. 'ec2-us-east-1') or ARN; None = global."""
+    m = re.search(r"((?:us|ca|mx|eu|ap|sa|me|af|il|cn)-[a-z]+-\d)$", ev.get("service", ""))
+    if not m:
+        m = re.search(r"arn:aws:health:([a-z]+-[a-z]+-\d)", ev.get("arn", ""))
+    return m.group(1) if m else None
+
+def fetch_aws():
+    rec = {"vendor": "aws", "id": "aws", "name": "AWS", "url": "https://health.aws.amazon.com/health/status"}
+    try:
+        b = get("https://health.aws.amazon.com/public/currentevents")
+        txt = b.decode("utf-16") if b[:2] in (b"\xfe\xff", b"\xff\xfe") else b.decode("utf-8-sig")
+        events = json.loads(txt or "[]")
+        ours, elsewhere = [], []
+        for ev in events:
+            reg = aws_region(ev)
+            item = {"service": ev.get("service_name"), "region": ev.get("region_name") or reg or "Global",
+                    "summary": ev.get("summary"), "status": ev.get("status")}
+            (ours if reg is None or NA_REGION.match(reg) else elsewhere).append(item)
+        rec.update({"raw_status": "Issues in North America" if ours else "No issues in North America",
+                    "title": "; ".join(f"{e['service']} ({e['region']}): {e['summary']}" for e in ours) or None,
+                    "elsewhere_detail": "; ".join(f"{e['service']} ({e['region']}): {e['summary']}" for e in elsewhere) or None,
+                    "ours": len(ours), "elsewhere": len(elsewhere), "fetch_ok": True})
+    except Exception as e:
+        rec.update({"fetch_ok": False, "error": f"{type(e).__name__}: {e}"[:150]})
+    return [rec]
+
+def fetch_google():
+    rec = {"vendor": "google", "id": "gcp", "name": "Google Cloud", "url": "https://status.cloud.google.com/"}
+    try:
+        incidents = json.loads(get("https://status.cloud.google.com/incidents.json").decode("utf-8"))
+        ours, elsewhere = [], []
+        for i in incidents:
+            if i.get("end"):
+                continue
+            locs = [l.get("id", "") for l in (i.get("currently_affected_locations") or [])]
+            item = {"desc": i.get("external_desc"), "impact": i.get("status_impact"), "locs": locs}
+            (ours if not locs or any(NA_REGION.match(l) for l in locs) else elsewhere).append(item)
+        worst = "No issues in North America"
+        if any(x["impact"] == "SERVICE_OUTAGE" for x in ours):
+            worst = "Outage in North America"
+        elif any(x["impact"] == "SERVICE_DISRUPTION" for x in ours):
+            worst = "Disruption in North America"
+        elif ours:
+            worst = "Information notice"
+        rec.update({"raw_status": worst,
+                    "title": "; ".join(x["desc"] or "" for x in ours) or None,
+                    "elsewhere_detail": "; ".join(f"{x['desc']} ({', '.join(x['locs'])})" for x in elsewhere) or None,
+                    "ours": len(ours), "elsewhere": len(elsewhere), "fetch_ok": True})
+    except Exception as e:
+        rec.update({"fetch_ok": False, "error": f"{type(e).__name__}: {e}"[:150]})
+    return [rec]
+
+def fetch_vendor():
+    return fetch_microsoft() + fetch_aws() + fetch_google()
 
 def main():
     if "--force" not in sys.argv and not due(datetime.now(ZoneInfo("America/Chicago"))):
