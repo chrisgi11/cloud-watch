@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T14:19:36Z",
+  "fetched_at": "2026-12-19T15:19:21Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "Dallas News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
       "published": "2026-12-19T12:10:16Z"
+    },
+    {
+      "title": "LAX Ground Stop: 1 Radar Outage, Cause Still Unknown",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFLbHJUY25XRXh0RUk0cnRjZ3lMZTRDOHgxd09VLTlYNHZ6b0xETHVIdXZUYktISWlqX0d2NUx2ZjMxYm9kbVo2M3lFVGdXcFh5NXJDdzUyRU00OXpuamJYZnRMbkV3eXZJVmZTZzdEYUtYVzlEQzFjWEZuTkxHemNmYmZ0ZGRTd0Zj?oc=5",
+      "published": "2026-12-19T10:48:13Z"
     },
     {
       "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
@@ -58,16 +64,16 @@
       "published": "2026-12-18T21:38:21Z"
     },
     {
+      "title": "Miami International Airport reports network outage, long lines",
+      "source": "WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRndhVTZGYkRHSy1CeDM4eFJuSTlHZ1RqQU5PZC1nbHB2LTI0N0hnb2RTVU0yTXhfc2RET3VWY2ZBYU9sa0lMVzZuOHNKd0I4NHhOR0p5RHpWaFdYWmk5VVQ2S0d5NGZkZE5wT29WSzF5ZnZiVjB0bkd3V1JPRTBVMVNDb1VTRW9MbVh5SDk5eXdTSDBjdVdISG9rV29ib3E4?oc=5",
+      "published": "2026-12-18T18:39:43Z"
+    },
+    {
       "title": "Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage",
       "source": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
       "published": "2026-12-18T17:31:04Z"
-    },
-    {
-      "title": "The 10 Biggest Cloud Outages Of 2026 (So Far)",
-      "source": "www.crn.com",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjh0SmNPdGV5dHBiUnBYaHhvY1AyWkxmTnVNZGlVUWlINGVfUFNuaC1OSUphY3FZU29abEVYYkdmS281UG82YktHbXQ2dFZJbGl5X1NERFdhc1pFTGlFVVRIaFk3QmtydVdjbEtkWFVaRF91bGtZRU5HVEtLeHRhc3pFdlhnLXFzT2VEWjlobw?oc=5",
-      "published": "2026-12-18T17:27:50Z"
     },
     {
       "title": "Microsoft Declares \u2018Code Red\u2019 After Historic 24-Hour Global Outage",
@@ -86,16 +92,10 @@
       "source": "Cloudflare Blog",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SVVxWU1fUjhqcTRZR2h1emJBeTNESnpOd2FieFRROU0yRUtKRS1VRlp2bFNPdDBlSFh3Rks5QjYzYmVBU2l2ei0zOE5zXzlmZEJwU08wQjZSS1NndzBTbw?oc=5",
       "published": "2026-12-18T16:52:55Z"
-    },
-    {
-      "title": "Microsoft Azure outage cancels 287 IndiGo flights, strands 51,000 passengers",
-      "source": "NewsBytes",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2F3b1BhanJlUmNWUXZXMFJ0alNXRzZLSk1XaUhkaXQzVEQ3aFhKYmxqSVVHOTJkZmNreDZFSVItZGEyNGEydUptNUFjQmFaenU2N2g1WDdRRG1IZ3ozemZqNTRMQVJzTFhJSk9WTFdmSlc5eTlyMzItTmVYVE1Rdm1NcVpVWU1yS0tDOGhTbFhtYTFwSTNFRHNaM0VmcjJkdjU0RnpiYi1jQThNYUlZNTU3TjNvNWxIMHE4VEFB?oc=5",
-      "published": "2026-12-18T16:50:05Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T14:19:36Z",
+    "fetched_at": "2026-12-19T15:19:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
