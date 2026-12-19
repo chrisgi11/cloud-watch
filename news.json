@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T20:19:29Z",
+  "fetched_at": "2026-12-19T21:00:31Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -28,6 +28,12 @@
       "published": "2026-12-19T17:47:00Z"
     },
     {
+      "title": "Shibariumscan Displays Cloudflare Error, Blocking Explorer Access",
+      "source": "www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMnVjSW9aYXBYY0VOVDVVQk5YQTMtb0xkTWcxVkFkaHpfUnpVcHhRUXR6VVNMRVRzcFJsTG0xVnFFejI4S2lwUkZwMUZJSC1WM05hN3RxLVU5OHc?oc=5",
+      "published": "2026-12-19T15:35:08Z"
+    },
+    {
       "title": "UAE companies betting big on business continuity following Microsoft outage",
       "source": "Arabian Business",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldDc05hY3FDbWszRnNDa21HeXpZZ3NudXBieVhBT0Vqcy1RT09oRzBnSTFCeDJTeHZ1UURDNi1VT0VUYjdJbU1odHVpS21jX28yaENGdW0xSUprd0pCcUp5d1dJdkRVdmY1UXV1X2ZzYUp2eFRPSnc4OE8teGt4ZjVGMVBvVlZHUjB5ckZacXpzdjFKeU90bW5lZU5hc3RxeUhSY204YTctbnVMZWItM3FkZGc0RVRnb3FtdGxKVG1EYzdqc2c?oc=5",
@@ -52,12 +58,6 @@
       "published": "2026-12-19T10:16:20Z"
     },
     {
-      "title": "Microsoft Declares \u2018Code Red\u2019 After Historic 24-Hour Global Outage",
-      "source": "UG Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9yaTI3dmFfTkVOYlVKNHh6bm1ndnNRRUt5SFBEemNwNEFlY2dSTG5ReWlZX21qUzlwNmZxNFBtdVUtZS1iWmlaeWI3TGVxYS1OR0pzWmZuSGh2S21KNm9vbEkwZlN4bjViUTBLT3FlSDNscWNjekVKcDZEQlQ3Q01GVG1vQ0VMWjVBMzducTlHWTRWZjh2XzFUR1pIY2c?oc=5",
-      "published": "2026-12-19T09:12:13Z"
-    },
-    {
       "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
       "source": "GBHackers News",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
@@ -68,6 +68,12 @@
       "source": "Forbes India",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlOLVI1N3RDUDR5TUh2WjlQamh5RG9DREFTRGUzNXpRblNhSF9ndnlnVlcyek5yb29ZekFGTWNSSVQyMHJzemF0NEk1VDVMVVhFTndyODNWNnFPUU1PeVc1ejVzUXRSOWRHSWtNaWFrZWgzSjhyZ0FYREhzZmJhS3FGemxEYVVqcmJBM2RKZTBJdXB0ckkwWHBjWDZFUnkxbG1nSlQwNWFMRFFyejlyTGN6SXlGSzBVZUVhVkhDM2xRa0Nmb2ZMekNMUTNpam44SG50QXYtRHRxaWM?oc=5",
       "published": "2026-12-19T04:28:57Z"
+    },
+    {
+      "title": "Microsoft & Amazon Reaffirm $68.5 Billion Bet On India, AI & Data Centres Fuel Tech Ambitions",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFJ3dUlDQUNkVXZ5YnlVc2x6THpPckNrdjNXaVFkMmF6akxrbXJ3MW1ESHNyd0lYSFRDOVFvZklNR3NaRDc2RXluak0xN29Ud0hkbVpkSjJ1aDVMcEhZODlPaUNEUGNlcTJ3bTNWc0VRZUNUdENIYVNEU3ZMRld5V0plSDhJaFlCcnhxbHRWeE9fNEdMM3I3M29uWkhya3NmY0RJLUV6R2FESFhZOXFSS2R3dHYtT2hoTlhJNjgzTkVsZWw0bkHSAcsBQVVfeXFMTWxXNlB1d3UtRndsX1U1elRaN2NIbFB2RlhZX21tX2ZoUFVNVjJrUlBSdV9jZ1NWaFJLTEU5WG4xcUNFUzBtb090ckNlSXZ3ZW9VS3pvQXlvWERLOWFwXzBQWHFNdjVnNVZ3bjdEWlZaSk8yX1JWMTRxWjRMUTNkcXowdmRFd204eEJ6TGFDQThfTC1hblNUYWx5M0cxLWNiTnJ5Y0hsSWpsbVFJa1czcVl1anRZMk50NllvaTNhSV9LQmZVczFjODBoWTQ?oc=5",
+      "published": "2026-12-19T04:10:16Z"
     },
     {
       "title": "Microsoft Azure outage took out software used by Taney County ambulance dispatchers",
@@ -84,18 +90,12 @@
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdE5FMzJVcWhiUjhHcjd6eWVfWHJDNjNaUXRfMEtPN1FuN0lDYjlsQVlPTDhjRk51d3QyMkIwTXVMbGdTV3N2UHBGVi14MGFELWhSR1dRNnhvWHZoM0xCcTI0d1dsb3YtRm9qakcxVmN3MVk?oc=5",
-      "published": "2026-12-19T00:19:39Z"
-    },
-    {
-      "title": "Is Grok down? Users report outage with X AI bot",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Zy12Y1hYY0VfeDVUMXU5VGZhbndxNUVvcWxwMU1RRW1WaFNIMVpsMFlveE5Yck5KS2UyajNIakhRV2sxSktDR1VfX2pLSi1Ec09FTDdZNTU2Vnl5SzlUTUFB?oc=5",
-      "published": "2026-12-18T22:19:32Z"
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsUzgxaUJjWEtwcTdhOEJiWHdFelVESjAtbHZvRkRvR0NhdkI3OEVfV1cwWU83UXFmb0tpbXRIRWUzYmh0SEZUQWF6amdfcnBvVFVJUjVQXzBnZGdLRDZiUjVpc0FaOFRlU1htdktZTFAxQVNraTZBTQ?oc=5",
+      "published": "2026-12-19T00:06:48Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T20:19:29Z",
+    "fetched_at": "2026-12-19T21:00:32Z",
     "items": [],
     "debug": {
       "bytes": 498,
