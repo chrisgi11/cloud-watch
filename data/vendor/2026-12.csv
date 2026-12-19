@@ -1,4 +1,9 @@
-t,vendor,id,status,raw_status,title,fetch_ok
-2026-12-19T18:30:47Z,microsoft,m365,up,Available,,1
-2026-12-19T18:30:47Z,microsoft,azure,up,Available,,1
-2026-12-19T18:30:47Z,microsoft,power-platform,up,Available,,1
+t,vendor,id,status,raw_status,title,ours,elsewhere,elsewhere_detail,fetch_ok
+2026-12-19T18:30:47Z,microsoft,m365,up,Available,,,,,1
+2026-12-19T18:30:47Z,microsoft,azure,up,Available,,,,,1
+2026-12-19T18:30:47Z,microsoft,power-platform,up,Available,,,,,1
+2026-12-19T18:38:01Z,microsoft,m365,up,Available,,,,,1
+2026-12-19T18:38:01Z,microsoft,azure,up,Available,,,,,1
+2026-12-19T18:38:01Z,microsoft,power-platform,up,Available,,,,,1
+2026-12-19T18:38:01Z,aws,aws,up,No issues in North America,,0,2,Multiple services (UAE): Region Availability; Multiple services (Bahrain): Region Availability,1
+2026-12-19T18:38:01Z,google,gcp,up,No issues in North America,,0,0,,1
