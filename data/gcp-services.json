@@ -1,65 +1,242 @@
 {
- "generated_at": "2026-12-19T20:55:46Z",
+ "generated_at": "2026-12-19T21:03:14Z",
  "services": [
   {
    "name": "Access Approval"
   },
   {
-   "name": "Access Context Manager"
+   "name": "Access Context Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Access Transparency"
   },
   {
-   "name": "Agent Assist"
+   "name": "Agent Assist",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Oregon (us-west1)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
-   "name": "Agent Endpoint"
+   "name": "Agent Endpoint",
+   "regions": [
+    "Iowa (us-central1)"
+   ]
   },
   {
-   "name": "Agent Gateway"
+   "name": "Agent Gateway",
+   "regions": [
+    "Iowa (us-central1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Platform Batch Inference"
+   "name": "Agent Platform Batch Inference",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Platform Feature Store"
+   "name": "Agent Platform Feature Store",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Platform Managed Training"
+   "name": "Agent Platform Managed Training",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Platform ML Metadata"
+   "name": "Agent Platform ML Metadata",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Agent Platform Model Garden"
   },
   {
-   "name": "Agent Platform Online Inference"
+   "name": "Agent Platform Online Inference",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Platform Pipelines"
+   "name": "Agent Platform Pipelines",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Platform Tensor Board"
+   "name": "Agent Platform Tensor Board",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Platform Workbench Instances"
+   "name": "Agent Platform Workbench Instances",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Registry"
+   "name": "Agent Registry",
+   "regions": [
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Agent Search on Agent Platform"
+   "name": "Agent Search on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agent Studio on Agent Platform"
+   "name": "Agent Studio on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Agents on Gemini platform"
+   "name": "Agents on Gemini platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "AI Commerce Search"
+   "name": "AI Commerce Search",
+   "regions": [
+    "Iowa (us-central1)",
+    "Northern Virginia (us-east4)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)"
+   ]
   },
   {
    "name": "AI Platform Prediction"
@@ -68,16 +245,66 @@
    "name": "AI Platform Training"
   },
   {
-   "name": "AlloyDB for PostgreSQL"
+   "name": "AlloyDB for PostgreSQL",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Anthos Service Mesh"
+   "name": "Anthos Service Mesh",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "API Gateway"
+   "name": "API Gateway",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)"
+   ]
   },
   {
-   "name": "Apigee"
+   "name": "Apigee",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Apigee Edge Private Cloud"
@@ -86,34 +313,138 @@
    "name": "Apigee Edge Public Cloud"
   },
   {
-   "name": "Apigee Hybrid"
+   "name": "Apigee Hybrid",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Apigee X"
   },
   {
-   "name": "App Hub"
+   "name": "App Hub",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "App Lifecycle Manager"
+   "name": "App Lifecycle Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Application Integration"
+   "name": "Application Integration",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "AppSheet"
   },
   {
-   "name": "Artifact Analysis"
+   "name": "Artifact Analysis",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Artifact Registry"
+   "name": "Artifact Registry",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Assured Workloads"
+   "name": "Assured Workloads",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Audit Manager"
+   "name": "Audit Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "AutoML Natural Language"
@@ -131,31 +462,133 @@
    "name": "AutoML Vision"
   },
   {
-   "name": "Backup and DR"
+   "name": "Backup and DR",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Backup for GKE"
+   "name": "Backup for GKE",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Bare Metal Solution"
+   "name": "Bare Metal Solution",
+   "regions": [
+    "Iowa (us-central1)",
+    "Northern Virginia (us-east4)",
+    "Los Angeles (us-west2)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Batch"
+   "name": "Batch",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "BeyondCorp Enterprise"
   },
   {
-   "name": "BigQuery Data Transfer Service"
+   "name": "BigQuery Data Transfer Service",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Binary Authorization"
+   "name": "Binary Authorization",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Certificate Authority Service"
+   "name": "Certificate Authority Service",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Certificate Manager"
+   "name": "Certificate Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Chronicle Security"
@@ -164,10 +597,31 @@
    "name": "Chronicle SOAR"
   },
   {
-   "name": "Claude Models Google-Managed"
+   "name": "Claude Models Google-Managed",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Las Vegas (us-west4)"
+   ]
   },
   {
-   "name": "Cloud Armor"
+   "name": "Cloud Armor",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Cloud Asset Inventory"
@@ -176,16 +630,55 @@
    "name": "Cloud Billing"
   },
   {
-   "name": "Cloud Build"
+   "name": "Cloud Build",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Cloud CDN"
   },
   {
-   "name": "Cloud Data Fusion"
+   "name": "Cloud Data Fusion",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud Data Loss Prevention"
+   "name": "Cloud Data Loss Prevention",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Cloud Debugger"
@@ -194,43 +687,179 @@
    "name": "Cloud Developer Tools"
   },
   {
-   "name": "Cloud Domains"
+   "name": "Cloud Domains",
+   "regions": [
+    "Iowa (us-central1)"
+   ]
   },
   {
    "name": "Cloud Endpoints"
   },
   {
-   "name": "Cloud External Key Manager"
+   "name": "Cloud External Key Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Cloud Filestore"
+   "name": "Cloud Filestore",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud Firestore"
+   "name": "Cloud Firestore",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud Healthcare"
+   "name": "Cloud Healthcare",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Cloud HSM"
+   "name": "Cloud HSM",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud IDS"
+   "name": "Cloud IDS",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Cloud Key Management Service"
+   "name": "Cloud Key Management Service",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud Load Balancing"
+   "name": "Cloud Load Balancing",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud Logging"
+   "name": "Cloud Logging",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Cloud Machine Learning"
   },
   {
-   "name": "Cloud Memorystore"
+   "name": "Cloud Memorystore",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Cloud Monitoring"
@@ -239,7 +868,21 @@
    "name": "Cloud Multicast"
   },
   {
-   "name": "Cloud NAT"
+   "name": "Cloud NAT",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Cloud Natural Language API"
@@ -251,7 +894,21 @@
    "name": "Cloud Profiler"
   },
   {
-   "name": "Cloud Run"
+   "name": "Cloud Run",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Cloud SDK - Client Libraries"
@@ -263,16 +920,57 @@
    "name": "Cloud Security Command Center"
   },
   {
-   "name": "Cloud Shell"
+   "name": "Cloud Shell",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Cloud Source Repositories"
   },
   {
-   "name": "Cloud Spanner"
+   "name": "Cloud Spanner",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud Storage for Firebase"
+   "name": "Cloud Storage for Firebase",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Cloud Talent Solution - Job Search"
@@ -284,22 +982,77 @@
    "name": "Cloud Translation"
   },
   {
-   "name": "Cloud Vision"
+   "name": "Cloud Vision",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)"
+   ]
   },
   {
-   "name": "Cloud Workflows"
+   "name": "Cloud Workflows",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Cloud Workstations"
+   "name": "Cloud Workstations",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
-   "name": "Colab Enterprise"
+   "name": "Colab Enterprise",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Contact Center AI Platform"
+   "name": "Contact Center AI Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Contact Center Insights"
+   "name": "Contact Center Insights",
+   "regions": [
+    "South Carolina (us-east1)",
+    "Oregon (us-west1)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
    "name": "Container Registry"
@@ -308,70 +1061,212 @@
    "name": "Customer Experience Agent Studio"
   },
   {
-   "name": "Data Catalog"
+   "name": "Data Catalog",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Database Center"
   },
   {
-   "name": "Database Migration Service"
+   "name": "Database Migration Service",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Dataform"
+   "name": "Dataform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Dataplex"
+   "name": "Dataplex",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Dataproc Metastore"
+   "name": "Dataproc Metastore",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Datastream"
+   "name": "Datastream",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Developer Connect"
+   "name": "Developer Connect",
+   "regions": [
+    "Iowa (us-central1)"
+   ]
   },
   {
    "name": "DevSite"
   },
   {
-   "name": "Dialogflow CX"
+   "name": "Dialogflow CX",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Oregon (us-west1)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
    "name": "Dialogflow ES"
   },
   {
-   "name": "Document AI"
+   "name": "Document AI",
+   "regions": [
+    "Iowa (us-central1)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
    "name": "Document AI Warehouse"
   },
   {
-   "name": "Eventarc"
+   "name": "Eventarc",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Financial Research agent in Gemini Enterprise"
+   "name": "Financial Research agent in Gemini Enterprise",
+   "regions": [
+    "Iowa (us-central1)"
+   ]
   },
   {
-   "name": "Firebase AI Logic"
+   "name": "Firebase AI Logic",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
    "name": "Firebase App Check"
   },
   {
-   "name": "Firebase App Hosting"
+   "name": "Firebase App Hosting",
+   "regions": [
+    "Iowa (us-central1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)"
+   ]
   },
   {
    "name": "Firebase Authentication"
   },
   {
-   "name": "Firebase Hosting"
+   "name": "Firebase Hosting",
+   "regions": [
+    "Iowa (us-central1)"
+   ]
   },
   {
    "name": "Firebase Phone Number Verification"
   },
   {
-   "name": "Firebase SQL Connect"
+   "name": "Firebase SQL Connect",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Firebase Test Lab"
@@ -386,7 +1281,12 @@
    "name": "Gemini Code Assist"
   },
   {
-   "name": "Gemini Data Analytics"
+   "name": "Gemini Data Analytics",
+   "regions": [
+    "Northern Virginia (us-east4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Gemini Enterprise"
@@ -401,52 +1301,213 @@
    "name": "Gemini Notebook for business"
   },
   {
-   "name": "Gemini on Agent Platform"
+   "name": "Gemini on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Gemini Transcribe"
   },
   {
-   "name": "GKE fleet management"
+   "name": "GKE fleet management",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Google Antigravity for enterprises"
   },
   {
-   "name": "Google App Engine"
+   "name": "Google App Engine",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
-   "name": "Google BigQuery"
+   "name": "Google BigQuery",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Google Cloud Android App"
   },
   {
-   "name": "Google Cloud Bigtable"
+   "name": "Google Cloud Bigtable",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Google Cloud Console"
   },
   {
-   "name": "Google Cloud Dataflow"
+   "name": "Google Cloud Dataflow",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud Dataproc"
+   "name": "Google Cloud Dataproc",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud Datastore"
+   "name": "Google Cloud Datastore",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud Deploy"
+   "name": "Google Cloud Deploy",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud DNS"
+   "name": "Google Cloud DNS",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud Functions"
+   "name": "Google Cloud Functions",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud Identity-Aware Proxy"
+   "name": "Google Cloud Identity-Aware Proxy",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Google Cloud Infrastructure Components"
@@ -461,85 +1522,365 @@
    "name": "Google Cloud Marketplace"
   },
   {
-   "name": "Google Cloud Migration Center"
+   "name": "Google Cloud Migration Center",
+   "regions": [
+    "Iowa (us-central1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)"
+   ]
   },
   {
-   "name": "Google Cloud NetApp Volumes"
+   "name": "Google Cloud NetApp Volumes",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Google Cloud Networking"
   },
   {
-   "name": "Google Cloud Pub/Sub"
+   "name": "Google Cloud Pub/Sub",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud Scheduler"
+   "name": "Google Cloud Scheduler",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
-   "name": "Google Cloud SQL"
+   "name": "Google Cloud SQL",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Cloud Storage"
+   "name": "Google Cloud Storage",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Google Cloud Support"
   },
   {
-   "name": "Google Cloud Tasks"
+   "name": "Google Cloud Tasks",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Compute Engine"
+   "name": "Google Compute Engine",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Google Distributed Cloud Edge"
+   "name": "Google Distributed Cloud Edge",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Google Kubernetes Engine"
+   "name": "Google Kubernetes Engine",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Hybrid Connectivity"
+   "name": "Hybrid Connectivity",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Identity and Access Management"
+   "name": "Identity and Access Management",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Identity Platform"
   },
   {
-   "name": "Imagen on Agent Platform"
+   "name": "Imagen on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Infrastructure Manager"
+   "name": "Infrastructure Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Integration Connectors"
+   "name": "Integration Connectors",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Key Access Justifications"
+   "name": "Key Access Justifications",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Lending DocAI"
   },
   {
-   "name": "Looker (Google Cloud core)"
+   "name": "Looker (Google Cloud core)",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Looker Studio"
   },
   {
-   "name": "M4N"
+   "name": "M4N",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Managed Airflow"
+   "name": "Managed Airflow",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Managed Lustre"
+   "name": "Managed Lustre",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Managed Service for Apache Kafka"
+   "name": "Managed Service for Apache Kafka",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Managed Service for Microsoft Active Directory (AD)"
+   "name": "Managed Service for Microsoft Active Directory (AD)",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Mandiant Attack Surface Management"
@@ -557,40 +1898,183 @@
    "name": "Mandiant Threat Intelligence"
   },
   {
-   "name": "Media CDN"
+   "name": "Media CDN",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Memorystore for Memcached"
+   "name": "Memorystore for Memcached",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Memorystore for Redis"
+   "name": "Memorystore for Redis",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Memorystore for Redis Cluster"
+   "name": "Memorystore for Redis Cluster",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Memorystore for Valkey"
+   "name": "Memorystore for Valkey",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Migrate to Virtual Machines"
+   "name": "Migrate to Virtual Machines",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Model Armor"
+   "name": "Model Armor",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)"
+   ]
   },
   {
-   "name": "Model Monitoring on Agent Platform"
+   "name": "Model Monitoring on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Model Registry on Agent Platform"
+   "name": "Model Registry on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Network Connectivity Center"
+   "name": "Network Connectivity Center",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Network Intelligence Center"
   },
   {
-   "name": "Network Security Integration"
+   "name": "Network Security Integration",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Network Telemetry"
@@ -599,94 +2083,332 @@
    "name": "Operations"
   },
   {
-   "name": "Oracle Database@Google Cloud"
+   "name": "Oracle Database@Google Cloud",
+   "regions": [
+    "Iowa (us-central1)",
+    "Northern Virginia (us-east4)",
+    "Salt Lake City (us-west3)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Parallelstore"
+   "name": "Parallelstore",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)"
+   ]
   },
   {
-   "name": "Partner Cross-Cloud Interconnect"
+   "name": "Partner Cross-Cloud Interconnect",
+   "regions": [
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)"
+   ]
   },
   {
    "name": "Payment Gateway"
   },
   {
-   "name": "Persistent Disk"
+   "name": "Persistent Disk",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Personalized Service Health"
   },
   {
-   "name": "Private Service Connect"
+   "name": "Private Service Connect",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Procurement DocAI"
   },
   {
-   "name": "Provisioned Throughput"
+   "name": "Provisioned Throughput",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)"
+   ]
   },
   {
-   "name": "Pub/Sub Lite"
+   "name": "Pub/Sub Lite",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "RAG Engine on Agent Platform"
+   "name": "RAG Engine on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)"
+   ]
   },
   {
    "name": "reCAPTCHA Enterprise"
   },
   {
-   "name": "Recommendation AI"
+   "name": "Recommendation AI",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)"
+   ]
   },
   {
-   "name": "Recommender"
+   "name": "Recommender",
+   "regions": [
+    "Los Angeles (us-west2)"
+   ]
   },
   {
    "name": "Resource Manager API"
   },
   {
-   "name": "Secret Manager"
+   "name": "Secret Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Secure Source Manager"
+   "name": "Secure Source Manager",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
-   "name": "Secure Web Proxy"
+   "name": "Secure Web Proxy",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Service Directory"
+   "name": "Service Directory",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Service Extensions"
+   "name": "Service Extensions",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
    "name": "Spectrum Access System"
   },
   {
-   "name": "Speech-to-Text"
+   "name": "Speech-to-Text",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
-   "name": "Storage Transfer Service"
+   "name": "Storage Transfer Service",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Text-to-Speech"
+   "name": "Text-to-Speech",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Traffic Director"
+   "name": "Traffic Director",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "Transcoder API"
+   "name": "Transcoder API",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Montr\u00e9al (northamerica-northeast1)"
+   ]
   },
   {
-   "name": "Unified Maintenance"
+   "name": "Unified Maintenance",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Veo on Agent Platform"
+   "name": "Veo on Agent Platform",
+   "regions": [
+    "Iowa (us-central1)"
+   ]
   },
   {
-   "name": "Vertex AI AutoML Image"
+   "name": "Vertex AI AutoML Image",
+   "regions": [
+    "Iowa (us-central1)"
+   ]
   },
   {
-   "name": "Vertex AI AutoML Tabular"
+   "name": "Vertex AI AutoML Tabular",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "Vertex AI AutoML Text"
@@ -701,31 +2423,107 @@
    "name": "Vertex AI Explainable AI"
   },
   {
-   "name": "Vertex AI Managed Datasets"
+   "name": "Vertex AI Managed Datasets",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
-   "name": "Vertex AI Matching Engine"
+   "name": "Vertex AI Matching Engine",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Oregon (us-west1)"
+   ]
   },
   {
    "name": "Vertex AI Vizier"
   },
   {
-   "name": "Video Intelligence API"
+   "name": "Video Intelligence API",
+   "regions": [
+    "South Carolina (us-east1)",
+    "Oregon (us-west1)"
+   ]
   },
   {
-   "name": "Video Stitcher API"
+   "name": "Video Stitcher API",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Oregon (us-west1)"
+   ]
   },
   {
-   "name": "Virtual Private Cloud (VPC)"
+   "name": "Virtual Private Cloud (VPC)",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Dallas (us-south1)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)",
+    "Mexico (northamerica-south1)"
+   ]
   },
   {
-   "name": "VMWare engine"
+   "name": "VMWare engine",
+   "regions": [
+    "Iowa (us-central1)",
+    "Northern Virginia (us-east4)",
+    "Dallas (us-south1)",
+    "Los Angeles (us-west2)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   },
   {
    "name": "VPC Service Controls"
   },
   {
-   "name": "Web Risk"
+   "name": "Web Risk",
+   "regions": [
+    "Iowa (us-central1)",
+    "South Carolina (us-east1)",
+    "Northern Virginia (us-east4)",
+    "Columbus (us-east5)",
+    "Oregon (us-west1)",
+    "Los Angeles (us-west2)",
+    "Salt Lake City (us-west3)",
+    "Las Vegas (us-west4)",
+    "Montr\u00e9al (northamerica-northeast1)",
+    "Toronto (northamerica-northeast2)"
+   ]
   }
+ ],
+ "regions": [
+  "Iowa (us-central1)",
+  "South Carolina (us-east1)",
+  "Northern Virginia (us-east4)",
+  "Columbus (us-east5)",
+  "Dallas (us-south1)",
+  "Oregon (us-west1)",
+  "Los Angeles (us-west2)",
+  "Salt Lake City (us-west3)",
+  "Las Vegas (us-west4)",
+  "Montr\u00e9al (northamerica-northeast1)",
+  "Toronto (northamerica-northeast2)",
+  "Mexico (northamerica-south1)"
  ]
 }
