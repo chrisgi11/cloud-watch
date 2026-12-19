@@ -61,7 +61,7 @@
     border-left: 4px solid var(--warning);
   }
   .wrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; min-width: 760px; }
+  table { width: 100%; border-collapse: collapse; min-width: 520px; }
   th {
     text-align: left; font-size: 12px; font-weight: 600; color: var(--text-2);
     padding: 6px 10px; border-bottom: 1px solid var(--axis); white-space: nowrap;
@@ -74,6 +74,15 @@
   .svc a:hover { text-decoration: underline; }
   tr.grp td { padding: 30px 10px 8px; font-weight: 700; font-size: 19px; letter-spacing: -0.01em; border-bottom: 2px solid var(--text); }
   tbody tr.grp:first-child td { padding-top: 14px; }
+  .grphead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+  .vendor { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 12px; font-weight: 500; letter-spacing: 0; color: var(--text-2); text-decoration: none; }
+  .vendor:hover .vlabel { text-decoration: underline; }
+  .vitem { display: inline-flex; align-items: center; gap: 4px; }
+  .vitem .dot { width: 12px; height: 12px; font-size: 8px; }
+  .vitem.s-up .dot { background: var(--good); }
+  .vitem.s-warn .dot { background: var(--warning); color: #0b0b0b; }
+  .vitem.s-down .dot { background: var(--critical); }
+  .vitem.s-maintenance .dot, .vitem.s-unknown .dot { background: var(--neutral); }
   .covers { color: var(--text-3); font-size: 12px; }
   .status { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; white-space: nowrap; }
   .dot {
@@ -91,7 +100,9 @@
   .inc.active .t { font-weight: 600; }
   .muted { color: var(--text-3); }
   .strip { display: flex; gap: 2px; align-items: flex-end; height: 18px; }
-  .cell { width: 9px; height: 18px; border-radius: 2px; background: var(--empty); position: relative; }
+  .cell { flex: 1 1 0; min-width: 3px; max-width: 9px; height: 18px; border-radius: 2px; background: var(--empty); position: relative; }
+  td.hist { width: 30%; }
+  .strip, .striplabel { max-width: 262px; }
   .cell.up { background: var(--good); }
   .cell.warn { background: var(--warning); }
   .cell.down { background: var(--critical); }
@@ -144,7 +155,9 @@
     td.checked { white-space: normal; text-align: right; }
     .inc { max-width: none; }
     .strip { height: 20px; }
-    .cell { flex: 1 1 0; width: auto; min-width: 0; height: 20px; }
+    .cell { flex: 1 1 0; width: auto; min-width: 0; max-width: none; height: 20px; }
+    td.hist { width: 100%; }
+    .strip, .striplabel { max-width: none; }
     .striplabel { margin-top: 3px; }
     td.stack > * { width: 100%; }
     .legend { gap: 4px 12px; }
@@ -171,10 +184,8 @@
       <tr>
         <th>Service</th>
         <th>Status</th>
-        <th class="num">User reports (24h)</th>
         <th>Active / latest official incident</th>
         <th>Last 24 checks</th>
-        <th>StatusGator last checked</th>
       </tr>
     </thead>
     <tbody id="rows"></tbody>
@@ -198,6 +209,7 @@
   </div>
 </section>
 <footer id="srcnote">
+  <div id="sgnote"></div>
   Status checks run hourly on weekdays 6 AM–6 PM Central, every 2 hours overnight, and every 4 hours on weekends. Headlines refresh hourly.
 </footer>
 <div id="tip" role="tooltip"></div>
@@ -229,13 +241,31 @@ function ago(iso) {
   return Math.floor(h / 24) + " days ago";
 }
 
-function sgChecked(text) {
+// StatusGator's own check time: shown only when it is old enough to matter.
+function sgDate(text) {
   const m = String(text || "").match(/[A-Z][a-z]+ \d{1,2}, \d{4}(?: at)? \d{1,2}:\d{2} ?[AP]M(?: UTC)?/);
-  if (!m) return "—";
+  if (!m) return null;
   const d = new Date(m[0].replace(" at ", " ").replace(/ ?UTC$/, " UTC"));
-  if (isNaN(d)) return "—";
-  const old = (Date.now() - d) / 3600000 > 12;
-  return `<span class="${old ? "stale" : ""}" title="${esc(text)}">${esc(fmtTime(d.toISOString()))}<br>${esc(ago(d.toISOString()))}</span>`;
+  return isNaN(d) ? null : d;
+}
+function sgStale(text) {
+  const d = sgDate(text);
+  if (!d || (Date.now() - d) / 3600000 <= 12) return "";
+  return `<div class="checked stale">StatusGator data from ${esc(fmtTime(d.toISOString()))}</div>`;
+}
+
+// Each vendor's own public status page, shown on its group's header row.
+const VENDOR_GROUP = { microsoft: "Microsoft 365 and Azure" };
+function vendorLine(vendor, group) {
+  const recs = (vendor || []).filter(v => VENDOR_GROUP[v.vendor] === group);
+  if (!recs.length) return "";
+  const items = recs.map(v => {
+    const s = v.status || "unknown";
+    const tipText = v.fetch_ok === false ? "Could not read the vendor page on the last check"
+      : [v.raw_status, v.title].filter(Boolean).join(" — ");
+    return `<span class="vitem s-${s}" data-tip="${esc(tipText)}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${esc(v.name.replace(/ \(.*\)$/, ""))}</span>`;
+  }).join("");
+  return `<a class="vendor" href="${esc(recs[0].url)}" target="_blank" rel="noopener"><span class="vlabel">Vendor's own status page:</span>${items}</a>`;
 }
 
 function stripFor(id, history) {
@@ -267,17 +297,15 @@ function render(status, history) {
     const s = svc.status || "unknown";
     let grp = "";
     if (svc.group && svc.group !== lastGroup && status.services.some(x => x.group && x.group !== svc.group)) {
-      grp = `<tr class="grp"><td colspan="6">${esc(svc.group)}</td></tr>`;
+      grp = `<tr class="grp"><td colspan="4"><div class="grphead"><span>${esc(svc.group)}</span>${vendorLine(status.vendor, svc.group)}</div></td></tr>`;
     }
     lastGroup = svc.group;
-    const fetchNote = svc.fetch_ok === false ? `<div class="checked stale">Last fetch failed — showing previous data</div>` : "";
+    const fetchNote = svc.fetch_ok === false ? `<div class="checked stale">Last fetch failed — showing previous data</div>` : sgStale(svc.sg_last_checked);
     return grp + `<tr>
       <td class="svc"><a href="${esc(svc.url)}" target="_blank" rel="noopener">${esc(svc.name)}</a><div class="covers">${esc(svc.covers)}</div></td>
       <td data-label="Status"><span class="status s-${s}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${LABEL[s]}</span>${fetchNote}</td>
-      <td class="num" data-label="User reports (24h)">${svc.reports_24h ?? "<span class='muted'>—</span>"}</td>
       <td class="stack" data-label="Active / latest official incident">${incidentCell(svc)}</td>
-      <td class="stack" data-label="Last 24 checks">${stripFor(svc.id, history)}</td>
-      <td class="checked" data-label="StatusGator last checked">${sgChecked(svc.sg_last_checked)}</td>
+      <td class="stack hist" data-label="Last 24 checks">${stripFor(svc.id, history)}</td>
     </tr>`;
   }).join("");
   document.getElementById("rows").innerHTML = rows;
@@ -290,6 +318,10 @@ function render(status, history) {
     const worst = bad.some(x => x.status === "down") ? "down" : "warn";
     sum.innerHTML = `<span class="status s-${worst}"><span class="dot" aria-hidden="true">${ICON[worst]}</span></span>${bad.length} of ${status.services.length} with issues: ${esc(bad.map(x => x.name).join(", "))}`;
   }
+  const sgTimes = status.services.map(x => sgDate(x.sg_last_checked)).filter(Boolean).sort((a, b) => a - b);
+  document.getElementById("sgnote").textContent = sgTimes.length
+    ? `Service status from StatusGator's public pages (their checks ${fmtTime(sgTimes[0].toISOString())} to ${fmtTime(sgTimes[sgTimes.length - 1].toISOString())}). Group headers show each vendor's own public status page.`
+    : "";
   document.getElementById("updated").textContent = `Updated ${new Date(status.generated_at).toLocaleDateString([], { weekday: "short" })} ${fmtTime(status.generated_at)} (${ago(status.generated_at)})`;
 
   const banner = document.getElementById("banner");

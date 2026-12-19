@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Merge one round of fetched StatusGator results into status.json and history.json.
 
-Usage: python3 scripts/update.py results.json
+Usage: python3 scripts/update.py results.json [vendor.json]
+
+vendor.json (optional) is a list of records from vendors' own public status pages
+(see fetch_vendor in fetch_status.py); it is stored in status.json under "vendor" and
+archived in data/vendor/YYYY-MM.csv.
 
 results.json is a JSON object keyed by service id (see services.json). Each value is
 either the record extracted from the service's StatusGator page:
@@ -161,12 +165,65 @@ def log_incidents(now_iso, out):
     INCIDENTS.write_text(json.dumps(log, indent=1) + "\n")
 
 
+VENDOR_DIR = ROOT / "data" / "vendor"
+VENDOR_FIELDS = ["t", "vendor", "id", "status", "raw_status", "title", "fetch_ok"]
+
+
+def vendor_status(raw):
+    s = str(raw or "").strip().lower()
+    if s in ("available", "operational", "healthy", "good"):
+        return "up"
+    if not s:
+        return "unknown"
+    if "maint" in s:
+        return "maintenance"
+    if any(w in s for w in ("outage", "unavailable", "down")):
+        return "down"
+    return "warn"   # degraded, investigating, advisory, restoring, etc.
+
+
+def merge_vendor(path, now, previous):
+    """Normalize the vendors' own status records; on a failed fetch keep the previous one."""
+    if not path:
+        return previous
+    try:
+        recs = json.loads(Path(path).read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return previous
+    prev = {(r["vendor"], r["id"]): r for r in previous or []}
+    now_iso = now.isoformat().replace("+00:00", "Z")
+    out = []
+    for r in recs:
+        if r.get("fetch_ok"):
+            r["status"] = vendor_status(r.get("raw_status"))
+            r["fetched_at"] = now_iso
+        else:
+            old = prev.get((r["vendor"], r["id"]))
+            r = {**old, "fetch_ok": False, "error": r.get("error")} if old else {**r, "status": "unknown", "fetched_at": None}
+        out.append(r)
+    VENDOR_DIR.mkdir(parents=True, exist_ok=True)
+    f = VENDOR_DIR / f"{now:%Y-%m}.csv"
+    new = not f.exists()
+    with f.open("a", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=VENDOR_FIELDS, extrasaction="ignore")
+        if new:
+            w.writeheader()
+        for r in out:
+            w.writerow({"t": now_iso, "vendor": r["vendor"], "id": r["id"],
+                        "status": r["status"] if r.get("fetch_ok") else "unknown",
+                        "raw_status": r.get("raw_status") if r.get("fetch_ok") else "",
+                        "title": (r.get("title") or "") if r.get("fetch_ok") else "",
+                        "fetch_ok": "1" if r.get("fetch_ok") else "0"})
+    return out
+
+
 def main():
-    if len(sys.argv) != 2:
-        sys.exit("usage: update.py results.json")
+    if len(sys.argv) not in (2, 3):
+        sys.exit("usage: update.py results.json [vendor.json]")
     results = json.loads(Path(sys.argv[1]).read_text())
     services = json.loads((ROOT / "services.json").read_text())
-    previous = {s["id"]: s for s in load(ROOT / "status.json", {}).get("services", [])}
+    prev_status = load(ROOT / "status.json", {})
+    previous = {s["id"]: s for s in prev_status.get("services", [])}
     now = datetime.now(timezone.utc).replace(microsecond=0)
     now_iso = now.isoformat().replace("+00:00", "Z")
 
@@ -206,9 +263,10 @@ def main():
             snapshot[sid] = rec["status"]
         out.append(rec)
 
+    vendor = merge_vendor(sys.argv[2] if len(sys.argv) == 3 else None, now, prev_status.get("vendor"))
     (ROOT / "status.json").write_text(json.dumps(
         {"generated_at": now_iso, "source": "StatusGator public service pages",
-         "services": out}, indent=2) + "\n")
+         "services": out, "vendor": vendor or []}, indent=2) + "\n")
 
     history = load(ROOT / "history.json", [])
     cutoff = now - timedelta(days=HISTORY_DAYS)

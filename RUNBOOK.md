@@ -34,3 +34,5 @@ public service pages.
 - Region scope (`scope`), read from incident titles: `ours` = names North America; `elsewhere` = names only other regions; `unspecified` = names no region (treated as possibly ours); blank = no incident title available.
 - `data/incidents.json` — permanent incident log: provider, title, when this dashboard first and last saw it, when it cleared, and StatusGator's start/severity/duration when shown.
 - `index.html` — the dashboard
+- `data/vendor/YYYY-MM.csv` — each vendor's own public status page per run (currently Microsoft: status.cloud.microsoft — one status each for Microsoft 365 business, Azure, Power Platform). Microsoft says its M365 entry is updated only when issues stop tenant admins from reaching Service health. Shown on the group header row; stored in `status.json` under `vendor`.
+- User report counts are still archived in `data/checks/` but are no longer shown on the page.
