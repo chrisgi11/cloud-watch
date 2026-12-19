@@ -23,7 +23,7 @@ HISTORY_DAYS = 7          # history.json: short rolling window that feeds the "L
 ARCHIVE_DIR = ROOT / "data" / "checks"        # permanent record: one CSV per month, one row per service per run
 INCIDENTS = ROOT / "data" / "incidents.json"  # permanent incident log, one entry per incident
 CSV_FIELDS = ["t", "id", "status", "status_text", "reports_24h", "active_incident",
-              "sg_last_checked", "fetch_ok"]
+              "sg_last_checked", "fetch_ok", "scope"]
 VALID = {"up", "warn", "down", "maintenance", "unknown"}
 ALIASES = {
     "operational": "up", "ok": "up", "good": "up",
@@ -62,10 +62,38 @@ def load(path, default):
         return default
 
 
+# Region scope, read from incident titles. "ours" = North America.
+OURS_RE = re.compile(r"\b(north america|americas|united states|u\.s\.|usa|us-(east|west)|canada|nam)\b", re.I)
+ELSEWHERE_RE = re.compile(r"\b(europe|european|emea|uk|united kingdom|germany|france|asia|apac|asia[- ]pacific|"
+                          r"japan|india|australia|china|korea|singapore|latin america|south america|brazil|"
+                          r"middle east|africa|eu-|ap-|sa-|me-|af-)", re.I)
+
+
+def scope_of(title):
+    """'ours' if the title names North America, 'elsewhere' if it names only other regions,
+    'unspecified' if it names no region (treated as possibly ours), None if there is no title."""
+    if not title:
+        return None
+    if OURS_RE.search(title) or re.search(r"\bUS\b", title):
+        return "ours"
+    if ELSEWHERE_RE.search(title):
+        return "elsewhere"
+    return "unspecified"
+
+
 def archive_checks(now, out):
     """Append this run to data/checks/YYYY-MM.csv. Nothing in the archive is ever deleted."""
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
     path = ARCHIVE_DIR / f"{now:%Y-%m}.csv"
+    if path.exists():
+        with path.open(newline="") as f:
+            rows = list(csv.DictReader(f))
+            old_fields = rows and list(rows[0].keys())
+        if old_fields and old_fields != CSV_FIELDS:   # a column was added: rewrite with the new header
+            with path.open("w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=CSV_FIELDS, restval="", extrasaction="ignore")
+                w.writeheader()
+                w.writerows(rows)
     new = not path.exists()
     with path.open("a", newline="") as f:
         w = csv.DictWriter(f, fieldnames=CSV_FIELDS)
@@ -81,6 +109,7 @@ def archive_checks(now, out):
                 "active_incident": (rec.get("active_incident") or "") if rec["fetch_ok"] else "",
                 "sg_last_checked": (rec.get("sg_last_checked") or "") if rec["fetch_ok"] else "",
                 "fetch_ok": "1" if rec["fetch_ok"] else "0",
+                "scope": (rec.get("scope") or "") if rec["fetch_ok"] else "",
             })
 
 
@@ -102,7 +131,8 @@ def log_incidents(now_iso, out):
             if inc:
                 inc["last_seen"] = now_iso
             else:
-                inc = {"id": sid, "title": title, "first_seen": now_iso, "last_seen": now_iso,
+                inc = {"id": sid, "title": title, "scope": scope_of(title),
+                       "first_seen": now_iso, "last_seen": now_iso,
                        "cleared_seen": None, "active": True,
                        "start": None, "severity": None, "duration": None}
                 log.append(inc)
@@ -117,7 +147,8 @@ def log_incidents(now_iso, out):
                     if li.get(k):
                         match[k] = li[k]
             else:
-                log.append({"id": sid, "title": li["title"], "first_seen": now_iso,
+                log.append({"id": sid, "title": li["title"], "scope": scope_of(li["title"]),
+                            "first_seen": now_iso,
                             "last_seen": now_iso, "cleared_seen": None, "active": False,
                             "start": li.get("start"), "severity": li.get("severity"),
                             "duration": li.get("duration")})
@@ -171,6 +202,7 @@ def main():
                    "active_incident": r.get("active_incident") or None,
                    "latest_incident": li,
                    "fetched_at": now_iso, "fetch_ok": True, "fetch_error": None}
+            rec["scope"] = scope_of(rec["active_incident"])
             snapshot[sid] = rec["status"]
         out.append(rec)
 

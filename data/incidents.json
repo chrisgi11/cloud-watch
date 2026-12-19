@@ -8,7 +8,8 @@
   "active": false,
   "start": "Dec 17, 2026 9:46 PM",
   "severity": "Warn",
-  "duration": "1h 19m"
+  "duration": "1h 19m",
+  "scope": "unspecified"
  },
  {
   "id": "m365-suite",
@@ -19,7 +20,8 @@
   "active": true,
   "start": "Dec 17, 2026 8:20 AM",
   "severity": "Warn",
-  "duration": "3h 57m"
+  "duration": "3h 57m",
+  "scope": "elsewhere"
  },
  {
   "id": "entra",
@@ -30,7 +32,8 @@
   "active": false,
   "start": "Oct 29, 2025 5:23 PM",
   "severity": "Warn",
-  "duration": "8h 45m"
+  "duration": "8h 45m",
+  "scope": "unspecified"
  },
  {
   "id": "power-platform",
@@ -41,6 +44,7 @@
   "active": false,
   "start": "Sep 29, 2026 8:33 PM",
   "severity": "Unconfirmed",
-  "duration": "43m"
+  "duration": "43m",
+  "scope": "unspecified"
  }
 ]

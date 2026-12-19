@@ -30,6 +30,7 @@ public service pages.
 - `scripts/update.py` — merges one round of results; keeps 7 days in history.json and appends to the permanent archive in data/
 - `status.json` — latest snapshot (written by update.py)
 - `history.json` — one entry per run, 7-day rolling window (feeds the "Last 24 checks" strip)
-- `data/checks/YYYY-MM.csv` — permanent archive: one row per service per run (status, status text, user reports, active incident, StatusGator check time, whether the fetch worked). Never pruned.
+- `data/checks/YYYY-MM.csv` — permanent archive: one row per service per run (status, status text, user reports, active incident, StatusGator check time, whether the fetch worked, and region scope). Never pruned.
+- Region scope (`scope`), read from incident titles: `ours` = names North America; `elsewhere` = names only other regions; `unspecified` = names no region (treated as possibly ours); blank = no incident title available.
 - `data/incidents.json` — permanent incident log: provider, title, when this dashboard first and last saw it, when it cleared, and StatusGator's start/severity/duration when shown.
 - `index.html` — the dashboard
