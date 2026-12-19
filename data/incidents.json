@@ -1,0 +1,46 @@
+[
+ {
+  "id": "teams",
+  "title": "Skype for Business users may not be able to instant message Microsoft Teams users",
+  "first_seen": "2026-12-19T17:53:29Z",
+  "last_seen": "2026-12-19T17:53:29Z",
+  "cleared_seen": null,
+  "active": false,
+  "start": "Dec 17, 2026 9:46 PM",
+  "severity": "Warn",
+  "duration": "1h 19m"
+ },
+ {
+  "id": "m365-suite",
+  "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
+  "first_seen": "2026-12-19T17:53:29Z",
+  "last_seen": "2026-12-19T17:53:29Z",
+  "cleared_seen": null,
+  "active": true,
+  "start": "Dec 17, 2026 8:20 AM",
+  "severity": "Warn",
+  "duration": "3h 57m"
+ },
+ {
+  "id": "entra",
+  "title": "Users may be unable to access the Microsoft 365 admin center and see delays when accessing other Microsoft 365 services",
+  "first_seen": "2026-12-19T17:53:29Z",
+  "last_seen": "2026-12-19T17:53:29Z",
+  "cleared_seen": null,
+  "active": false,
+  "start": "Oct 29, 2025 5:23 PM",
+  "severity": "Warn",
+  "duration": "8h 45m"
+ },
+ {
+  "id": "power-platform",
+  "title": "App and Power Automate not loading or connecting",
+  "first_seen": "2026-12-19T17:53:29Z",
+  "last_seen": "2026-12-19T17:53:29Z",
+  "cleared_seen": null,
+  "active": false,
+  "start": "Sep 29, 2026 8:33 PM",
+  "severity": "Unconfirmed",
+  "duration": "43m"
+ }
+]
