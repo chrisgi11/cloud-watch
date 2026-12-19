@@ -214,7 +214,7 @@
 </header>
 <div id="banner" class="banner" hidden></div>
 <section id="uptime" class="uptime" hidden aria-labelledby="uph">
-  <h2 id="uph">Core services uptime</h2>
+  <h2 id="uph">M365 Core Services</h2>
   <div class="tiles" id="tiles"></div>
   <div class="upnote" id="upnote"></div>
 </section>
@@ -412,7 +412,7 @@ function donut(c) {
   }
   return `<div class="donut" role="img" aria-label="Up ${pct(c.up)}, Warn ${pct(c.warn)}, Down ${pct(c.down)}">
     <svg viewBox="0 0 100 100"><circle class="track" r="${R}" cx="50" cy="50"></circle>${arcs}</svg>
-    <div class="ctr"><div><b>${pct(c.up)}</b><small>uptime</small></div></div></div>`;
+    <div class="ctr"><b>${pct(c.up)}</b></div></div>`;
 }
 const WIN_LABEL = { "24h": "Past 24 hours", "7d": "Past 7 days", "30d": "Past 30 days" };
 function renderUptime(u, status) {
