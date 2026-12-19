@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-19T10:19:20Z",
+  "fetched_at": "2026-12-19T11:19:20Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+      "source": "CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbHluajV5dEpROEZBRWozd1Q0YVB0UDZ6REIyMENMRmpqZkhCSUdCMWdRRGM0WV9aQkFfWVVGZUxZa1N6VUZIdGZTQUxiTERVTlBOQUd2V3ZGVmw5aVVtc2w3NW13c3o4c1RsOWtwZGZabVJMLWdZ0gF8QVVfeXFMTW1LZmtrYXJUQmtfMWNxc2tYLWhtVkhBQ2M5Ni11ZXN6TWxnWDU2RWNOT19INEhCTDBfYVFscy04aklrQnVJNXl3ZkRTWUxzcnZGQVNOdmR1LTJ4M3hJZ3dld0tXMVZMQ3Q0cnNNcWloQlhCMmFiWUh3RXBWSQ?oc=5",
+      "published": "2026-12-19T10:16:20Z"
+    },
     {
       "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
       "source": "GBHackers News",
@@ -22,22 +28,10 @@
       "published": "2026-12-19T03:41:00Z"
     },
     {
-      "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-      "source": "CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbHluajV5dEpROEZBRWozd1Q0YVB0UDZ6REIyMENMRmpqZkhCSUdCMWdRRGM0WV9aQkFfWVVGZUxZa1N6VUZIdGZTQUxiTERVTlBOQUd2V3ZGVmw5aVVtc2w3NW13c3o4c1RsOWtwZGZabVJMLWdZ0gF8QVVfeXFMTW1LZmtrYXJUQmtfMWNxc2tYLWhtVkhBQ2M5Ni11ZXN6TWxnWDU2RWNOT19INEhCTDBfYVFscy04aklrQnVJNXl3ZkRTWUxzcnZGQVNOdmR1LTJ4M3hJZ3dld0tXMVZMQ3Q0cnNNcWloQlhCMmFiWUh3RXBWSQ?oc=5",
-      "published": "2026-12-19T03:02:21Z"
-    },
-    {
       "title": "Microsoft identifies internal security scan as cause of Azure outage",
       "source": "SC Media",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
       "published": "2026-12-19T01:56:24Z"
-    },
-    {
-      "title": "Microsoft explains what caused weekend Azure outage",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
-      "published": "2026-12-18T20:30:54Z"
     },
     {
       "title": "LyondellBasell fire clouds PE, PP price outlook",
@@ -92,10 +86,16 @@
       "source": "Dataconomy",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjZvc0ZucFRPVTViN19rZ3l5a05xaFlzdURGLUsyekJpTjdSRXd1VVA0WTVIYmt6SEhMREFlbnlhWXdMRWVIdjltRzg2SUFITllLMXJ1c3k2NkhzT0hYRzV0RTRzZ0tXZ0xtMnZBaHRSN291cGNtOXRjeFk5WFJPMjJLY09aWXJCV2JSLU1CMXFMajRWQ1o1RzVB?oc=5",
       "published": "2026-12-18T15:47:53Z"
+    },
+    {
+      "title": "Microsoft Backs Voluntary AI Safeguards as Azure Outage Traced to Routine Security Scan",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVXMwbmk0WlV1X3R5ek5TWXJSaHRtN2VpZHQ1bmtxa01fOERwREltc1lxSk1oX25KWDBvUjloQi1sWmNic3U3SjFlYXRUUXhDY3BEZFpNT3hZYlVJMGRnVHVoUmhqMUx3cXR2QmRyTUxvWU4tSHhRcXNoQmZwNzVnMmNTTThPb21sQ0RnTDBTa0RwT3VkQmlURWFmWnlsaGhoenoyUW1DN29vTHhja20tS2d4QzNmMEIxbjNwNm5MR054RmQwbDJyT3BjZEZLcDlqaUJtemZzLVhxb1ZEVGVseEt2d203VjE0NG16Sl92V3Y?oc=5",
+      "published": "2026-12-18T15:03:23Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T10:19:20Z",
+    "fetched_at": "2026-12-19T11:19:20Z",
     "items": [],
     "debug": {
       "bytes": 498,
