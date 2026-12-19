@@ -441,10 +441,11 @@ function renderUptime(u, status) {
       ${w.full ? "" : `<div class="cov">Based on data since ${esc(since)}</div>`}
     </div>`;
   }).join("");
-  const coreNames = (u.core_ids || []).map(id => names[id] || id);
+  const SHORT = { teams: "Teams", entra: "Entra" };
+  const coreNames = (u.core_ids || []).map(id => SHORT[id] || names[id] || id);
   const core = coreNames.length > 1 ? coreNames.slice(0, -1).join(", ") + ", and " + coreNames[coreNames.length - 1] : coreNames.join("");
   document.getElementById("upnote").textContent =
-    `Combined percentage of time ${core} was up. Warn and Down statuses count against uptime. Source: StatusGator.`;
+    `Average percentage of time ${core} were up. Warn and Down statuses count against uptime. Source: StatusGator.`;
   box.hidden = false;
 }
 
