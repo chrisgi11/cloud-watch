@@ -66,12 +66,20 @@
   .tile { padding: 10px 12px; border-radius: 8px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring); }
   .tile .lbl { font-size: 12px; font-weight: 600; color: var(--text-2); }
   .tile .big { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1.15; margin: 2px 0 8px; }
-  .split { display: flex; gap: 2px; height: 10px; }
-  .split span { border-radius: 4px; min-width: 4px; position: relative; }
-  .split span::after { content: ""; position: absolute; inset: -6px 0; }
-  .split .up { background: var(--good); }
-  .split .warn { background: var(--warning); }
-  .split .down { background: var(--critical); }
+  .donut { position: relative; width: 112px; height: 112px; margin: 8px auto 6px; }
+  .donut svg { width: 100%; height: 100%; transform: rotate(-90deg); display: block; }
+  .donut circle { fill: none; stroke-width: 12; }
+  .donut .track { stroke: var(--empty); }
+  .donut .seg { cursor: default; }
+  .donut .seg.up { stroke: var(--good); }
+  .donut .seg.warn { stroke: var(--warning); }
+  .donut .seg.down { stroke: var(--critical); }
+  .donut .hit { stroke: transparent; stroke-width: 24; }
+  .donut .ctr { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; pointer-events: none; }
+  .donut .ctr b { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1; }
+  .donut .ctr small { display: block; font-size: 11px; color: var(--text-3); margin-top: 3px; font-weight: 500; }
+  .tile .parts { justify-content: center; }
+  .tile .cov { text-align: center; }
   .tile .parts { display: flex; flex-wrap: wrap; gap: 2px 10px; margin-top: 6px; font-size: 12px; color: var(--text-2); font-variant-numeric: tabular-nums; }
   .tile .parts i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
   .tile .cov { font-size: 11px; color: var(--text-3); margin-top: 4px; }
@@ -153,6 +161,9 @@
     .tiles { gap: 6px; }
     .tile { padding: 8px; }
     .tile .big { font-size: 22px; }
+    .donut { width: 84px; height: 84px; }
+    .donut .ctr b { font-size: 16px; }
+    .donut .ctr small { font-size: 10px; }
     .tile .parts { flex-direction: column; }
     h1, .news h2#newsh { font-size: 19px; }
     header { gap: 4px 12px; grid-template-columns: 1fr; }
@@ -384,6 +395,25 @@ function pct(v) {
   const r = Math.round(v * 10) / 10;
   return (r >= 100 ? 99.9 : r <= 0 ? 0.1 : r).toFixed(1) + "%";
 }
+// Donut ring: one arc per status, in Up / Warn / Down order, starting at 12 o'clock,
+// with a 2-unit gap between arcs so the segments read as separate.
+function donut(c) {
+  const R = 44, C = 2 * Math.PI * R, GAP = 2;
+  const parts = [["up", "Up"], ["warn", "Warn"], ["down", "Down"]].filter(([k]) => c[k] > 0);
+  const gap = parts.length > 1 ? GAP : 0;
+  let off = 0, arcs = "";
+  for (const [k, label] of parts) {
+    const len = Math.max(C * c[k] / 100 - gap, 1.5);
+    const dash = `${len} ${C - len}`;
+    const tip = `${label} ${pct(c[k])}`;
+    arcs += `<circle class="seg ${k}" r="${R}" cx="50" cy="50" stroke-dasharray="${dash}" stroke-dashoffset="${-off}"></circle>`
+          + `<circle class="hit" r="${R}" cx="50" cy="50" stroke-dasharray="${dash}" stroke-dashoffset="${-off}" data-tip="${tip}"></circle>`;
+    off += C * c[k] / 100;
+  }
+  return `<div class="donut" role="img" aria-label="Up ${pct(c.up)}, Warn ${pct(c.warn)}, Down ${pct(c.down)}">
+    <svg viewBox="0 0 100 100"><circle class="track" r="${R}" cx="50" cy="50"></circle>${arcs}</svg>
+    <div class="ctr"><div><b>${pct(c.up)}</b><small>uptime</small></div></div></div>`;
+}
 const WIN_LABEL = { "24h": "Past 24 hours", "7d": "Past 7 days", "30d": "Past 30 days" };
 function renderUptime(u, status) {
   const box = document.getElementById("uptime");
@@ -392,20 +422,17 @@ function renderUptime(u, status) {
   const since = new Date(u.data_since).toLocaleDateString([], { month: "short", day: "numeric" });
   document.getElementById("tiles").innerHTML = Object.entries(u.windows).map(([k, w]) => {
     const c = w.core;
-    if (!c) return `<div class="tile"><div class="lbl">${WIN_LABEL[k] || k}</div><div class="big muted">—</div></div>`;
+    if (!c) return `<div class="tile"><div class="lbl">${WIN_LABEL[k] || k}</div><div class="big muted" style="text-align:center">—</div></div>`;
     const per = (u.core_ids || []).map(id => {
       const x = w.services && w.services[id];
       return `${names[id] || id}: ${x ? pct(x.up) : "no data"}`;
     }).join("\n");
-    const seg = (key, label) => c[key] > 0
-      ? `<span class="${key}" style="flex:${c[key]} 1 0" data-tip="${label} ${pct(c[key])}"></span>` : "";
     const parts = [["up", "Up", "var(--good)"], ["warn", "Warn", "var(--warning)"], ["down", "Down", "var(--critical)"]]
       .filter(([key]) => key === "up" || c[key] > 0)
       .map(([key, label, col]) => `<span><i style="background:${col}"></i>${label} ${pct(c[key])}</span>`).join("");
     return `<div class="tile" data-tip="${esc(per)}">
       <div class="lbl">${WIN_LABEL[k] || k}</div>
-      <div class="big">${pct(c.up)}</div>
-      <div class="split" role="img" aria-label="Up ${pct(c.up)}, Warn ${pct(c.warn)}, Down ${pct(c.down)}">${seg("up", "Up")}${seg("warn", "Warn")}${seg("down", "Down")}</div>
+      ${donut(c)}
       <div class="parts">${parts}</div>
       ${w.full ? "" : `<div class="cov">Based on data since ${esc(since)}</div>`}
     </div>`;
