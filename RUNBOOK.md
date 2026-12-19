@@ -19,7 +19,7 @@ public service pages.
    returned for that service. If a fetch failed or returned no usable JSON, use
    `{"error": "<short reason>"}` for that id — never invent values.
 3. Run `python3 scripts/update.py /tmp/results.json` from the repo root.
-4. Commit only `status.json` and `history.json` with message
+4. Commit `status.json`, `history.json` and `data/` with message
    `status: <UTC timestamp>` and push to `main`.
 5. If 3 or more services failed to fetch, still commit (the page shows the failure),
    and report the failures in the run's final message.
@@ -27,7 +27,9 @@ public service pages.
 ## Files
 
 - `services.json` — watched services (id, display name, StatusGator slug, what it covers)
-- `scripts/update.py` — merges one round of results; keeps 7 days of history
+- `scripts/update.py` — merges one round of results; keeps 7 days in history.json and appends to the permanent archive in data/
 - `status.json` — latest snapshot (written by update.py)
-- `history.json` — one entry per run, 7-day rolling window
+- `history.json` — one entry per run, 7-day rolling window (feeds the "Last 24 checks" strip)
+- `data/checks/YYYY-MM.csv` — permanent archive: one row per service per run (status, status text, user reports, active incident, StatusGator check time, whether the fetch worked). Never pruned.
+- `data/incidents.json` — permanent incident log: provider, title, when this dashboard first and last saw it, when it cleared, and StatusGator's start/severity/duration when shown.
 - `index.html` — the dashboard

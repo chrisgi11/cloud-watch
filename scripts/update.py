@@ -11,6 +11,7 @@ either the record extracted from the service's StatusGator page:
    "latest_incident": {"title","start","severity","duration"}|null}
 or {"error": "why the fetch failed"}.
 """
+import csv
 import json
 import re
 import sys
@@ -18,7 +19,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HISTORY_DAYS = 7
+HISTORY_DAYS = 7          # history.json: short rolling window that feeds the "Last 24 checks" strip
+ARCHIVE_DIR = ROOT / "data" / "checks"        # permanent record: one CSV per month, one row per service per run
+INCIDENTS = ROOT / "data" / "incidents.json"  # permanent incident log, one entry per incident
+CSV_FIELDS = ["t", "id", "status", "status_text", "reports_24h", "active_incident",
+              "sg_last_checked", "fetch_ok"]
 VALID = {"up", "warn", "down", "maintenance", "unknown"}
 ALIASES = {
     "operational": "up", "ok": "up", "good": "up",
@@ -55,6 +60,74 @@ def load(path, default):
         return json.loads(path.read_text())
     except (FileNotFoundError, json.JSONDecodeError):
         return default
+
+
+def archive_checks(now, out):
+    """Append this run to data/checks/YYYY-MM.csv. Nothing in the archive is ever deleted."""
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    path = ARCHIVE_DIR / f"{now:%Y-%m}.csv"
+    new = not path.exists()
+    with path.open("a", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CSV_FIELDS)
+        if new:
+            w.writeheader()
+        t = now.isoformat().replace("+00:00", "Z")
+        for rec in out:
+            w.writerow({
+                "t": t, "id": rec["id"],
+                "status": rec["status"] if rec["fetch_ok"] else "unknown",
+                "status_text": rec.get("status_text") if rec["fetch_ok"] else "",
+                "reports_24h": "" if rec.get("reports_24h") is None or not rec["fetch_ok"] else rec["reports_24h"],
+                "active_incident": (rec.get("active_incident") or "") if rec["fetch_ok"] else "",
+                "sg_last_checked": (rec.get("sg_last_checked") or "") if rec["fetch_ok"] else "",
+                "fetch_ok": "1" if rec["fetch_ok"] else "0",
+            })
+
+
+def log_incidents(now_iso, out):
+    """Keep one entry per incident in data/incidents.json: when this dashboard first and
+    last saw it, and when it stopped being shown as active."""
+    log = load(INCIDENTS, [])
+    open_by_key = {(i["id"], i["title"]): i for i in log if i.get("active")}
+    seen_active = set()
+    for rec in out:
+        if not rec["fetch_ok"]:
+            continue
+        sid = rec["id"]
+        title = rec.get("active_incident")
+        if title:
+            key = (sid, title)
+            seen_active.add(key)
+            inc = open_by_key.get(key)
+            if inc:
+                inc["last_seen"] = now_iso
+            else:
+                inc = {"id": sid, "title": title, "first_seen": now_iso, "last_seen": now_iso,
+                       "cleared_seen": None, "active": True,
+                       "start": None, "severity": None, "duration": None}
+                log.append(inc)
+                open_by_key[key] = inc
+        li = rec.get("latest_incident")
+        if li and li.get("title"):
+            match = next((i for i in reversed(log)
+                          if i["id"] == sid and i["title"] == li["title"]
+                          and (i.get("start") in (None, li.get("start")))), None)
+            if match:
+                for k in ("start", "severity", "duration"):
+                    if li.get(k):
+                        match[k] = li[k]
+            else:
+                log.append({"id": sid, "title": li["title"], "first_seen": now_iso,
+                            "last_seen": now_iso, "cleared_seen": None, "active": False,
+                            "start": li.get("start"), "severity": li.get("severity"),
+                            "duration": li.get("duration")})
+    fetched = {r["id"] for r in out if r["fetch_ok"]}
+    for key, inc in open_by_key.items():
+        if key not in seen_active and key[0] in fetched:
+            inc["active"] = False
+            inc["cleared_seen"] = now_iso
+    INCIDENTS.parent.mkdir(parents=True, exist_ok=True)
+    INCIDENTS.write_text(json.dumps(log, indent=1) + "\n")
 
 
 def main():
@@ -111,6 +184,9 @@ def main():
                if datetime.fromisoformat(h["t"].replace("Z", "+00:00")) >= cutoff]
     history.append({"t": now_iso, "s": snapshot})
     (ROOT / "history.json").write_text(json.dumps(history, separators=(",", ":")) + "\n")
+
+    archive_checks(now, out)
+    log_incidents(now_iso, out)
 
     for rec in out:
         flag = "" if rec["fetch_ok"] else "  (FETCH FAILED: %s)" % rec["fetch_error"]
