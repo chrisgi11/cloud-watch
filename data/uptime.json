@@ -1,0 +1,180 @@
+{
+ "generated_at": "2026-12-19T19:04:55Z",
+ "data_since": "2026-12-12T17:58:47Z",
+ "core_ids": [
+  "exchange",
+  "teams",
+  "entra",
+  "azure"
+ ],
+ "windows": {
+  "24h": {
+   "days": 1,
+   "full": true,
+   "core": {
+    "up": 100.0,
+    "warn": 0.0,
+    "down": 0.0
+   },
+   "services": {
+    "exchange": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "teams": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "entra": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "azure": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "m365-suite": {
+     "up": 0.0,
+     "warn": 100.0,
+     "down": 0.0
+    },
+    "m365-apps": {
+     "up": 0.0,
+     "warn": 100.0,
+     "down": 0.0
+    },
+    "power-platform": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "aws": {
+     "up": 0.0,
+     "warn": 100.0,
+     "down": 0.0
+    },
+    "gcp": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    }
+   }
+  },
+  "7d": {
+   "days": 7,
+   "full": true,
+   "core": {
+    "up": 92.16,
+    "warn": 7.84,
+    "down": 0.0
+   },
+   "services": {
+    "exchange": {
+     "up": 92.26,
+     "warn": 7.74,
+     "down": 0.0
+    },
+    "teams": {
+     "up": 84.72,
+     "warn": 15.28,
+     "down": 0.0
+    },
+    "entra": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "azure": {
+     "up": 91.67,
+     "warn": 8.33,
+     "down": 0.0
+    },
+    "m365-suite": {
+     "up": 24.53,
+     "warn": 75.47,
+     "down": 0.0
+    },
+    "m365-apps": {
+     "up": 24.53,
+     "warn": 75.47,
+     "down": 0.0
+    },
+    "power-platform": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "aws": {
+     "up": 0.0,
+     "warn": 100.0,
+     "down": 0.0
+    },
+    "gcp": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    }
+   }
+  },
+  "30d": {
+   "days": 30,
+   "full": false,
+   "core": {
+    "up": 92.05,
+    "warn": 7.95,
+    "down": 0.0
+   },
+   "services": {
+    "exchange": {
+     "up": 92.31,
+     "warn": 7.69,
+     "down": 0.0
+    },
+    "teams": {
+     "up": 84.17,
+     "warn": 15.83,
+     "down": 0.0
+    },
+    "entra": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "azure": {
+     "up": 91.72,
+     "warn": 8.28,
+     "down": 0.0
+    },
+    "m365-suite": {
+     "up": 25.03,
+     "warn": 74.97,
+     "down": 0.0
+    },
+    "m365-apps": {
+     "up": 24.84,
+     "warn": 75.16,
+     "down": 0.0
+    },
+    "power-platform": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    },
+    "aws": {
+     "up": 0.0,
+     "warn": 100.0,
+     "down": 0.0
+    },
+    "gcp": {
+     "up": 100.0,
+     "warn": 0.0,
+     "down": 0.0
+    }
+   }
+  }
+ }
+}
