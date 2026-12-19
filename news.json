@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T11:19:20Z",
+  "fetched_at": "2026-12-19T12:19:38Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -32,6 +32,12 @@
       "source": "SC Media",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
       "published": "2026-12-19T01:56:24Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdE5FMzJVcWhiUjhHcjd6eWVfWHJDNjNaUXRfMEtPN1FuN0lDYjlsQVlPTDhjRk51d3QyMkIwTXVMbGdTV3N2UHBGVi14MGFELWhSR1dRNnhvWHZoM0xCcTI0d1dsb3YtRm9qakcxVmN3MVk?oc=5",
+      "published": "2026-12-19T00:19:39Z"
     },
     {
       "title": "LyondellBasell fire clouds PE, PP price outlook",
@@ -70,12 +76,6 @@
       "published": "2026-12-18T16:34:24Z"
     },
     {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11RFVRV2xyT0dkY2VOdWE0RXFFQXNoaUpoWkJEbG1SdmV6bHpTY2FvNjNva1J3cUxKN193UUQ2c0d4SHpPb1V1LWtqWDZ0eXA2QkhweFFkd18zdTZ3T0QtN2pHSlM5WUEwNTNCUTRYajdEUQ?oc=5",
-      "published": "2026-12-18T16:17:27Z"
-    },
-    {
       "title": "Global Microsoft 365 Outage Paralyzes Governments, Airlines, and Workplaces Worldwide",
       "source": "Sydney Times",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFFkcXB4UXdRN29ZdGRadjczVjM2b2hqVVB5LVYtc2pYRTRfUjZqUjlqQmhMd3JsZ05uZHNiMVkxaGFJMk9ldmJLRVZLZEh4cjVvdUZ2blRGRjgtc0pPUTFram1UdVNCNGdiTHpjT2h2V19KVDZxeGVxQ0Z3a2M3ejVTTlZNakRHcmZYT2wweVJzUk15eFlhQWFLNk9QeC1Bbmp6eFJiT3Q0aFRIVnFpOTkySlpHb09Bckt1eU1tbmg0eE1iYnhJam4yOA?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T11:19:20Z",
+    "fetched_at": "2026-12-19T12:19:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
