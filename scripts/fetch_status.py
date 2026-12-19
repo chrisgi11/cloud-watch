@@ -205,7 +205,7 @@ def fetch_google():
             if i.get("end"):
                 continue
             locs = [l.get("id", "") for l in (i.get("currently_affected_locations") or [])]
-            item = {"desc": i.get("external_desc"), "impact": i.get("status_impact"), "locs": locs}
+            item = {"desc": i.get("external_desc"), "impact": i.get("status_impact"), "locs": locs, "raw": i}
             (ours if not locs or any(NA_REGION.match(l) for l in locs) else elsewhere).append(item)
         worst = "No issues in North America"
         if any(x["impact"] == "SERVICE_OUTAGE" for x in ours):
@@ -218,9 +218,40 @@ def fetch_google():
                     "title": "; ".join(x["desc"] or "" for x in ours) or None,
                     "elsewhere_detail": "; ".join(f"{x['desc']} ({', '.join(x['locs'])})" for x in elsewhere) or None,
                     "ours": len(ours), "elsewhere": len(elsewhere), "fetch_ok": True})
+        try:
+            rec.update(google_detail([x["raw"] for x in ours]))
+        except Exception as e:
+            print("Google product list failed:", f"{type(e).__name__}: {e}"[:150])
     except Exception as e:
         rec.update({"fetch_ok": False, "error": f"{type(e).__name__}: {e}"[:150]})
     return [rec]
+
+GCP_LEVEL = {"SERVICE_OUTAGE": ("down", "Outage"), "SERVICE_DISRUPTION": ("warn", "Disruption"),
+             "SERVICE_INFORMATION": ("info", "Information notice")}
+
+def google_detail(open_na):
+    """Google Cloud product list (status.cloud.google.com/products.json, no per-Region data) and one line per
+    product named in an open incident that affects North America (or no stated location)."""
+    prods = json.loads(get("https://status.cloud.google.com/products.json").decode("utf-8"))["products"]
+    title = {p["id"]: (p.get("current_title") or p["title"]).strip() for p in prods}
+    issues = {}
+    rank = {"down": 3, "warn": 2, "info": 1}
+    for inc in open_na:
+        st, lvl_text = GCP_LEVEL.get(inc.get("status_impact"), ("warn", inc.get("status_impact") or "Issue"))
+        locs = [l.get("title") or l.get("id") for l in (inc.get("currently_affected_locations") or [])
+                if NA_REGION.match(l.get("id", ""))] or ["Location not stated"]
+        upd = inc.get("most_recent_update") or {}
+        for p in inc.get("affected_products") or []:
+            name = title.get(p.get("id")) or (p.get("title") or "").strip()
+            item = {"service": name, "region": ", ".join(locs), "status": st, "level_text": lvl_text,
+                    "event": inc.get("external_desc"), "since": inc.get("begin"), "updated": upd.get("when") or inc.get("modified"),
+                    "message": re.sub(r"\s+", " ", re.sub(r"[#*_>`]", "", upd.get("text") or ""))[:500] or None}
+            if name not in issues or rank[issues[name]["status"]] < rank[st]:
+                issues[name] = item
+    names = sorted(set(title.values()), key=str.lower)
+    json.dump({"generated_at": datetime.now(ZoneInfo("UTC")).isoformat(timespec="seconds").replace("+00:00", "Z"),
+               "services": [{"name": n} for n in names]}, open("data/gcp-services.json", "w"), indent=1)
+    return {"issues": sorted(issues.values(), key=lambda x: (-rank[x["status"]], x["service"])), "service_count": len(names)}
 
 def fetch_vendor(aws_ev=None, aws_det=None):
     return fetch_microsoft() + fetch_aws(aws_ev, aws_det) + fetch_google()
