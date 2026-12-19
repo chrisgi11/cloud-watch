@@ -234,7 +234,7 @@
   <div class="upnote" id="upnote"></div>
 </section>
 <div class="wrap">
-  <table aria-describedby="srcnote">
+  <table>
     <thead>
       <tr>
         <th>Service</th>
@@ -263,10 +263,6 @@
     <ul id="alertslist"></ul>
   </div>
 </section>
-<footer id="srcnote">
-  <div id="sgnote"></div>
-  Status checks run hourly on weekdays 6 AM–6 PM Central, every 2 hours overnight, and every 4 hours on weekends. Headlines refresh hourly.
-</footer>
 <div id="tip" role="tooltip"></div>
 
 <script>
@@ -417,10 +413,6 @@ function render(status, history, awsCatalog) {
     if (otherBad.length) html += `<span class="sumother">${otherBad.length} other${otherBad.length > 1 ? "s" : ""} with issues: ${esc(otherBad.map(x => x.name).join(", "))}</span>`;
   }
   sum.innerHTML = html;
-  const sgTimes = status.services.filter(x => /statusgator\.com/.test(x.url || "")).map(x => sgDate(x.sg_last_checked)).filter(Boolean).sort((a, b) => a - b);
-  document.getElementById("sgnote").textContent = sgTimes.length
-    ? `Service status from StatusGator's public pages (their checks ${fmtTime(sgTimes[0].toISOString())} to ${fmtTime(sgTimes[sgTimes.length - 1].toISOString())}), except Amazon Web Services, which comes from AWS's own Health Dashboard for North American Regions. Group headers show each vendor's status.`
-    : "";
   document.getElementById("updated").textContent = `Updated ${new Date(status.generated_at).toLocaleDateString([], { weekday: "short" })} ${fmtTime(status.generated_at)} (${ago(status.generated_at)})`;
 
   const banner = document.getElementById("banner");
