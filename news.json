@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T02:19:26Z",
+  "fetched_at": "2026-12-19T03:19:18Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -88,14 +88,14 @@
       "published": "2026-12-18T10:28:47Z"
     },
     {
-      "title": "IndiGo Cancels 269 Flights After Microsoft Azure Outage Disrupts Airline Systems",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVNPYUZvbEdoMkxaaU9rSGtPXzhKQ2FVc3p3bG51ZVRidE11NmlJTzVaZ1Yyc01EZ3E4dVN6UEw0NnpZS1V1MzFyaWgxc1ExMUtzZG44Z2xvUWZKQnc2dHNBOHVkYW9TeUhKNjBhZDY3Nkc0MHZTOTVHTlVuZ1pRMDdZdUdoQjlDbzhKZ3ZFZm9COFZvNVAtT2dtZHFTbUxJYXI3MjR6OW9HWUtFWFNuYTNmbENieU00U2ctT1FWVTFsYm9odlZkVW5LVUlTTXpqNHc0?oc=5",
-      "published": "2026-12-18T07:59:00Z"
+      "title": "Microsoft 365 Outage: Global Login Errors Disrupt Services as Microsoft Works on Restoration",
+      "source": "Newstrack English",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG5SbGxCWFNRLTdsb2I5UFR1UXZlYjAxOTRjcnlZSzZrNUpUUXNUOEhDSXVtOU5uamRaZ0xBS05uZ1RQem1uMXVZTl9mU3JhMEd5OUNGX0QtMGExSXlQcXBlQW8xV21iMkpGWU1pcDBUWS0wYjN5eFQ2T1BzRXBzWTU5NGNaVTVDNW5uUjJRRWVsb2FZYnllUVRHc1NKTVc4Ym8tZ2FfM0pQRVJ2VUHSAbMBQVVfeXFMT3J5amFMRkVlZG53MkQxWEVPcURSWTdZUUtHZndqNUs2ZE9TYWVnWEx0QkVhM1pDZEtscU1IZHp4eE5GZTNsWFdBaFZjc1FGLV9hZjd2NkIzeW5VcjNiY0ExSlRnQXVYMC14S3lZd1JodHJxQ1lJTjVaWkxPbUpNSmRWVm1WOHFZM2VsQkV4VHpfS24ybGtiODlrd0x2TGlyaVJvMXJWVVFta3FGOGVwSmVSSnc?oc=5",
+      "published": "2026-12-18T09:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T02:19:26Z",
+    "fetched_at": "2026-12-19T03:19:18Z",
     "items": [],
     "debug": {
       "bytes": 498,
