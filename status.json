@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:16:12Z",
+  "generated_at": "2026-12-19T20:19:31Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -15,7 +15,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -38,7 +38,7 @@
         "severity": "Warn",
         "duration": "1h 19m"
       },
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -61,7 +61,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -79,7 +79,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -93,7 +93,7 @@
       "critical": false,
       "status": "warn",
       "status_text": "Minor Microsoft 365 suite outage",
-      "sg_last_checked": "December 19, 2026 at 8:13 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 8:17 PM UTC",
       "reports_24h": null,
       "active_incident": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
       "latest_incident": {
@@ -102,7 +102,7 @@
         "severity": "Warn",
         "duration": "3h 57m"
       },
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": "elsewhere"
@@ -116,11 +116,11 @@
       "critical": false,
       "status": "warn",
       "status_text": "Minor Microsoft 365 apps outage",
-      "sg_last_checked": "December 19, 2026 at 8:12 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 8:15 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -143,7 +143,7 @@
         "severity": "Unconfirmed",
         "duration": "43m"
       },
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -157,11 +157,11 @@
       "critical": false,
       "status": "warn",
       "status_text": "Minor Amazon Web Services outage",
-      "sg_last_checked": "December 19, 2026 at 8:12 PM UTC",
+      "sg_last_checked": "December 19, 2026 at 8:15 PM UTC",
       "reports_24h": 3,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -179,7 +179,7 @@
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-19T20:16:12Z",
+      "fetched_at": "2026-12-19T20:19:31Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -196,7 +196,7 @@
       "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T20:16:12Z"
+      "fetched_at": "2026-12-19T20:19:31Z"
     },
     {
       "vendor": "microsoft",
@@ -208,7 +208,7 @@
       "message": "No Azure issues detected at this time. For more details, please visit the link below.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T20:16:12Z"
+      "fetched_at": "2026-12-19T20:19:31Z"
     },
     {
       "vendor": "microsoft",
@@ -220,7 +220,7 @@
       "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T20:16:12Z"
+      "fetched_at": "2026-12-19T20:19:31Z"
     },
     {
       "vendor": "aws",
@@ -234,7 +234,7 @@
       "elsewhere": 2,
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T20:16:12Z"
+      "fetched_at": "2026-12-19T20:19:31Z"
     },
     {
       "vendor": "google",
@@ -248,7 +248,7 @@
       "elsewhere": 0,
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-19T20:16:12Z"
+      "fetched_at": "2026-12-19T20:19:31Z"
     }
   ]
 }
