@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-20T01:19:30Z",
+  "fetched_at": "2026-12-20T02:19:21Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "NFL sent memo to NFL teams after Broncos lost headset communication in Week 14",
+      "source": "Kansas City Star",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iMnlvS1FGNVJNc1cxRkJMUWZFcFU0ZmVRUDEyYmtHZUo3azgxRFVMckRFcDJWOHRmdENrMmsxZ2d1VlRUVGxfeC1NZjUzNUxBbHVoaFBRZVdpLUVYazh0WHIzYndZZw?oc=5",
+      "published": "2026-12-19T23:55:00Z"
+    },
     {
       "title": "Unpacking NFL's memo on Week 14 headset outage",
       "source": "NBC Sports",
@@ -86,16 +92,10 @@
       "source": "Forbes India",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlOLVI1N3RDUDR5TUh2WjlQamh5RG9DREFTRGUzNXpRblNhSF9ndnlnVlcyek5yb29ZekFGTWNSSVQyMHJzemF0NEk1VDVMVVhFTndyODNWNnFPUU1PeVc1ejVzUXRSOWRHSWtNaWFrZWgzSjhyZ0FYREhzZmJhS3FGemxEYVVqcmJBM2RKZTBJdXB0ckkwWHBjWDZFUnkxbG1nSlQwNWFMRFFyejlyTGN6SXlGSzBVZUVhVkhDM2xRa0Nmb2ZMekNMUTNpam44SG50QXYtRHRxaWM?oc=5",
       "published": "2026-12-19T04:28:57Z"
-    },
-    {
-      "title": "Microsoft & Amazon Reaffirm $68.5 Billion Bet On India, AI & Data Centres Fuel Tech Ambitions",
-      "source": "Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFJ3dUlDQUNkVXZ5YnlVc2x6THpPckNrdjNXaVFkMmF6akxrbXJ3MW1ESHNyd0lYSFRDOVFvZklNR3NaRDc2RXluak0xN29Ud0hkbVpkSjJ1aDVMcEhZODlPaUNEUGNlcTJ3bTNWc0VRZUNUdENIYVNEU3ZMRld5V0plSDhJaFlCcnhxbHRWeE9fNEdMM3I3M29uWkhya3NmY0RJLUV6R2FESFhZOXFSS2R3dHYtT2hoTlhJNjgzTkVsZWw0bkHSAcsBQVVfeXFMTWxXNlB1d3UtRndsX1U1elRaN2NIbFB2RlhZX21tX2ZoUFVNVjJrUlBSdV9jZ1NWaFJLTEU5WG4xcUNFUzBtb090ckNlSXZ3ZW9VS3pvQXlvWERLOWFwXzBQWHFNdjVnNVZ3bjdEWlZaSk8yX1JWMTRxWjRMUTNkcXowdmRFd204eEJ6TGFDQThfTC1hblNUYWx5M0cxLWNiTnJ5Y0hsSWpsbVFJa1czcVl1anRZMk50NllvaTNhSV9LQmZVczFjODBoWTQ?oc=5",
-      "published": "2026-12-19T04:10:16Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-20T01:19:30Z",
+    "fetched_at": "2026-12-20T02:19:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
