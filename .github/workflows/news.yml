@@ -9,6 +9,7 @@ on:
       - ".github/workflows/news.yml"
       - "scripts/fetch_news.py"
       - "ping.txt"
+      - "blocked_sources.txt"
 
 permissions:
   contents: write

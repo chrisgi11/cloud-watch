@@ -1,0 +1,10 @@
+# News sources to hide from the dashboard's news lists (Google News and Google Alert headlines).
+#
+# One website per line, e.g.  hokanews.com
+# - Subdomains are covered automatically: hokanews.com also blocks www.hokanews.com and news.hokanews.com.
+# - "https://", "www." and anything after the domain are ignored, so a pasted link works too.
+# - Lines starting with # are notes and are ignored. Put a note after a domain with #, e.g.  example.com  # crypto spam
+#
+# Saving a change to this file refreshes the news within a few minutes.
+
+hokanews.com  # crypto site, Cloudflare stories off-topic

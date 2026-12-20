@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "news.json"
+BLOCKLIST = ROOT / "blocked_sources.txt"   # sites to hide; see the notes at the top of that file
 # "outage" must be in the headline (intitle:), plus a product name anywhere. Bare words like
 # Teams/Outlook without that matched sports teams, power outages and other noise.
 QUERY = ('intitle:outage ("Microsoft 365" OR "Microsoft Teams" OR Outlook OR "Exchange Online" OR '
@@ -54,6 +55,8 @@ def parse_rss(xml_bytes):
         link = (it.findtext("link") or "").strip()
         src_el = it.find("source")
         source = (src_el.text or "").strip() if src_el is not None else ""
+        if src_el is not None and is_blocked(src_el.get("url", "")):
+            continue
         if source and title.endswith(" - " + source):      # Google appends " - Source"
             title = title[: -len(source) - 3].rstrip()
         try:
@@ -81,6 +84,29 @@ def real_link(href):
 LAST_STATS = {}
 
 
+def domain_of(text):
+    """'https://www.Example.com/path' or 'www.example.com' -> 'example.com'."""
+    text = text.strip().lower()
+    host = urllib.parse.urlparse(text if "://" in text else "//" + text).hostname or ""
+    return host[4:] if host.startswith("www.") else host
+
+
+def load_blocked():
+    try:
+        lines = BLOCKLIST.read_text().splitlines()
+    except FileNotFoundError:
+        return set()
+    return {d for d in (domain_of(line.split("#", 1)[0]) for line in lines) if d}
+
+
+BLOCKED = load_blocked()
+
+
+def is_blocked(host):
+    host = domain_of(host) if host else ""
+    return any(host == d or host.endswith("." + d) for d in BLOCKED)
+
+
 def parse_atom(xml_bytes):
     root = ET.fromstring(xml_bytes)
     items, seen = [], set()
@@ -89,7 +115,7 @@ def parse_atom(xml_bytes):
     LAST_STATS.update({"bytes": len(xml_bytes), "root": root.tag.split("}")[-1],
                        "atom_entries": len(list(root.iter(ATOM + "entry"))),
                        "any_entries": len([e for e in root.iter() if e.tag.split("}")[-1] in ("entry", "item")]),
-                       "skipped_bad_date": 0, "skipped_bad_link_or_title": 0})
+                       "skipped_bad_date": 0, "skipped_bad_link_or_title": 0, "skipped_blocked": 0})
     for e in root.iter(ATOM + "entry"):
         title = plain(e.findtext(ATOM + "title"))
         link_el = e.find(ATOM + "link")
@@ -102,6 +128,9 @@ def parse_atom(xml_bytes):
             continue
         host = urllib.parse.urlparse(link).hostname or ""
         source = host[4:] if host.startswith("www.") else host
+        if is_blocked(host):
+            LAST_STATS["skipped_blocked"] += 1
+            continue
         key = title.lower()
         if not title or not link.startswith("https://") or key in seen:
             LAST_STATS["skipped_bad_link_or_title"] += 1
