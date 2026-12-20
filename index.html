@@ -523,7 +523,7 @@ function renderUptime(u, status) {
   const coreNames = (u.core_ids || []).map(id => SHORT[id] || names[id] || id);
   const core = coreNames.length > 1 ? coreNames.slice(0, -1).join(", ") + ", and " + coreNames[coreNames.length - 1] : coreNames.join("");
   document.getElementById("upnote").textContent =
-    `Average percentage of time ${core} were up. Warn and Down statuses count against uptime. Source: StatusGator.`;
+    `Average uptime for ${core}. Warn and Down statuses count against uptime. Source: StatusGator.`;
   box.hidden = false;
 }
 
