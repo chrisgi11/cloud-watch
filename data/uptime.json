@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:19:33Z",
+ "generated_at": "2026-12-20T14:19:32Z",
  "data_since": "2026-12-12T17:58:47Z",
  "core_ids": [
   "exchange",
@@ -53,8 +53,8 @@
      "down": 0.0
     },
     "aws": {
-     "up": 69.18,
-     "warn": 30.82,
+     "up": 73.35,
+     "warn": 26.65,
      "down": 0.0
     },
     "gcp": {
@@ -68,14 +68,14 @@
    "days": 7,
    "full": true,
    "core": {
-    "up": 94.88,
-    "warn": 5.12,
+    "up": 95.03,
+    "warn": 4.97,
     "down": 0.0
    },
    "services": {
     "exchange": {
-     "up": 93.47,
-     "warn": 6.53,
+     "up": 94.06,
+     "warn": 5.94,
      "down": 0.0
     },
     "teams": {
@@ -94,13 +94,13 @@
      "down": 0.0
     },
     "m365-suite": {
-     "up": 13.68,
-     "warn": 86.32,
+     "up": 13.08,
+     "warn": 86.92,
      "down": 0.0
     },
     "m365-apps": {
-     "up": 13.68,
-     "warn": 86.32,
+     "up": 13.08,
+     "warn": 86.92,
      "down": 0.0
     },
     "power-platform": {
@@ -109,8 +109,8 @@
      "down": 0.0
     },
     "aws": {
-     "up": 9.88,
-     "warn": 90.12,
+     "up": 10.48,
+     "warn": 89.52,
      "down": 0.0
     },
     "gcp": {
@@ -124,19 +124,19 @@
    "days": 30,
    "full": false,
    "core": {
-    "up": 92.83,
-    "warn": 7.17,
+    "up": 92.86,
+    "warn": 7.14,
     "down": 0.0
    },
    "services": {
     "exchange": {
-     "up": 93.06,
-     "warn": 6.94,
+     "up": 93.1,
+     "warn": 6.9,
      "down": 0.0
     },
     "teams": {
-     "up": 85.71,
-     "warn": 14.29,
+     "up": 85.79,
+     "warn": 14.21,
      "down": 0.0
     },
     "entra": {
@@ -145,18 +145,18 @@
      "down": 0.0
     },
     "azure": {
-     "up": 92.53,
-     "warn": 7.47,
+     "up": 92.57,
+     "warn": 7.43,
      "down": 0.0
     },
     "m365-suite": {
-     "up": 22.59,
-     "warn": 77.41,
+     "up": 22.47,
+     "warn": 77.53,
      "down": 0.0
     },
     "m365-apps": {
-     "up": 22.42,
-     "warn": 77.58,
+     "up": 22.3,
+     "warn": 77.7,
      "down": 0.0
     },
     "power-platform": {
@@ -165,8 +165,8 @@
      "down": 0.0
     },
     "aws": {
-     "up": 8.86,
-     "warn": 91.14,
+     "up": 9.35,
+     "warn": 90.65,
      "down": 0.0
     },
     "gcp": {
