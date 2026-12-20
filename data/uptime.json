@@ -7,6 +7,17 @@
   "entra",
   "azure"
  ],
+ "since": {
+  "teams": "2026-12-12T17:58:47Z",
+  "exchange": "2026-12-12T17:58:47Z",
+  "m365-apps": "2026-12-12T17:58:47Z",
+  "m365-suite": "2026-12-12T17:58:47Z",
+  "azure": "2026-12-12T17:58:47Z",
+  "entra": "2026-12-12T17:58:47Z",
+  "power-platform": "2026-12-12T17:58:47Z",
+  "aws": "2026-12-19T20:43:21Z",
+  "gcp": "2026-12-20T05:24:43Z"
+ },
  "windows": {
   "24h": {
    "days": 1,
@@ -53,8 +64,8 @@
      "down": 0.0
     },
     "aws": {
-     "up": 85.85,
-     "warn": 14.15,
+     "up": 100.0,
+     "warn": 0.0,
      "down": 0.0
     },
     "gcp": {
@@ -62,6 +73,17 @@
      "warn": 0.0,
      "down": 0.0
     }
+   },
+   "services_full": {
+    "exchange": true,
+    "teams": true,
+    "entra": true,
+    "azure": true,
+    "m365-suite": true,
+    "m365-apps": true,
+    "power-platform": true,
+    "aws": false,
+    "gcp": false
    }
   },
   "7d": {
@@ -109,8 +131,8 @@
      "down": 0.0
     },
     "aws": {
-     "up": 12.26,
-     "warn": 87.74,
+     "up": 100.0,
+     "warn": 0.0,
      "down": 0.0
     },
     "gcp": {
@@ -118,6 +140,17 @@
      "warn": 0.0,
      "down": 0.0
     }
+   },
+   "services_full": {
+    "exchange": true,
+    "teams": true,
+    "entra": true,
+    "azure": true,
+    "m365-suite": true,
+    "m365-apps": true,
+    "power-platform": true,
+    "aws": false,
+    "gcp": false
    }
   },
   "30d": {
@@ -165,8 +198,8 @@
      "down": 0.0
     },
     "aws": {
-     "up": 10.77,
-     "warn": 89.23,
+     "up": 100.0,
+     "warn": 0.0,
      "down": 0.0
     },
     "gcp": {
@@ -174,6 +207,17 @@
      "warn": 0.0,
      "down": 0.0
     }
+   },
+   "services_full": {
+    "exchange": false,
+    "teams": false,
+    "entra": false,
+    "azure": false,
+    "m365-suite": false,
+    "m365-apps": false,
+    "power-platform": false,
+    "aws": false,
+    "gcp": false
    }
   }
  }

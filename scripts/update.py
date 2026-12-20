@@ -260,11 +260,18 @@ def write_uptime(now, services):
     for f in sorted(ARCHIVE_DIR.glob("*.csv"))[-2:]:
         with f.open(newline="") as fh:
             rows += list(csv.DictReader(fh))
+    # A service whose data source changed is counted only from its "tracked_since" time
+    # (AWS and Google Cloud: from when they moved to the vendor's own North America status).
+    parse = lambda t: datetime.fromisoformat(t.replace("Z", "+00:00"))
+    tracked = {s["id"]: parse(s["tracked_since"]) for s in services if s.get("tracked_since")}
     by_id = {}
     for r in rows:
-        by_id.setdefault(r["id"], []).append(
-            (datetime.fromisoformat(r["t"].replace("Z", "+00:00")), r["status"]))
+        t = parse(r["t"])
+        if r["id"] in tracked and t < tracked[r["id"]]:
+            continue
+        by_id.setdefault(r["id"], []).append((t, r["status"]))
     first = min((pts[0][0] for pts in (sorted(v) for v in by_id.values())), default=now)
+    since = {sid: min(pts)[0] for sid, pts in by_id.items()}
 
     def split(ids, days):
         start = now - timedelta(days=days)
@@ -288,13 +295,16 @@ def write_uptime(now, services):
     core = [s["id"] for s in services if s.get("critical")]
     out = {"generated_at": now.isoformat().replace("+00:00", "Z"),
            "data_since": first.isoformat().replace("+00:00", "Z"),
-           "core_ids": core, "windows": {}}
+           "core_ids": core,
+           "since": {sid: t.isoformat().replace("+00:00", "Z") for sid, t in since.items()},
+           "windows": {}}
     for label, days in UPTIME_WINDOWS.items():
         out["windows"][label] = {
             "days": days,
             "full": (now - first) >= timedelta(days=days),
             "core": split(core, days),
             "services": {s["id"]: split([s["id"]], days) for s in services},
+            "services_full": {s["id"]: (now - since.get(s["id"], now)) >= timedelta(days=days) for s in services},
         }
     UPTIME.write_text(json.dumps(out, indent=1) + "\n")
 

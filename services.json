@@ -6,6 +6,6 @@
   {"id": "m365-suite", "name": "Microsoft 365 suite", "slug": "microsoft-365-suite", "covers": "Cross-service M365 incidents, admin center, Office.com", "group": "Microsoft 365"},
   {"id": "m365-apps", "name": "Microsoft 365 apps", "slug": "microsoft-365-apps", "covers": "SharePoint Online, OneDrive and other M365 cloud services", "group": "Microsoft 365"},
   {"id": "power-platform", "name": "Power Platform", "slug": "power-platform", "covers": "Power Automate, Power Apps", "group": "Microsoft 365"},
-  {"id": "aws", "name": "Amazon Web Services", "slug": "amazon-web-services", "source": "aws", "url": "https://health.aws.amazon.com/health/status", "covers": "All AWS services in North American Regions, from AWS's own Health Dashboard", "group": "Amazon Web Services"},
-  {"id": "gcp", "name": "Google Cloud Platform", "slug": "google-cloud", "source": "google", "url": "https://status.cloud.google.com/", "covers": "All Google Cloud products in North American Regions, from Google Cloud's own status page", "group": "Google Cloud Platform"}
+  {"id": "aws", "name": "Amazon Web Services", "slug": "amazon-web-services", "source": "aws", "tracked_since": "2026-12-19T20:43:21Z", "url": "https://health.aws.amazon.com/health/status", "covers": "All AWS services in North American Regions, from AWS's own Health Dashboard", "group": "Amazon Web Services"},
+  {"id": "gcp", "name": "Google Cloud Platform", "slug": "google-cloud", "source": "google", "tracked_since": "2026-12-20T05:24:43Z", "url": "https://status.cloud.google.com/", "covers": "All Google Cloud products in North American Regions, from Google Cloud's own status page", "group": "Google Cloud Platform"}
 ]

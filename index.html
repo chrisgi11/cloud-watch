@@ -453,7 +453,7 @@ function fillViz(slot, html) {
   row.hidden = !html;
 }
 
-function render(status, history, awsCatalog, gcpCatalog) {
+function render(status, history, awsCatalog, gcpCatalog, uptime) {
   let lastGroup = null;
   const rows = status.services.map(svc => {
     const s = svc.status || "unknown";
@@ -468,7 +468,7 @@ function render(status, history, awsCatalog, gcpCatalog) {
       <td class="svc"><a href="${esc(svc.url)}" target="_blank" rel="noopener">${esc(svc.name)}</a><div class="covers">${esc(svc.covers)}</div></td>
       <td data-label="Status"><span class="status s-${s}"><span class="dot" aria-hidden="true">${ICON[s]}</span>${LABEL[s]}</span>${fetchNote}</td>
       <td class="stack" data-label="Active / latest official incident">${incidentCell(svc)}</td>
-      <td class="stack hist" data-label="Last 24 checks">${stripFor(svc.id, history)}</td>
+      <td class="stack hist" data-label="Last 24 checks">${stripFor(svc.id, trackedHistory(history, uptime, svc.id))}</td>
     </tr>` + (svc.id === "aws" ? vendorDetail("aws", status.vendor, awsCatalog, "AWS services")
         : svc.id === "gcp" ? vendorDetail("google", status.vendor, gcpCatalog, "Google Cloud products") : "");
   }).join("");
@@ -529,32 +529,48 @@ function donut(c) {
     <div class="ctr"><div><b>${pct(c.up)}</b><small>uptime</small></div></div></div>`;
 }
 const WIN_LABEL = { "24h": "Past 24 hours", "7d": "Past 7 days", "30d": "Past 30 days" };
-function renderUptime(u, status) {
-  if (!u || !u.windows) { fillViz("m365", ""); return; }
-  const names = Object.fromEntries((status.services || []).map(s => [s.id, s.name]));
-  const since = new Date(u.data_since).toLocaleDateString([], { month: "short", day: "numeric" });
-  const tiles = Object.entries(u.windows).map(([k, w]) => {
-    const c = w.core;
+// Three donut tiles (24 h, 7 d, 30 d). get(w) returns the Up/Warn/Down split for a window;
+// full(w) says whether the window is fully covered; sinceIso is shown when it is not.
+function uptimeTiles(u, get, full, sinceIso, tipFor) {
+  const since = sinceIso ? new Date(sinceIso).toLocaleDateString([], { month: "short", day: "numeric" }) : "";
+  return `<div class="tiles">` + Object.entries(u.windows).map(([k, w]) => {
+    const c = get(w);
     if (!c) return `<div class="tile"><div class="lbl">${WIN_LABEL[k] || k}</div><div class="big muted" style="text-align:center">—</div></div>`;
-    const per = (u.core_ids || []).map(id => {
-      const x = w.services && w.services[id];
-      return `${names[id] || id}: ${x ? pct(x.up) : "no data"}`;
-    }).join("\n");
     const parts = [["up", "Up", "var(--good)"], ["warn", "Warn", "var(--warning)"], ["down", "Down", "var(--critical)"]]
       .filter(([key]) => key === "up" || c[key] > 0)
       .map(([key, label, col]) => `<span><i style="background:${col}"></i>${label} ${pct(c[key])}</span>`).join("");
-    return `<div class="tile" data-tip="${esc(per)}">
+    const tipText = tipFor ? tipFor(w) : "";
+    return `<div class="tile"${tipText ? ` data-tip="${esc(tipText)}"` : ""}>
       <div class="lbl">${WIN_LABEL[k] || k}</div>
       ${donut(c)}
       <div class="parts">${parts}</div>
-      ${w.full ? "" : `<div class="cov">Based on data since ${esc(since)}</div>`}
+      ${full(w) || !since ? "" : `<div class="cov">Based on data since ${esc(since)}</div>`}
     </div>`;
-  }).join("");
+  }).join("") + `</div>`;
+}
+function renderUptime(u, status) {
+  if (!u || !u.windows) { fillViz("m365", ""); return; }
+  const names = Object.fromEntries((status.services || []).map(s => [s.id, s.name]));
+  const tiles = uptimeTiles(u, w => w.core, w => w.full, u.data_since, w => (u.core_ids || []).map(id => {
+    const x = w.services && w.services[id];
+    return `${names[id] || id}: ${x ? pct(x.up) : "no data"}`;
+  }).join("\n"));
   const SHORT = { teams: "Teams", entra: "Entra" };
   const coreNames = (u.core_ids || []).map(id => SHORT[id] || names[id] || id);
   const core = coreNames.length > 1 ? coreNames.slice(0, -1).join(", ") + ", and " + coreNames[coreNames.length - 1] : coreNames.join("");
-  fillViz("m365", `<div class="vizh">Core services uptime</div><div class="tiles">${tiles}</div>
+  fillViz("m365", `<div class="vizh">Core services uptime</div>${tiles}
     <div class="upnote">${esc(`Average uptime for ${core}. Warn and Down statuses count against uptime. Source: StatusGator.`)}</div>`);
+}
+// Uptime tiles for one service (AWS, Google Cloud), counted from when it started being tracked.
+function serviceTiles(u, id) {
+  if (!u || !u.windows) return "";
+  const sinceIso = u.since && u.since[id];
+  return uptimeTiles(u, w => w.services && w.services[id], w => !!(w.services_full ? w.services_full[id] : w.full), sinceIso);
+}
+// Checks for a service from before it started being tracked are treated as missing.
+function trackedHistory(history, uptime, id) {
+  const since = uptime && uptime.since && uptime.since[id] ? +new Date(uptime.since[id]) : 0;
+  return since ? (history || []).filter(p => +new Date(p.t) >= since || !(p.s && id in p.s)) : history;
 }
 
 function newsItems(items) {
@@ -660,7 +676,7 @@ function dailyUptime(id, history, days) {
   });
 }
 function trendPanel(id, history, uptime) {
-  const days = dailyUptime(id, history, 7);
+  const days = dailyUptime(id, trackedHistory(history, uptime, id), 7);
   const W = 300, H = 150, top = 18, bot = 20, ph = H - top - bot, n = days.length;
   const slot = W / n, bw = Math.min(26, slot - 12);
   const dayName = (day) => day.today ? "Today" : new Date(day.start).toLocaleDateString([], { weekday: "short" });
@@ -688,23 +704,17 @@ function trendPanel(id, history, uptime) {
     bars += `<text class="ax${day.today ? " today" : ""}" x="${cx}" y="${H - 5}">${esc(dayName(day))}</text>`;
     bars += `<rect class="hitbar" x="${i * slot}" y="0" width="${slot}" height="${H}" data-tip="${esc(tipText)}"></rect>`;
   });
-  const win = k => uptime && uptime.windows && uptime.windows[k];
-  const val = k => { const w = win(k), x = w && w.services && w.services[id]; return x ? pct(x.up) : "—"; };
-  const w30 = win("30d");
-  const since = uptime && uptime.data_since ? new Date(uptime.data_since).toLocaleDateString([], { month: "short", day: "numeric" }) : "";
-  return `<div class="trend"><div class="rh"><span class="rt">Daily uptime</span>
-      <span class="hero"><b>${val("7d")}</b>past 7 days</span></div>
+  return `<div class="trend"><div class="rh"><span class="rt">Daily uptime, past 7 days</span></div>
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily uptime for the past 7 days">
       <line class="base" x1="0" x2="${W}" y1="${top + ph + 0.5}" y2="${top + ph + 0.5}"></line>${bars}</svg>
-    <div class="tlegend"><span><i style="background:var(--good)"></i>Up</span><span><i style="background:var(--warning)"></i>Warn</span><span><i style="background:var(--critical)"></i>Down</span><span><i style="background:var(--empty)"></i>No data</span></div>
-    <div class="stats"><span>24 h <b>${val("24h")}</b></span><span>7 d <b>${val("7d")}</b></span>
-      <span>30 d <b>${val("30d")}</b>${w30 && !w30.full && since ? ` (since ${esc(since)})` : ""}</span></div></div>`;
+    <div class="tlegend"><span><i style="background:var(--good)"></i>Up</span><span><i style="background:var(--warning)"></i>Warn</span><span><i style="background:var(--critical)"></i>Down</span><span><i style="background:var(--empty)"></i>No data</span></div></div>`;
 }
 
 function renderRegions(status, history, uptime, awsCatalog, gcpCatalog) {
   const v = id => (status.vendor || []).find(x => x.id === id);
-  const note = src => `<div class="upnote">Each dot is a cloud Region; a pulsing dot has an open issue. Dot positions are approximate. Daily uptime counts Warn and Down against uptime. Source: ${src}.</div>`;
-  const block = (map, id, src) => `<div class="vizgrid">${map}${trendPanel(id, history, uptime)}</div>${note(src)}`;
+  const note = src => `<div class="upnote">Each dot is a cloud Region; a pulsing dot has an open issue. Dot positions are approximate. Warn and Down count against uptime. Source: ${src}.</div>`;
+  const block = (map, id, src) => `<div class="vizh">North America uptime</div>${serviceTiles(uptime, id)}
+    <div class="vizgrid" style="margin-top:10px">${map}${trendPanel(id, history, uptime)}</div>${note(src)}`;
   if (awsCatalog && awsCatalog.regions) fillViz("aws", block(regionPanel("North America Regions", v("aws"), awsCatalog.regions,
     r => "aws:" + r, (i, r) => i.region === r), "aws", "AWS Health Dashboard"));
   else fillViz("aws", "");
@@ -724,7 +734,7 @@ async function load() {
       fetch("data/aws-services.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null),
       fetch("data/gcp-services.json" + bust).then(r => r.ok ? r.json() : null).catch(() => null)
     ]);
-    render(status, history, awsCatalog, gcpCatalog);
+    render(status, history, awsCatalog, gcpCatalog, uptime);
     renderUptime(uptime, status);
     try { renderRegions(status, history, uptime, awsCatalog, gcpCatalog); } catch (e) { fillViz("aws", ""); fillViz("gcp", ""); }
     renderNews(news);
