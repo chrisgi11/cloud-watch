@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-20T11:19:23Z",
+  "fetched_at": "2026-12-20T12:19:38Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "LyondellBasell stock faces extended outage after Texas fire",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXIxbng4N3QyMXdtNDNXdFJzTXJCNEc4TDNKQUtrMjdOcEc5OWJPLVRJSDB2amVnMmduRVJBNFpkUnQxLVpDZ1FuWmk4SGFTNGZzNUx4TWlwZElzYUxZLXlYVWU5REtNRC0zRV9uMERlZVVvOGwzZi1pU2pBV0U1Q0hscmN4Qkl3a0NVdWg0ZHY0elpVaG9zazBOeGZpVVdUUXJEUU0tSHdyT29tNXRxWXF5RkNVZEY2Yy1tQy0tSQ?oc=5",
+      "published": "2026-12-20T12:03:23Z"
+    },
     {
       "title": "Microsoft 365 Outage Triggers Login Errors; India Not Impacted",
       "source": "BW Businessworld",
@@ -86,16 +92,10 @@
       "source": "Cloudflare Blog",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SVVxWU1fUjhqcTRZR2h1emJBeTNESnpOd2FieFRROU0yRUtKRS1VRlp2bFNPdDBlSFh3Rks5QjYzYmVBU2l2ei0zOE5zXzlmZEJwU08wQjZSS1NndzBTbw?oc=5",
       "published": "2026-12-18T16:52:55Z"
-    },
-    {
-      "title": "Microsoft Azure outage cancels 287 IndiGo flights, strands 51,000 passengers",
-      "source": "NewsBytes",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2F3b1BhanJlUmNWUXZXMFJ0alNXRzZLSk1XaUhkaXQzVEQ3aFhKYmxqSVVHOTJkZmNreDZFSVItZGEyNGEydUptNUFjQmFaenU2N2g1WDdRRG1IZ3ozemZqNTRMQVJzTFhJSk9WTFdmSlc5eTlyMzItTmVYVE1Rdm1NcVpVWU1yS0tDOGhTbFhtYTFwSTNFRHNaM0VmcjJkdjU0RnpiYi1jQThNYUlZNTU3TjNvNWxIMHE4VEFB?oc=5",
-      "published": "2026-12-18T16:50:05Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-20T11:19:23Z",
+    "fetched_at": "2026-12-20T12:19:38Z",
     "items": [
       {
         "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
