@@ -1,10 +1,11 @@
-"""Queue an email alert (alerts.json) when a service goes from 'up' to anything else.
+"""Queue an email alert (alerts.json) when a Microsoft 365 service goes from 'up' to anything else.
 scripts/send_alerts.py sends them when the RESEND_API_KEY secret is set; otherwise a Claude scheduled task does.
 Compares the committed status.json with the new one."""
 import json, os, subprocess, sys
 from datetime import datetime, timezone
 
 SITE = "https://cloudwatch.chrisgill.com/"
+ALERT_GROUP = "Microsoft 365"   # only services in this group queue email alerts (AWS and Google Cloud do not)
 
 def old_status():
     r = subprocess.run(["git", "show", "HEAD:status.json"], capture_output=True, text=True)
@@ -21,6 +22,8 @@ def main():
     new = {s["id"]: s for s in json.load(open("status.json"))["services"]}
     for sid, s in new.items():
         was, now = (old.get(sid) or {}).get("status"), s.get("status")
+        if s.get("group") != ALERT_GROUP:        # email alerts are for Microsoft 365 services only
+            continue
         if was == "up" and now != "up":
             inc = s.get("active_incident") or (s.get("latest_incident") or {}).get("title") or ""
             queue.append({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "id": sid, "name": s["name"],
