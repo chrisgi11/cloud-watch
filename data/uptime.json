@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:30:25Z",
+ "generated_at": "2026-12-20T20:19:27Z",
  "data_since": "2026-12-12T17:58:47Z",
  "core_ids": [
   "exchange",
@@ -90,14 +90,14 @@
    "days": 7,
    "full": true,
    "core": {
-    "up": 95.83,
-    "warn": 4.17,
+    "up": 96.07,
+    "warn": 3.93,
     "down": 0.0
    },
    "services": {
     "exchange": {
-     "up": 97.15,
-     "warn": 2.85,
+     "up": 97.63,
+     "warn": 2.37,
      "down": 0.0
     },
     "teams": {
@@ -111,18 +111,18 @@
      "down": 0.0
     },
     "azure": {
-     "up": 91.79,
-     "warn": 8.21,
+     "up": 92.28,
+     "warn": 7.72,
      "down": 0.0
     },
     "m365-suite": {
-     "up": 10.0,
-     "warn": 90.0,
+     "up": 9.51,
+     "warn": 90.49,
      "down": 0.0
     },
     "m365-apps": {
-     "up": 10.0,
-     "warn": 90.0,
+     "up": 9.51,
+     "warn": 90.49,
      "down": 0.0
     },
     "power-platform": {
@@ -157,19 +157,19 @@
    "days": 30,
    "full": false,
    "core": {
-    "up": 93.05,
-    "warn": 6.95,
+    "up": 93.08,
+    "warn": 6.92,
     "down": 0.0
    },
    "services": {
     "exchange": {
-     "up": 93.28,
-     "warn": 6.72,
+     "up": 93.31,
+     "warn": 6.69,
      "down": 0.0
     },
     "teams": {
-     "up": 86.17,
-     "warn": 13.83,
+     "up": 86.23,
+     "warn": 13.77,
      "down": 0.0
     },
     "entra": {
@@ -178,18 +178,18 @@
      "down": 0.0
     },
     "azure": {
-     "up": 92.77,
-     "warn": 7.23,
+     "up": 92.8,
+     "warn": 7.2,
      "down": 0.0
     },
     "m365-suite": {
-     "up": 21.87,
-     "warn": 78.13,
+     "up": 21.78,
+     "warn": 78.22,
      "down": 0.0
     },
     "m365-apps": {
-     "up": 21.7,
-     "warn": 78.3,
+     "up": 21.61,
+     "warn": 78.39,
      "down": 0.0
     },
     "power-platform": {
