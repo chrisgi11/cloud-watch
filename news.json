@@ -95,13 +95,20 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-20T04:19:23Z",
-    "items": [],
+    "fetched_at": "2026-12-20T04:45:04Z",
+    "items": [
+      {
+        "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
+        "source": "nacionale.com",
+        "link": "https://www.nacionale.com/en/articles/what-caused-t-mobile-outage-dc-was-it-a-hack-why-phones-go-sos",
+        "published": "2026-12-19T10:49:01Z"
+      }
+    ],
     "debug": {
-      "bytes": 498,
+      "bytes": 1502,
       "root": "feed",
-      "atom_entries": 0,
-      "any_entries": 0,
+      "atom_entries": 1,
+      "any_entries": 1,
       "skipped_bad_date": 0,
       "skipped_bad_link_or_title": 0
     }
