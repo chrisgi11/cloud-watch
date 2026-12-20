@@ -357,7 +357,7 @@ function sgStale(text) {
 // Microsoft publishes one status for all of business Microsoft 365; it is labeled with the
 // core workloads it covers. Azure and Power Platform are still saved, just not shown.
 const VENDOR_LABEL = { "microsoft:m365": "Microsoft 365 (Exchange Online, Teams, Entra)" };
-const VENDOR_HIDE = { microsoft: ["azure", "power-platform"], aws: ["aws"] };   // AWS row itself now comes from AWS
+const VENDOR_HIDE = { microsoft: ["azure", "power-platform"], aws: ["aws"], google: ["gcp"] };   // AWS and Google Cloud rows now come from the vendors themselves
 const VENDOR_GROUP = { microsoft: "Microsoft 365", aws: "Amazon Web Services", google: "Google Cloud Platform" };
 function vendorLine(vendor, group) {
   const recs = (vendor || []).filter(v => VENDOR_GROUP[v.vendor] === group && !(VENDOR_HIDE[v.vendor] || []).includes(v.id));

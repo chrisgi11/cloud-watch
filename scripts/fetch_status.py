@@ -172,6 +172,28 @@ def aws_row(detail):
             "active_incident": "; ".join(f"{i['service']} ({i['region']}): {i['event']}" for i in issues)[:400],
             "latest_incident": None}
 
+def google_row(rec):
+    """The Google Cloud row's status, from Google's own status page, North America only
+    (open incidents that name a North America location or no location, plus problems on the Americas grid).
+    Information notices count as Warn, like AWS's informational level."""
+    if not rec or rec.get("fetch_ok") is False:
+        return {"error": "Google Cloud status page: " + ((rec or {}).get("error") or "not read")}
+    issues = rec.get("issues")
+    if issues is None:
+        return {"error": "Google Cloud status page: product list not read"}
+    n = rec.get("service_count")
+    stamp = datetime.now(ZoneInfo("UTC")).strftime("%B %-d, %Y at %-I:%M %p UTC")
+    if not issues:
+        return {"status": "up", "status_text": f"All {n} Google Cloud products in North America operational",
+                "last_checked": stamp, "reports_24h": None, "active_incident": None, "latest_incident": None}
+    worst = "down" if any(i["status"] == "down" for i in issues) else "warn"
+    names = sorted({i["service"] for i in issues})
+    return {"status": worst,
+            "status_text": f"{len(names)} of {n} Google Cloud products in North America with issues",
+            "last_checked": stamp, "reports_24h": None,
+            "active_incident": "; ".join(f"{i['service']} ({i['region']}): {i['event']}" for i in issues)[:400],
+            "latest_incident": None}
+
 def fetch_aws(events=None, detail=None):
     rec = {"vendor": "aws", "id": "aws", "name": "AWS", "url": "https://health.aws.amazon.com/health/status"}
     try:
@@ -327,8 +349,8 @@ def google_grid():
     print(f"Google grid: {len(products)} products, {len(regions)} North America Regions")
     return {"regions": regions, "products": products}
 
-def fetch_vendor(aws_ev=None, aws_det=None):
-    return fetch_microsoft() + fetch_aws(aws_ev, aws_det) + fetch_google()
+def fetch_vendor(aws_ev=None, aws_det=None, google=None):
+    return fetch_microsoft() + fetch_aws(aws_ev, aws_det) + (google or fetch_google())
 
 def main():
     if "--force" not in sys.argv and not due(datetime.now(ZoneInfo("America/Chicago"))):
@@ -344,7 +366,14 @@ def main():
     except Exception as e:
         aws_err = f"{type(e).__name__}: {e}"[:150]
         print("AWS feed failed:", aws_err)
+    google = fetch_google()[0]                        # Google Cloud's own status page: row + vendor record
     for s in json.load(open("services.json")):
+        if s.get("source") == "google":               # this row comes from Google's own status page, not StatusGator
+            r = google_row(google)
+            if "error" not in r:
+                r["name"] = s["name"]
+            res[s["id"]] = r
+            continue
         if s.get("source") == "aws":                  # this row comes from AWS's own feed, not StatusGator
             if aws_det:
                 r = aws_row(aws_det); r["name"] = s["name"]; res[s["id"]] = r
@@ -359,7 +388,7 @@ def main():
         except Exception as e:
             res[s["id"]] = {"error": f"{type(e).__name__}: {e}"[:150]}
     json.dump(res, open("/tmp/results.json", "w"))
-    json.dump(fetch_vendor(aws_ev, aws_det), open("/tmp/vendor.json", "w"))
+    json.dump(fetch_vendor(aws_ev, aws_det, [google]), open("/tmp/vendor.json", "w"))
     print(json.dumps(res, indent=1)[:1500])
     if all("error" in v for v in res.values()):
         print("ALL FAILED; leaving data untouched"); sys.exit(1)
