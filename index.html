@@ -70,7 +70,7 @@
   .rmap .rs { font-size: 12px; color: var(--text-2); font-weight: 600; display: inline-flex; align-items: center; gap: 5px; }
   .rmap .rs i { width: 8px; height: 8px; border-radius: 50%; background: var(--good); }
   .rmap .rs.warn i { background: var(--warning); } .rmap .rs.down i { background: var(--critical); } .rmap .rs.unknown i { background: var(--neutral); }
-  .rmap svg { display: block; width: 100%; max-width: 300px; height: auto; margin: 4px auto 2px; }
+  .rmap svg { display: block; width: 100%; max-width: 340px; height: auto; margin: 4px auto 2px; }
   .rmap .grat { fill: none; stroke: var(--grid); stroke-width: 0.6; stroke-dasharray: 2 3; }
   .rmap .land { fill: var(--surface); stroke: var(--axis); stroke-width: 0.7; stroke-linejoin: round; }
   .rmap .near { fill: var(--surface); stroke: var(--axis); stroke-width: 0.5; opacity: 0.45; }
@@ -121,6 +121,32 @@
   .tile .parts i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
   .tile .cov { font-size: 11px; color: var(--text-3); margin-top: 4px; }
   .upnote { font-size: 12px; color: var(--text-3); margin-top: 6px; }
+  /* Charts placed inside each provider's area of the table */
+  tr.viz td { padding: 12px 0 16px; border-bottom: 0; font-weight: 400; }
+  .vizh { font-size: 13px; font-weight: 650; color: var(--text-2); margin: 0 0 8px; }
+  .vizgrid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px; align-items: stretch; }
+  .trend { padding: 10px 12px; border-radius: 8px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring); min-width: 0; display: flex; flex-direction: column; }
+  .trend .rh { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .trend .rt { font-size: 13px; font-weight: 650; }
+  .trend .hero { font-size: 12px; color: var(--text-2); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .trend .hero b { font-size: 20px; color: var(--text); font-weight: 700; letter-spacing: -0.02em; margin-right: 3px; }
+  .trend svg { display: block; width: 100%; height: auto; margin: 8px 0 4px; flex: 1 1 auto; }
+  .trend .track { fill: var(--empty); }
+  .trend .seg.up { fill: var(--good); } .trend .seg.warn { fill: var(--warning); } .trend .seg.down { fill: var(--critical); }
+  .trend .hitbar { fill: transparent; cursor: default; }
+  .trend .ax { font-size: 11px; fill: var(--text-3); text-anchor: middle; }
+  .trend .ax.today { fill: var(--text-2); font-weight: 650; }
+  .trend .val { font-size: 11px; fill: var(--text); font-weight: 650; text-anchor: middle; font-variant-numeric: tabular-nums; }
+  .trend .base { stroke: var(--axis); stroke-width: 1; }
+  .trend .stats { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 12px; color: var(--text-2); font-variant-numeric: tabular-nums; border-top: 1px dashed var(--grid); padding-top: 6px; margin-top: 2px; }
+  .trend .stats b { color: var(--text); font-weight: 650; }
+  .trend .tlegend { display: flex; gap: 10px; font-size: 11px; color: var(--text-3); margin-top: 4px; }
+  .trend .tlegend i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
+  @media (max-width: 720px) {
+    tr.viz { background: none; box-shadow: none; padding: 0; margin: 0 0 10px; display: block; }
+    tr.viz td { padding: 0; display: block; }
+    .vizgrid { grid-template-columns: 1fr; }
+  }
   .wrap { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; min-width: 520px; }
   th {
@@ -269,16 +295,6 @@
   <span id="updated" class="meta"></span>
 </header>
 <div id="banner" class="banner" hidden></div>
-<section id="uptime" class="uptime" hidden aria-labelledby="uph">
-  <h2 id="uph">M365 Core Services</h2>
-  <div class="tiles" id="tiles"></div>
-  <div class="upnote" id="upnote"></div>
-</section>
-<section id="regions" class="regions" hidden aria-labelledby="regh">
-  <h2 id="regh">North America Regions</h2>
-  <div class="rmaps" id="rmaps"></div>
-  <div class="upnote">Each dot is a cloud Region; a pulsing dot has an open issue. Sources: AWS Health Dashboard and Google Cloud's status page. Dot positions are approximate.</div>
-</section>
 <div class="wrap">
   <table>
     <thead>
@@ -428,6 +444,15 @@ function incidentCell(svc) {
   return `<div class="inc"><div class="t">${esc(li.title)}</div><div class="d">${esc(bits.join(" · "))}</div></div>`;
 }
 
+// Each provider's charts sit in its own area of the table, right under the group heading.
+const VIZ_SLOT = { "Microsoft 365": "m365", "Amazon Web Services": "aws", "Google Cloud Platform": "gcp" };
+function fillViz(slot, html) {
+  const row = document.getElementById("viz-" + slot);
+  if (!row) return;
+  row.firstElementChild.innerHTML = html || "";
+  row.hidden = !html;
+}
+
 function render(status, history, awsCatalog, gcpCatalog) {
   let lastGroup = null;
   const rows = status.services.map(svc => {
@@ -435,6 +460,7 @@ function render(status, history, awsCatalog, gcpCatalog) {
     let grp = "";
     if (svc.group && svc.group !== lastGroup && status.services.some(x => x.group && x.group !== svc.group)) {
       grp = `<tr class="grp"><td colspan="4"><div class="grphead"><span>${esc(svc.group)}</span>${vendorLine(status.vendor, svc.group)}</div></td></tr>`;
+      if (VIZ_SLOT[svc.group]) grp += `<tr class="viz" id="viz-${VIZ_SLOT[svc.group]}" hidden><td colspan="4"></td></tr>`;
     }
     lastGroup = svc.group;
     const fetchNote = svc.fetch_ok === false ? `<div class="checked stale">Last fetch failed — showing previous data</div>` : sgStale(svc.sg_last_checked);
@@ -504,11 +530,10 @@ function donut(c) {
 }
 const WIN_LABEL = { "24h": "Past 24 hours", "7d": "Past 7 days", "30d": "Past 30 days" };
 function renderUptime(u, status) {
-  const box = document.getElementById("uptime");
-  if (!u || !u.windows) { box.hidden = true; return; }
+  if (!u || !u.windows) { fillViz("m365", ""); return; }
   const names = Object.fromEntries((status.services || []).map(s => [s.id, s.name]));
   const since = new Date(u.data_since).toLocaleDateString([], { month: "short", day: "numeric" });
-  document.getElementById("tiles").innerHTML = Object.entries(u.windows).map(([k, w]) => {
+  const tiles = Object.entries(u.windows).map(([k, w]) => {
     const c = w.core;
     if (!c) return `<div class="tile"><div class="lbl">${WIN_LABEL[k] || k}</div><div class="big muted" style="text-align:center">—</div></div>`;
     const per = (u.core_ids || []).map(id => {
@@ -528,9 +553,8 @@ function renderUptime(u, status) {
   const SHORT = { teams: "Teams", entra: "Entra" };
   const coreNames = (u.core_ids || []).map(id => SHORT[id] || names[id] || id);
   const core = coreNames.length > 1 ? coreNames.slice(0, -1).join(", ") + ", and " + coreNames[coreNames.length - 1] : coreNames.join("");
-  document.getElementById("upnote").textContent =
-    `Average uptime for ${core}. Warn and Down statuses count against uptime. Source: StatusGator.`;
-  box.hidden = false;
+  fillViz("m365", `<div class="vizh">Core services uptime</div><div class="tiles">${tiles}</div>
+    <div class="upnote">${esc(`Average uptime for ${core}. Warn and Down statuses count against uptime. Source: StatusGator.`)}</div>`);
 }
 
 function newsItems(items) {
@@ -608,17 +632,85 @@ function regionPanel(title, vrec, regions, keyOf, matchIssue) {
       ${dots}</svg>${foot}</div>`;
 }
 const gcpId = r => (String(r).match(/\(([a-z0-9-]+)\)\s*$/) || [])[1] || r;
-function renderRegions(status, awsCatalog, gcpCatalog) {
-  const box = document.getElementById("regions");
+// Daily uptime for one service: time-weighted share of Up / Warn / Down per local calendar day,
+// computed the same way as data/uptime.json (a status holds until the next check, at most 5 h;
+// unknown and maintenance time is left out).
+const HOLD_MS = 5 * 3600000, DAY_MS = 86400000;
+function dailyUptime(id, history, days) {
+  const pts = (history || []).filter(p => p.s && id in p.s).map(p => ({ t: +new Date(p.t), s: p.s[id] })).sort((a, b) => a.t - b.t);
+  const now = Date.now();
+  const start0 = new Date(); start0.setHours(0, 0, 0, 0);
+  const out = [];
+  for (let d = days - 1; d >= 0; d--) {
+    const st = new Date(start0); st.setDate(st.getDate() - d);
+    const en = new Date(st); en.setDate(en.getDate() + 1);
+    out.push({ start: +st, end: Math.min(+en, now), up: 0, warn: 0, down: 0, today: d === 0 });
+  }
+  pts.forEach((p, i) => {
+    if (!(p.s in { up: 1, warn: 1, down: 1 })) return;
+    const a = p.t, b = Math.min(i + 1 < pts.length ? pts[i + 1].t : now, a + HOLD_MS, now);
+    for (const day of out) {
+      const lo = Math.max(a, day.start), hi = Math.min(b, day.end);
+      if (hi > lo) day[p.s] += hi - lo;
+    }
+  });
+  return out.map(day => {
+    const span = day.end - day.start, known = day.up + day.warn + day.down;
+    return { ...day, span, known, cover: span > 0 ? known / span : 0 };
+  });
+}
+function trendPanel(id, history, uptime) {
+  const days = dailyUptime(id, history, 7);
+  const W = 300, H = 150, top = 18, bot = 20, ph = H - top - bot, n = days.length;
+  const slot = W / n, bw = Math.min(26, slot - 12);
+  const dayName = (day) => day.today ? "Today" : new Date(day.start).toLocaleDateString([], { weekday: "short" });
+  const dateName = (day) => new Date(day.start).toLocaleDateString([], { weekday: "long", month: "short", day: "numeric" });
+  let bars = "";
+  days.forEach((day, i) => {
+    const x = i * slot + (slot - bw) / 2, cx = x + bw / 2;
+    bars += `<rect class="track" x="${x}" y="${top}" width="${bw}" height="${ph}" rx="3"></rect>`;
+    let tipText = `${dateName(day)}${day.today ? " (so far)" : ""}`;
+    if (day.known > 0) {
+      // segments stack from the baseline: Up, then Warn, then Down, scaled to the time with data
+      let y = top + ph;
+      const parts = [["up", "Up"], ["warn", "Warn"], ["down", "Down"]].filter(([k]) => day[k] > 0);
+      parts.forEach(([k], j) => {
+        const h = ph * day[k] / day.known;
+        const gap = j < parts.length - 1 ? 2 : 0;
+        y -= h;
+        bars += `<rect class="seg ${k}" x="${x}" y="${y + gap}" width="${bw}" height="${Math.max(h - gap, 1)}" rx="3"></rect>`;
+      });
+      const upPct = 100 * day.up / day.known;
+      tipText += "\n" + parts.map(([k, l]) => `${l} ${pct(100 * day[k] / day.known)}`).join(" · ");
+      if (day.cover < 0.95) tipText += `\nChecks cover ${Math.round(day.cover * 100)}% of this ${day.today ? "day so far" : "day"}`;
+      if (upPct < 99.95) bars += `<text class="val" x="${cx}" y="${top - 5}">${pct(upPct)}</text>`;
+    } else tipText += "\nNo checks recorded";
+    bars += `<text class="ax${day.today ? " today" : ""}" x="${cx}" y="${H - 5}">${esc(dayName(day))}</text>`;
+    bars += `<rect class="hitbar" x="${i * slot}" y="0" width="${slot}" height="${H}" data-tip="${esc(tipText)}"></rect>`;
+  });
+  const win = k => uptime && uptime.windows && uptime.windows[k];
+  const val = k => { const w = win(k), x = w && w.services && w.services[id]; return x ? pct(x.up) : "—"; };
+  const w30 = win("30d");
+  const since = uptime && uptime.data_since ? new Date(uptime.data_since).toLocaleDateString([], { month: "short", day: "numeric" }) : "";
+  return `<div class="trend"><div class="rh"><span class="rt">Daily uptime</span>
+      <span class="hero"><b>${val("7d")}</b>past 7 days</span></div>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily uptime for the past 7 days">
+      <line class="base" x1="0" x2="${W}" y1="${top + ph + 0.5}" y2="${top + ph + 0.5}"></line>${bars}</svg>
+    <div class="tlegend"><span><i style="background:var(--good)"></i>Up</span><span><i style="background:var(--warning)"></i>Warn</span><span><i style="background:var(--critical)"></i>Down</span><span><i style="background:var(--empty)"></i>No data</span></div>
+    <div class="stats"><span>24 h <b>${val("24h")}</b></span><span>7 d <b>${val("7d")}</b></span>
+      <span>30 d <b>${val("30d")}</b>${w30 && !w30.full && since ? ` (since ${esc(since)})` : ""}</span></div></div>`;
+}
+
+function renderRegions(status, history, uptime, awsCatalog, gcpCatalog) {
   const v = id => (status.vendor || []).find(x => x.id === id);
-  const panels = [];
-  if (awsCatalog && awsCatalog.regions) panels.push(regionPanel("AWS", v("aws"), awsCatalog.regions,
-    r => "aws:" + r, (i, r) => i.region === r));
-  if (gcpCatalog && gcpCatalog.regions) panels.push(regionPanel("Google Cloud", v("gcp"), gcpCatalog.regions,
-    r => "gcp:" + gcpId(r), (i, r) => { const id = gcpId(r); return new RegExp("(^|[^a-z0-9-])" + id + "([^a-z0-9-]|$)").test(i.region || ""); }));
-  if (!panels.length) { box.hidden = true; return; }
-  document.getElementById("rmaps").innerHTML = panels.join("");
-  box.hidden = false;
+  const note = src => `<div class="upnote">Each dot is a cloud Region; a pulsing dot has an open issue. Dot positions are approximate. Daily uptime counts Warn and Down against uptime. Source: ${src}.</div>`;
+  const block = (map, id, src) => `<div class="vizgrid">${map}${trendPanel(id, history, uptime)}</div>${note(src)}`;
+  if (awsCatalog && awsCatalog.regions) fillViz("aws", block(regionPanel("North America Regions", v("aws"), awsCatalog.regions,
+    r => "aws:" + r, (i, r) => i.region === r), "aws", "AWS Health Dashboard"));
+  else fillViz("aws", "");
+  if (gcpCatalog && gcpCatalog.regions) fillViz("gcp", block(regionPanel("North America Regions", v("gcp"), gcpCatalog.regions,
+    r => "gcp:" + gcpId(r), (i, r) => { const id = gcpId(r); return new RegExp("(^|[^a-z0-9-])" + id + "([^a-z0-9-]|$)").test(i.region || ""); }), "gcp", "Google Cloud status page"));
+  else fillViz("gcp", "");
 }
 
 async function load() {
@@ -634,7 +726,7 @@ async function load() {
     ]);
     render(status, history, awsCatalog, gcpCatalog);
     renderUptime(uptime, status);
-    try { renderRegions(status, awsCatalog, gcpCatalog); } catch (e) { document.getElementById("regions").hidden = true; }
+    try { renderRegions(status, history, uptime, awsCatalog, gcpCatalog); } catch (e) { fillViz("aws", ""); fillViz("gcp", ""); }
     renderNews(news);
   } catch (e) {
     document.getElementById("summary").textContent = "Could not load status data";
