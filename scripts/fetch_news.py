@@ -22,11 +22,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "news.json"
-# Exact product + "outage" phrases only. Bare words like Teams/Outlook/outage matched sports teams,
-# power outages and other noise.
-QUERY = ('("Microsoft 365 outage" OR "Microsoft Teams outage" OR "Outlook outage" OR '
-         '"Exchange Online outage" OR "Azure outage" OR "Entra outage" OR "Microsoft outage" OR '
-         '"AWS outage" OR "Amazon Web Services outage" OR "Google Cloud outage" OR "Cloudflare outage") '
+# "outage" must be in the headline (intitle:), plus a product name anywhere. Bare words like
+# Teams/Outlook without that matched sports teams, power outages and other noise.
+QUERY = ('intitle:outage ("Microsoft 365" OR "Microsoft Teams" OR Outlook OR "Exchange Online" OR '
+         'Azure OR Entra OR Microsoft OR AWS OR "Amazon Web Services" OR "Google Cloud" OR Cloudflare) '
          'when:2d')
 MAX_ITEMS = 15
 MAX_AGE_HOURS = 48   # Google doesn't always honor when:2d, so old stories are dropped here too
