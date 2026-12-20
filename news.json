@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T21:19:20Z",
+  "fetched_at": "2026-12-20T22:19:26Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -70,12 +70,6 @@
       "published": "2026-12-19T06:41:50Z"
     },
     {
-      "title": "Microsoft Outage Sparks CYBERATTACK Fears",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1lZaVF0YmhmM0lRemJuRTRzbk9KWEMyQXNEX3BzMHFPcDRNaUx5a1BWSEwwdjdSc2NGLW9kbWU5ZHJIdXVmSUFVWGNoVGhfczd4UlBmaTZNenZ3cnhmZWZtTHFQbDFSblMwVkdXendTUmh0M0ExZHVjUEdGaTlLM0ZjMzlSbVRUcnpJY3B5WktuaDd1LV9vdmtjMEFFOFI4VGE2NHR2a2Y?oc=5",
-      "published": "2026-12-19T06:35:51Z"
-    },
-    {
       "title": "This week in aviation: Azure outage hits IndiGo, Cow Group eyes SpiceJet stake",
       "source": "Forbes India",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlOLVI1N3RDUDR5TUh2WjlQamh5RG9DREFTRGUzNXpRblNhSF9ndnlnVlcyek5yb29ZekFGTWNSSVQyMHJzemF0NEk1VDVMVVhFTndyODNWNnFPUU1PeVc1ejVzUXRSOWRHSWtNaWFrZWgzSjhyZ0FYREhzZmJhS3FGemxEYVVqcmJBM2RKZTBJdXB0ckkwWHBjWDZFUnkxbG1nSlQwNWFMRFFyejlyTGN6SXlGSzBVZUVhVkhDM2xRa0Nmb2ZMekNMUTNpam44SG50QXYtRHRxaWM?oc=5",
@@ -92,10 +86,16 @@
       "source": "SC Media",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
       "published": "2026-12-19T01:56:24Z"
+    },
+    {
+      "title": "Is Grok down? Users report outage with X AI bot",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Zy12Y1hYY0VfeDVUMXU5VGZhbndxNUVvcWxwMU1RRW1WaFNIMVpsMFlveE5Yck5KS2UyajNIakhRV2sxSktDR1VfX2pLSi1Ec09FTDdZNTU2Vnl5SzlUTUFB?oc=5",
+      "published": "2026-12-18T22:19:32Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-20T21:19:20Z",
+    "fetched_at": "2026-12-20T22:19:26Z",
     "items": [
       {
         "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
