@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T12:19:38Z",
+  "fetched_at": "2026-12-20T13:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-20T12:19:38Z",
+    "fetched_at": "2026-12-20T13:19:28Z",
     "items": [
       {
         "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
