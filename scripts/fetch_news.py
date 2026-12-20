@@ -22,10 +22,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "news.json"
-QUERY = ('(outage OR "service disruption" OR "went down") '
-         '("Microsoft 365" OR Azure OR Teams OR Outlook OR AWS OR "Google Cloud" OR Cloudflare) '
+# Exact product + "outage" phrases only. Bare words like Teams/Outlook/outage matched sports teams,
+# power outages and other noise.
+QUERY = ('("Microsoft 365 outage" OR "Microsoft Teams outage" OR "Outlook outage" OR '
+         '"Exchange Online outage" OR "Azure outage" OR "Entra outage" OR "Microsoft outage" OR '
+         '"AWS outage" OR "Amazon Web Services outage" OR "Google Cloud outage" OR "Cloudflare outage") '
          'when:2d')
 MAX_ITEMS = 15
+MAX_AGE_HOURS = 48   # Google doesn't always honor when:2d, so old stories are dropped here too
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 
@@ -56,6 +60,8 @@ def parse_rss(xml_bytes):
         try:
             when = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(timezone.utc)
         except (TypeError, ValueError):
+            continue
+        if (datetime.now(timezone.utc) - when).total_seconds() > MAX_AGE_HOURS * 3600:
             continue
         key = title.lower()
         if not title or not link.startswith("https://") or key in seen:
