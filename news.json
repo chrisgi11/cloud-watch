@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T23:50:50Z",
+  "fetched_at": "2026-12-20T00:19:28Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "NBC Sports",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkhnNHhGU3NBWER5ZERnZUt6OTRxS3VBRGk5enJidlFaV0tEcTRQaUwzMGhGN3Y0LWRBZElHdE43eEN2LUM3RjJjOXZiMklXRWhaSW9xMWtNSWUwWU5Nc3V3TnNiZGEzaC0yand5TEhpN0ZnQTJLZUw4VmNFMG51enZHRnZfSUNfRWpOcFo3QkNfYlJRY2lvUWVBY3Vpdlg3YjhDMEw3dWJIcjgyWGtUVjhGVWs4NzhVWllv?oc=5",
       "published": "2026-12-19T22:20:46Z"
+    },
+    {
+      "title": "RPKI Outage \u2013 What Happened to BGP Routing",
+      "source": "Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFEtMHpGd1lQbTl0aDJmb0xxRnhRM3E2X2hIR1NrTkx4V3RTNjlnUWpBNzJKSEd6eVA1dHcxY1dlNDRjRlFON1JxeG5ocVlkNHNjYld0Y09mc0EzOTRXQ01GbzEwczY2YVFPN3pGYWpuLWlnMTBkQnJIVVRKWGFBYUZEdDBCZ19acndub05xdV9iZw?oc=5",
+      "published": "2026-12-19T21:06:57Z"
     },
     {
       "title": "NFL Blames Verizon Software Issue for Headset Outage",
@@ -86,16 +92,10 @@
       "source": "Free Press Journal",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFJ3dUlDQUNkVXZ5YnlVc2x6THpPckNrdjNXaVFkMmF6akxrbXJ3MW1ESHNyd0lYSFRDOVFvZklNR3NaRDc2RXluak0xN29Ud0hkbVpkSjJ1aDVMcEhZODlPaUNEUGNlcTJ3bTNWc0VRZUNUdENIYVNEU3ZMRld5V0plSDhJaFlCcnhxbHRWeE9fNEdMM3I3M29uWkhya3NmY0RJLUV6R2FESFhZOXFSS2R3dHYtT2hoTlhJNjgzTkVsZWw0bkHSAcsBQVVfeXFMTWxXNlB1d3UtRndsX1U1elRaN2NIbFB2RlhZX21tX2ZoUFVNVjJrUlBSdV9jZ1NWaFJLTEU5WG4xcUNFUzBtb090ckNlSXZ3ZW9VS3pvQXlvWERLOWFwXzBQWHFNdjVnNVZ3bjdEWlZaSk8yX1JWMTRxWjRMUTNkcXowdmRFd204eEJ6TGFDQThfTC1hblNUYWx5M0cxLWNiTnJ5Y0hsSWpsbVFJa1czcVl1anRZMk50NllvaTNhSV9LQmZVczFjODBoWTQ?oc=5",
       "published": "2026-12-19T04:10:16Z"
-    },
-    {
-      "title": "Microsoft Azure outage took out software used by Taney County ambulance dispatchers",
-      "source": "KY3",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0o3UVZMbVZ6UGtpNnFjZ3JYVnpKRWt0OWw4MGYwdUFYZ3Yzb0YtSVF0dnE3dUUyQUZxYVR5Q3NHN3BQcXNheDJkSlhialF0aGlIanFxRi03YVVBNnVxVHZsTmxGZklEMlp6M2tQMzZuSzZISEVyeGM4LVJoY0htVHAyZXRVLTV2MDhXNU1aSUhFY3hSbTMteUNTR29wbGFveVdwZnhwNVJEOTNfSzBybkdnV3I5UdIBygFBVV95cUxPNHU1S0x4SVlCS08yRFl3TEtpZnh6RzZLUzBacDk5QndqNGlaNUlQZ0hnbmJ0aG05WTM4VC1ialBtUjlKZ21CSVEtNzdnbnhiZUZEblBYQkg0c0ZVeGVxN082bDVHM2doUUNBQjJ2Z0t4Y0c0Z09uWktFU3g1X2JSdEVTM2UtVDlhZ2FfVHhFNENicXhGTVNOMC1jYWd4c0FwUGkwR1pOR2NUbUJfRjBnSUJWME1lNlZ1VjVJX3Etb0ttQWI0TC11aGNn?oc=5",
-      "published": "2026-12-19T03:41:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-19T23:50:50Z",
+    "fetched_at": "2026-12-20T00:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
