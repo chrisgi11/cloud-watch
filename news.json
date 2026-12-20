@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-20T04:04:21Z",
+  "fetched_at": "2026-12-20T04:19:23Z",
   "source": "Google News RSS",
   "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "NFL sent memo to NFL teams after Broncos lost headset communication in Week 14",
+      "source": "Kansas City Star",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iMnlvS1FGNVJNc1cxRkJMUWZFcFU0ZmVRUDEyYmtHZUo3azgxRFVMckRFcDJWOHRmdENrMmsxZ2d1VlRUVGxfeC1NZjUzNUxBbHVoaFBRZVdpLUVYazh0WHIzYndZZw?oc=5",
+      "published": "2026-12-19T23:55:00Z"
+    },
     {
       "title": "Unpacking NFL's memo on Week 14 headset outage",
       "source": "NBC Sports",
@@ -40,12 +46,6 @@
       "published": "2026-12-19T17:47:00Z"
     },
     {
-      "title": "NFL Reportedly Explains Cause of League-Wide Headset Issues in Memo After Week 14 Outage",
-      "source": "Bleacher Report",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEJRMlFLbVZ5TFZjVUtXbm9ya0VZMGpETVJ6dERqbXplTm85Y1dvdWczZmgzczJhbjVaQWFTeVd2aUZnVUN0aU12cXY2RWJxSkVjcWFKRWVKYVo2blA0NUUwU3VUREdzb0ozM1ZwMWZZc0QtRmFrYzh5TjZxOTNZdWUzZkpUWUp5WEtGdC0weUlOOWRSb3NOR09vV2dJUmxMU3Y2a2tfMWxXMTVUTkhuVjM2VE1NTUVmWmV5SWc5WFFQQnFSV2c?oc=5",
-      "published": "2026-12-19T16:49:35Z"
-    },
-    {
       "title": "Shibariumscan Displays Cloudflare Error, Blocking Explorer Access",
       "source": "www.tokenpost.com",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMnVjSW9aYXBYY0VOVDVVQk5YQTMtb0xkTWcxVkFkaHpfUnpVcHhRUXR6VVNMRVRzcFJsTG0xVnFFejI4S2lwUkZwMUZJSC1WM05hN3RxLVU5OHc?oc=5",
@@ -76,26 +76,26 @@
       "published": "2026-12-19T10:16:20Z"
     },
     {
-      "title": "EasyPaisa Faces Prolonged Outage as App Keeps Hanging and Users Report Failed Transactions Across Pakistan",
-      "source": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2x0OENrLXdycVFRaUZRWF9LakF5eFgzem9wVjBFLTdiaU5QNUd1Y2VKTkhJd1gwZnU1UjdwVzdjQUpHRXdmVEtwVFNtNFhZNERPZ3FmcmpSbFR2eUY3cDFtaUZoTVZkX1Q5MlhmSFJqWW1EazFvRlFWY3F3RWRZdXpvanVWdTUwUGJmR3Rwc3hrb1ZJQ29PaC1WS0diejdSbGxvTnBjSmN2QTRo?oc=5",
-      "published": "2026-12-19T10:01:49Z"
-    },
-    {
-      "title": "Microsoft Declares \u2018Code Red\u2019 After Historic 24-Hour Global Outage",
-      "source": "UG Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9yaTI3dmFfTkVOYlVKNHh6bm1ndnNRRUt5SFBEemNwNEFlY2dSTG5ReWlZX21qUzlwNmZxNFBtdVUtZS1iWmlaeWI3TGVxYS1OR0pzWmZuSGh2S21KNm9vbEkwZlN4bjViUTBLT3FlSDNscWNjekVKcDZEQlQ3Q01GVG1vQ0VMWjVBMzducTlHWTRWZjh2XzFUR1pIY2c?oc=5",
-      "published": "2026-12-19T09:12:13Z"
-    },
-    {
       "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
       "source": "GBHackers News",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
       "published": "2026-12-19T06:41:50Z"
+    },
+    {
+      "title": "This week in aviation: Azure outage hits IndiGo, Cow Group eyes SpiceJet stake",
+      "source": "Forbes India",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlOLVI1N3RDUDR5TUh2WjlQamh5RG9DREFTRGUzNXpRblNhSF9ndnlnVlcyek5yb29ZekFGTWNSSVQyMHJzemF0NEk1VDVMVVhFTndyODNWNnFPUU1PeVc1ejVzUXRSOWRHSWtNaWFrZWgzSjhyZ0FYREhzZmJhS3FGemxEYVVqcmJBM2RKZTBJdXB0ckkwWHBjWDZFUnkxbG1nSlQwNWFMRFFyejlyTGN6SXlGSzBVZUVhVkhDM2xRa0Nmb2ZMekNMUTNpam44SG50QXYtRHRxaWM?oc=5",
+      "published": "2026-12-19T04:28:57Z"
+    },
+    {
+      "title": "Microsoft & Amazon Reaffirm $68.5 Billion Bet On India, AI & Data Centres Fuel Tech Ambitions",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFJ3dUlDQUNkVXZ5YnlVc2x6THpPckNrdjNXaVFkMmF6akxrbXJ3MW1ESHNyd0lYSFRDOVFvZklNR3NaRDc2RXluak0xN29Ud0hkbVpkSjJ1aDVMcEhZODlPaUNEUGNlcTJ3bTNWc0VRZUNUdENIYVNEU3ZMRld5V0plSDhJaFlCcnhxbHRWeE9fNEdMM3I3M29uWkhya3NmY0RJLUV6R2FESFhZOXFSS2R3dHYtT2hoTlhJNjgzTkVsZWw0bkHSAcsBQVVfeXFMTWxXNlB1d3UtRndsX1U1elRaN2NIbFB2RlhZX21tX2ZoUFVNVjJrUlBSdV9jZ1NWaFJLTEU5WG4xcUNFUzBtb090ckNlSXZ3ZW9VS3pvQXlvWERLOWFwXzBQWHFNdjVnNVZ3bjdEWlZaSk8yX1JWMTRxWjRMUTNkcXowdmRFd204eEJ6TGFDQThfTC1hblNUYWx5M0cxLWNiTnJ5Y0hsSWpsbVFJa1czcVl1anRZMk50NllvaTNhSV9LQmZVczFjODBoWTQ?oc=5",
+      "published": "2026-12-19T04:10:16Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-20T04:04:21Z",
+    "fetched_at": "2026-12-20T04:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
