@@ -7,7 +7,7 @@ from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
 SITE = "https://cloudwatch.chrisgill.com/"
-FROM = "Cloud Service Watch <cloudwatch@brief.chrisgill.com>"
+FROM = "Cloud Watch <cloudwatch@brief.chrisgill.com>"
 TO = ["chris.gill@valero.com"]
 DRY = os.environ.get("DRY_RUN") == "1"
 CT = ZoneInfo("America/Chicago")
@@ -58,7 +58,7 @@ def build_html(a, extra):
     return f"""<!DOCTYPE html><html><body style="margin:0;padding:0;background:#F3F4F6;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F3F4F6;"><tr><td align="center" style="padding:16px 8px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#FFFFFF;border-radius:8px;overflow:hidden;font-family:Segoe UI,Arial,sans-serif;">
-<tr><td style="background:#1F3A68;padding:14px 18px;color:#FFFFFF;font-size:16px;font-weight:bold;">Cloud Service Watch</td></tr>
+<tr><td style="background:#1F3A68;padding:14px 18px;color:#FFFFFF;font-size:16px;font-weight:bold;">Cloud Watch</td></tr>
 <tr><td style="height:5px;background:{bar};font-size:0;line-height:0;">&nbsp;</td></tr>
 <tr><td style="padding:16px 18px 6px 18px;font-size:18px;font-weight:bold;color:#111827;">{e(a["name"])} status changed</td></tr>
 <tr><td style="padding:8px 18px 16px 18px;">
