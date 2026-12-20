@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T15:40:16Z",
+  "fetched_at": "2026-12-20T16:19:29Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -18,8 +18,8 @@
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4UXBNOENHejB0bkZqX0xhemltMHJkaDY5dmdpMEdfMWUzZDgwbW5qbGxnaExqaER5djFoeGJha2JucXBPR1BBODUzNjdrU1ZUbWZUV0VMRDF0SzR4SnBmNGFwVjZwZzZnUkZQXzcxUUpLdw?oc=5",
-      "published": "2026-12-20T09:40:12Z"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLcklUdl9Fdjl5TGE5UFhoMDB6MVFjSVhwVVAycW1rUXYwLVRtZ3JfcnBTZVlob293Ml8yQXpnWUVSalk0cHd6Q1pOQllDSENmUllKNWhaYlg2MDYxRmxHZ1QzUDlXRnRmcjJfVHJnSGRkUQ?oc=5",
+      "published": "2026-12-20T09:51:12Z"
     },
     {
       "title": "Microsoft 365 Outage Triggers Login Errors; India Not Impacted",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-20T15:40:16Z",
+    "fetched_at": "2026-12-20T16:19:29Z",
     "items": [
       {
         "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
