@@ -1,10 +1,101 @@
 {
-  "fetched_at": "2026-12-20T04:46:48Z",
+  "fetched_at": "2026-12-20T04:48:58Z",
   "source": "Google News RSS",
-  "query": "(\"Microsoft 365 outage\" OR \"Microsoft Teams outage\" OR \"Outlook outage\" OR \"Exchange Online outage\" OR \"Azure outage\" OR \"Entra outage\" OR \"Microsoft outage\" OR \"AWS outage\" OR \"Amazon Web Services outage\" OR \"Google Cloud outage\" OR \"Cloudflare outage\") when:2d",
-  "items": [],
+  "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
+  "items": [
+    {
+      "title": "Shibariumscan Faces Another Cloudflare Outage as SHIB Forms Hourly Golden Cross",
+      "source": "Hokanews",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHNveWphbDFnOUhpVzk0VVlKa2NPSFBXQ09jLUdXT0tsdFFmWFZsaXFfajFjSFNiLV80UzdqUTBfRE9NdmVkWEZCZjJRWXAxelVSc3BQUDVEWUcyMmdKTmNGUHJsN0FJY1JYcDd0WEoya3k4SGdWbG1MR3dwTjBhcklB?oc=5",
+      "published": "2026-12-19T17:47:00Z"
+    },
+    {
+      "title": "UAE companies betting big on business continuity following Microsoft outage",
+      "source": "Arabian Business",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldDc05hY3FDbWszRnNDa21HeXpZZ3NudXBieVhBT0Vqcy1RT09oRzBnSTFCeDJTeHZ1UURDNi1VT0VUYjdJbU1odHVpS21jX28yaENGdW0xSUprd0pCcUp5d1dJdkRVdmY1UXV1X2ZzYUp2eFRPSnc4OE8teGt4ZjVGMVBvVlZHUjB5ckZacXpzdjFKeU90bW5lZU5hc3RxeUhSY204YTctbnVMZWItM3FkZGc0RVRnb3FtdGxKVG1EYzdqc2c?oc=5",
+      "published": "2026-12-19T12:23:20Z"
+    },
+    {
+      "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+      "source": "CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbHluajV5dEpROEZBRWozd1Q0YVB0UDZ6REIyMENMRmpqZkhCSUdCMWdRRGM0WV9aQkFfWVVGZUxZa1N6VUZIdGZTQUxiTERVTlBOQUd2V3ZGVmw5aVVtc2w3NW13c3o4c1RsOWtwZGZabVJMLWdZ0gF8QVVfeXFMTW1LZmtrYXJUQmtfMWNxc2tYLWhtVkhBQ2M5Ni11ZXN6TWxnWDU2RWNOT19INEhCTDBfYVFscy04aklrQnVJNXl3ZkRTWUxzcnZGQVNOdmR1LTJ4M3hJZ3dld0tXMVZMQ3Q0cnNNcWloQlhCMmFiWUh3RXBWSQ?oc=5",
+      "published": "2026-12-19T10:16:20Z"
+    },
+    {
+      "title": "Microsoft Declares \u2018Code Red\u2019 After Historic 24-Hour Global Outage",
+      "source": "UG Diplomat",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9yaTI3dmFfTkVOYlVKNHh6bm1ndnNRRUt5SFBEemNwNEFlY2dSTG5ReWlZX21qUzlwNmZxNFBtdVUtZS1iWmlaeWI3TGVxYS1OR0pzWmZuSGh2S21KNm9vbEkwZlN4bjViUTBLT3FlSDNscWNjekVKcDZEQlQ3Q01GVG1vQ0VMWjVBMzducTlHWTRWZjh2XzFUR1pIY2c?oc=5",
+      "published": "2026-12-19T09:12:13Z"
+    },
+    {
+      "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
+      "source": "GBHackers News",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
+      "published": "2026-12-19T06:41:50Z"
+    },
+    {
+      "title": "This week in aviation: Azure outage hits IndiGo, Cow Group eyes SpiceJet stake",
+      "source": "Forbes India",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlOLVI1N3RDUDR5TUh2WjlQamh5RG9DREFTRGUzNXpRblNhSF9ndnlnVlcyek5yb29ZekFGTWNSSVQyMHJzemF0NEk1VDVMVVhFTndyODNWNnFPUU1PeVc1ejVzUXRSOWRHSWtNaWFrZWgzSjhyZ0FYREhzZmJhS3FGemxEYVVqcmJBM2RKZTBJdXB0ckkwWHBjWDZFUnkxbG1nSlQwNWFMRFFyejlyTGN6SXlGSzBVZUVhVkhDM2xRa0Nmb2ZMekNMUTNpam44SG50QXYtRHRxaWM?oc=5",
+      "published": "2026-12-19T04:28:57Z"
+    },
+    {
+      "title": "Microsoft Azure outage took out software used by Taney County ambulance dispatchers",
+      "source": "KY3",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0o3UVZMbVZ6UGtpNnFjZ3JYVnpKRWt0OWw4MGYwdUFYZ3Yzb0YtSVF0dnE3dUUyQUZxYVR5Q3NHN3BQcXNheDJkSlhialF0aGlIanFxRi03YVVBNnVxVHZsTmxGZklEMlp6M2tQMzZuSzZISEVyeGM4LVJoY0htVHAyZXRVLTV2MDhXNU1aSUhFY3hSbTMteUNTR29wbGFveVdwZnhwNVJEOTNfSzBybkdnV3I5UdIBygFBVV95cUxPNHU1S0x4SVlCS08yRFl3TEtpZnh6RzZLUzBacDk5QndqNGlaNUlQZ0hnbmJ0aG05WTM4VC1ialBtUjlKZ21CSVEtNzdnbnhiZUZEblBYQkg0c0ZVeGVxN082bDVHM2doUUNBQjJ2Z0t4Y0c0Z09uWktFU3g1X2JSdEVTM2UtVDlhZ2FfVHhFNENicXhGTVNOMC1jYWd4c0FwUGkwR1pOR2NUbUJfRjBnSUJWME1lNlZ1VjVJX3Etb0ttQWI0TC11aGNn?oc=5",
+      "published": "2026-12-19T03:41:00Z"
+    },
+    {
+      "title": "Microsoft identifies internal security scan as cause of Azure outage",
+      "source": "SC Media",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
+      "published": "2026-12-19T01:56:24Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdE5FMzJVcWhiUjhHcjd6eWVfWHJDNjNaUXRfMEtPN1FuN0lDYjlsQVlPTDhjRk51d3QyMkIwTXVMbGdTV3N2UHBGVi14MGFELWhSR1dRNnhvWHZoM0xCcTI0d1dsb3YtRm9qakcxVmN3MVk?oc=5",
+      "published": "2026-12-19T00:19:39Z"
+    },
+    {
+      "title": "Is Grok down? Users report outage with X AI bot",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Zy12Y1hYY0VfeDVUMXU5VGZhbndxNUVvcWxwMU1RRW1WaFNIMVpsMFlveE5Yck5KS2UyajNIakhRV2sxSktDR1VfX2pLSi1Ec09FTDdZNTU2Vnl5SzlUTUFB?oc=5",
+      "published": "2026-12-18T22:19:32Z"
+    },
+    {
+      "title": "Microsoft restores 365 services after login outage | The Pioneer Bhubaneswar - newspaper",
+      "source": "Magzter",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR3RzUWoyR2xnd2Ixa0V2T196V3R5TWdRTFVDeGlvRUxoM09JUjloSi1BSGtVOW1vNEJ5bDZ4bjc4dXhzR1FoMks5SzAtVEhWNW05VHBTM2E0ajVubUgydXNmOXV1bGZHWWdZTnk2RFJyb0V2TGlxTjhlWkt1NXNRSnVXa1haTkU3TEZHSWhjOHRLMXZBSjN0LXVnaXlhQmRPMGlBck5qVVFkWS1yQXluTFhDdGNpR28?oc=5",
+      "published": "2026-12-18T21:58:58Z"
+    },
+    {
+      "title": "Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
+      "published": "2026-12-18T17:31:04Z"
+    },
+    {
+      "title": "Microsoft Azure outage exposes India\u2019s single-cloud risk",
+      "source": "Urban Acres",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13d3ppVVVRdVdTZkE2dmhOcmZWcTRuUlVPRmREUS1PeDRFZ25iNnVQZmE1bUVKUVNDRTg2TEhzWDFhS3RSclJUYUF1aENpc0EyVEpJMU1ReTkyWkNNWkw2UlhqR0Z5UngxbHpKYzl5bVhnXzFYdWdQYUZn?oc=5",
+      "published": "2026-12-18T16:54:16Z"
+    },
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "source": "Cloudflare Blog",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SVVxWU1fUjhqcTRZR2h1emJBeTNESnpOd2FieFRROU0yRUtKRS1VRlp2bFNPdDBlSFh3Rks5QjYzYmVBU2l2ei0zOE5zXzlmZEJwU08wQjZSS1NndzBTbw?oc=5",
+      "published": "2026-12-18T16:52:55Z"
+    },
+    {
+      "title": "Microsoft Azure outage cancels 287 IndiGo flights, strands 51,000 passengers",
+      "source": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2F3b1BhanJlUmNWUXZXMFJ0alNXRzZLSk1XaUhkaXQzVEQ3aFhKYmxqSVVHOTJkZmNreDZFSVItZGEyNGEydUptNUFjQmFaenU2N2g1WDdRRG1IZ3ozemZqNTRMQVJzTFhJSk9WTFdmSlc5eTlyMzItTmVYVE1Rdm1NcVpVWU1yS0tDOGhTbFhtYTFwSTNFRHNaM0VmcjJkdjU0RnpiYi1jQThNYUlZNTU3TjNvNWxIMHE4VEFB?oc=5",
+      "published": "2026-12-18T16:50:05Z"
+    }
+  ],
   "alerts": {
-    "fetched_at": "2026-12-20T04:46:48Z",
+    "fetched_at": "2026-12-20T04:48:58Z",
     "items": [
       {
         "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
