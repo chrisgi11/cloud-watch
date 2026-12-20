@@ -1,101 +1,10 @@
 {
-  "fetched_at": "2026-12-20T04:19:23Z",
+  "fetched_at": "2026-12-20T04:46:48Z",
   "source": "Google News RSS",
-  "query": "(outage OR \"service disruption\" OR \"went down\") (\"Microsoft 365\" OR Azure OR Teams OR Outlook OR AWS OR \"Google Cloud\" OR Cloudflare) when:2d",
-  "items": [
-    {
-      "title": "NFL sent memo to NFL teams after Broncos lost headset communication in Week 14",
-      "source": "Kansas City Star",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iMnlvS1FGNVJNc1cxRkJMUWZFcFU0ZmVRUDEyYmtHZUo3azgxRFVMckRFcDJWOHRmdENrMmsxZ2d1VlRUVGxfeC1NZjUzNUxBbHVoaFBRZVdpLUVYazh0WHIzYndZZw?oc=5",
-      "published": "2026-12-19T23:55:00Z"
-    },
-    {
-      "title": "Unpacking NFL's memo on Week 14 headset outage",
-      "source": "NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkhnNHhGU3NBWER5ZERnZUt6OTRxS3VBRGk5enJidlFaV0tEcTRQaUwzMGhGN3Y0LWRBZElHdE43eEN2LUM3RjJjOXZiMklXRWhaSW9xMWtNSWUwWU5Nc3V3TnNiZGEzaC0yand5TEhpN0ZnQTJLZUw4VmNFMG51enZHRnZfSUNfRWpOcFo3QkNfYlJRY2lvUWVBY3Vpdlg3YjhDMEw3dWJIcjgyWGtUVjhGVWs4NzhVWllv?oc=5",
-      "published": "2026-12-19T22:20:46Z"
-    },
-    {
-      "title": "RPKI Outage \u2013 What Happened to BGP Routing",
-      "source": "Meteora Web",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFEtMHpGd1lQbTl0aDJmb0xxRnhRM3E2X2hIR1NrTkx4V3RTNjlnUWpBNzJKSEd6eVA1dHcxY1dlNDRjRlFON1JxeG5ocVlkNHNjYld0Y09mc0EzOTRXQ01GbzEwczY2YVFPN3pGYWpuLWlnMTBkQnJIVVRKWGFBYUZEdDBCZ19acndub05xdV9iZw?oc=5",
-      "published": "2026-12-19T21:06:57Z"
-    },
-    {
-      "title": "NFL Blames Verizon Software Issue for Headset Outage",
-      "source": "Front Office Sports",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUhGOGtsZGNGcWljUDJ5WUFNSGVSN1JaYkpad1pyckRfNmhRTW1zUVJkbzVOcWlWeHFaSnpPMllicnNkQ1pFa29oNXJGdjlxM3p1SE16WXFoZmNIblhhT3NtNjhOVlpuZDhsem5pTFVKTThmYzI0WlFhLUlSbHUwUkRfMWY1RlFvS0pMcEtWMl9KYTFxVXc?oc=5",
-      "published": "2026-12-19T19:44:04Z"
-    },
-    {
-      "title": "Power outage in Aklavik enters its third day with equipment and maintenance teams sent to fix the faults",
-      "source": "arabcanadanews.ca",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd3U1dnVIaXlVOXpYeHJmVTZ3Zk1ERjVBVVQ5NXhnd3M3aUdMTnlVS3hYY0FmY2J0bWxQdDdaMW56NFRTU3RJTUNFYUZkYUl4OFFNUGVMa05aX2oyS0lYRENSSTBVRnV6RTZkeWJfa2I3dzdmSkFzSEcyNTJEUlN0dDktUnhBZ2VyUVdKNGNQeGluel9MeVZrZ1h3dnJhN0lGTGVISEp0bVAtU1lvSG5CN3AtMmlkOW92bXlURGNkUFJuWGNhZGhCLWtEUHVMWHhaekMxXzFtN0Y?oc=5",
-      "published": "2026-12-19T19:37:58Z"
-    },
-    {
-      "title": "Phishers are exploiting outages to trick employees. How can security teams keep up?",
-      "source": "Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHY1TGV2TGlZWlp4aHd6OGJtbUVrTzBTb3pkS25HcUFwMTlvaFZsX3RHTW5DMmtpaW8xdkh5R2kzeU1hYVozOWhKVFFRVWtaei1Hc1NOeFphMThrLW91aU5ZZGZwdEJUVEE5ZHkyNG4zUHhPZmFOZDVvUjlTVGRsZl9qdlk2dVQtcXQ0N3dFREZ5X2VRUDJXaTVFbzh4bDBJZ2hwckVvaW9zZ25qaXg1cUd5MDlfOElTT0cxNkp3?oc=5",
-      "published": "2026-12-19T18:28:43Z"
-    },
-    {
-      "title": "Shibariumscan Faces Another Cloudflare Outage as SHIB Forms Hourly Golden Cross",
-      "source": "Hokanews",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHNveWphbDFnOUhpVzk0VVlKa2NPSFBXQ09jLUdXT0tsdFFmWFZsaXFfajFjSFNiLV80UzdqUTBfRE9NdmVkWEZCZjJRWXAxelVSc3BQUDVEWUcyMmdKTmNGUHJsN0FJY1JYcDd0WEoya3k4SGdWbG1MR3dwTjBhcklB?oc=5",
-      "published": "2026-12-19T17:47:00Z"
-    },
-    {
-      "title": "Shibariumscan Displays Cloudflare Error, Blocking Explorer Access",
-      "source": "www.tokenpost.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMnVjSW9aYXBYY0VOVDVVQk5YQTMtb0xkTWcxVkFkaHpfUnpVcHhRUXR6VVNMRVRzcFJsTG0xVnFFejI4S2lwUkZwMUZJSC1WM05hN3RxLVU5OHc?oc=5",
-      "published": "2026-12-19T15:35:08Z"
-    },
-    {
-      "title": "UAE companies betting big on business continuity following Microsoft outage",
-      "source": "Arabian Business",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldDc05hY3FDbWszRnNDa21HeXpZZ3NudXBieVhBT0Vqcy1RT09oRzBnSTFCeDJTeHZ1UURDNi1VT0VUYjdJbU1odHVpS21jX28yaENGdW0xSUprd0pCcUp5d1dJdkRVdmY1UXV1X2ZzYUp2eFRPSnc4OE8teGt4ZjVGMVBvVlZHUjB5ckZacXpzdjFKeU90bW5lZU5hc3RxeUhSY204YTctbnVMZWItM3FkZGc0RVRnb3FtdGxKVG1EYzdqc2c?oc=5",
-      "published": "2026-12-19T12:23:20Z"
-    },
-    {
-      "title": "Dealing with widespread tech outages in the workplace",
-      "source": "Dallas News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
-      "published": "2026-12-19T12:10:16Z"
-    },
-    {
-      "title": "LAX Ground Stop: 1 Radar Outage, Cause Still Unknown",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFLbHJUY25XRXh0RUk0cnRjZ3lMZTRDOHgxd09VLTlYNHZ6b0xETHVIdXZUYktISWlqX0d2NUx2ZjMxYm9kbVo2M3lFVGdXcFh5NXJDdzUyRU00OXpuamJYZnRMbkV3eXZJVmZTZzdEYUtYVzlEQzFjWEZuTkxHemNmYmZ0ZGRTd0Zj?oc=5",
-      "published": "2026-12-19T10:48:13Z"
-    },
-    {
-      "title": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-      "source": "CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbHluajV5dEpROEZBRWozd1Q0YVB0UDZ6REIyMENMRmpqZkhCSUdCMWdRRGM0WV9aQkFfWVVGZUxZa1N6VUZIdGZTQUxiTERVTlBOQUd2V3ZGVmw5aVVtc2w3NW13c3o4c1RsOWtwZGZabVJMLWdZ0gF8QVVfeXFMTW1LZmtrYXJUQmtfMWNxc2tYLWhtVkhBQ2M5Ni11ZXN6TWxnWDU2RWNOT19INEhCTDBfYVFscy04aklrQnVJNXl3ZkRTWUxzcnZGQVNOdmR1LTJ4M3hJZ3dld0tXMVZMQ3Q0cnNNcWloQlhCMmFiWUh3RXBWSQ?oc=5",
-      "published": "2026-12-19T10:16:20Z"
-    },
-    {
-      "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
-      "source": "GBHackers News",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
-      "published": "2026-12-19T06:41:50Z"
-    },
-    {
-      "title": "This week in aviation: Azure outage hits IndiGo, Cow Group eyes SpiceJet stake",
-      "source": "Forbes India",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlOLVI1N3RDUDR5TUh2WjlQamh5RG9DREFTRGUzNXpRblNhSF9ndnlnVlcyek5yb29ZekFGTWNSSVQyMHJzemF0NEk1VDVMVVhFTndyODNWNnFPUU1PeVc1ejVzUXRSOWRHSWtNaWFrZWgzSjhyZ0FYREhzZmJhS3FGemxEYVVqcmJBM2RKZTBJdXB0ckkwWHBjWDZFUnkxbG1nSlQwNWFMRFFyejlyTGN6SXlGSzBVZUVhVkhDM2xRa0Nmb2ZMekNMUTNpam44SG50QXYtRHRxaWM?oc=5",
-      "published": "2026-12-19T04:28:57Z"
-    },
-    {
-      "title": "Microsoft & Amazon Reaffirm $68.5 Billion Bet On India, AI & Data Centres Fuel Tech Ambitions",
-      "source": "Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFJ3dUlDQUNkVXZ5YnlVc2x6THpPckNrdjNXaVFkMmF6akxrbXJ3MW1ESHNyd0lYSFRDOVFvZklNR3NaRDc2RXluak0xN29Ud0hkbVpkSjJ1aDVMcEhZODlPaUNEUGNlcTJ3bTNWc0VRZUNUdENIYVNEU3ZMRld5V0plSDhJaFlCcnhxbHRWeE9fNEdMM3I3M29uWkhya3NmY0RJLUV6R2FESFhZOXFSS2R3dHYtT2hoTlhJNjgzTkVsZWw0bkHSAcsBQVVfeXFMTWxXNlB1d3UtRndsX1U1elRaN2NIbFB2RlhZX21tX2ZoUFVNVjJrUlBSdV9jZ1NWaFJLTEU5WG4xcUNFUzBtb090ckNlSXZ3ZW9VS3pvQXlvWERLOWFwXzBQWHFNdjVnNVZ3bjdEWlZaSk8yX1JWMTRxWjRMUTNkcXowdmRFd204eEJ6TGFDQThfTC1hblNUYWx5M0cxLWNiTnJ5Y0hsSWpsbVFJa1czcVl1anRZMk50NllvaTNhSV9LQmZVczFjODBoWTQ?oc=5",
-      "published": "2026-12-19T04:10:16Z"
-    }
-  ],
+  "query": "(\"Microsoft 365 outage\" OR \"Microsoft Teams outage\" OR \"Outlook outage\" OR \"Exchange Online outage\" OR \"Azure outage\" OR \"Entra outage\" OR \"Microsoft outage\" OR \"AWS outage\" OR \"Amazon Web Services outage\" OR \"Google Cloud outage\" OR \"Cloudflare outage\") when:2d",
+  "items": [],
   "alerts": {
-    "fetched_at": "2026-12-20T04:45:04Z",
+    "fetched_at": "2026-12-20T04:46:48Z",
     "items": [
       {
         "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
