@@ -182,7 +182,8 @@
   .news { margin-top: 22px; }
   .news h2 { font-size: 15px; margin: 0 0 2px; font-weight: 650; }
   .news h2#newsh { font-size: 21px; }
-  .news #newssub { padding-bottom: 8px; border-bottom: 2px solid var(--text); margin-bottom: 0; }
+  .news .newshead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding-bottom: 8px; border-bottom: 2px solid var(--text); }
+  .news .newshead h2, .news .newshead .sub { margin: 0; }
   .news .sub { color: var(--text-3); font-size: 12px; margin-bottom: 6px; }
   .news ul { list-style: none; margin: 0; padding: 0; }
   .news li { padding: 8px 0; border-bottom: 1px solid var(--grid); }
@@ -204,7 +205,8 @@
     .donut .ctr small { font-size: 10px; }
     .tile .parts { flex-direction: column; }
     h1, .news h2#newsh { font-size: 19px; }
-    .news #newssub { padding-bottom: 6px; }
+    .news .newshead { display: block; padding-bottom: 6px; }
+    .news .newshead h2 { margin-bottom: 2px; }
     header { gap: 4px 12px; grid-template-columns: 1fr; }
     header .meta { grid-column: 1; grid-row: 3; }
     .wrap { overflow-x: visible; }
@@ -298,8 +300,10 @@
   <span><i style="background:var(--empty)"></i>No check</span>
 </div>
 <section class="news" aria-labelledby="newsh">
-  <h2 id="newsh">Cloud Outage Headlines (Google News)</h2>
-  <div class="sub" id="newssub">Loading…</div>
+  <div class="newshead">
+    <h2 id="newsh">Cloud Outage Headlines (Google News)</h2>
+    <div class="sub" id="newssub">Loading…</div>
+  </div>
   <ul id="newslist"></ul>
   <div id="alertsbox" hidden>
     <h2 id="alertsh" style="margin-top:18px">Google Alert headlines</h2>
