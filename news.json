@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T06:19:21Z",
+  "fetched_at": "2026-12-21T08:19:43Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -68,22 +68,10 @@
       "source": "UG Diplomat",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9yaTI3dmFfTkVOYlVKNHh6bm1ndnNRRUt5SFBEemNwNEFlY2dSTG5ReWlZX21qUzlwNmZxNFBtdVUtZS1iWmlaeWI3TGVxYS1OR0pzWmZuSGh2S21KNm9vbEkwZlN4bjViUTBLT3FlSDNscWNjekVKcDZEQlQ3Q01GVG1vQ0VMWjVBMzducTlHWTRWZjh2XzFUR1pIY2c?oc=5",
       "published": "2026-12-19T09:12:13Z"
-    },
-    {
-      "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
-      "source": "GBHackers News",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uWUF5VU11X21mQmFTSTJuX1lzZXNwYjE4QXVlRGlCN0ctbC0wbm1jWnN4SkF3Qi02SURmTzJCd0pGTUVSX1hwYkpRREFkUFVVYmY5eGJpNzLSAV5BVV95cUxNUlhNZTVkUUhJMUYwTXhoWktqcHpsUTdid05vR3RyU2lheF9VUlU5Q2dxMTRzeF85T2V3UVFrY3hJQk1GNG9RbUJHSjM2R1BTd1VZdEhXNmczR1dZdkln?oc=5",
-      "published": "2026-12-19T06:41:50Z"
-    },
-    {
-      "title": "Microsoft Outage Sparks CYBERATTACK Fears",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1lZaVF0YmhmM0lRemJuRTRzbk9KWEMyQXNEX3BzMHFPcDRNaUx5a1BWSEwwdjdSc2NGLW9kbWU5ZHJIdXVmSUFVWGNoVGhfczd4UlBmaTZNenZ3cnhmZWZtTHFQbDFSblMwVkdXendTUmh0M0ExZHVjUEdGaTlLM0ZjMzlSbVRUcnpJY3B5WktuaDd1LV9vdmtjMEFFOFI4VGE2NHR2a2Y?oc=5",
-      "published": "2026-12-19T06:35:51Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-21T07:19:36Z",
+    "fetched_at": "2026-12-21T08:19:43Z",
     "items": [],
     "debug": {
       "bytes": 498,
