@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T22:19:32Z",
+  "fetched_at": "2026-12-21T23:19:30Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGZiR0NrTG94UjhlUkM4SHZmVDRjV3ZTUHVZbG9ERGR4RVR5QVZxYkcwNExyTC1hc0Z2Zkl5V1JmS2QxM0xZSnVleUx0R3R1YzBEV05Fb3ZPZnpvdDJULUxTWTFtUFZxSFR2ZWdLQnFRY25DSHFNNDFqY3JGQVVRdzRubUlaNnZsOGZCZjJ5ME5nc2FpbEl3aTlMWVZUNXVRRXotZjZRVEpTcDE3dUVGSFBHaklZd21JQUVRd3pHRWRZUkV0ay1qTw?oc=5",
       "published": "2026-12-21T16:14:33Z"
+    },
+    {
+      "title": "Internet outage directed by govt: Cloudflare Radar",
+      "source": "New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkhISTBrNUdlenpsSlNYMG40TUU2YllFczlDWFBRbnM1aTREeTVDcWpDOWpvSzJWM2tFb2t2QXh0RHUtYUxObXJPalp0OFhyRVIwWmxpbFZkblBDeFNKa29wOFNSTU5VcVJfYzk2SjRmWVV6YnlHeFJnN3BtNTBpVVVWWFRyM3ZVTHg3QnZSYk0wdw?oc=5",
+      "published": "2026-12-21T14:58:23Z"
     },
     {
       "title": "Managing the outage risk",
@@ -59,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-21T22:19:32Z",
+    "fetched_at": "2026-12-21T23:19:31Z",
     "items": [],
     "debug": {
       "bytes": 498,
