@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T19:19:32Z",
+  "fetched_at": "2026-12-21T20:19:32Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,12 +14,6 @@
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGZiR0NrTG94UjhlUkM4SHZmVDRjV3ZTUHVZbG9ERGR4RVR5QVZxYkcwNExyTC1hc0Z2Zkl5V1JmS2QxM0xZSnVleUx0R3R1YzBEV05Fb3ZPZnpvdDJULUxTWTFtUFZxSFR2ZWdLQnFRY25DSHFNNDFqY3JGQVVRdzRubUlaNnZsOGZCZjJ5ME5nc2FpbEl3aTlMWVZUNXVRRXotZjZRVEpTcDE3dUVGSFBHaklZd21JQUVRd3pHRWRZUkV0ay1qTw?oc=5",
       "published": "2026-12-21T16:14:33Z"
-    },
-    {
-      "title": "CNA938 Rewind - #TalkBack: Microsoft global outage; what was your back-up; do you even have one?",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPem9MdkxyQjdudHYwX2VZYzNsdHFOczVjUUZTQXNPenZGRXJqdFdfSC1KdUhXSHRuYjhmajBTemtCdlpub2txNHZwMlUySzZ2UVNDanJzVmtQZHVCcm1ySG8tb2dGQmNmd1lXSy1NN1Zza3RHaVR3bzB4TTRwTTBRS2xRdjRXUlVaNTRrQzNQOGlQX0xEZVNYMUNiOXBSd0RhM2d5TzhoZ1F0aE9IUFQtaUJ1TWJIWmVDWTBIcG85eVprXzFHRThxY3FwQkdkcjJPOTFZN1BtRTlPRTVI?oc=5",
-      "published": "2026-12-21T14:57:51Z"
     },
     {
       "title": "Managing the outage risk",
@@ -65,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-21T19:19:32Z",
+    "fetched_at": "2026-12-21T20:19:32Z",
     "items": [],
     "debug": {
       "bytes": 498,
