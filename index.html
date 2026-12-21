@@ -121,20 +121,20 @@
   .tile .parts i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
   .tile .cov { font-size: 11px; color: var(--text-3); margin-top: 4px; }
   .upnote { font-size: 12px; color: var(--text-3); margin-top: 6px; }
-  .hbars { padding: 10px 12px; border-radius: 8px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring); }
-  .hbars .hrow { display: grid; grid-template-columns: 96px minmax(0, 1fr) 56px; align-items: center; gap: 10px; padding: 5px 0; }
+  .hbars { display: flex; flex-direction: column; justify-content: center; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring); }
+  .hbars .hrow { display: grid; grid-template-columns: 96px minmax(0, 1fr) 56px; align-items: center; gap: 10px; padding: 9px 0; }
   .hbars .hlbl { font-size: 12px; font-weight: 600; color: var(--text-2); }
-  .hbars .htrack { display: flex; gap: 2px; height: 16px; border-radius: 4px; background: var(--empty); overflow: hidden; }
+  .hbars .htrack { display: flex; gap: 2px; height: 22px; border-radius: 4px; background: var(--empty); overflow: hidden; }
   .hbars .hseg { height: 100%; min-width: 2px; }
   .hbars .hseg.up { background: var(--good); } .hbars .hseg.warn { background: var(--warning); } .hbars .hseg.down { background: var(--critical); }
-  .hbars .hval { font-size: 15px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .hbars .hval { font-size: 17px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
   .hbars .hnote { grid-column: 2 / 4; font-size: 11px; color: var(--text-3); margin-top: -2px; }
   .hbars .tlegend { display: flex; gap: 10px; font-size: 11px; color: var(--text-3); margin-top: 6px; }
   .hbars .tlegend i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
   /* Charts placed inside each provider's area of the table */
   tr.viz td { padding: 12px 0 16px; border-bottom: 0; font-weight: 400; }
   .vizh { font-size: 13px; font-weight: 650; color: var(--text-2); margin: 0 0 8px; }
-  .vizgrid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px; align-items: stretch; }
+  .vizgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; align-items: stretch; }
   .trend { padding: 10px 12px; border-radius: 8px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring); min-width: 0; display: flex; flex-direction: column; }
   .trend .rh { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
   .trend .rt { font-size: 13px; font-weight: 650; }
@@ -736,8 +736,7 @@ function trendPanel(id, history, uptime) {
 function renderRegions(status, history, uptime, awsCatalog, gcpCatalog) {
   const v = id => (status.vendor || []).find(x => x.id === id);
   const note = src => `<div class="upnote">Each dot is a cloud Region; a pulsing dot has an open issue. Dot positions are approximate. Warn and Down count against uptime. Source: ${src}.</div>`;
-  const block = (map, id, src) => `<div class="vizh">North America uptime</div>${serviceBars(uptime, id)}
-    <div class="vizgrid" style="margin-top:10px">${map}${trendPanel(id, history, uptime)}</div>${note(src)}`;
+  const block = (map, id, src) => `<div class="vizgrid">${map}${serviceBars(uptime, id)}</div>${note(src)}`;
   if (awsCatalog && awsCatalog.regions) fillViz("aws", block(regionPanel("North America Regions", v("aws"), awsCatalog.regions,
     r => "aws:" + r, (i, r) => i.region === r), "aws", "AWS Health Dashboard"));
   else fillViz("aws", "");
