@@ -121,6 +121,16 @@
   .tile .parts i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
   .tile .cov { font-size: 11px; color: var(--text-3); margin-top: 4px; }
   .upnote { font-size: 12px; color: var(--text-3); margin-top: 6px; }
+  .hbars { padding: 10px 12px; border-radius: 8px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring); }
+  .hbars .hrow { display: grid; grid-template-columns: 96px minmax(0, 1fr) 56px; align-items: center; gap: 10px; padding: 5px 0; }
+  .hbars .hlbl { font-size: 12px; font-weight: 600; color: var(--text-2); }
+  .hbars .htrack { display: flex; gap: 2px; height: 16px; border-radius: 4px; background: var(--empty); overflow: hidden; }
+  .hbars .hseg { height: 100%; min-width: 2px; }
+  .hbars .hseg.up { background: var(--good); } .hbars .hseg.warn { background: var(--warning); } .hbars .hseg.down { background: var(--critical); }
+  .hbars .hval { font-size: 15px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .hbars .hnote { grid-column: 2 / 4; font-size: 11px; color: var(--text-3); margin-top: -2px; }
+  .hbars .tlegend { display: flex; gap: 10px; font-size: 11px; color: var(--text-3); margin-top: 6px; }
+  .hbars .tlegend i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; }
   /* Charts placed inside each provider's area of the table */
   tr.viz td { padding: 12px 0 16px; border-bottom: 0; font-weight: 400; }
   .vizh { font-size: 13px; font-weight: 650; color: var(--text-2); margin: 0 0 8px; }
@@ -561,11 +571,24 @@ function renderUptime(u, status) {
   fillViz("m365", `<div class="vizh">Core services uptime</div>${tiles}
     <div class="upnote">${esc(`Average uptime for ${core}. Warn and Down statuses count against uptime. Source: StatusGator.`)}</div>`);
 }
-// Uptime tiles for one service (AWS, Google Cloud), counted from when it started being tracked.
-function serviceTiles(u, id) {
+// One horizontal stacked bar per window (24 h, 7 d, 30 d) for a service (AWS, Google Cloud),
+// counted from when it started being tracked. Up / Warn / Down, Warn and Down count against uptime.
+function serviceBars(u, id) {
   if (!u || !u.windows) return "";
   const sinceIso = u.since && u.since[id];
-  return uptimeTiles(u, w => w.services && w.services[id], w => !!(w.services_full ? w.services_full[id] : w.full), sinceIso);
+  const since = sinceIso ? new Date(sinceIso).toLocaleDateString([], { month: "short", day: "numeric" }) : "";
+  const rows = Object.entries(u.windows).map(([k, w]) => {
+    const c = w.services && w.services[id];
+    const lbl = WIN_LABEL[k] || k;
+    if (!c) return `<div class="hrow"><span class="hlbl">${lbl}</span><div class="htrack"></div><span class="hval muted">—</span></div>`;
+    const full = !!(w.services_full ? w.services_full[id] : w.full);
+    const segs = [["up", "Up"], ["warn", "Warn"], ["down", "Down"]].filter(([key]) => c[key] > 0)
+      .map(([key, label]) => `<div class="hseg ${key}" style="flex:${c[key]} 1 0" data-tip="${lbl}: ${label} ${pct(c[key])}"></div>`).join("");
+    return `<div class="hrow" role="img" aria-label="${lbl}: Up ${pct(c.up)}, Warn ${pct(c.warn)}, Down ${pct(c.down)}">
+      <span class="hlbl">${lbl}</span><div class="htrack">${segs}</div><span class="hval">${pct(c.up)}</span>
+      ${full || !since ? "" : `<span class="hnote">Based on data since ${esc(since)}</span>`}</div>`;
+  }).join("");
+  return `<div class="hbars">${rows}<div class="tlegend"><span><i style="background:var(--good)"></i>Up</span><span><i style="background:var(--warning)"></i>Warn</span><span><i style="background:var(--critical)"></i>Down</span></div></div>`;
 }
 // Checks for a service from before it started being tracked are treated as missing.
 function trackedHistory(history, uptime, id) {
@@ -713,7 +736,7 @@ function trendPanel(id, history, uptime) {
 function renderRegions(status, history, uptime, awsCatalog, gcpCatalog) {
   const v = id => (status.vendor || []).find(x => x.id === id);
   const note = src => `<div class="upnote">Each dot is a cloud Region; a pulsing dot has an open issue. Dot positions are approximate. Warn and Down count against uptime. Source: ${src}.</div>`;
-  const block = (map, id, src) => `<div class="vizh">North America uptime</div>${serviceTiles(uptime, id)}
+  const block = (map, id, src) => `<div class="vizh">North America uptime</div>${serviceBars(uptime, id)}
     <div class="vizgrid" style="margin-top:10px">${map}${trendPanel(id, history, uptime)}</div>${note(src)}`;
   if (awsCatalog && awsCatalog.regions) fillViz("aws", block(regionPanel("North America Regions", v("aws"), awsCatalog.regions,
     r => "aws:" + r, (i, r) => i.region === r), "aws", "AWS Health Dashboard"));
