@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:19:36Z",
+  "generated_at": "2026-12-22T15:19:40Z",
   "source": "StatusGator public service pages",
   "services": [
     {
@@ -11,11 +11,11 @@
       "critical": true,
       "status": "up",
       "status_text": "Exchange Online is up",
-      "sg_last_checked": "December 22, 2026 at 2:18 PM UTC",
+      "sg_last_checked": "December 22, 2026 at 3:18 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -29,8 +29,8 @@
       "critical": true,
       "status": "up",
       "status_text": "Microsoft Teams is up",
-      "sg_last_checked": "December 22, 2026 at 2:16 PM UTC",
-      "reports_24h": 8,
+      "sg_last_checked": "December 22, 2026 at 3:16 PM UTC",
+      "reports_24h": 9,
       "active_incident": null,
       "latest_incident": {
         "title": "Skype for Business users may not be able to instant message Microsoft Teams users",
@@ -38,7 +38,7 @@
         "severity": "Warn",
         "duration": "1h 19m"
       },
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -52,7 +52,7 @@
       "critical": true,
       "status": "up",
       "status_text": "Microsoft Entra is up",
-      "sg_last_checked": "December 22, 2026 at 2:18 PM UTC",
+      "sg_last_checked": "December 22, 2026 at 3:18 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -61,7 +61,7 @@
         "severity": "Warn",
         "duration": "8h 45m"
       },
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -75,11 +75,11 @@
       "critical": true,
       "status": "up",
       "status_text": "Azure is up",
-      "sg_last_checked": "December 22, 2026 at 2:15 PM UTC",
-      "reports_24h": null,
+      "sg_last_checked": "December 22, 2026 at 3:15 PM UTC",
+      "reports_24h": 0,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -93,7 +93,7 @@
       "critical": false,
       "status": "warn",
       "status_text": "Minor Microsoft 365 suite outage",
-      "sg_last_checked": "December 22, 2026 at 2:14 PM UTC",
+      "sg_last_checked": "December 22, 2026 at 3:19 PM UTC",
       "reports_24h": null,
       "active_incident": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
       "latest_incident": {
@@ -102,7 +102,7 @@
         "severity": "Warn",
         "duration": "3h 57m"
       },
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": "elsewhere"
@@ -116,11 +116,11 @@
       "critical": false,
       "status": "warn",
       "status_text": "Minor Microsoft 365 apps outage",
-      "sg_last_checked": "December 22, 2026 at 2:17 PM UTC",
+      "sg_last_checked": "December 22, 2026 at 3:17 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -134,7 +134,7 @@
       "critical": false,
       "status": "up",
       "status_text": "Power Platform is up",
-      "sg_last_checked": "December 22, 2026 at 2:16 PM UTC",
+      "sg_last_checked": "December 22, 2026 at 3:15 PM UTC",
       "reports_24h": 0,
       "active_incident": null,
       "latest_incident": {
@@ -143,7 +143,7 @@
         "severity": "Unconfirmed",
         "duration": "43m"
       },
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -157,11 +157,11 @@
       "critical": false,
       "status": "up",
       "status_text": "All 270 AWS services in North America operational",
-      "sg_last_checked": "December 22, 2026 at 2:19 PM UTC",
+      "sg_last_checked": "December 22, 2026 at 3:19 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -175,11 +175,11 @@
       "critical": false,
       "status": "up",
       "status_text": "All 242 Google Cloud products in North America operational",
-      "sg_last_checked": "December 22, 2026 at 2:19 PM UTC",
+      "sg_last_checked": "December 22, 2026 at 3:19 PM UTC",
       "reports_24h": null,
       "active_incident": null,
       "latest_incident": null,
-      "fetched_at": "2026-12-22T14:19:36Z",
+      "fetched_at": "2026-12-22T15:19:40Z",
       "fetch_ok": true,
       "fetch_error": null,
       "scope": null
@@ -196,7 +196,7 @@
       "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-22T14:19:36Z"
+      "fetched_at": "2026-12-22T15:19:40Z"
     },
     {
       "vendor": "microsoft",
@@ -208,7 +208,7 @@
       "message": "No Azure issues detected at this time. For more details, please visit the link below.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-22T14:19:36Z"
+      "fetched_at": "2026-12-22T15:19:40Z"
     },
     {
       "vendor": "microsoft",
@@ -220,7 +220,7 @@
       "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-22T14:19:36Z"
+      "fetched_at": "2026-12-22T15:19:40Z"
     },
     {
       "vendor": "aws",
@@ -241,7 +241,7 @@
       "elsewhere": 2,
       "fetch_ok": true,
       "status": "up",
-      "fetched_at": "2026-12-22T14:19:36Z"
+      "fetched_at": "2026-12-22T15:19:40Z"
     },
     {
       "vendor": "google",
@@ -258,7 +258,7 @@
       "service_count": 242,
       "region_count": 12,
       "status": "up",
-      "fetched_at": "2026-12-22T14:19:36Z"
+      "fetched_at": "2026-12-22T15:19:40Z"
     }
   ]
 }
