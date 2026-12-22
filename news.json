@@ -1,13 +1,31 @@
 {
-  "fetched_at": "2026-12-22T11:19:30Z",
+  "fetched_at": "2026-12-22T12:19:33Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
+      "title": "Is GTA 6 Down Right Now? Xbox Outage Leaves Players Unable to Play",
+      "source": "VICE",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51VDJWbEN3S05iQjE5TGFDNTh5YlFOZXVmQ3ZFbUZsZ0kyVG1rNm9Rcy1NTjdGa1FyZmFrQzlIWFJfQVZsUWxsRTlKVzFROGVIRlpGcl9uMmotOF9LRnc2UEY0clJBeGNQM09MWU9TTjZEd0x5YVRZ?oc=5",
+      "published": "2026-12-22T12:11:54Z"
+    },
+    {
+      "title": "Xbox online services are down in widespread outage but Microsoft is \"working on the issue\"",
+      "source": "GamesRadar+",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYnhhc2hDMlVGelBOMGVlcnYtZEZWV0hiSVk0b1JBS25meTRNUFhJV19WcWJGQkNsaDNJRkI2LVdHS1VIMmJhcXJSUDk2RHRwOV9adDhiSXl5YUxUMTNTT1ZYNmVqbjVSN2VuZi1XaVdfeG52UDVDcVV0X3lQc1JsaUtfSlNzeUl6Qk5xcDAxY1FyS3JIWlhQd0tmcUhUdnQxMWpmdGNCQlJKQl95WnNWNnBRMU1HSGdBYmZ2a3VpWQ?oc=5",
+      "published": "2026-12-22T12:11:08Z"
+    },
+    {
+      "title": "Xbox Servers Down as Microsoft Confirms Major Outage, GTA 6 and Cloud Gaming Players Locked Out",
+      "source": "TalkEsport",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUWNfdGZWNDRtWXMyb2NyUUxvZ21hYVJCd2NaRkdJZUVvN1VhMjhiblBTUVU1TVFKcnE1N1M4MFBtWEZTbm1nYmhCOUZweXhYSXcwcnBuM3NsbXQ4dEN6cXhJZlNHQ3YzejJkbWRSLTdpZUFjUkZGbDFuV2JMZU9xV3Bn?oc=5",
+      "published": "2026-12-22T11:50:45Z"
+    },
+    {
       "title": "Microsoft outage: Luc Frieden outlines the government\u2019s alternatives",
       "source": "Paperjam",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRDJrdXJWcFdjakJSRkNFOGloY0xXWEJWcl95M2hHeXVzeXlRX2x2a3ZPLUZZa1BSY2FpTXpIN0NNdnltMVkyMXRNLVZUX0tiZXlvcE9EcXhsSVNYdWt5NHVEMGt5R2xpdHB3TXFiT3VadkxYM1VNWUxHYmgya0tLSHhQZFlrVkxsbThDUmRIV2Qyc1hlR2tR?oc=5",
-      "published": "2026-12-22T10:21:24Z"
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkpVZlFkTk40eFZjVlp2TXlsam84dnhIeTl1bzU3Q2NkbVVkdkZ6Mmp6R2F2XzB1UGgyaVJTd2pXWnBTMjJMUHczampaWDg1ZDJ0TEkxSjJ2VTRlYVF3OW95dlVUaUdLN1pqS3M0OTRZRzcxdTNndjB2cU5McWVFM0s3MEFxb1JoRG5Vb0twbmdHZ0R5eFBBSk55Z1I3UQ?oc=5",
+      "published": "2026-12-22T10:37:50Z"
     },
     {
       "title": "Microsoft Azure outage traced to internal security scan error",
@@ -46,10 +64,10 @@
       "published": "2026-12-21T14:58:23Z"
     },
     {
-      "title": "CNA938 Rewind - #TalkBack: Microsoft global outage; what was your back-up; do you even have one?",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPem9MdkxyQjdudHYwX2VZYzNsdHFOczVjUUZTQXNPenZGRXJqdFdfSC1KdUhXSHRuYjhmajBTemtCdlpub2txNHZwMlUySzZ2UVNDanJzVmtQZHVCcm1ySG8tb2dGQmNmd1lXSy1NN1Zza3RHaVR3bzB4TTRwTTBRS2xRdjRXUlVaNTRrQzNQOGlQX0xEZVNYMUNiOXBSd0RhM2d5TzhoZ1F0aE9IUFQtaUJ1TWJIWmVDWTBIcG85eVprXzFHRThxY3FwQkdkcjJPOTFZN1BtRTlPRTVI?oc=5",
-      "published": "2026-12-21T14:57:51Z"
+      "title": "Google Cloud London Region Outage Knocks Out Revolut, Halifax Banking Apps",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WFVwOUhTUTFHS2JEN0ZRaVlsTEQ0UDBheEtTWU9mWC1oMDF0ZGJlZ01meU5yVFIyX0xNXzFfZUg2WkJGT21Jb3VudVNTMmJ2QU5lSC1qdXM5TFVXc0hKSEdVUDg0VzJrRGp2RVEzNnR2WkVIY3c?oc=5",
+      "published": "2026-12-21T08:02:34Z"
     },
     {
       "title": "Managing the outage risk",
@@ -68,16 +86,10 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSHVCeGZxYjR3Z0hPQmtLZmxlX0R4R2M3SmhLSktlak12aHg1WWVrbGZhNE1wVDJQNlhsTzVybENHd3puRXh3RDEtQ2RaUkNYYkJPd3BJSDVHN1BORlNmX0p1TnY1aFp1U2FzbU9Ya3ZkV05EdFV0LVFiaThyWFhTbEN0b0VhMWduQnY3MG5nTWJ5bjloYkFQclpxTXVpdk5Ua3k5Mi10N2pfS041N1lldEV5MTZJeUpCaXVNWFV4aWhpU1lxTlB1MWlyTlFMazRRSG50bFBIdnNWTHpvcXoxVTNRYzBIcTVURGw5RzBKZzgxVE8wUEg0UDE4cTYzZnRZNHhIclRCWlZLUDZ5M1lBR1pnSkhHMlgxYjlBTWRucHBKMEpma1dMSm9BOHJnVmxsVVp5cEJwNNIBvAJBVV95cUxOdXJ3ZEVCdGx3RVVUQldZMGFCaXJkUFBHMlFnRlpWUFRMTDYyUFN3Q01tdlBIR3FpcW44TkNfRjhHd1l1WFNQaEFyLThzMEpQTXludmppLWJsYUtfY09HOFNyTzRQSEdwNVJEVUs1d1pmQXpLV1JrMlQ4QmN2ZEN3UUZhNkY4dnY3M01IMEU1NlFrQnA1dWh2bFhZLWhTU2phWmN1SjNvOWlPNnJmWjloRzBHUVEzcnBlLUFvVktqY2xhb0lOZDc4LXdJSkQtVnBqU011Y1JURUNLc1dXLXJtWTNLY3V3ZHZfb2xENU9SUnZNWEhHWVBTbm85RkJBSllYZFB1VVNubkNvYkwybWpXWlI1WUNfVDVZM2V3ay1yRzdaTGJZNGQzQ2xLZFJWbmhuXzZzNENRaTlhNGxN?oc=5",
       "published": "2026-12-20T14:51:11Z"
-    },
-    {
-      "title": "LyondellBasell stock faces extended outage after Texas fire",
-      "source": "AD HOC NEWS",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXIxbng4N3QyMXdtNDNXdFJzTXJCNEc4TDNKQUtrMjdOcEc5OWJPLVRJSDB2amVnMmduRVJBNFpkUnQxLVpDZ1FuWmk4SGFTNGZzNUx4TWlwZElzYUxZLXlYVWU5REtNRC0zRV9uMERlZVVvOGwzZi1pU2pBV0U1Q0hscmN4Qkl3a0NVdWg0ZHY0elpVaG9zazBOeGZpVVdUUXJEUU0tSHdyT29tNXRxWXF5RkNVZEY2Yy1tQy0tSQ?oc=5",
-      "published": "2026-12-20T12:03:23Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T11:19:30Z",
+    "fetched_at": "2026-12-22T12:19:33Z",
     "items": [],
     "debug": {
       "bytes": 498,
