@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-22T21:19:29Z",
+  "fetched_at": "2026-12-22T22:19:39Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Outage Blocks Sign-Ins and Game Launches as Microsoft Nears Fix",
+      "source": "finchannel",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBKYlNXMldGTzlPZmN1MWo2SkZZNUdwb3U1QlBrazlhcXowb1pwcndPMHB3SFNrZ0dWenhUNzhrcWxWSWRhZjRCeWFNVm9yYno3ZkRWQ25QSUZqVTUtZi1lTzRQam9xRmtvMDU5TE9ibEVNdm9GOHQtWHR0Qm5iTjhFNmhCckw2RnpqeTJId2ItRTdhQy11d3gyZ1lYczJGSGVRbmJtdEVFVERnMFB2Sl9qMmJuMTFpN1N0LVRJVzNRSkF0MUhmSnpESlI?oc=5",
+      "published": "2026-12-22T21:42:20Z"
+    },
     {
       "title": "Xbox Outage Resolved: Cause & Offline GTA 6",
       "source": "theoptimist.news",
@@ -16,10 +22,10 @@
       "published": "2026-12-22T20:37:11Z"
     },
     {
-      "title": "Xbox Live outage locks players out of games three days before Christmas",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMkdPOTcxY3Axdi1sWjhVY09NNlRWSEpVbm96NXFvM1l3OTBBSmZZSEdGa0c3QVlXVlR3MVlVRXpvSWZMa2lEN3lxamhFUFhkNXUtYlF3MFE3dmhpMG5rLTVIeTNCWnNsTzNMVk9BajJUUjdicWNtekZMVm9RejFXZGxzY2xGWEw3X1FHZElwd3RDclBKNHZKTTBvbVB1Uk9YUkFwdlNjZXFObnZQQ3FVd1d6azh5SlhDblh2RnRnUWs1YmlEQmI0?oc=5",
-      "published": "2026-12-22T19:41:15Z"
+      "title": "Xbox restores sign-in after a six-hour outage blamed on servers out of sync",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONjhGaHE0ZnZMd0pNM1oyelQtZTJsZ29wdjZPbkFPVy1oY2dVRDltdkxHdEpRX1V5eVRtcWVOZlJVVENEdmEyZk1nQUxlYVZnV3NrNHZCVzVrdWdBclVIUmxXbllRa2tYWUhHRTV6RTNtNkdRdWFPMS1TNWN1clRHNlNqV3ZBbzI4?oc=5",
+      "published": "2026-12-22T20:27:00Z"
     },
     {
       "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
@@ -58,6 +64,12 @@
       "published": "2026-12-22T18:35:00Z"
     },
     {
+      "title": "Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnN2cGJZODVrRzJ1cGJsUFhFYUJ5dG1kclNfUGZaR0ZERExlOTRUQjlIYklpS3FwQ2pMU0xnQ0t5TnFlRmwyRFlUYTVNVTJjZ1Nsb1BTTEF0dWxWSU9MRnNZZWllbnV2cngwcGxGRVEzOWlnYlRMZXlrWG04ZWlSUGdhN3VST0tGOHVfTVFPaE9hbG5RNmZ6MTNwb1huRWlld09JRGlHcjFYOS1oRVE?oc=5",
+      "published": "2026-12-22T18:17:55Z"
+    },
+    {
       "title": "Microsoft Xbox suffers major outage ahead of Christmas, halting logins",
       "source": "The Standard (HK)",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNenZsQTBkNE9na2M1bFJCdmx2TmJsSy1RT2JXZl9qc2MwWkNDX0YtbHc3MVB2Vnp2dEdiMXlFaVlFWV9zWl9MWlU4MmZKQjdsQWFiNkZiX2lRT2RyYXk1U3NIbGMtTFFidUQ3OXk2RlpocWZSZmZzR1kzRElGa3RyWjJXM2tQempZMVo5Uzh4eDBHZWkxTmZJMWtscTJ0NXJ2bTFyeVFjdXBDZDB0NVktUnNsbUJWRnMwS2RpUXl3?oc=5",
@@ -67,35 +79,23 @@
       "title": "Major Xbox Service Outage",
       "source": "hi-Tech.ua",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iN2l5NXgtUVdjbnBPdWZjTk5rNGQxbTRkODVBenZNZ1Zad05OYTJvNy1RRVdrWnZfdGdiZjNzT25SSF9rTFRXWEJacHU0bFRNT0gwUTFzYUFzLXpL?oc=5",
-      "published": "2026-12-22T18:11:32Z"
+      "published": "2026-12-22T18:11:28Z"
+    },
+    {
+      "title": "Gamers rejoice, Xbox Network appears to be up and running again",
+      "source": "Inside Halton",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3BZdVg5WUQ2MTdYbTlnYnNHcXQ3SmtfbERZYldfNmttNlk5ckhsYzYtMHBkYU5Ibi13M0ZyQklPVHFTOUg2dXQ5Z3o4QTNia2FSTjhDekVCVXFoVnU4djNIS3J2bTlKMmp3T3k0dVRVYkp5eW51NHhmX1RtdXgwdFdqNnR4Y08xQkdOay0zRlBHYnZzNzVqVVhpNjdURWFmamMzOHdqNUpMT21mZ3NfelFoVFVWUQ?oc=5",
+      "published": "2026-12-22T18:00:00Z"
     },
     {
       "title": "\u200bXbox outage resolved: Microsoft apologises for major disruption that continued for hours and says, \u2018Toda",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbl8xRnpFd2lfODV3c0VOZGhDOUJkWG1ZMUEwUm5YTGlvNUhMNHE0OHJYdGc3Q0owdGlmWUNsaDZhcVR3c0V5eTVlelhhRVpfaGFYQ3dPa2JKbFhLOWZQY1c3UmM2SC1zdllCbXJGcFpKQnJtVTlZa2FxY3haOEt0MF9KbXZndGxUMEVsNVBhcExwY1RGQmpBNEg0NGZWOXVlSXc2d05EbmpoU2Z1QVY5Y09jd3BtQkFoS3RsbUFRZWtrZHlCM2FuMDFZaGVVU3YyRHd6M19lMGF3Mlo2dU9paXJxX19Vekp4aEhCZGZqaDU5S0VqSTZ5TV8xQnpJSUZxNWJjU215Xy1TU2VIdTlYT3pCZTE5LS1BaGxxc0V1WExoOGNFT0Q0WUdyMDA5OEXSAbQCQVVfeXFMTVlkY1k4SGN5THBPYm5lMlh2WjhXdHFtMzAwcER3LV91VDJsdjBiN2U5cDJQeF9HZHRjY1hXM3VtMlFmMW9WVmNTeWZWSmM0TlpPMy04ZzFCMm1aUHE1SEZySU9tWlZTUE1tZ3JKYTlsNjlQS1g3VUE5XzNYVWtobElxS29Na3M3Zk1RWXl4MXF2ZVY2MWwxU09GYVBXU2lhZnM3YUM4WGFPdFZXYUZLUV9pNE5UTmRIV0xCOUZsRm44YWJ3WUhtT0lmYWNwMGdEQ0Vfd3pxUTRWc0R0aFBtZTBTTklWU1BEVWo2MGxSc3NQNkg3YzhCempXNkh5Y2dlYjN2TlpzWU1TTGlfUThYa2l5Tlc1NUUtM2V1enZWQ1RDTWlOR1V5WXloQUZock5NN1g2Z0Y?oc=5",
       "published": "2026-12-22T17:58:00Z"
-    },
-    {
-      "title": "Is Xbox Down? Microsoft Fixed Major Outage That Stopped Players Logging In",
-      "source": "PCMag UK",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnJ4TkdpeWdjRE16UU5SbHpsQzAyclNPNkdOeVlfcmNkd1Iwci1YOEV2WnQwWFNpUVM1X2I3Wmt0YXFvc0VoSjNONjFONTJrZzVyTUZzTnBZaG90aUZBX3VxRENGaTU3MVhEUmFNamRjd0VHVWp0ZG1oTlZlMjUybUxsQmhpc1JjNXJYc3MwN01taFZKMHVWa2JTMFY0SzNJTjVBV2puRlFtbmpMWTN4U2diSlVkenc?oc=5",
-      "published": "2026-12-22T17:57:00Z"
-    },
-    {
-      "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5X0gzMzY2REk4b3VwNkEta2N4YlZ0M1QzTXdJV1FtelVBQVl4dTYzcC0xeEIyaVF3QXNNSEFvajk0MDB6VkRGMkVSSUxTR0NGSnc0OF84dFZOYWduQUptYUxrMjRTTVNLR2x4YnJIaVBIZw?oc=5",
-      "published": "2026-12-22T17:41:00Z"
-    },
-    {
-      "title": "Setting up a new Xbox after Tuesday's outage: sign-in is back, what to know before Christmas",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXF5V1g4X195bWpMVUNDckZ6U2g5TUttU1NkaFhnZnJTbUhJS0pNYUYtUDhlQ3J3dU9jVjIybzkyRWJGQ0FDQ0lSZ3oyZVd1TlJRNlB0Y3R1Nm00X2oxT1pqcm5zNy14a2habGs2bzhCX3pISlB1cWN6ODNvak4tMXJ4cE9vVU1nS2NsLXRLdlBCSFFxNEU0RjZfT05OZHJmaEY4MWE5d04?oc=5",
-      "published": "2026-12-22T17:32:05Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T21:19:29Z",
+    "fetched_at": "2026-12-22T22:19:39Z",
     "items": [],
     "debug": {
       "bytes": 498,
