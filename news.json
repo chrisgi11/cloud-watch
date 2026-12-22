@@ -1,8 +1,32 @@
 {
-  "fetched_at": "2026-12-22T18:19:25Z",
+  "fetched_at": "2026-12-22T19:19:34Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "An Xbox Outage Is Stopping Users From Playing 'Most Games'",
+      "source": "Engadget",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQ0tzckxoZ21CYlVGMXlfc0MxU1BzdUlGSURrbVpQN3A1Q3dpeHJoc21vR1dkcGpLOG5kRXo2cjdYdmxYdTFtNDlPQkI0OVVxRVoxeDdWNXNWYW0yUUhuS0pBbW82Vk1uRFlz?oc=5",
+      "published": "2026-12-22T18:41:59Z"
+    },
+    {
+      "title": "Xbox December 2026 Outage: Cloud Server Sync Failure Disrupted Sign-Ins",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2xseENYYmo5czMxYm83Q2lwb3FnWWJkXzQyLUxEWUFLeG1lRV9DYlNaWnNlS1cybjJFTU5IV29xVEhUeUNJemQwX1RKY3Q3enF4dklRSXVaVVg2YjRHTzVLSUs5bU1IZHFDZXRLTlVUM01Id1ZJX0ExV0s1akVzejRqVjRhdVlBWjJaSEFUbWtkV0N3eDVFTUVXMWFZLXBUQUJPSWZZTTBZcGxj?oc=5",
+      "published": "2026-12-22T18:39:32Z"
+    },
+    {
+      "title": "Xbox resolves outage that left players locked out of GTA 6, other games",
+      "source": "The Hill",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2dkX0FTeVBlMGE4Q0FZdjA2UkFzdkR0UFdPODRpTE5meEwyUC1JUE8tazA0VEdPbXFIMGNzM0RkY1VaNV9JNTRiTEQ1VjRXVGdPMUxhektTaUppSm0xbENVOFFrQWR5TEE0d2s3MDlLYmxCaVVlVVNMNjFHX3hQcC02MWdoRnFwRnkw0gGQAUFVX3lxTE5ZV0hJWG9LQkU4aVJxQWpsLXlJZG8tMjVrcmRLZkx6RmVKNlRsc3l1SHU0RHpmOTkya082UVdZOHdZLW5yb3RzTEk5dGtQT0RqQnRlZ1kyazBkWUI0QU1PV1h5ZkZrYkltY3pOVUZ1QWE3N0VZX1pTaEZHUnpSQUtJZEJjQ3I4OWl5YWszM0stUA?oc=5",
+      "published": "2026-12-22T18:35:00Z"
+    },
+    {
+      "title": "Microsoft Xbox suffers major outage ahead of Christmas, halting logins",
+      "source": "The Standard (HK)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNenZsQTBkNE9na2M1bFJCdmx2TmJsSy1RT2JXZl9qc2MwWkNDX0YtbHc3MVB2Vnp2dEdiMXlFaVlFWV9zWl9MWlU4MmZKQjdsQWFiNkZiX2lRT2RyYXk1U3NIbGMtTFFidUQ3OXk2RlpocWZSZmZzR1kzRElGa3RyWjJXM2tQempZMVo5Uzh4eDBHZWkxTmZJMWtscTJ0NXJ2bTFyeVFjdXBDZDB0NVktUnNsbUJWRnMwS2RpUXl3?oc=5",
+      "published": "2026-12-22T18:16:52Z"
+    },
     {
       "title": "Major Xbox Service Outage",
       "source": "hi-Tech.ua",
@@ -10,10 +34,16 @@
       "published": "2026-12-22T18:11:32Z"
     },
     {
-      "title": "\u200bXbox outage resolved: Microsoft apologises for major disruption that continued for hours and says, \u2018Today's issue was caused by\u2026\u2019",
+      "title": "\u200bXbox outage resolved: Microsoft apologises for major disruption that continued for hours and says, \u2018Toda",
       "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbl8xRnpFd2lfODV3c0VOZGhDOUJkWG1ZMUEwUm5YTGlvNUhMNHE0OHJYdGc3Q0owdGlmWUNsaDZhcVR3c0V5eTVlelhhRVpfaGFYQ3dPa2JKbFhLOWZQY1c3UmM2SC1zdllCbXJGcFpKQnJtVTlZa2FxY3haOEt0MF9KbXZndGxUMEVsNVBhcExwY1RGQmpBNEg0NGZWOXVlSXc2d05EbmpoU2Z1QVY5Y09jd3BtQkFoS3RsbUFRZWtrZHlCM2FuMDFZaGVVU3YyRHd6M19lMGF3Mlo2dU9paXJxX19Vekp4aEhCZGZqaDU5S0VqSTZ5TV8xQnpJSUZxNWJjU215Xy1TU2VIdTlYT3pCZTE5LS1BaGxxc0V1WExoOGNFT0Q0WUdyMDA5OEU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbl8xRnpFd2lfODV3c0VOZGhDOUJkWG1ZMUEwUm5YTGlvNUhMNHE0OHJYdGc3Q0owdGlmWUNsaDZhcVR3c0V5eTVlelhhRVpfaGFYQ3dPa2JKbFhLOWZQY1c3UmM2SC1zdllCbXJGcFpKQnJtVTlZa2FxY3haOEt0MF9KbXZndGxUMEVsNVBhcExwY1RGQmpBNEg0NGZWOXVlSXc2d05EbmpoU2Z1QVY5Y09jd3BtQkFoS3RsbUFRZWtrZHlCM2FuMDFZaGVVU3YyRHd6M19lMGF3Mlo2dU9paXJxX19Vekp4aEhCZGZqaDU5S0VqSTZ5TV8xQnpJSUZxNWJjU215Xy1TU2VIdTlYT3pCZTE5LS1BaGxxc0V1WExoOGNFT0Q0WUdyMDA5OEXSAbQCQVVfeXFMTVlkY1k4SGN5THBPYm5lMlh2WjhXdHFtMzAwcER3LV91VDJsdjBiN2U5cDJQeF9HZHRjY1hXM3VtMlFmMW9WVmNTeWZWSmM0TlpPMy04ZzFCMm1aUHE1SEZySU9tWlZTUE1tZ3JKYTlsNjlQS1g3VUE5XzNYVWtobElxS29Na3M3Zk1RWXl4MXF2ZVY2MWwxU09GYVBXU2lhZnM3YUM4WGFPdFZXYUZLUV9pNE5UTmRIV0xCOUZsRm44YWJ3WUhtT0lmYWNwMGdEQ0Vfd3pxUTRWc0R0aFBtZTBTTklWU1BEVWo2MGxSc3NQNkg3YzhCempXNkh5Y2dlYjN2TlpzWU1TTGlfUThYa2l5Tlc1NUUtM2V1enZWQ1RDTWlOR1V5WXloQUZock5NN1g2Z0Y?oc=5",
       "published": "2026-12-22T17:58:00Z"
+    },
+    {
+      "title": "Is Xbox Down? Microsoft Fixed Major Outage That Stopped Players Logging In",
+      "source": "PCMag UK",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnJ4TkdpeWdjRE16UU5SbHpsQzAyclNPNkdOeVlfcmNkd1Iwci1YOEV2WnQwWFNpUVM1X2I3Wmt0YXFvc0VoSjNONjFONTJrZzVyTUZzTnBZaG90aUZBX3VxRENGaTU3MVhEUmFNamRjd0VHVWp0ZG1oTlZlMjUybUxsQmhpc1JjNXJYc3MwN01taFZKMHVWa2JTMFY0SzNJTjVBV2puRlFtbmpMWTN4U2diSlVkenc?oc=5",
+      "published": "2026-12-22T17:57:00Z"
     },
     {
       "title": "Setting up a new Xbox after Tuesday's outage: sign-in is back, what to know before Christmas",
@@ -28,6 +58,18 @@
       "published": "2026-12-22T17:32:00Z"
     },
     {
+      "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5X0gzMzY2REk4b3VwNkEta2N4YlZ0M1QzTXdJV1FtelVBQVl4dTYzcC0xeEIyaVF3QXNNSEFvajk0MDB6VkRGMkVSSUxTR0NGSnc0OF84dFZOYWduQUptYUxrMjRTTVNLR2x4YnJIaVBIZw?oc=5",
+      "published": "2026-12-22T17:31:40Z"
+    },
+    {
+      "title": "Xbox Live down for hours: What caused outage days before Christmas?",
+      "source": "AL.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVlCNDNGalJGbGNyTGNOTUtRMUxka3R3Z2VXdTNfQU1zTXBGc1FCNXVGQ05BZjhIbFNSMUt1UlBNdXJMVGRKQy1Ka2YtaFUzeXB0TDRMYXMtWWlHekc4d1NLdW5wOWlYUWVlaHY3QmFFZURtOWNEbGpfa01tNGJWcU9rTEsxYlQxT0ZGb2tTN0EzWldCRnpkbHZqb2xoQVdCN01TVNIBuAFBVV95cUxQUzBmLWxVVkNqTmtleHNVYzFJYUVDUkp1eTRzRTlfdWJBeE5MNE41cEtNZE9xQWVQVXRrcEdKSHNUUGcyMHJiUnlwY095ZGVLUE9VQ2M3bXFpLTlPQU5tNUxVci13VTVPNjNUMnltYzFIZXo3REJwUnV1c3k2aHRrb08xcm1CVW93YUlONGNpX2tyNjFlZHNLbjd0dDBPZ0hGaDJLSEJnbVpVTW00NHpKSnpZQzhlZFl4?oc=5",
+      "published": "2026-12-22T17:25:00Z"
+    },
+    {
       "title": "Xbox Live Is Back Online After Major Outage Just Days Before Christmas",
       "source": "Wolf's Gaming Blog",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONWMtLVRLS2IwZjZlcGc2RklaY0VfX0lUeWlVWDVzMUk0UFh2ejBFMERCYkJSX205VGFCd1JZbk5VUzVmUG45RFBKaWp4TWdfb1BRX2VNZ3hWajJUTHVBNldUeWxKOC14UmQ3REdUS1Z4U0pCZmdnWmVwbG5PR0V3VXhUR1ZiazJLMUliZjl3YVJhcFBFcjF4eXRLT2dvSzZ0ZmxOZzFiUGRQVkFJUjI4?oc=5",
@@ -40,7 +82,7 @@
       "published": "2026-12-22T17:22:57Z"
     },
     {
-      "title": "Xbox Outage Disrupts Sign-Ins and Games on Consoles and PC",
+      "title": "Xbox Outage Locks Players Out of Games on Consoles and PC as Sign-Ins Recover",
       "source": "ThePCEnthusiast",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTVQRnBUWEdRMkw2Q3ZfS1dibGN5S09sWHIzdTFMdkNhMGRLRkxaUGY3aXJkUUFKRUdNNzlpTjhjRkNWX2Y5Zl9qdlE1NWdqTHdmNjltc2JUZTVJVUNkY3NVT19ycE15aERKdWNGc1g3ODJ2OVpDeGQtM0xNMExaT2ZZWU1VekNWVlFsWFBKYw?oc=5",
       "published": "2026-12-22T17:05:17Z"
@@ -50,52 +92,10 @@
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVlZHaERMM1BJTHhQOWx3dkFCSmlKR0lMczVqbFNNUmFsc1Vrbm9yckRXZlItSjlNY25qeGt2NGFHMEtqamZBbEh3a3EwVzR1THBCVC1wa19yZU1kSXRrUDVvNnFCU1FlbzFhN242NV9GMjRlVWtROWtXX3FHWmJXMWhyM3duLUFYWjZxWkw5MzBBSDROV2pPOXVmUE9wRElBTENPQVd0elJwNzJ2VEp2WkxWSjRfSVJFaXR0Q0VQc2xFSkNaQ1JV?oc=5",
       "published": "2026-12-22T17:05:16Z"
-    },
-    {
-      "title": "Xbox outage is now over for \"most players,\" Microsoft says \"sorry for the disruption\" after servers went down for hours",
-      "source": "GamesRadar+",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYnhhc2hDMlVGelBOMGVlcnYtZEZWV0hiSVk0b1JBS25meTRNUFhJV19WcWJGQkNsaDNJRkI2LVdHS1VIMmJhcXJSUDk2RHRwOV9adDhiSXl5YUxUMTNTT1ZYNmVqbjVSN2VuZi1XaVdfeG52UDVDcVV0X3lQc1JsaUtfSlNzeUl6Qk5xcDAxY1FyS3JIWlhQd0tmcUhUdnQxMWpmdGNCQlJKQl95WnNWNnBRMU1HSGdBYmZ2a3VpWQ?oc=5",
-      "published": "2026-12-22T17:04:04Z"
-    },
-    {
-      "title": "Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
-      "published": "2026-12-22T16:53:00Z"
-    },
-    {
-      "title": "EXPLAINED | It's Microsoft again! This time Xbox Live goes down. Do you really own the video games you buy?",
-      "source": "Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkxxOFVBRnFpd1hkQWZJc2xjUlNIUHZXOXlQX2poaHo2RUZSak40OGZMdU9EeTJvMmlrWU9XeVdWMkU2WEp4UVJhNkREaFpRcHE1MDJ6ZFFIeFB2a2FMb3BnbzlzZWFTdGRwZ3BoUm5Sb3F0alVDZkc3LWJXTndqcXFsX1E2N3d2WXN2VWRObDVvelBYUDh6c0RPV1VxdEpDODlhVXdwOXdkaWp3X1FqSVRGNlBHWVBXWDk5WVZaTDc0NUVmaTdKRDV2SXZGRU1uazFyTw?oc=5",
-      "published": "2026-12-22T16:46:57Z"
-    },
-    {
-      "title": "Xbox Live Down on December 22: Sign-In Outage, Server Status and Offline Workarounds",
-      "source": "Gizmo Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTW54YTJULXZLVnpzcmRkZXJWRHFlOUtiXzYwR0Y3elhsRkx0MEcyLUVvdl8wMkpkWGxrQzRCRldvLUEyLVJyQV9la29kajR0YXNVZzh1RXQ2Vm9WR2dkRWF6dW80ZG5iTktkbTVvczNmTW9vb0FCWEstakF5VEVZU2xETlExWk1YdnB3UnV6NWJDZEgzdXo5Uw?oc=5",
-      "published": "2026-12-22T16:39:47Z"
-    },
-    {
-      "title": "Microsoft Says Most Xbox Gamers Can Sign In Again After Major Outage -",
-      "source": "TVC News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUxGV3dqcEgyUFZaWFF4dE9hSHBfU0dOcjVYWVBSMEI2akFYUGwyQnpkUTduRTdzQ044T0pwWDBwZWFxcVgtNEVRTEl5NXNoYTBfOFMwV0REeWdDOGdFTXkyN3VnaGZqdmpPa2JhOW1zUGZKSFhEc1lLOGZoMlIwel9abUJIblROcFRodmFlWDBpdEpYUHBN?oc=5",
-      "published": "2026-12-22T16:39:00Z"
-    },
-    {
-      "title": "Parents left terrified as Microsoft\u2019s Xbox Live suffers major outage just days before Christmas",
-      "source": "Extra.ie",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54S3luTVF5a1FHSHRoWjZCRnVzdWNzMkpwdXA1TmNzRFBFYTRMVWV2OXU0b1NiNHNYQld1aXQtVTRVRHBoVWJ5eTNVN1doVzBmNkY1Z0NELWpvLWFxLUZhSmJMNWpiZ0RIN25TVXpxZjlVdUtt?oc=5",
-      "published": "2026-12-22T16:34:28Z"
-    },
-    {
-      "title": "Xbox Live outage: Microsoft reveals cause of \u2018major\u2019 issue",
-      "source": "NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcTg5VlE4ckdwQURHQVJoU01Qb1ZrRHBzdlZPbnlzTkNwQ3d4WEdJc3JZeE1MUjBFNGZEeFJfZExFYURuUm44bl9uMGhpZ3dvbENjclgzOEpXMHd3djQxbDFyRklPS3F3RFNZZm1MLUhIOXdiamo2ZFFtUjVFUFR6MEFrR2xRbFlmQUJjYnBvM3gzamJ1R0w4NW1BNUNIeWdXY1R5V2ZsU25fR1XSAbABQVVfeXFMTk9rVjdTMlVtZEtBanlfRENHT3hQdV8tN0RRamFrbHFSd29BbEU5S2x0aF9RV0N6c3J6d2pvci1EUXNMbk9JbUczRVlMOWR6cUV3WFc4SGg1U0dSazBMSi1ZZC1Va0xidnpyLUNFT0lFcGN0U3ExVnpOZVR5NGVfSWVSckNfNlA0clV1aUUyR1h1eGRBaWR1a190a1htVVVYZlBobF9WQ19aUF8xVFQwZGY?oc=5",
-      "published": "2026-12-22T16:28:38Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T18:19:25Z",
+    "fetched_at": "2026-12-22T19:19:34Z",
     "items": [],
     "debug": {
       "bytes": 498,
