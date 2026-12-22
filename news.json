@@ -1,14 +1,8 @@
 {
-  "fetched_at": "2026-12-22T04:19:38Z",
+  "fetched_at": "2026-12-22T05:19:26Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
-    {
-      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "published": "2026-12-21T19:07:29Z"
-    },
     {
       "title": "How To Survive the Outage Era",
       "source": "Macleans.ca",
@@ -22,16 +16,16 @@
       "published": "2026-12-21T16:14:33Z"
     },
     {
+      "title": "Internet outage directed by govt: Cloudflare Radar",
+      "source": "New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkhISTBrNUdlenpsSlNYMG40TUU2YllFczlDWFBRbnM1aTREeTVDcWpDOWpvSzJWM2tFb2t2QXh0RHUtYUxObXJPalp0OFhyRVIwWmxpbFZkblBDeFNKa29wOFNSTU5VcVJfYzk2SjRmWVV6YnlHeFJnN3BtNTBpVVVWWFRyM3ZVTHg3QnZSYk0wdw?oc=5",
+      "published": "2026-12-21T14:58:23Z"
+    },
+    {
       "title": "CNA938 Rewind - #TalkBack: Microsoft global outage; what was your back-up; do you even have one?",
       "source": "CNA",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPem9MdkxyQjdudHYwX2VZYzNsdHFOczVjUUZTQXNPenZGRXJqdFdfSC1KdUhXSHRuYjhmajBTemtCdlpub2txNHZwMlUySzZ2UVNDanJzVmtQZHVCcm1ySG8tb2dGQmNmd1lXSy1NN1Zza3RHaVR3bzB4TTRwTTBRS2xRdjRXUlVaNTRrQzNQOGlQX0xEZVNYMUNiOXBSd0RhM2d5TzhoZ1F0aE9IUFQtaUJ1TWJIWmVDWTBIcG85eVprXzFHRThxY3FwQkdkcjJPOTFZN1BtRTlPRTVI?oc=5",
       "published": "2026-12-21T14:57:51Z"
-    },
-    {
-      "title": "Google Cloud London Region Outage Knocks Out Revolut, Halifax Banking Apps",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WFVwOUhTUTFHS2JEN0ZRaVlsTEQ0UDBheEtTWU9mWC1oMDF0ZGJlZ01meU5yVFIyX0xNXzFfZUg2WkJGT21Jb3VudVNTMmJ2QU5lSC1qdXM5TFVXc0hKSEdVUDg0VzJrRGp2RVEzNnR2WkVIY3c?oc=5",
-      "published": "2026-12-21T08:02:34Z"
     },
     {
       "title": "Managing the outage risk",
@@ -77,7 +71,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T04:19:38Z",
+    "fetched_at": "2026-12-22T05:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
