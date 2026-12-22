@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-22T10:19:18Z",
+  "fetched_at": "2026-12-22T11:19:30Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft outage: Luc Frieden outlines the government\u2019s alternatives",
+      "source": "Paperjam",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRDJrdXJWcFdjakJSRkNFOGloY0xXWEJWcl95M2hHeXVzeXlRX2x2a3ZPLUZZa1BSY2FpTXpIN0NNdnltMVkyMXRNLVZUX0tiZXlvcE9EcXhsSVNYdWt5NHVEMGt5R2xpdHB3TXFiT3VadkxYM1VNWUxHYmgya0tLSHhQZFlrVkxsbThDUmRIV2Qyc1hlR2tR?oc=5",
+      "published": "2026-12-22T10:21:24Z"
+    },
     {
       "title": "Microsoft Azure outage traced to internal security scan error",
       "source": "NewsBytes",
@@ -40,10 +46,10 @@
       "published": "2026-12-21T14:58:23Z"
     },
     {
-      "title": "Google Cloud London Region Outage Knocks Out Revolut, Halifax Banking Apps",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WFVwOUhTUTFHS2JEN0ZRaVlsTEQ0UDBheEtTWU9mWC1oMDF0ZGJlZ01meU5yVFIyX0xNXzFfZUg2WkJGT21Jb3VudVNTMmJ2QU5lSC1qdXM5TFVXc0hKSEdVUDg0VzJrRGp2RVEzNnR2WkVIY3c?oc=5",
-      "published": "2026-12-21T08:02:34Z"
+      "title": "CNA938 Rewind - #TalkBack: Microsoft global outage; what was your back-up; do you even have one?",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPem9MdkxyQjdudHYwX2VZYzNsdHFOczVjUUZTQXNPenZGRXJqdFdfSC1KdUhXSHRuYjhmajBTemtCdlpub2txNHZwMlUySzZ2UVNDanJzVmtQZHVCcm1ySG8tb2dGQmNmd1lXSy1NN1Zza3RHaVR3bzB4TTRwTTBRS2xRdjRXUlVaNTRrQzNQOGlQX0xEZVNYMUNiOXBSd0RhM2d5TzhoZ1F0aE9IUFQtaUJ1TWJIWmVDWTBIcG85eVprXzFHRThxY3FwQkdkcjJPOTFZN1BtRTlPRTVI?oc=5",
+      "published": "2026-12-21T14:57:51Z"
     },
     {
       "title": "Managing the outage risk",
@@ -68,16 +74,10 @@
       "source": "AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXIxbng4N3QyMXdtNDNXdFJzTXJCNEc4TDNKQUtrMjdOcEc5OWJPLVRJSDB2amVnMmduRVJBNFpkUnQxLVpDZ1FuWmk4SGFTNGZzNUx4TWlwZElzYUxZLXlYVWU5REtNRC0zRV9uMERlZVVvOGwzZi1pU2pBV0U1Q0hscmN4Qkl3a0NVdWg0ZHY0elpVaG9zazBOeGZpVVdUUXJEUU0tSHdyT29tNXRxWXF5RkNVZEY2Yy1tQy0tSQ?oc=5",
       "published": "2026-12-20T12:03:23Z"
-    },
-    {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41U1MtMXZVYWt2TmhZS212eksxcVB3YmhsNkZuR0VsbEREMHl3aWtlbXduVnNRSmRuOVFGR0Z6U1R2VV96YXdZMjZ0b1B5NDRNYUhIM1hFTWVMZlNJTUpuc0tOd2Vqdktwb2FOc29CUHBCZw?oc=5",
-      "published": "2026-12-20T10:58:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T10:19:19Z",
+    "fetched_at": "2026-12-22T11:19:30Z",
     "items": [],
     "debug": {
       "bytes": 498,
