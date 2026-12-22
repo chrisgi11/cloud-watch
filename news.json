@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T00:19:34Z",
+  "fetched_at": "2026-12-22T00:48:17Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -16,10 +16,10 @@
       "published": "2026-12-21T16:14:33Z"
     },
     {
-      "title": "Internet outage directed by govt: Cloudflare Radar",
-      "source": "New Age BD",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkhISTBrNUdlenpsSlNYMG40TUU2YllFczlDWFBRbnM1aTREeTVDcWpDOWpvSzJWM2tFb2t2QXh0RHUtYUxObXJPalp0OFhyRVIwWmxpbFZkblBDeFNKa29wOFNSTU5VcVJfYzk2SjRmWVV6YnlHeFJnN3BtNTBpVVVWWFRyM3ZVTHg3QnZSYk0wdw?oc=5",
-      "published": "2026-12-21T14:58:23Z"
+      "title": "Google Cloud London Region Outage Knocks Out Revolut, Halifax Banking Apps",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WFVwOUhTUTFHS2JEN0ZRaVlsTEQ0UDBheEtTWU9mWC1oMDF0ZGJlZ01meU5yVFIyX0xNXzFfZUg2WkJGT21Jb3VudVNTMmJ2QU5lSC1qdXM5TFVXc0hKSEdVUDg0VzJrRGp2RVEzNnR2WkVIY3c?oc=5",
+      "published": "2026-12-21T08:02:34Z"
     },
     {
       "title": "Managing the outage risk",
@@ -65,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T00:19:35Z",
+    "fetched_at": "2026-12-22T00:48:17Z",
     "items": [],
     "debug": {
       "bytes": 498,
