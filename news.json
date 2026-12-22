@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-22T08:19:30Z",
+  "fetched_at": "2026-12-22T09:19:37Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft Azure outage traced to internal security scan error",
+      "source": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdExib0pXQ3FWbGZPbjQ5YkFTY1pTX0hDeks5YjNDX3FOeGw2eGExZUg3Vk0wWlEtUG40ZG1BUzRhdzU5NmloWkpBNGxqb2c5VlZTY0ZmMFRqQXFRMmJZSlRKb3NXY0JVMEQ2MVlCend1aEJlaElFR2U3dEFfTDdNeUlXWmtFOVl2Rmh2VGFueHlCQndER1ZNdW93SlVXMlBPb29MaEVZQW1hMkVx?oc=5",
+      "published": "2026-12-22T08:27:55Z"
+    },
     {
       "title": "Microsoft found internal security scan had triggered Azure outage lasting over 18 hours",
       "source": "The Times of India",
@@ -20,12 +26,6 @@
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGZiR0NrTG94UjhlUkM4SHZmVDRjV3ZTUHVZbG9ERGR4RVR5QVZxYkcwNExyTC1hc0Z2Zkl5V1JmS2QxM0xZSnVleUx0R3R1YzBEV05Fb3ZPZnpvdDJULUxTWTFtUFZxSFR2ZWdLQnFRY25DSHFNNDFqY3JGQVVRdzRubUlaNnZsOGZCZjJ5ME5nc2FpbEl3aTlMWVZUNXVRRXotZjZRVEpTcDE3dUVGSFBHaklZd21JQUVRd3pHRWRZUkV0ay1qTw?oc=5",
       "published": "2026-12-21T16:14:33Z"
-    },
-    {
-      "title": "Internet outage directed by govt: Cloudflare Radar",
-      "source": "New Age BD",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkhISTBrNUdlenpsSlNYMG40TUU2YllFczlDWFBRbnM1aTREeTVDcWpDOWpvSzJWM2tFb2t2QXh0RHUtYUxObXJPalp0OFhyRVIwWmxpbFZkblBDeFNKa29wOFNSTU5VcVJfYzk2SjRmWVV6YnlHeFJnN3BtNTBpVVVWWFRyM3ZVTHg3QnZSYk0wdw?oc=5",
-      "published": "2026-12-21T14:58:23Z"
     },
     {
       "title": "CNA938 Rewind - #TalkBack: Microsoft global outage; what was your back-up; do you even have one?",
@@ -77,7 +77,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T08:19:30Z",
+    "fetched_at": "2026-12-22T09:19:37Z",
     "items": [],
     "debug": {
       "bytes": 498,
