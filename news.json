@@ -1,19 +1,49 @@
 {
-  "fetched_at": "2026-12-22T14:57:19Z",
+  "fetched_at": "2026-12-22T15:19:33Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Live suffers major outage, blocking user sign-ins",
+      "source": "Latest news from Azerbaijan",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OR3IyaGx3NEdTZWlESHpTNjRLcnZoeVZJLUxsemNPRGRFRHJZSzFyTlZmRWFJNmdlcWNGTy15d1EwTmpvaVI3UE43b2Zibm5pckhsMm81bkVGSWhKc1FMWERqbjh2eVZ5aFhlY0NIUk8wQVFENmN4WHUwdDVvTkk?oc=5",
+      "published": "2026-12-22T15:16:40Z"
+    },
+    {
+      "title": "Xbox Live Suffers Major Outage, Leaving Gamers Unable To Sign In",
+      "source": "Lokmarg",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVFoM21xOGJWV0tQZE44WVhlTEdiOW4wclp2ZGlleHU0QzdOWVljS0JCUlFEam51V056bmM1dHloWHRLVk5MbU5FUFRmSl9mZ296bW5SVHoyby05dTd3OGR5NWhaLXBWZG5pbk9FYmxzZ0NkOEZDb19QWkdsaVMycWJfUU1Qay1Xcm1Gcg?oc=5",
+      "published": "2026-12-22T15:11:34Z"
+    },
+    {
+      "title": "Xbox outage: Thousands are unable to log in to their accounts or play games",
+      "source": "Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSllUX2FoalFjWGhTeFE0RkxGdGVDSkhKVXdicC1XR3RYRmZLZjJiLWxRY2ZaU1FTQTlNYTB4OU9QT1AzN21BM0JfMW8zTFV1ckRVOHBReXZKUXBYLVFaR0NQbkdJeHY5d3BESnhqMU0xQ2lUXzJuMms0c19PX2tFZEJNZllvc2RyUU8tVllYUUR3VE5iUjY2NTRCN09iTjlmOWdBOVhSOFJwNGpSYnA5U2Z1dHQ4dS1ENEw3YkRXOWY4TUI4dkpPTEpCZXZDM0d4NG9UZzBDcVk?oc=5",
+      "published": "2026-12-22T15:11:11Z"
+    },
+    {
+      "title": "Extra stress for Santa as Microsoft\u2019s Xbox Live suffers major outage just days before Christmas",
+      "source": "Geek Ireland",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JdDJTNlMyX3FaTU1OOG9fWjlHR1F0RjA5cUxab0xLUGROWmtMWWttQ2NNZEN0UkxNakJucG9paGxGYlRFTjQ0U202TnEydm9Gd3o3S2tDX3FUOFRfTGZwSg?oc=5",
+      "published": "2026-12-22T15:06:14Z"
+    },
+    {
+      "title": "Is Xbox Down? Major Outage Locks Players Out of Their Favorite Games",
+      "source": "PCMag UK",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnJ4TkdpeWdjRE16UU5SbHpsQzAyclNPNkdOeVlfcmNkd1Iwci1YOEV2WnQwWFNpUVM1X2I3Wmt0YXFvc0VoSjNONjFONTJrZzVyTUZzTnBZaG90aUZBX3VxRENGaTU3MVhEUmFNamRjd0VHVWp0ZG1oTlZlMjUybUxsQmhpc1JjNXJYc3MwN01taFZKMHVWa2JTMFY0SzNJTjVBV2puRlFtbmpMWTN4U2diSlVkenc?oc=5",
+      "published": "2026-12-22T15:00:25Z"
+    },
+    {
+      "title": "Xbox Services Hit by Major Worldwide Outage, Locking Players Out of Games on Console, PC, and Mobile",
+      "source": "www.levelup.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlkxMjE5enV3c2tZUHNiLU1BdjI0a21rRlNmOUVBRUJTYzNXaWRlS2E4NzNySUFHeFBwUjlyQ1I3NnRPUXpER1U3NTQxNFdFRUZ2UWhpUmdtaGM4Q1ZnaUE2WGV1ZjlaZGE4WUZsVXI2WkJITHk1WkpYbm40alFjQ2dzSzlsd1piSV92VnVFM1JFcGtYcmo5b2ZBeU5FMDRwazR0eW9VeUNxT3Z5YXR3N3JOZXotc2N5QUVla2RLS25TSkhGRGhwOTJR?oc=5",
+      "published": "2026-12-22T14:53:14Z"
+    },
     {
       "title": "Xbox Network Is Down, Microsoft Shares Update on Major Outage",
       "source": "KeenGamer",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnMteTBzc191VXY0Q2JfeFV3ZXkzeDlqaUJRY3pZbkE1eG44VVVveU9oSzNmeG5IZE1EQmtnZ0RTUThmSko2T3p5cHVlME0xUzNlN0Y2ZVlfMHV0ZFhSbTlVbjY0N3pHdHYybzFwSU5jWTY2T0JYR3k1MlBLcm9fLUFkTVpvX1Y4cDljZjNMVWlJTG1DSVhkMEhVektoWXp5Ynd3?oc=5",
       "published": "2026-12-22T14:49:31Z"
-    },
-    {
-      "title": "Xbox Live suffers major outage, leaving gamers unable to sign in",
-      "source": "ANI News",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjFtSjNfbV9BWXVRaThRUWZ5Nm5Ed015TDdTa0doS1RBNTQzREZXTjZHakdTa2VDLV81Q2t3VEVjTUZyOVNrelNiMHJpVkNudVIxXzBzTDBPQUVRR2NNcng1T2M1OF9laHpxbmE4U0RKaFI3RERaeGRKYk9IVzVOM3VmQkp2bDJ2S3Q3RERnblZPV3l5S29XWVpTRHhUbEhsMDFOT0RVOUdKTmVYSGVMRElPZmE2S1JWZ3dCNTJ2cDNlNnVzbENDWHFn?oc=5",
-      "published": "2026-12-22T14:49:00Z"
     },
     {
       "title": "Xbox outage: is Xbox down today and how to play offline while sign-in is broken",
@@ -62,40 +92,10 @@
       "source": "Aktualita.co",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4MXo1VWZsOVYwSXRoYVduOXp4U21uV1lLdC1sVE4tVFJzenUtX1JCR0VzSGxscGlZRUdtd1FqckROVXlLZFFiV2h5NUgxWG1GYk82RGxueUVHcXlVN1ljczR1ZkpmQQ?oc=5",
       "published": "2026-12-22T14:32:28Z"
-    },
-    {
-      "title": "Microsoft\u2019s Xbox Network outage blocks logins and GTA 6 access",
-      "source": "Mix Vale",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkg2V09PMnRKYnNsaV9HRUZmLVhSd0hyWDE2YktybjB2MHRHekdmSDloYWJESlJ3MkF3LW5JQm1yZ0hsS1BiUHNLUmZBbkxNX2pUeFl3TkVRbmFmSTRNUnlHblBhWk1VZk1XejdSQm1vNXVpZDlxSmZ3ajVnVy1YUVJYQVlBNXk1LWwzRGowaVYxY0EwWXk0SEZmbEdFdHE3a3c?oc=5",
-      "published": "2026-12-22T14:32:03Z"
-    },
-    {
-      "title": "Xbox outage: sign-in issues confirmed by Microsoft",
-      "source": "Xboxygen",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbjRvcVZTMVpOUklZWHBERndSLVN2dk1EQlprdGpVNWxOU2FySzVFMUd5RWZNd2Zpd0F3M3VTSHphQ0g2ZUNKZ2pjODI1V01MMVpUR2JrazQwRDdFZUpXNy1panhrdFJ4RllOLTVod0Z3QURGZWRGTw?oc=5",
-      "published": "2026-12-22T14:29:10Z"
-    },
-    {
-      "title": "Does the Xbox outage affect PS5, Switch and Minecraft? What still works and what doesn't",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWxraFN1RHJsb2owTk1lOVgxTm1QUmRRNml1S29icnJHNlpQektZZ1ZsR2lKZTZoVElxSGNrWThoazR3TGY4OGFSYVY4REhEVGFYamtfMVdOR2Qwd0NHWWVtR2JXbXZ4TDVzLWc0ZG4xWWFaWUFBQ3ZBb3M4eWVMTjAyREhydjBiY0oyT1VTNmRuWGVzTGVXYTRIcGt0dGJ3X0FSa0pVdw?oc=5",
-      "published": "2026-12-22T14:25:56Z"
-    },
-    {
-      "title": "Xbox down latest: GTA6 and Minecraft among games hit by major outage",
-      "source": "Yahoo News UK",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdzUxenQ4VTdycTlLOThzOUYyUFBXZFhNRElxX3hjNW1XejBTMWNTWWw0NW5YUXlhcGx3ekFyWF9ZalpJZmZ5ZVlnU3RDWXJwQ1NlMXVJaERndnZmNENJUFNQaVpMMDFIUS02a2tscVRUWmVfT015X1kwQ1A?oc=5",
-      "published": "2026-12-22T14:23:25Z"
-    },
-    {
-      "title": "Xbox hit by major outage days before Christmas",
-      "source": "Female First",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFlJN2pJQXlqeVNFRXA5U0xwSU5VckRvd3VteVVDbGd6UFh3Q1dLU1laT21Pd0h3b2huM1g3SHRCV1BJLWx3Y3N2Xy1RSmVab2tzY1piRWZETFBFdUJhZks5TDZ1SFcwU0otQ2x2cnZDRjk3WWxQbzJobHdLbnlHMDNzS2d2cXVjY0hlTjlR?oc=5",
-      "published": "2026-12-22T14:16:30Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T14:57:19Z",
+    "fetched_at": "2026-12-22T15:19:33Z",
     "items": [],
     "debug": {
       "bytes": 498,
