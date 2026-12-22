@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-22T22:19:39Z",
+  "fetched_at": "2026-12-22T23:19:31Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5X0gzMzY2REk4b3VwNkEta2N4YlZ0M1QzTXdJV1FtelVBQVl4dTYzcC0xeEIyaVF3QXNNSEFvajk0MDB6VkRGMkVSSUxTR0NGSnc0OF84dFZOYWduQUptYUxrMjRTTVNLR2x4YnJIaVBIZw?oc=5",
+      "published": "2026-12-22T22:17:08Z"
+    },
     {
       "title": "Xbox Outage Blocks Sign-Ins and Game Launches as Microsoft Nears Fix",
       "source": "finchannel",
@@ -86,16 +92,10 @@
       "source": "Inside Halton",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3BZdVg5WUQ2MTdYbTlnYnNHcXQ3SmtfbERZYldfNmttNlk5ckhsYzYtMHBkYU5Ibi13M0ZyQklPVHFTOUg2dXQ5Z3o4QTNia2FSTjhDekVCVXFoVnU4djNIS3J2bTlKMmp3T3k0dVRVYkp5eW51NHhmX1RtdXgwdFdqNnR4Y08xQkdOay0zRlBHYnZzNzVqVVhpNjdURWFmamMzOHdqNUpMT21mZ3NfelFoVFVWUQ?oc=5",
       "published": "2026-12-22T18:00:00Z"
-    },
-    {
-      "title": "\u200bXbox outage resolved: Microsoft apologises for major disruption that continued for hours and says, \u2018Toda",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbl8xRnpFd2lfODV3c0VOZGhDOUJkWG1ZMUEwUm5YTGlvNUhMNHE0OHJYdGc3Q0owdGlmWUNsaDZhcVR3c0V5eTVlelhhRVpfaGFYQ3dPa2JKbFhLOWZQY1c3UmM2SC1zdllCbXJGcFpKQnJtVTlZa2FxY3haOEt0MF9KbXZndGxUMEVsNVBhcExwY1RGQmpBNEg0NGZWOXVlSXc2d05EbmpoU2Z1QVY5Y09jd3BtQkFoS3RsbUFRZWtrZHlCM2FuMDFZaGVVU3YyRHd6M19lMGF3Mlo2dU9paXJxX19Vekp4aEhCZGZqaDU5S0VqSTZ5TV8xQnpJSUZxNWJjU215Xy1TU2VIdTlYT3pCZTE5LS1BaGxxc0V1WExoOGNFT0Q0WUdyMDA5OEXSAbQCQVVfeXFMTVlkY1k4SGN5THBPYm5lMlh2WjhXdHFtMzAwcER3LV91VDJsdjBiN2U5cDJQeF9HZHRjY1hXM3VtMlFmMW9WVmNTeWZWSmM0TlpPMy04ZzFCMm1aUHE1SEZySU9tWlZTUE1tZ3JKYTlsNjlQS1g3VUE5XzNYVWtobElxS29Na3M3Zk1RWXl4MXF2ZVY2MWwxU09GYVBXU2lhZnM3YUM4WGFPdFZXYUZLUV9pNE5UTmRIV0xCOUZsRm44YWJ3WUhtT0lmYWNwMGdEQ0Vfd3pxUTRWc0R0aFBtZTBTTklWU1BEVWo2MGxSc3NQNkg3YzhCempXNkh5Y2dlYjN2TlpzWU1TTGlfUThYa2l5Tlc1NUUtM2V1enZWQ1RDTWlOR1V5WXloQUZock5NN1g2Z0Y?oc=5",
-      "published": "2026-12-22T17:58:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T22:19:39Z",
+    "fetched_at": "2026-12-22T23:19:32Z",
     "items": [],
     "debug": {
       "bytes": 498,
