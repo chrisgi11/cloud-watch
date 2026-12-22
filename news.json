@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-22T20:46:35Z",
+  "fetched_at": "2026-12-22T21:19:29Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Outage Resolved: Cause & Offline GTA 6",
+      "source": "theoptimist.news",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50emFtdXlPNHMwUmRDT0t6U3FuMy00Uk5xLTBNVzdFc2p1V2Q3YURGZENYLTg3VVQ3WVoxSldEdmhnQ3BGRFFSWFNyTUUydw?oc=5",
+      "published": "2026-12-22T21:03:53Z"
+    },
     {
       "title": "Xbox outage leaves players unable to sign in",
       "source": "Qazinform",
@@ -28,6 +34,12 @@
       "published": "2026-12-22T19:13:47Z"
     },
     {
+      "title": "Xbox Outage Hits GTA 6 & Digital Games Before Christmas",
+      "source": "India Weekly",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkRjY0hSM2dZNW5CT085WmtIeGZsVHdMUWNuUUhwa2ZSMFJDWmRhTnJ2a24xSG5FTDJRTnlHUVpkOFJZcEY3MHZvenFGXzhHLTBvbXZhTnE2Vm5ZU1dkU3B0QndPQ2dBXzcwMERmOS1kV1dCQjVqa1g2SWtXMWp2d1RnNVhmaHM?oc=5",
+      "published": "2026-12-22T19:08:36Z"
+    },
+    {
       "title": "An Xbox Outage Is Stopping Users From Playing 'Most Games'",
       "source": "Engadget",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQ0tzckxoZ21CYlVGMXlfc0MxU1BzdUlGSURrbVpQN3A1Q3dpeHJoc21vR1dkcGpLOG5kRXo2cjdYdmxYdTFtNDlPQkI0OVVxRVoxeDdWNXNWYW0yUUhuS0pBbW82Vk1uRFlz?oc=5",
@@ -36,7 +48,7 @@
     {
       "title": "Xbox December 2026 Outage: Cloud Server Sync Failure Disrupted Sign-Ins",
       "source": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTdjNTdCcnkycWU3RGhtR1pvU3BEa3JITHoycUdTa1RMeG44OVhoNVpwdkVfV09NX25aNEZ6V0lHZ2pyWkRnRWo4UWp1NGpVYnpFdklCMVVINGZrZmpDTnRUNUFmQXViamtPVFY5cHNEVE1mY2Rpb2JhOW9Sa0plYUppa0p4QXZpdVc4VWF3MVRScjhXSEhqaUJvRWRvcEI3UU5ibV9Gako1RF9tNDU4SjJEekstbm1VdVpvSw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2xseENYYmo5czMxYm83Q2lwb3FnWWJkXzQyLUxEWUFLeG1lRV9DYlNaWnNlS1cybjJFTU5IV29xVEhUeUNJemQwX1RKY3Q3enF4dklRSXVaVVg2YjRHTzVLSUs5bU1IZHFDZXRLTlVUM01Id1ZJX0ExV0s1akVzejRqVjRhdVlBWjJaSEFUbWtkV0N3eDVFTUVXMWFZLXBUQUJPSWZZTTBZcGxj?oc=5",
       "published": "2026-12-22T18:39:32Z"
     },
     {
@@ -80,22 +92,10 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXF5V1g4X195bWpMVUNDckZ6U2g5TUttU1NkaFhnZnJTbUhJS0pNYUYtUDhlQ3J3dU9jVjIybzkyRWJGQ0FDQ0lSZ3oyZVd1TlJRNlB0Y3R1Nm00X2oxT1pqcm5zNy14a2habGs2bzhCX3pISlB1cWN6ODNvak4tMXJ4cE9vVU1nS2NsLXRLdlBCSFFxNEU0RjZfT05OZHJmaEY4MWE5d04?oc=5",
       "published": "2026-12-22T17:32:05Z"
-    },
-    {
-      "title": "Xbox Live outage: Microsoft says \u2018major\u2019 issue is resolved, reveals cause",
-      "source": "NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcTg5VlE4ckdwQURHQVJoU01Qb1ZrRHBzdlZPbnlzTkNwQ3d4WEdJc3JZeE1MUjBFNGZEeFJfZExFYURuUm44bl9uMGhpZ3dvbENjclgzOEpXMHd3djQxbDFyRklPS3F3RFNZZm1MLUhIOXdiamo2ZFFtUjVFUFR6MEFrR2xRbFlmQUJjYnBvM3gzamJ1R0w4NW1BNUNIeWdXY1R5V2ZsU25fR1XSAbABQVVfeXFMTk9rVjdTMlVtZEtBanlfRENHT3hQdV8tN0RRamFrbHFSd29BbEU5S2x0aF9RV0N6c3J6d2pvci1EUXNMbk9JbUczRVlMOWR6cUV3WFc4SGg1U0dSazBMSi1ZZC1Va0xidnpyLUNFT0lFcGN0U3ExVnpOZVR5NGVfSWVSckNfNlA0clV1aUUyR1h1eGRBaWR1a190a1htVVVYZlBobF9WQ19aUF8xVFQwZGY?oc=5",
-      "published": "2026-12-22T17:31:22Z"
-    },
-    {
-      "title": "Xbox Live down for hours: What caused outage days before Christmas?",
-      "source": "Syracuse.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEhpY3FxOTZ3NkFWSVV5NTN1b1E0emliZTlSU0J4NXhpNkFpakE4amd0WUcxc0RIQ1BuZXhNckpRVVJyYy1FS1FKYjNBekc5aUlOMm5NX3JsTENhMFR0ZFJ4c3JoTE5rMGpnTE9Hbm1rVkNWVzVlc1pwWllUM3F1MzJvdWJsZWRnMHV6dVY2V1dlT2JWcktlajcySXNqc0s0VTltaEZhRGVLWDdQMm80bw?oc=5",
-      "published": "2026-12-22T17:25:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T20:46:35Z",
+    "fetched_at": "2026-12-22T21:19:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
