@@ -1,13 +1,31 @@
 {
-  "fetched_at": "2026-12-23T08:19:43Z",
+  "fetched_at": "2026-12-23T09:19:24Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Can You Play Games You Have Already Bought? Xbox Outage Raises Questions Over Digital Game Ownership",
+      "source": "ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmNXUG9na2VIQ2JqWlJTOE0zeUEybVlnS1BVekR3OHJPN3NoVm1HdVNLVXRVNElIWGJFQnQ0MkQtWlhaZk9hcEtLbE5pRTJoeWNOUDVRTlQtTXFPLWxJWDRBMmdJemRwdXpKR1NqWlVTMnlrVWRsZ251V3Vpa1JQQkliNmx0ejJoVy00R1RsbGYzVFpmamRzejJDbkVlb1hyLTlTN0Nua3R1alk1NUtEX9IBtgFBVV95cUxNWEFhbWd4RFhUa1A5M3VMVF9NRlQyMXNFVzhoMnZCYklwQWc4WWlFQm1VTjFIZFlNTG1EcjRYMUJ1Z0pJVDNDa2M3WGE5M0pOUzFwc1BHT25rUUNDajllQU1DVWhuRTE1Z0RSNk5jLVgzR25PSkVjNnVWT2NmLXpXYzBLWWdQNFlMMTJ3TXg1c2VpaE16NnBQb0ZGRWtWT05neTFxMExqMVU1ZS03a29nenpYMmtPUQ?oc=5",
+      "published": "2026-12-23T08:28:33Z"
+    },
+    {
+      "title": "Global Microsoft Outage \u2013 What Policyholders Need To Know",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0s2SndPVndIRUJqaDA4X0h5VjlhT3BoTVBqU1ExOUc0UHN3SWUzdzd5M1ZiSkVDcEJpX0tRcDh6Z0swWl9BelZzcnIzd1NleVJfSFNnUTlTaUkwMzJFTGlzM2IyTmpIb2FDamM5VjZ5aDlvOGpGS1hwb2hNelZpRGE0TlpBTEhyMG9mRmFKaXBGTm4tT2t0TnpBVll3MnRSVGQ1WlVRMWpnTmRadWNYZERXSmRXbkhMQmc?oc=5",
+      "published": "2026-12-23T08:24:00Z"
+    },
     {
       "title": "Xbox down: GTA6 and Minecraft among games hit by major outage",
       "source": "Yahoo News UK",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdzUxenQ4VTdycTlLOThzOUYyUFBXZFhNRElxX3hjNW1XejBTMWNTWWw0NW5YUXlhcGx3ekFyWF9ZalpJZmZ5ZVlnU3RDWXJwQ1NlMXVJaERndnZmNENJUFNQaVpMMDFIUS02a2tscVRUWmVfT015X1kwQ1A?oc=5",
       "published": "2026-12-23T07:45:00Z"
+    },
+    {
+      "title": "What the Azure-IndiGo outage reveals about global cloud dependence",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmU3Vjc3cXN6YzBJNEl2UVJhNktncXN4dWdRYjhDTGdqTU9uQmNWNGdjY3drZGpwZER2ZDJqTTBYU3A5ckxtUEZlaWpEMnRxVVUzbGFta3F0WjFHdnZDV25LVnpBU21VSXdqMFVHclROUlVRM1E4dGVKcEdnSGxQMzQ3a25RU3V3MERVSlJpeU9tejZrX1BHcTRJQ3pRblk1aHVSMnhJYWN0T2x3X2ZKZU9HZmp5WmRNQ0YwQ29ucjdtVU5LcE9TNlR5QkxKMmprQUM1c2VB?oc=5",
+      "published": "2026-12-23T06:44:57Z"
     },
     {
       "title": "Microsoft\u2019s Xbox hit by sign-in outage across platforms",
@@ -52,12 +70,6 @@
       "published": "2026-12-23T01:20:28Z"
     },
     {
-      "title": "Microsoft Outage & Planes Grounded - Part 1 - NightSide With Dan Rea",
-      "source": "iHeart",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1ZCalBLVng5RU5fcnY0S1BpeHotTDVkaF9IcXhKMDRFcW5fNWJjQVNXX045R3VScVF3bW5BMVo0aGo3bGtWclRHOUpxLWg4VnVySjJ4aWFkSW5ub2J2cUtOUzZnd1g1V1B0My1Ibk03Wkg3a28wdU1FRVJHV3dwUTQ5TFVnd2haaUltMzNnTmJpZF9wTjA5SjRwa0NFdkE1M3dGb2t2T2FRcjBIaUE?oc=5",
-      "published": "2026-12-23T00:45:37Z"
-    },
-    {
       "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5X0gzMzY2REk4b3VwNkEta2N4YlZ0M1QzTXdJV1FtelVBQVl4dTYzcC0xeEIyaVF3QXNNSEFvajk0MDB6VkRGMkVSSUxTR0NGSnc0OF84dFZOYWduQUptYUxrMjRTTVNLR2x4YnJIaVBIZw?oc=5",
@@ -80,22 +92,10 @@
       "source": "Qazinform",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWxGeWFIVmV5ZWFobTZhcWlrMFN1SlBzOFJ2TXR3UGIycVV4aGxZZGt5VDJVWTV4TGt1ZkpER3V5T1phQkp3RU16eDZmU0VhWTctLU9uYTFPNFQ4eVBnUGU4bU1sR0pmclBZTzBMajFjNVZoWWEtSlNkbTRsMlZGblpYMXXSAYQBQVVfeXFMTjcxLXg1RlEyRF9SbWVlU0VFb3RpTTRKQWpuY2RkRTEzX3lSajBTT2x3S0lyUDNYSC1mQzZ6WjJBcUtxTktXdjNjVndhdU1lOUE3VjRCWV92OEpWMzlHU2dsMlV0YXhvNTJDZ19sMVBwYkFBMVZEdDFnMnR6SDJpVVhudzhI?oc=5",
       "published": "2026-12-22T20:37:11Z"
-    },
-    {
-      "title": "Xbox restores sign-in after a six-hour outage blamed on servers out of sync",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONjhGaHE0ZnZMd0pNM1oyelQtZTJsZ29wdjZPbkFPVy1oY2dVRDltdkxHdEpRX1V5eVRtcWVOZlJVVENEdmEyZk1nQUxlYVZnV3NrNHZCVzVrdWdBclVIUmxXbllRa2tYWUhHRTV6RTNtNkdRdWFPMS1TNWN1clRHNlNqV3ZBbzI4?oc=5",
-      "published": "2026-12-22T20:27:00Z"
-    },
-    {
-      "title": "Xbox service is \u2018back to normal\u2019 after this morning\u2019s outage",
-      "source": "The Verge",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5",
-      "published": "2026-12-22T19:33:44Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T08:19:43Z",
+    "fetched_at": "2026-12-23T09:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
