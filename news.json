@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-23T05:19:22Z",
+  "fetched_at": "2026-12-23T06:19:30Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft\u2019s Xbox hit by sign-in outage across platforms",
+      "source": "Daily Observer",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QNmlBZ0QtMllXbE41Y01sZ3FxWEVrY2xsbFR2NXpNMHdrVFlYVnJZbGxzYzRtczdxUDRaMlE1Sms2eWV5NmMxMXdR?oc=5",
+      "published": "2026-12-23T04:45:36Z"
+    },
     {
       "title": "Xbox Live Outage: Microsoft Reveals What Caused Hours of Gaming Disruptions",
       "source": "CryptoRank",
@@ -32,12 +38,6 @@
       "source": "UkrMedia News",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGRDTFduZHdLMEF0RFF4ZWVRclJJWEwta3NpeGM3bXFtX0xQa2NMaUIxYy1qaWoyNEZENVp3RERLT1pFMTdVT1ZjRkVNWlN2dUFsZWw1NklMaVgxSllfbmMtMmx4MnJ3RU1CbDdscmgtbGlTbzBzRkUtR3p1cnFWRg?oc=5",
       "published": "2026-12-23T01:20:28Z"
-    },
-    {
-      "title": "Microsoft Outage & Planes Grounded - Part 1 - NightSide With Dan Rea",
-      "source": "iHeart",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1ZCalBLVng5RU5fcnY0S1BpeHotTDVkaF9IcXhKMDRFcW5fNWJjQVNXX045R3VScVF3bW5BMVo0aGo3bGtWclRHOUpxLWg4VnVySjJ4aWFkSW5ub2J2cUtOUzZnd1g1V1B0My1Ibk03Wkg3a28wdU1FRVJHV3dwUTQ5TFVnd2haaUltMzNnTmJpZF9wTjA5SjRwa0NFdkE1M3dGb2t2T2FRcjBIaUE?oc=5",
-      "published": "2026-12-23T00:45:37Z"
     },
     {
       "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T05:19:22Z",
+    "fetched_at": "2026-12-23T06:19:30Z",
     "items": [],
     "debug": {
       "bytes": 498,
