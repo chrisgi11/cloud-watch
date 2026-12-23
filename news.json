@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-23T14:23:29Z",
+  "fetched_at": "2026-12-23T15:19:34Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft resolves Xbox Live outage after players struggle to sign in and access games",
+      "source": "Storyboard18",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWJjbmJiY1FPWWtDSjQ1UDNLTGpBRnE0M09ZWXQwaXZKNkNzSUNCTl93bnZqTng2a0FLRTI2SGdIZTVLdnFLc21wZFRhT3otZUF0VGN1WHdnXzhFMXlDZ1F4dzZNZTBZSkJXblBlRDdRcks5U3M5azctaFZBNFRPcmlaMV9SbVh4RGJOREVnUlJmTmRfWF83R012OEc1QmgtbG04Tnhoc1htbnd4bWZONUtMbG5QN1Q4SWlhWVFjRGxKLXh0cnhFZmJn0gHPAUFVX3lxTE41eFZQd1lZd3RtenBNUWtpdUVqc1JZMm9NdVJEczJwZHJRaTJWLWF5elAtRnl0ZG01LTNWSlRZeVM1R3FTXzM4eFFsMExPRHFpNkd4N2cxWFdYVkJqamVzd25uOU5YSTQ1cjBOTVVXZVZLSUU5VEJXSlE1X05nNHlmQUtxNGVmeHhtUFNpa3Y4UzJGY3JNdTNNRU1XalUxa3Vhdlh0RncwZjdSRWE3MkV6UXdtQ3lWdVR0Q1dsWjdUeHB0RlNWT2ZaeEpRY0VXOA?oc=5",
+      "published": "2026-12-23T12:01:02Z"
+    },
     {
       "title": "Can You Play Games You Have Already Bought? Xbox Outage Raises Questions Over Digital Game Ownership",
       "source": "ETV Bharat",
@@ -86,16 +92,10 @@
       "source": "finchannel",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBKYlNXMldGTzlPZmN1MWo2SkZZNUdwb3U1QlBrazlhcXowb1pwcndPMHB3SFNrZ0dWenhUNzhrcWxWSWRhZjRCeWFNVm9yYno3ZkRWQ25QSUZqVTUtZi1lTzRQam9xRmtvMDU5TE9ibEVNdm9GOHQtWHR0Qm5iTjhFNmhCckw2RnpqeTJId2ItRTdhQy11d3gyZ1lYczJGSGVRbmJtdEVFVERnMFB2Sl9qMmJuMTFpN1N0LVRJVzNRSkF0MUhmSnpESlI?oc=5",
       "published": "2026-12-22T21:42:20Z"
-    },
-    {
-      "title": "Xbox Outage Resolved: Cause & Offline GTA 6",
-      "source": "theoptimist.news",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50emFtdXlPNHMwUmRDT0t6U3FuMy00Uk5xLTBNVzdFc2p1V2Q3YURGZENYLTg3VVQ3WVoxSldEdmhnQ3BGRFFSWFNyTUUydw?oc=5",
-      "published": "2026-12-22T21:03:53Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T14:23:29Z",
+    "fetched_at": "2026-12-23T15:19:34Z",
     "items": [],
     "debug": {
       "bytes": 498,
