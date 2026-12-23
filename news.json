@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-23T01:19:28Z",
+  "fetched_at": "2026-12-23T02:19:38Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft restores Xbox Live services following major pre-Christmas outage",
+      "source": "UkrMedia News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGRDTFduZHdLMEF0RFF4ZWVRclJJWEwta3NpeGM3bXFtX0xQa2NMaUIxYy1qaWoyNEZENVp3RERLT1pFMTdVT1ZjRkVNWlN2dUFsZWw1NklMaVgxSllfbmMtMmx4MnJ3RU1CbDdscmgtbGlTbzBzRkUtR3p1cnFWRg?oc=5",
+      "published": "2026-12-23T01:20:28Z"
+    },
     {
       "title": "Xbox Live Outage: Microsoft Reveals What Caused Hours of Gaming Disruptions",
       "source": "Coinpaper",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGtYbGg0S3JLMVlYWEkxTldMX3ZQbUJubkUwWlU3SktBLXBXcVVvTGFFbzZwaGVybEVlR3RzaUVaaWFkYVoxLXFsVFRxZVhMSWNHaWRWZDI2WkV3WjRFZlRQVDVDZVBmaHY0ak1uSWRJQ2UybXBPbmF4LUZ4N2FrUnZ5NUh2RWxNcHVLVVRObFBIWjNuWTZmcURzS2hUWmJseDhJUA?oc=5",
       "published": "2026-12-23T00:10:54Z"
-    },
-    {
-      "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5X0gzMzY2REk4b3VwNkEta2N4YlZ0M1QzTXdJV1FtelVBQVl4dTYzcC0xeEIyaVF3QXNNSEFvajk0MDB6VkRGMkVSSUxTR0NGSnc0OF84dFZOYWduQUptYUxrMjRTTVNLR2x4YnJIaVBIZw?oc=5",
-      "published": "2026-12-22T22:17:08Z"
     },
     {
       "title": "Xbox Outage Blocks Sign-Ins and Game Launches as Microsoft Nears Fix",
@@ -43,7 +43,7 @@
       "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
-      "published": "2026-12-22T19:45:14Z"
+      "published": "2026-12-22T19:22:00Z"
     },
     {
       "title": "Is X down? Thousands report app, feed and website problems on Tuesday",
@@ -58,7 +58,7 @@
       "published": "2026-12-22T19:08:36Z"
     },
     {
-      "title": "An Xbox Outage Is Stopping Users From Playing 'Most Games'",
+      "title": "An Xbox Outage Stopped Users From Playing 'Most Games'",
       "source": "Engadget",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQ0tzckxoZ21CYlVGMXlfc0MxU1BzdUlGSURrbVpQN3A1Q3dpeHJoc21vR1dkcGpLOG5kRXo2cjdYdmxYdTFtNDlPQkI0OVVxRVoxeDdWNXNWYW0yUUhuS0pBbW82Vk1uRFlz?oc=5",
       "published": "2026-12-22T18:41:59Z"
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T01:19:28Z",
+    "fetched_at": "2026-12-23T02:19:38Z",
     "items": [],
     "debug": {
       "bytes": 498,
