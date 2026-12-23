@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-23T02:19:38Z",
+  "fetched_at": "2026-12-23T03:19:22Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "IndiGo cancels over 280 flights after Microsoft Azure outage disrupts operations",
+      "source": "Mid-Day",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHdzYkVCVjY3cjVrWFZTZFNXelE5NlJLa1o1QkxRaWFkNGtTTEVuUVNSM3A0bnc0eUhTTjJlNkI4dzVBREd4OC1SV2xNcXdCald1aE1aWG5YaktLU1RORkNqdFVNSHphUVRXd1JEQ1ZlLVFVN3hzVS16UG4tZkZCQm5YM0dzMzVqbF9YZHFPYzBSLUZsUG9pdWluUzBRYkw3Mmh1THVRc2tpaVZOS2cwREFqOF9ZRXFpeUNPOFAxRXZnQ3UzVG83ZUh0bkJ6TUNtT1lyaGFB?oc=5",
+      "published": "2026-12-23T01:31:38Z"
+    },
     {
       "title": "Microsoft restores Xbox Live services following major pre-Christmas outage",
       "source": "UkrMedia News",
@@ -14,6 +20,12 @@
       "source": "Coinpaper",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGtYbGg0S3JLMVlYWEkxTldMX3ZQbUJubkUwWlU3SktBLXBXcVVvTGFFbzZwaGVybEVlR3RzaUVaaWFkYVoxLXFsVFRxZVhMSWNHaWRWZDI2WkV3WjRFZlRQVDVDZVBmaHY0ak1uSWRJQ2UybXBPbmF4LUZ4N2FrUnZ5NUh2RWxNcHVLVVRObFBIWjNuWTZmcURzS2hUWmJseDhJUA?oc=5",
       "published": "2026-12-23T00:10:54Z"
+    },
+    {
+      "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
+      "source": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5X0gzMzY2REk4b3VwNkEta2N4YlZ0M1QzTXdJV1FtelVBQVl4dTYzcC0xeEIyaVF3QXNNSEFvajk0MDB6VkRGMkVSSUxTR0NGSnc0OF84dFZOYWduQUptYUxrMjRTTVNLR2x4YnJIaVBIZw?oc=5",
+      "published": "2026-12-22T22:17:08Z"
     },
     {
       "title": "Xbox Outage Blocks Sign-Ins and Game Launches as Microsoft Nears Fix",
@@ -70,12 +82,6 @@
       "published": "2026-12-22T18:39:32Z"
     },
     {
-      "title": "Xbox resolves outage that left players locked out of GTA 6, other games",
-      "source": "The Hill",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2dkX0FTeVBlMGE4Q0FZdjA2UkFzdkR0UFdPODRpTE5meEwyUC1JUE8tazA0VEdPbXFIMGNzM0RkY1VaNV9JNTRiTEQ1VjRXVGdPMUxhektTaUppSm0xbENVOFFrQWR5TEE0d2s3MDlLYmxCaVVlVVNMNjFHX3hQcC02MWdoRnFwRnkw0gGQAUFVX3lxTE5ZV0hJWG9LQkU4aVJxQWpsLXlJZG8tMjVrcmRLZkx6RmVKNlRsc3l1SHU0RHpmOTkya082UVdZOHdZLW5yb3RzTEk5dGtQT0RqQnRlZ1kyazBkWUI0QU1PV1h5ZkZrYkltY3pOVUZ1QWE3N0VZX1pTaEZHUnpSQUtJZEJjQ3I4OWl5YWszM0stUA?oc=5",
-      "published": "2026-12-22T18:35:00Z"
-    },
-    {
       "title": "Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve",
       "source": "Moomoo",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnN2cGJZODVrRzJ1cGJsUFhFYUJ5dG1kclNfUGZaR0ZERExlOTRUQjlIYklpS3FwQ2pMU0xnQ0t5TnFlRmwyRFlUYTVNVTJjZ1Nsb1BTTEF0dWxWSU9MRnNZZWllbnV2cngwcGxGRVEzOWlnYlRMZXlrWG04ZWlSUGdhN3VST0tGOHVfTVFPaE9hbG5RNmZ6MTNwb1huRWlld09JRGlHcjFYOS1oRVE?oc=5",
@@ -86,16 +92,10 @@
       "source": "The Standard (HK)",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNenZsQTBkNE9na2M1bFJCdmx2TmJsSy1RT2JXZl9qc2MwWkNDX0YtbHc3MVB2Vnp2dEdiMXlFaVlFWV9zWl9MWlU4MmZKQjdsQWFiNkZiX2lRT2RyYXk1U3NIbGMtTFFidUQ3OXk2RlpocWZSZmZzR1kzRElGa3RyWjJXM2tQempZMVo5Uzh4eDBHZWkxTmZJMWtscTJ0NXJ2bTFyeVFjdXBDZDB0NVktUnNsbUJWRnMwS2RpUXl3?oc=5",
       "published": "2026-12-22T18:16:52Z"
-    },
-    {
-      "title": "Gamers rejoice, Xbox Network appears to be up and running again",
-      "source": "Inside Halton",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3BZdVg5WUQ2MTdYbTlnYnNHcXQ3SmtfbERZYldfNmttNlk5ckhsYzYtMHBkYU5Ibi13M0ZyQklPVHFTOUg2dXQ5Z3o4QTNia2FSTjhDekVCVXFoVnU4djNIS3J2bTlKMmp3T3k0dVRVYkp5eW51NHhmX1RtdXgwdFdqNnR4Y08xQkdOay0zRlBHYnZzNzVqVVhpNjdURWFmamMzOHdqNUpMT21mZ3NfelFoVFVWUQ?oc=5",
-      "published": "2026-12-22T18:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T02:19:38Z",
+    "fetched_at": "2026-12-23T03:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
