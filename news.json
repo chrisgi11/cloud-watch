@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T09:19:24Z",
+  "fetched_at": "2026-12-23T10:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -70,6 +70,12 @@
       "published": "2026-12-23T01:20:28Z"
     },
     {
+      "title": "Microsoft Outage & Planes Grounded - Part 1 - NightSide With Dan Rea",
+      "source": "iHeart",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1ZCalBLVng5RU5fcnY0S1BpeHotTDVkaF9IcXhKMDRFcW5fNWJjQVNXX045R3VScVF3bW5BMVo0aGo3bGtWclRHOUpxLWg4VnVySjJ4aWFkSW5ub2J2cUtOUzZnd1g1V1B0My1Ibk03Wkg3a28wdU1FRVJHV3dwUTQ5TFVnd2haaUltMzNnTmJpZF9wTjA5SjRwa0NFdkE1M3dGb2t2T2FRcjBIaUE?oc=5",
+      "published": "2026-12-23T00:45:37Z"
+    },
+    {
       "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
       "source": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5X0gzMzY2REk4b3VwNkEta2N4YlZ0M1QzTXdJV1FtelVBQVl4dTYzcC0xeEIyaVF3QXNNSEFvajk0MDB6VkRGMkVSSUxTR0NGSnc0OF84dFZOYWduQUptYUxrMjRTTVNLR2x4YnJIaVBIZw?oc=5",
@@ -86,16 +92,10 @@
       "source": "theoptimist.news",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50emFtdXlPNHMwUmRDT0t6U3FuMy00Uk5xLTBNVzdFc2p1V2Q3YURGZENYLTg3VVQ3WVoxSldEdmhnQ3BGRFFSWFNyTUUydw?oc=5",
       "published": "2026-12-22T21:03:53Z"
-    },
-    {
-      "title": "Xbox outage leaves players unable to sign in",
-      "source": "Qazinform",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWxGeWFIVmV5ZWFobTZhcWlrMFN1SlBzOFJ2TXR3UGIycVV4aGxZZGt5VDJVWTV4TGt1ZkpER3V5T1phQkp3RU16eDZmU0VhWTctLU9uYTFPNFQ4eVBnUGU4bU1sR0pmclBZTzBMajFjNVZoWWEtSlNkbTRsMlZGblpYMXXSAYQBQVVfeXFMTjcxLXg1RlEyRF9SbWVlU0VFb3RpTTRKQWpuY2RkRTEzX3lSajBTT2x3S0lyUDNYSC1mQzZ6WjJBcUtxTktXdjNjVndhdU1lOUE3VjRCWV92OEpWMzlHU2dsMlV0YXhvNTJDZ19sMVBwYkFBMVZEdDFnMnR6SDJpVVhudzhI?oc=5",
-      "published": "2026-12-22T20:37:11Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T09:19:24Z",
+    "fetched_at": "2026-12-23T10:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
