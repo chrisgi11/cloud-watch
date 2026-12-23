@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-23T04:19:22Z",
+  "fetched_at": "2026-12-23T05:19:22Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Live Outage: Microsoft Reveals What Caused Hours of Gaming Disruptions",
+      "source": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbVdzOFMwUlZub2I1SGdaMXg3RFFMUXFvOHFpWWVmUGc4Nmo4LVdxajhPZWlzQmgzWDJ2RmZUc2NHTXRlQ2JrTGZIUGRqbnR4UmxCcEhaZzF5c0tyOUhNTmcyWWE4aEVycktlUlZ2UFgzSDFCVWlicXhrekxsbEdleGhDaFhGeVNTNVBTRk9pN0EtY1dSdnYyeFNvbnRlVy0zR09sVVZMREZNejVkT1dLUGh3?oc=5",
+      "published": "2026-12-23T04:28:43Z"
+    },
     {
       "title": "You Buy The Game, But Can You Play It? Xbox Outage Sparks Fears",
       "source": "NDTV",
@@ -28,10 +34,10 @@
       "published": "2026-12-23T01:20:28Z"
     },
     {
-      "title": "Xbox Live Outage: Microsoft Reveals What Caused Hours of Gaming Disruptions",
-      "source": "Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGtYbGg0S3JLMVlYWEkxTldMX3ZQbUJubkUwWlU3SktBLXBXcVVvTGFFbzZwaGVybEVlR3RzaUVaaWFkYVoxLXFsVFRxZVhMSWNHaWRWZDI2WkV3WjRFZlRQVDVDZVBmaHY0ak1uSWRJQ2UybXBPbmF4LUZ4N2FrUnZ5NUh2RWxNcHVLVVRObFBIWjNuWTZmcURzS2hUWmJseDhJUA?oc=5",
-      "published": "2026-12-23T00:10:54Z"
+      "title": "Microsoft Outage & Planes Grounded - Part 1 - NightSide With Dan Rea",
+      "source": "iHeart",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1ZCalBLVng5RU5fcnY0S1BpeHotTDVkaF9IcXhKMDRFcW5fNWJjQVNXX045R3VScVF3bW5BMVo0aGo3bGtWclRHOUpxLWg4VnVySjJ4aWFkSW5ub2J2cUtOUzZnd1g1V1B0My1Ibk03Wkg3a28wdU1FRVJHV3dwUTQ5TFVnd2haaUltMzNnTmJpZF9wTjA5SjRwa0NFdkE1M3dGb2t2T2FRcjBIaUE?oc=5",
+      "published": "2026-12-23T00:45:37Z"
     },
     {
       "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
@@ -86,16 +92,10 @@
       "source": "India Weekly",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkRjY0hSM2dZNW5CT085WmtIeGZsVHdMUWNuUUhwa2ZSMFJDWmRhTnJ2a24xSG5FTDJRTnlHUVpkOFJZcEY3MHZvenFGXzhHLTBvbXZhTnE2Vm5ZU1dkU3B0QndPQ2dBXzcwMERmOS1kV1dCQjVqa1g2SWtXMWp2d1RnNVhmaHM?oc=5",
       "published": "2026-12-22T19:08:36Z"
-    },
-    {
-      "title": "An Xbox Outage Stopped Users From Playing 'Most Games'",
-      "source": "Engadget",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQ0tzckxoZ21CYlVGMXlfc0MxU1BzdUlGSURrbVpQN3A1Q3dpeHJoc21vR1dkcGpLOG5kRXo2cjdYdmxYdTFtNDlPQkI0OVVxRVoxeDdWNXNWYW0yUUhuS0pBbW82Vk1uRFlz?oc=5",
-      "published": "2026-12-22T18:41:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T04:19:22Z",
+    "fetched_at": "2026-12-23T05:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
