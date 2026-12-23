@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T12:19:31Z",
+  "fetched_at": "2026-12-23T13:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -46,12 +46,6 @@
       "published": "2026-12-23T04:27:00Z"
     },
     {
-      "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-      "source": "The Edge Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9udFhvQlhMX3hDWkQ3X01EOFhMTXM1d2lFc3pfR2FvdDJGcDBLOXJsbVJCb3RUNHFWZUdhNV9RUkZwV1FWV2FLcXZHaXRHTW9n?oc=5",
-      "published": "2026-12-23T04:10:50Z"
-    },
-    {
       "title": "You Buy The Game, But Can You Play It? Xbox Outage Sparks Fears",
       "source": "NDTV",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlVhYjFuaENwZGRDa2d1amE5Z1o5M3dNOXdjaGZlSUNGdFFzeWhmMGY5NDRyYTRMVlhXeXNkZktsX3RtQjZiQXlnZHdYRTNPZF9RSlotRzdWdTFfR0NiWjRDczFyaTlwZmNfSkpfTmJtdzUteUdaQnBEck5pZ19hM0FBMF9qT0xENHgwWjhnSndHVVAxYUVrUWs2aWPSAaQBQVVfeXFMTm9qZUJLbENhdGRySHRFZjZsTjB2N2Y5MFc4elpwUGx0Mk5CUHBQUEtzV1Q2eHJZWTRkYUsxSWZMeGdaN2w3YUVNZHFZdXhtX0tpS1NfUzJOSUR4UXY5M04zZEpnSUFWc2FDRU0xcnNwRmx3cF83amp2NF90WV80Z21mYXFLRUI4bllGcmVjRDZvbExQM0xzUC1NVUNYMnBBNE02aW4?oc=5",
@@ -76,26 +70,32 @@
       "published": "2026-12-23T01:20:28Z"
     },
     {
+      "title": "Coles Lifts Earnings Outlook as Woolworths Cyber Outage Hands It A$360 Million in Sales",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TWnFaVDc0X05TQmpFQjFJQVZrLUdhSnNzMGl1QWRlYXZ6dnlFTzJHR3Rjd285ZFFlOU5jZEh0NHpJQUJEU2RZQTdwYmI1VzBQdmpPaEwxM1BCQnpvSktPZGUwRGJ5NlhDeUNETEdHS1BmNlY2WFE?oc=5",
+      "published": "2026-12-23T00:55:00Z"
+    },
+    {
       "title": "Xbox Outage Stopped Some GTA VI Players: What to Do",
       "source": "destroy all fanboys!",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1BkRkEwLVJvbWRZNUFhQXQ2b0p5MlVoNjczYzRKUnJZcjNHOW9reUtueDA3NzhqbHBidWdueDFLQnNwZmdzX2NzZjdxWmVUZXo0eHEwcExUcDFWY1hwXzJwanI1T21BSVUyYUttVEp3X1NKQUpiUHFRRGpiTTV0WmxDUDMtYzl2?oc=5",
       "published": "2026-12-23T00:48:49Z"
     },
     {
+      "title": "Microsoft Outage & Planes Grounded - Part 1 - NightSide With Dan Rea",
+      "source": "iHeart",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1ZCalBLVng5RU5fcnY0S1BpeHotTDVkaF9IcXhKMDRFcW5fNWJjQVNXX045R3VScVF3bW5BMVo0aGo3bGtWclRHOUpxLWg4VnVySjJ4aWFkSW5ub2J2cUtOUzZnd1g1V1B0My1Ibk03Wkg3a28wdU1FRVJHV3dwUTQ5TFVnd2haaUltMzNnTmJpZF9wTjA5SjRwa0NFdkE1M3dGb2t2T2FRcjBIaUE?oc=5",
+      "published": "2026-12-23T00:45:37Z"
+    },
+    {
       "title": "Xbox Outage Blocks Sign-Ins and Game Launches as Microsoft Nears Fix",
       "source": "finchannel",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFBKYlNXMldGTzlPZmN1MWo2SkZZNUdwb3U1QlBrazlhcXowb1pwcndPMHB3SFNrZ0dWenhUNzhrcWxWSWRhZjRCeWFNVm9yYno3ZkRWQ25QSUZqVTUtZi1lTzRQam9xRmtvMDU5TE9ibEVNdm9GOHQtWHR0Qm5iTjhFNmhCckw2RnpqeTJId2ItRTdhQy11d3gyZ1lYczJGSGVRbmJtdEVFVERnMFB2Sl9qMmJuMTFpN1N0LVRJVzNRSkF0MUhmSnpESlI?oc=5",
       "published": "2026-12-22T21:42:20Z"
-    },
-    {
-      "title": "Xbox Outage Resolved: Cause & Offline GTA 6",
-      "source": "theoptimist.news",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50emFtdXlPNHMwUmRDT0t6U3FuMy00Uk5xLTBNVzdFc2p1V2Q3YURGZENYLTg3VVQ3WVoxSldEdmhnQ3BGRFFSWFNyTUUydw?oc=5",
-      "published": "2026-12-22T21:03:53Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T12:19:31Z",
+    "fetched_at": "2026-12-23T13:19:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
