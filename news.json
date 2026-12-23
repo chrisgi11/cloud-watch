@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T18:19:34Z",
+  "fetched_at": "2026-12-23T19:19:30Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,10 +10,22 @@
       "published": "2026-12-23T18:14:37Z"
     },
     {
+      "title": "Microsoft 365 Outage Planning: How to Test Business Continuity",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMms1emE2eFFrLUNBaVZXN3FpSlNTUHdZa09JbFJaSXFiU2RHbnItN283X0pQYzJnM1dHVFIySEdRLXNpckY5U3JjNkJwMDRpSmNFNF9TN0ZoYXZEVmpERUo5M2NYT3U3N2w2cU9IMEZxTldIMVZwVEtmaWprSzZEOXlRS1JLVVFnT2pCUnBjaG1JeXlESERQTHlOZ2xXR1pJbEVERXZnTFE?oc=5",
+      "published": "2026-12-23T14:14:50Z"
+    },
+    {
       "title": "Microsoft resolves Xbox Live outage after players struggle to sign in and access games",
       "source": "Storyboard18",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWJjbmJiY1FPWWtDSjQ1UDNLTGpBRnE0M09ZWXQwaXZKNkNzSUNCTl93bnZqTng2a0FLRTI2SGdIZTVLdnFLc21wZFRhT3otZUF0VGN1WHdnXzhFMXlDZ1F4dzZNZTBZSkJXblBlRDdRcks5U3M5azctaFZBNFRPcmlaMV9SbVh4RGJOREVnUlJmTmRfWF83R012OEc1QmgtbG04Tnhoc1htbnd4bWZONUtMbG5QN1Q4SWlhWVFjRGxKLXh0cnhFZmJn0gHPAUFVX3lxTE41eFZQd1lZd3RtenBNUWtpdUVqc1JZMm9NdVJEczJwZHJRaTJWLWF5elAtRnl0ZG01LTNWSlRZeVM1R3FTXzM4eFFsMExPRHFpNkd4N2cxWFdYVkJqamVzd25uOU5YSTQ1cjBOTVVXZVZLSUU5VEJXSlE1X05nNHlmQUtxNGVmeHhtUFNpa3Y4UzJGY3JNdTNNRU1XalUxa3Vhdlh0RncwZjdSRWE3MkV6UXdtQ3lWdVR0Q1dsWjdUeHB0RlNWT2ZaeEpRY0VXOA?oc=5",
       "published": "2026-12-23T12:01:02Z"
+    },
+    {
+      "title": "Xbox Live outage: Microsoft says \u2018major\u2019 issue is resolved, reveals cause",
+      "source": "KXAN Austin",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjVOMjVUakNHc3N2aElnSUM0ckUzd1JYRHpIbWpKRl9pQ3BJQ2tmaEZjOGNWaWRiUEJnakt4RHE0TDR0T2NiRlMwenE1MVEwUDhBZE1rYmw4WkFWZ3JiTUI1cHJFOE51bnliRi1sRnRUN3cxUzdjTnZxYVEzRVFCLUdIdHF4M2R4ZGJuNnFkQWhVUVp5cjczZF96ZzV4R1FaeU4tUFM3SlFzOGhsX0kwYjQ4a2vSAbQBQVVfeXFMT2I1TjI1VGpDR3NzdmhJZ0lDNHJFM3dSWER6SG1qSkZfaUNwSUNrZmhGYzhjVmlkYlBCZ2pLeERxNEw0dE9jYkZTMHpxNTFRMFA4QWRNa2JsOFpBVmdyYk1CNXByRThOdW55YkYtbEZ0VDd3MVM3Y052cWFRM0VRQi1HSHRxeDNkeGRibjZxZEFoVVFaeXI3M2Rfemc1eEdRWnlOLVBTN0pRczhobF9JMGI0OGtr?oc=5",
+      "published": "2026-12-23T10:16:47Z"
     },
     {
       "title": "Can You Play Games You Have Already Bought? Xbox Outage Raises Questions Over Digital Game Ownership",
@@ -80,22 +92,10 @@
       "source": "UkrMedia News",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGRDTFduZHdLMEF0RFF4ZWVRclJJWEwta3NpeGM3bXFtX0xQa2NMaUIxYy1qaWoyNEZENVp3RERLT1pFMTdVT1ZjRkVNWlN2dUFsZWw1NklMaVgxSllfbmMtMmx4MnJ3RU1CbDdscmgtbGlTbzBzRkUtR3p1cnFWRg?oc=5",
       "published": "2026-12-23T01:20:28Z"
-    },
-    {
-      "title": "Coles Lifts Earnings Outlook as Woolworths Cyber Outage Hands It A$360 Million in Sales",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TWnFaVDc0X05TQmpFQjFJQVZrLUdhSnNzMGl1QWRlYXZ6dnlFTzJHR3Rjd285ZFFlOU5jZEh0NHpJQUJEU2RZQTdwYmI1VzBQdmpPaEwxM1BCQnpvSktPZGUwRGJ5NlhDeUNETEdHS1BmNlY2WFE?oc=5",
-      "published": "2026-12-23T00:55:00Z"
-    },
-    {
-      "title": "Xbox Outage Stopped Some GTA VI Players: What to Do",
-      "source": "destroy all fanboys!",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1BkRkEwLVJvbWRZNUFhQXQ2b0p5MlVoNjczYzRKUnJZcjNHOW9reUtueDA3NzhqbHBidWdueDFLQnNwZmdzX2NzZjdxWmVUZXo0eHEwcExUcDFWY1hwXzJwanI1T21BSVUyYUttVEp3X1NKQUpiUHFRRGpiTTV0WmxDUDMtYzl2?oc=5",
-      "published": "2026-12-23T00:48:49Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T18:19:34Z",
+    "fetched_at": "2026-12-23T19:19:30Z",
     "items": [],
     "debug": {
       "bytes": 498,
