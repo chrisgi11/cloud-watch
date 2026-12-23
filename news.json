@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-22T23:19:31Z",
+  "fetched_at": "2026-12-23T00:19:31Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Live Outage: Microsoft Reveals What Caused Hours of Gaming Disruptions",
+      "source": "Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGtYbGg0S3JLMVlYWEkxTldMX3ZQbUJubkUwWlU3SktBLXBXcVVvTGFFbzZwaGVybEVlR3RzaUVaaWFkYVoxLXFsVFRxZVhMSWNHaWRWZDI2WkV3WjRFZlRQVDVDZVBmaHY0ak1uSWRJQ2UybXBPbmF4LUZ4N2FrUnZ5NUh2RWxNcHVLVVRObFBIWjNuWTZmcURzS2hUWmJseDhJUA?oc=5",
+      "published": "2026-12-23T00:10:54Z"
+    },
     {
       "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
       "source": "Mashable",
@@ -82,12 +88,6 @@
       "published": "2026-12-22T18:16:52Z"
     },
     {
-      "title": "Major Xbox Service Outage",
-      "source": "hi-Tech.ua",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iN2l5NXgtUVdjbnBPdWZjTk5rNGQxbTRkODVBenZNZ1Zad05OYTJvNy1RRVdrWnZfdGdiZjNzT25SSF9rTFRXWEJacHU0bFRNT0gwUTFzYUFzLXpL?oc=5",
-      "published": "2026-12-22T18:11:28Z"
-    },
-    {
       "title": "Gamers rejoice, Xbox Network appears to be up and running again",
       "source": "Inside Halton",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3BZdVg5WUQ2MTdYbTlnYnNHcXQ3SmtfbERZYldfNmttNlk5ckhsYzYtMHBkYU5Ibi13M0ZyQklPVHFTOUg2dXQ5Z3o4QTNia2FSTjhDekVCVXFoVnU4djNIS3J2bTlKMmp3T3k0dVRVYkp5eW51NHhmX1RtdXgwdFdqNnR4Y08xQkdOay0zRlBHYnZzNzVqVVhpNjdURWFmamMzOHdqNUpMT21mZ3NfelFoVFVWUQ?oc=5",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-22T23:19:32Z",
+    "fetched_at": "2026-12-23T00:19:31Z",
     "items": [],
     "debug": {
       "bytes": 498,
