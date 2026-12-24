@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-24T17:19:25Z",
+  "fetched_at": "2026-12-24T18:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Not Working? Steps to Take During a Microsoft Gaming Service Outage",
+      "source": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVROWmdrdklNZ1BRZ3pFYnJLbXRKd0tLNGlweWU0SXhQR0NuUjlzaTgxNVg2WFBreTdpWDRDcHF1Qm9FblZlTGRwd3NmeHNYN2J2dWRhak9CM2ZLZW1LZWxJU1N4QzJOTDRFaElaOFJlTmJGdDhZOWNZWTJYWGtyM3BiNkVkMkdNX0hTYmRmdm9OaGg1dl90d0s5VEczSTNseTlaczkwNnA5Z3FicU1TUNIBvgFBVV95cUxQcUdFV2hHRFp4VlFpWUhzZU9wR0NwWGpzck0yXzEwSVd0ZDdIRGVINmNDbzdfbXF4amJmamszZG15dVdsQ0RqWDlDZVJOMjdWcFlBQ1ZIaXVpaDFkcXVCMHFaUnY2NUh2U3pER2p5bHRSNnM1REdKNml1VXNfNVpFaEdXTXhqZzlZeTJ0MUtGWk5BRHBKRmctSkh0azdMQnBPSGdyVDM0MzNPUmpudVZYaV9ERkF6ZEJEM3M3dVBn?oc=5",
+      "published": "2026-12-24T16:00:00Z"
+    },
     {
       "title": "A Christmas Eve Without Emails? Yahoo Mail Outage Triggers Thousands Of Complaints",
       "source": "Outlook India",
@@ -20,12 +26,6 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9acmtXQ3d3Wk1nd2UweTdqckp0TzRBekxweFpYTjZ6MDk5aUJDQW5TQnJqemo2Q2NnRGl5NThUQ2h0NFJOSDFoVE1WUmdxWFJSOXF5TkFHTFRvdmtXWGVoRktQVzNyNi1vbzdJVUhLcm9ZRklx?oc=5",
       "published": "2026-12-24T10:14:26Z"
-    },
-    {
-      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCODM1ek1fZDdmQzZtWVlBbU16Y1p4cl9BVGVsVnFRX1NraDFfanQ2RG9VbDIydzl4LTAyUV9NdDBVVnNUUHdQSEk1WF93MEpRQ1MwODQ4anh3NEJMSlg1TjROcmE1V3AtenZDeWk3OElmcTA0ZXFz?oc=5",
-      "published": "2026-12-24T08:56:45Z"
     },
     {
       "title": "Microsoft Explains Cause of Yesterday\u2019s Xbox Outage",
@@ -52,6 +52,12 @@
       "published": "2026-12-23T18:14:37Z"
     },
     {
+      "title": "Xbox Sign-In Outage: 1 Confirmed Issue, GTA 6 Unproven",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWxkaVVwZnl3OEJwSnlMWm5meXM4RlhORTdOZVFZZ2RnWE1LYUtsUmltMXc1dld3MV9JUC1ZOHZQS2N3QU1uMjBSUEl5bUlxOXZ0M2Z2aVNNekR6bGsxazJKWS02RFd4TG5wSjFIZkttYm9kQzRMb1RhdHlKNFllV0JJUXEzRWVpdElCMXBDNmo5bVlrUGdKaXpzZnM?oc=5",
+      "published": "2026-12-23T17:07:52Z"
+    },
+    {
       "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
       "source": "CNA",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRjVHbUstR2NVWk9yRUNLdExwTjd2aHhGdkxhaEwwTFlBUGdSanI4TV9BSVRvQ1dXSG81TW1zblpTcVA1QnRKSGR1aFRHSnJPb2IxWUJnWHM4Y0pCdF9yQUdKNk1oNC1sQ3FSemhuR1VUMTRsTXZ2RDJfalFjeTRBV0N4WndiaU5jNENyYjJlQzhjZnRNN0kyUFlRSXBNeXQ5QmVQaDBHeTBYREhpRmFuN09JWW8zNVBYczRja04zZE04djM1d1VsQTFyNWwzSTREWWtpeDU3WjMyVXRKNnc0WlVGckFtM0FzUk9MXzlIbkRSdw?oc=5",
@@ -62,6 +68,12 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSk9KQ3dqNXpnb3pSWl92bU9QUkFGeTFwQzRzV19mY3c4TzJ6Y25XSHJVc040SDNkcGNJMURzRFUxSnhzcW1SV3AtNm8xXzBiMnZEQnhmcEg1endZY1hvMmNnUlhTYUw4bmFabXpDb2pDODJqYXBNSGdsdVppcXVuUjl2RWNHNDc2bGFLUE5SUkl2RG5RZV84dUFUamN1ZkdVRFdlUVBEd19SbHpiMERwWk4tR0Z4eTJ2ZXpWcUdn0gHDAUFVX3lxTFA5Q1pQWV9nZU9CcmhNTFNhaGhNQ2oyVFBybTcxZlhLSnlUeVMyckMxUlJuNW5lb3oxZDhfal9NVVJKS3VWZ0k5aC1rSG5PdGpHc0Y3N21pSGhtRnVOeDd6STlvWGZPRDVVUElNT05jczVpMFlaaGJrNDQ5RWhjbnlta1g5UllPYmdzU0tYYXFUazZuUm5KYWJKdnhuTXF0SmJTdzk0V0J0ZE5GUzlqLVljbXZZUnk0V2I0cFNaS1JrOUx2SQ?oc=5",
       "published": "2026-12-23T16:43:56Z"
+    },
+    {
+      "title": "Xbox Live outage: Microsoft says \u2018major\u2019 issue is resolved, reveals cause",
+      "source": "KXAN Austin",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2d2dDF0V3NuZE1tQ19PWERGc2xwem92NXh3c0tqcjFNazBEdjRIV21NUmVoMlowaU82WWFhMXFSVUdDS1I1OTNhQkFsci01VWhtMDdCeVFrQXRkeXctUGV3NU9pU3dpQlZ1MC02ZmNBZDdFOVFZanNvNW54bGtlaXFUTFBrOEluY2lnd3lrZjI4TEJaT0RYVUdSLUNlcnR6QmtuWHJzeE1CRzlKbnI00gG0AUFVX3lxTE9iNU4yNVRqQ0dzc3ZoSWdJQzRyRTN3UlhEekhtakpGX2lDcElDa2ZoRmM4Y1ZpZGJQQmdqS3hEcTRMNHRPY2JGUzB6cTUxUTBQOEFkTWtibDhaQVZncmJNQjVwckU4TnVueWJGLWxGdFQ3dzFTN2NOdnFhUTNFUUItR0h0cXgzZHhkYm42cWRBaFVRWnlyNzNkX3pnNXhHUVp5Ti1QUzdKUXM4aGxfSTBiNDhraw?oc=5",
+      "published": "2026-12-23T16:16:47Z"
     },
     {
       "title": "Xbox Global Outage Disrupts User Sign-Ins And Digital Games Across Consoles",
@@ -80,22 +92,10 @@
       "source": "Storyboard18",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWJjbmJiY1FPWWtDSjQ1UDNLTGpBRnE0M09ZWXQwaXZKNkNzSUNCTl93bnZqTng2a0FLRTI2SGdIZTVLdnFLc21wZFRhT3otZUF0VGN1WHdnXzhFMXlDZ1F4dzZNZTBZSkJXblBlRDdRcks5U3M5azctaFZBNFRPcmlaMV9SbVh4RGJOREVnUlJmTmRfWF83R012OEc1QmgtbG04Tnhoc1htbnd4bWZONUtMbG5QN1Q4SWlhWVFjRGxKLXh0cnhFZmJn0gHPAUFVX3lxTE41eFZQd1lZd3RtenBNUWtpdUVqc1JZMm9NdVJEczJwZHJRaTJWLWF5elAtRnl0ZG01LTNWSlRZeVM1R3FTXzM4eFFsMExPRHFpNkd4N2cxWFdYVkJqamVzd25uOU5YSTQ1cjBOTVVXZVZLSUU5VEJXSlE1X05nNHlmQUtxNGVmeHhtUFNpa3Y4UzJGY3JNdTNNRU1XalUxa3Vhdlh0RncwZjdSRWE3MkV6UXdtQ3lWdVR0Q1dsWjdUeHB0RlNWT2ZaeEpRY0VXOA?oc=5",
       "published": "2026-12-23T12:01:02Z"
-    },
-    {
-      "title": "Xbox reveals what caused major outage days before Christmas",
-      "source": "UNILAD Tech",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUJuanBBZmxQbWdWa0VNOEloTkFjQU9nVE5XSWJlYXVzRnpVakRDTldGT0RMb2t2Nkk1Sl9uWWlMWndXTWF1TENiX1VobDJTQ19nM29rREhlM1kxY29hT1FxcGo5cTdZZjdDNFRhR2kzc0t0NTIzTUVIbDR4bFNKejhOakRNazNaWXg4SHRMNA?oc=5",
-      "published": "2026-12-23T11:21:58Z"
-    },
-    {
-      "title": "Xbox Live outage: Microsoft says \u2018major\u2019 issue is resolved, reveals cause",
-      "source": "KXAN Austin",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjVOMjVUakNHc3N2aElnSUM0ckUzd1JYRHpIbWpKRl9pQ3BJQ2tmaEZjOGNWaWRiUEJnakt4RHE0TDR0T2NiRlMwenE1MVEwUDhBZE1rYmw4WkFWZ3JiTUI1cHJFOE51bnliRi1sRnRUN3cxUzdjTnZxYVEzRVFCLUdIdHF4M2R4ZGJuNnFkQWhVUVp5cjczZF96ZzV4R1FaeU4tUFM3SlFzOGhsX0kwYjQ4a2vSAbQBQVVfeXFMT2I1TjI1VGpDR3NzdmhJZ0lDNHJFM3dSWER6SG1qSkZfaUNwSUNrZmhGYzhjVmlkYlBCZ2pLeERxNEw0dE9jYkZTMHpxNTFRMFA4QWRNa2JsOFpBVmdyYk1CNXByRThOdW55YkYtbEZ0VDd3MVM3Y052cWFRM0VRQi1HSHRxeDNkeGRibjZxZEFoVVFaeXI3M2Rfemc1eEdRWnlOLVBTN0pRczhobF9JMGI0OGtr?oc=5",
-      "published": "2026-12-23T10:16:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T17:19:26Z",
+    "fetched_at": "2026-12-24T18:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
