@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T23:19:26Z",
+  "fetched_at": "2026-12-24T00:15:21Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-23T23:19:26Z",
+    "fetched_at": "2026-12-24T00:15:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
