@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:16:26Z",
+ "generated_at": "2026-12-24T09:19:34Z",
  "data_since": "2026-12-12T17:58:47Z",
  "core_ids": [
   "exchange",
@@ -101,8 +101,8 @@
      "down": 0.0
     },
     "teams": {
-     "up": 96.41,
-     "warn": 3.59,
+     "up": 96.44,
+     "warn": 3.56,
      "down": 0.0
     },
     "entra": {
