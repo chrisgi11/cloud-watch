@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T06:19:27Z",
+  "fetched_at": "2026-12-24T06:23:46Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,12 +14,6 @@
       "source": "inkl",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0FuX29VM1RqN3RCdGhwRXh5MVVNNTI4RjRlRVZVVXVLNjFCN1F5bTU5aC1GUXZMejc5bTAzbUIzYl9xUjZDMFFjbFAxMG1NU0ZMb2VJaTk0aUlxTzIxQ1R2R2k4NWxjTnlETzlHYnpkbERoYU9zYXRINklKX2FCMFJ2cTNGVkcxOGxsOGxrNGdOWFNtbEktd3p5ek0xbUtqTUFhd3hoVFFSYndyRi01b3RZOWljejhnYkxUekw4czdjT1RTTnhHbFpfcw?oc=5",
       "published": "2026-12-23T21:33:42Z"
-    },
-    {
-      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "published": "2026-12-23T19:25:36Z"
     },
     {
       "title": "Microsoft Apologises for Global Outage Affecting Millions of Customers and Partners",
@@ -92,10 +86,16 @@
       "source": "Mashable India",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWJObmNGMXVfcWF0eDFwTVB2WVVZVGVMNzc5MFA5bHRHUHNmT1J5SkE2LURrNjluQmZ0Zk9HRE52TTdlMVZxMDk4TzAxSEFZekE3cUtCbk45Q0IxakpGUGxrekVyODFnNVNJZ1BSSF9na2xqOE9iZmhTaWN1MHhzSE9faXNLbTE1RFUwMmkwVWNXM3poeWUxZ05iVjJuTWY3SzFxTF9QaUhOZnIxQ2hfdXhjc2YxZGVJSEd3N1JB?oc=5",
       "published": "2026-12-23T03:35:57Z"
+    },
+    {
+      "title": "Microsoft restores Xbox Live services following major pre-Christmas outage",
+      "source": "UkrMedia News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGRDTFduZHdLMEF0RFF4ZWVRclJJWEwta3NpeGM3bXFtX0xQa2NMaUIxYy1qaWoyNEZENVp3RERLT1pFMTdVT1ZjRkVNWlN2dUFsZWw1NklMaVgxSllfbmMtMmx4MnJ3RU1CbDdscmgtbGlTbzBzRkUtR3p1cnFWRg?oc=5",
+      "published": "2026-12-23T01:20:28Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T06:19:27Z",
+    "fetched_at": "2026-12-24T06:23:46Z",
     "items": [],
     "debug": {
       "bytes": 498,
