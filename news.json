@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T16:19:30Z",
+  "fetched_at": "2026-12-24T17:19:25Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,18 @@
       "source": "Informat.ro",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmZMa21CdnBiUnJkaTNfUXdoV1lFU0Z2by0tcjEtT29tLVFxTnR0XzRmR1RTQlRLdHJ3MWtZQW5YNThrV3pJOTJJNDFrUVBiMV9XNjNRVV9sTVlyS3I1b3JlVWo0d2hva2RBd3NKRmdMSWlSQ1B6Y0V0bndkYzBGZGJpMDN3SVdMelM5UWNvNnFnTVdlazZ0WmhOOEZsMmluUHhHRTgzU1NEZUNHblNoYQ?oc=5",
       "published": "2026-12-24T12:07:49Z"
+    },
+    {
+      "title": "Is Yahoo Mail down? Dublin power cut hit UK and Europe on Christmas Eve, service recovering",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9acmtXQ3d3Wk1nd2UweTdqckp0TzRBekxweFpYTjZ6MDk5aUJDQW5TQnJqemo2Q2NnRGl5NThUQ2h0NFJOSDFoVE1WUmdxWFJSOXF5TkFHTFRvdmtXWGVoRktQVzNyNi1vbzdJVUhLcm9ZRklx?oc=5",
+      "published": "2026-12-24T10:14:26Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCODM1ek1fZDdmQzZtWVlBbU16Y1p4cl9BVGVsVnFRX1NraDFfanQ2RG9VbDIydzl4LTAyUV9NdDBVVnNUUHdQSEk1WF93MEpRQ1MwODQ4anh3NEJMSlg1TjROcmE1V3AtenZDeWk3OElmcTA0ZXFz?oc=5",
+      "published": "2026-12-24T08:56:45Z"
     },
     {
       "title": "Microsoft Explains Cause of Yesterday\u2019s Xbox Outage",
@@ -76,26 +88,14 @@
       "published": "2026-12-23T11:21:58Z"
     },
     {
-      "title": "Can You Play Games You Have Already Bought? Xbox Outage Raises Questions Over Digital Game Ownership",
-      "source": "ETV Bharat",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmNXUG9na2VIQ2JqWlJTOE0zeUEybVlnS1BVekR3OHJPN3NoVm1HdVNLVXRVNElIWGJFQnQ0MkQtWlhaZk9hcEtLbE5pRTJoeWNOUDVRTlQtTXFPLWxJWDRBMmdJemRwdXpKR1NqWlVTMnlrVWRsZ251V3Vpa1JQQkliNmx0ejJoVy00R1RsbGYzVFpmamRzejJDbkVlb1hyLTlTN0Nua3R1alk1NUtEX9IBtgFBVV95cUxNWEFhbWd4RFhUa1A5M3VMVF9NRlQyMXNFVzhoMnZCYklwQWc4WWlFQm1VTjFIZFlNTG1EcjRYMUJ1Z0pJVDNDa2M3WGE5M0pOUzFwc1BHT25rUUNDajllQU1DVWhuRTE1Z0RSNk5jLVgzR25PSkVjNnVWT2NmLXpXYzBLWWdQNFlMMTJ3TXg1c2VpaE16NnBQb0ZGRWtWT05neTFxMExqMVU1ZS03a29nenpYMmtPUQ?oc=5",
-      "published": "2026-12-23T08:28:33Z"
-    },
-    {
-      "title": "Global Microsoft Outage \u2013 What Policyholders Need To Know",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0s2SndPVndIRUJqaDA4X0h5VjlhT3BoTVBqU1ExOUc0UHN3SWUzdzd5M1ZiSkVDcEJpX0tRcDh6Z0swWl9BelZzcnIzd1NleVJfSFNnUTlTaUkwMzJFTGlzM2IyTmpIb2FDamM5VjZ5aDlvOGpGS1hwb2hNelZpRGE0TlpBTEhyMG9mRmFKaXBGTm4tT2t0TnpBVll3MnRSVGQ1WlVRMWpnTmRadWNYZERXSmRXbkhMQmc?oc=5",
-      "published": "2026-12-23T08:24:00Z"
-    },
-    {
-      "title": "GTA6 and Minecraft among games hit by major outage",
-      "source": "Hiru News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjZocHE1QkxOaGk2WWNMYW1PV0ZqTkJ0a1NrT2hWMWhoMDFJTkxUcXBXa0RpV0NJMGwwZnZBTE5vTWg5OWRVSmc1RzRmY2dtQXRQcHhOUlphUVp3Q3VvZXQ4MmdDZjV0cGg0UjhVMjRjLWVVNDZEMzVDNmtNd1VyRjlrVDFWRmRDM0hHSTF6X3kxQQ?oc=5",
-      "published": "2026-12-23T08:21:32Z"
+      "title": "Xbox Live outage: Microsoft says \u2018major\u2019 issue is resolved, reveals cause",
+      "source": "KXAN Austin",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjVOMjVUakNHc3N2aElnSUM0ckUzd1JYRHpIbWpKRl9pQ3BJQ2tmaEZjOGNWaWRiUEJnakt4RHE0TDR0T2NiRlMwenE1MVEwUDhBZE1rYmw4WkFWZ3JiTUI1cHJFOE51bnliRi1sRnRUN3cxUzdjTnZxYVEzRVFCLUdIdHF4M2R4ZGJuNnFkQWhVUVp5cjczZF96ZzV4R1FaeU4tUFM3SlFzOGhsX0kwYjQ4a2vSAbQBQVVfeXFMT2I1TjI1VGpDR3NzdmhJZ0lDNHJFM3dSWER6SG1qSkZfaUNwSUNrZmhGYzhjVmlkYlBCZ2pLeERxNEw0dE9jYkZTMHpxNTFRMFA4QWRNa2JsOFpBVmdyYk1CNXByRThOdW55YkYtbEZ0VDd3MVM3Y052cWFRM0VRQi1HSHRxeDNkeGRibjZxZEFoVVFaeXI3M2Rfemc1eEdRWnlOLVBTN0pRczhobF9JMGI0OGtr?oc=5",
+      "published": "2026-12-23T10:16:47Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T16:19:30Z",
+    "fetched_at": "2026-12-24T17:19:26Z",
     "items": [],
     "debug": {
       "bytes": 498,
