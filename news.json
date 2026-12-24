@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T00:19:31Z",
+  "fetched_at": "2026-12-24T01:19:27Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "inkl",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0FuX29VM1RqN3RCdGhwRXh5MVVNNTI4RjRlRVZVVXVLNjFCN1F5bTU5aC1GUXZMejc5bTAzbUIzYl9xUjZDMFFjbFAxMG1NU0ZMb2VJaTk0aUlxTzIxQ1R2R2k4NWxjTnlETzlHYnpkbERoYU9zYXRINklKX2FCMFJ2cTNGVkcxOGxsOGxrNGdOWFNtbEktd3p5ek0xbUtqTUFhd3hoVFFSYndyRi01b3RZOWljejhnYkxUekw4czdjT1RTTnhHbFpfcw?oc=5",
       "published": "2026-12-23T21:33:42Z"
+    },
+    {
+      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
+      "published": "2026-12-23T19:26:26Z"
     },
     {
       "title": "Microsoft blames syncing error for major Xbox outage affecting thousands",
@@ -86,16 +92,10 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYWs3WGZTSXIxeHlEOUF6SEJTeHVOeGFFb0MyM1A4WGxoMEQtZzlpb0F6UF9jbXVNTkNJcXBXMjdwYlAtX0dZNUVZTWpOUEk4UDMyb0tKTTUtTW10QlBtQldMa0pFR3pVTjd1NFluLXVXLTFaSXFQT1ExR21qSTR6SW1YSWM2R3hpVTY0a1ZIM1EwRExCa2VMelNEUkdmalJ2bFFTZ2xFWDhqNXZvLWVEUlE2NDFIbm1Mb29tQ1ZrNmdCbi1hb3BWdVRKNGJYYWV4anJQdGs3MXN1WTV0cGVn?oc=5",
       "published": "2026-12-23T04:27:00Z"
-    },
-    {
-      "title": "You Buy The Game, But Can You Play It? Xbox Outage Sparks Fears",
-      "source": "NDTV",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlVhYjFuaENwZGRDa2d1amE5Z1o5M3dNOXdjaGZlSUNGdFFzeWhmMGY5NDRyYTRMVlhXeXNkZktsX3RtQjZiQXlnZHdYRTNPZF9RSlotRzdWdTFfR0NiWjRDczFyaTlwZmNfSkpfTmJtdzUteUdaQnBEck5pZ19hM0FBMF9qT0xENHgwWjhnSndHVVAxYUVrUWs2aWPSAaQBQVVfeXFMTm9qZUJLbENhdGRySHRFZjZsTjB2N2Y5MFc4elpwUGx0Mk5CUHBQUEtzV1Q2eHJZWTRkYUsxSWZMeGdaN2w3YUVNZHFZdXhtX0tpS1NfUzJOSUR4UXY5M04zZEpnSUFWc2FDRU0xcnNwRmx3cF83amp2NF90WV80Z21mYXFLRUI4bllGcmVjRDZvbExQM0xzUC1NVUNYMnBBNE02aW4?oc=5",
-      "published": "2026-12-23T04:02:13Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T00:19:32Z",
+    "fetched_at": "2026-12-24T01:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
