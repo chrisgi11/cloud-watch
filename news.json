@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-24T03:19:31Z",
+  "fetched_at": "2026-12-24T04:19:31Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Xbox Outage Restored: Microsoft Confirms Services Back Online After Major Disruption Days Before Christmas",
-      "source": "inkl",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0FuX29VM1RqN3RCdGhwRXh5MVVNNTI4RjRlRVZVVXVLNjFCN1F5bTU5aC1GUXZMejc5bTAzbUIzYl9xUjZDMFFjbFAxMG1NU0ZMb2VJaTk0aUlxTzIxQ1R2R2k4NWxjTnlETzlHYnpkbERoYU9zYXRINklKX2FCMFJ2cTNGVkcxOGxsOGxrNGdOWFNtbEktd3p5ek0xbUtqTUFhd3hoVFFSYndyRi01b3RZOWljejhnYkxUekw4czdjT1RTTnhHbFpfcw?oc=5",
+      "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
+      "source": "International Business Times UK",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXRaWlR1WTYwbE1WVmVqYlNSRjhnUVBDdVg0elI3Vm5IWHpjYjB2cGVOZ3lvMTlOcTBqVGEyRXlraTBKQlc0bnJZNkdBNHlPemVFN21peFg2NjZFX1lDQ2pyNE1DYjdUR3NqbVNyQXIxY0tOWVVtd0h3UjFabmpsYnJYcw?oc=5",
       "published": "2026-12-23T21:33:42Z"
     },
     {
       "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "published": "2026-12-23T19:26:26Z"
+      "published": "2026-12-23T19:25:36Z"
     },
     {
       "title": "Microsoft blames syncing error for major Xbox outage affecting thousands",
@@ -46,12 +46,6 @@
       "published": "2026-12-23T12:01:02Z"
     },
     {
-      "title": "Xbox Live outage: Microsoft says \u2018major\u2019 issue is resolved, reveals cause",
-      "source": "KXAN Austin",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjVOMjVUakNHc3N2aElnSUM0ckUzd1JYRHpIbWpKRl9pQ3BJQ2tmaEZjOGNWaWRiUEJnakt4RHE0TDR0T2NiRlMwenE1MVEwUDhBZE1rYmw4WkFWZ3JiTUI1cHJFOE51bnliRi1sRnRUN3cxUzdjTnZxYVEzRVFCLUdIdHF4M2R4ZGJuNnFkQWhVUVp5cjczZF96ZzV4R1FaeU4tUFM3SlFzOGhsX0kwYjQ4a2vSAbQBQVVfeXFMT2I1TjI1VGpDR3NzdmhJZ0lDNHJFM3dSWER6SG1qSkZfaUNwSUNrZmhGYzhjVmlkYlBCZ2pLeERxNEw0dE9jYkZTMHpxNTFRMFA4QWRNa2JsOFpBVmdyYk1CNXByRThOdW55YkYtbEZ0VDd3MVM3Y052cWFRM0VRQi1HSHRxeDNkeGRibjZxZEFoVVFaeXI3M2Rfemc1eEdRWnlOLVBTN0pRczhobF9JMGI0OGtr?oc=5",
-      "published": "2026-12-23T10:16:47Z"
-    },
-    {
       "title": "Can You Play Games You Have Already Bought? Xbox Outage Raises Questions Over Digital Game Ownership",
       "source": "ETV Bharat",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmNXUG9na2VIQ2JqWlJTOE0zeUEybVlnS1BVekR3OHJPN3NoVm1HdVNLVXRVNElIWGJFQnQ0MkQtWlhaZk9hcEtLbE5pRTJoeWNOUDVRTlQtTXFPLWxJWDRBMmdJemRwdXpKR1NqWlVTMnlrVWRsZ251V3Vpa1JQQkliNmx0ejJoVy00R1RsbGYzVFpmamRzejJDbkVlb1hyLTlTN0Nua3R1alk1NUtEX9IBtgFBVV95cUxNWEFhbWd4RFhUa1A5M3VMVF9NRlQyMXNFVzhoMnZCYklwQWc4WWlFQm1VTjFIZFlNTG1EcjRYMUJ1Z0pJVDNDa2M3WGE5M0pOUzFwc1BHT25rUUNDajllQU1DVWhuRTE1Z0RSNk5jLVgzR25PSkVjNnVWT2NmLXpXYzBLWWdQNFlMMTJ3TXg1c2VpaE16NnBQb0ZGRWtWT05neTFxMExqMVU1ZS03a29nenpYMmtPUQ?oc=5",
@@ -82,20 +76,26 @@
       "published": "2026-12-23T04:45:36Z"
     },
     {
-      "title": "Xbox Live Outage: Microsoft Reveals What Caused Hours of Gaming Disruptions",
-      "source": "CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbVdzOFMwUlZub2I1SGdaMXg3RFFMUXFvOHFpWWVmUGc4Nmo4LVdxajhPZWlzQmgzWDJ2RmZUc2NHTXRlQ2JrTGZIUGRqbnR4UmxCcEhaZzF5c0tyOUhNTmcyWWE4aEVycktlUlZ2UFgzSDFCVWlicXhrekxsbEdleGhDaFhGeVNTNVBTRk9pN0EtY1dSdnYyeFNvbnRlVy0zR09sVVZMREZNejVkT1dLUGh3?oc=5",
-      "published": "2026-12-23T04:28:43Z"
-    },
-    {
       "title": "Coles hits two-month high as Woolworths online outage lifts earnings outlook",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYWs3WGZTSXIxeHlEOUF6SEJTeHVOeGFFb0MyM1A4WGxoMEQtZzlpb0F6UF9jbXVNTkNJcXBXMjdwYlAtX0dZNUVZTWpOUEk4UDMyb0tKTTUtTW10QlBtQldMa0pFR3pVTjd1NFluLXVXLTFaSXFQT1ExR21qSTR6SW1YSWM2R3hpVTY0a1ZIM1EwRExCa2VMelNEUkdmalJ2bFFTZ2xFWDhqNXZvLWVEUlE2NDFIbm1Mb29tQ1ZrNmdCbi1hb3BWdVRKNGJYYWV4anJQdGs3MXN1WTV0cGVn?oc=5",
       "published": "2026-12-23T04:27:00Z"
+    },
+    {
+      "title": "Microsoft Xbox Outage Disrupts Gaming Services, Leaving Players Unable To Access Games",
+      "source": "Mashable India",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWJObmNGMXVfcWF0eDFwTVB2WVVZVGVMNzc5MFA5bHRHUHNmT1J5SkE2LURrNjluQmZ0Zk9HRE52TTdlMVZxMDk4TzAxSEFZekE3cUtCbk45Q0IxakpGUGxrekVyODFnNVNJZ1BSSF9na2xqOE9iZmhTaWN1MHhzSE9faXNLbTE1RFUwMmkwVWNXM3poeWUxZ05iVjJuTWY3SzFxTF9QaUhOZnIxQ2hfdXhjc2YxZGVJSEd3N1JB?oc=5",
+      "published": "2026-12-23T03:35:57Z"
+    },
+    {
+      "title": "Microsoft restores Xbox Live services following major pre-Christmas outage",
+      "source": "UkrMedia News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGRDTFduZHdLMEF0RFF4ZWVRclJJWEwta3NpeGM3bXFtX0xQa2NMaUIxYy1qaWoyNEZENVp3RERLT1pFMTdVT1ZjRkVNWlN2dUFsZWw1NklMaVgxSllfbmMtMmx4MnJ3RU1CbDdscmgtbGlTbzBzRkUtR3p1cnFWRg?oc=5",
+      "published": "2026-12-23T01:20:28Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T03:19:31Z",
+    "fetched_at": "2026-12-24T04:19:31Z",
     "items": [],
     "debug": {
       "bytes": 498,
