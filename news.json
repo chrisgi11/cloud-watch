@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T14:14:48Z",
+  "fetched_at": "2026-12-24T14:19:27Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "Informat.ro",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmZMa21CdnBiUnJkaTNfUXdoV1lFU0Z2by0tcjEtT29tLVFxTnR0XzRmR1RTQlRLdHJ3MWtZQW5YNThrV3pJOTJJNDFrUVBiMV9XNjNRVV9sTVlyS3I1b3JlVWo0d2hva2RBd3NKRmdMSWlSQ1B6Y0V0bndkYzBGZGJpMDN3SVdMelM5UWNvNnFnTVdlazZ0WmhOOEZsMmluUHhHRTgzU1NEZUNHblNoYQ?oc=5",
       "published": "2026-12-24T12:07:49Z"
+    },
+    {
+      "title": "Is Yahoo Mail down? Login outage hits UK and Europe on Christmas Eve",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9acmtXQ3d3Wk1nd2UweTdqckp0TzRBekxweFpYTjZ6MDk5aUJDQW5TQnJqemo2Q2NnRGl5NThUQ2h0NFJOSDFoVE1WUmdxWFJSOXF5TkFHTFRvdmtXWGVoRktQVzNyNi1vbzdJVUhLcm9ZRklx?oc=5",
+      "published": "2026-12-24T10:14:26Z"
     },
     {
       "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
@@ -86,16 +92,10 @@
       "source": "Upstox",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmU3Vjc3cXN6YzBJNEl2UVJhNktncXN4dWdRYjhDTGdqTU9uQmNWNGdjY3drZGpwZER2ZDJqTTBYU3A5ckxtUEZlaWpEMnRxVVUzbGFta3F0WjFHdnZDV25LVnpBU21VSXdqMFVHclROUlVRM1E4dGVKcEdnSGxQMzQ3a25RU3V3MERVSlJpeU9tejZrX1BHcTRJQ3pRblk1aHVSMnhJYWN0T2x3X2ZKZU9HZmp5WmRNQ0YwQ29ucjdtVU5LcE9TNlR5QkxKMmprQUM1c2VB?oc=5",
       "published": "2026-12-23T06:44:57Z"
-    },
-    {
-      "title": "Microsoft\u2019s Xbox hit by sign-in outage across platforms",
-      "source": "Daily Observer",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QNmlBZ0QtMllXbE41Y01sZ3FxWEVrY2xsbFR2NXpNMHdrVFlYVnJZbGxzYzRtczdxUDRaMlE1Sms2eWV5NmMxMXdR?oc=5",
-      "published": "2026-12-23T04:45:36Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T14:14:49Z",
+    "fetched_at": "2026-12-24T14:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
