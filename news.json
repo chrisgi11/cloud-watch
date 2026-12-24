@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T12:19:30Z",
+  "fetched_at": "2026-12-24T13:19:27Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -76,6 +76,12 @@
       "published": "2026-12-23T07:45:00Z"
     },
     {
+      "title": "What the Azure-IndiGo outage reveals about global cloud dependence",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmU3Vjc3cXN6YzBJNEl2UVJhNktncXN4dWdRYjhDTGdqTU9uQmNWNGdjY3drZGpwZER2ZDJqTTBYU3A5ckxtUEZlaWpEMnRxVVUzbGFta3F0WjFHdnZDV25LVnpBU21VSXdqMFVHclROUlVRM1E4dGVKcEdnSGxQMzQ3a25RU3V3MERVSlJpeU9tejZrX1BHcTRJQ3pRblk1aHVSMnhJYWN0T2x3X2ZKZU9HZmp5WmRNQ0YwQ29ucjdtVU5LcE9TNlR5QkxKMmprQUM1c2VB?oc=5",
+      "published": "2026-12-23T06:44:57Z"
+    },
+    {
       "title": "Microsoft\u2019s Xbox hit by sign-in outage across platforms",
       "source": "Daily Observer",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QNmlBZ0QtMllXbE41Y01sZ3FxWEVrY2xsbFR2NXpNMHdrVFlYVnJZbGxzYzRtczdxUDRaMlE1Sms2eWV5NmMxMXdR?oc=5",
@@ -86,16 +92,10 @@
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYWs3WGZTSXIxeHlEOUF6SEJTeHVOeGFFb0MyM1A4WGxoMEQtZzlpb0F6UF9jbXVNTkNJcXBXMjdwYlAtX0dZNUVZTWpOUEk4UDMyb0tKTTUtTW10QlBtQldMa0pFR3pVTjd1NFluLXVXLTFaSXFQT1ExR21qSTR6SW1YSWM2R3hpVTY0a1ZIM1EwRExCa2VMelNEUkdmalJ2bFFTZ2xFWDhqNXZvLWVEUlE2NDFIbm1Mb29tQ1ZrNmdCbi1hb3BWdVRKNGJYYWV4anJQdGs3MXN1WTV0cGVn?oc=5",
       "published": "2026-12-23T04:27:00Z"
-    },
-    {
-      "title": "Microsoft Xbox Outage Disrupts Gaming Services, Leaving Players Unable To Access Games",
-      "source": "Mashable India",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWJObmNGMXVfcWF0eDFwTVB2WVVZVGVMNzc5MFA5bHRHUHNmT1J5SkE2LURrNjluQmZ0Zk9HRE52TTdlMVZxMDk4TzAxSEFZekE3cUtCbk45Q0IxakpGUGxrekVyODFnNVNJZ1BSSF9na2xqOE9iZmhTaWN1MHhzSE9faXNLbTE1RFUwMmkwVWNXM3poeWUxZ05iVjJuTWY3SzFxTF9QaUhOZnIxQ2hfdXhjc2YxZGVJSEd3N1JB?oc=5",
-      "published": "2026-12-23T03:35:57Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T12:19:31Z",
+    "fetched_at": "2026-12-24T13:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
