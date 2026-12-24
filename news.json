@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-24T13:19:27Z",
+  "fetched_at": "2026-12-24T14:14:48Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "A Christmas Eve Without Emails? Yahoo Mail Outage Triggers Thousands Of Complaints",
+      "source": "Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWktVQ01YTldpS3ZOQW5WSmRlNVplWFJsUEJLV004UFpsaEQ5UXJFUmxzUE03NW1LZVFHT0hYeTZMQWNQaEUzX1pFZndfaFNYQkZ6YzFuNUh4R3djTkpuMjRRcXV3bWc5TGo1bkwtdjMwMmlNcXJ6Y0hsdlJqM25WaHlvRGx2TUsyLUNDWko2STZRQ3JPT0dlRzhrMGMzVzdMR0pNemgwR3YxcktOS0puQ2J0Q25hcWtxanNzOHpfUk4wMk1lMUNueTBWQm9peGs2RmNqUXE0endfTlM4aE5vY9IB7gFBVV95cUxPQ3BYU3pZU1hSeTQzRkhXNndCRHJCREt4UzJRVjNEa0JQV25ucFE0WWwycFZPZWlkMkdLVFVvOGNJY3VBOE8zaEFoX1dVNGZmdExlRVdJNDJQRk91SFZtUGxYaktIRUdxLTVtUTJqcXVET1p3X1BYX29PZG1mXzVYcWI4SHVFUWZsZE9qR0k4bGZMa3piSjVSWHR1UnJrdWgwZDNiSUdkMXBoTzM1ZHVzQkZfelhyaVJaMG9WRW4zYVZLUEV0VVZFUGxhQktrcE9CVWpEVmxuN1RvUVRncXJNZnN5cUJGU29uMXJBMmZn?oc=5",
+      "published": "2026-12-24T13:14:09Z"
+    },
     {
       "title": "Yahoo Mail was affected by a global outage / Users were unable to log in or send emails",
       "source": "Informat.ro",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmZMa21CdnBiUnJkaTNfUXdoV1lFU0Z2by0tcjEtT29tLVFxTnR0XzRmR1RTQlRLdHJ3MWtZQW5YNThrV3pJOTJJNDFrUVBiMV9XNjNRVV9sTVlyS3I1b3JlVWo0d2hva2RBd3NKRmdMSWlSQ1B6Y0V0bndkYzBGZGJpMDN3SVdMelM5UWNvNnFnTVdlazZ0WmhOOEZsMmluUHhHRTgzU1NEZUNHblNoYQ?oc=5",
       "published": "2026-12-24T12:07:49Z"
-    },
-    {
-      "title": "Is Yahoo Mail down? Login outage hits UK and Europe on Christmas Eve",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9acmtXQ3d3Wk1nd2UweTdqckp0TzRBekxweFpYTjZ6MDk5aUJDQW5TQnJqemo2Q2NnRGl5NThUQ2h0NFJOSDFoVE1WUmdxWFJSOXF5TkFHTFRvdmtXWGVoRktQVzNyNi1vbzdJVUhLcm9ZRklx?oc=5",
-      "published": "2026-12-24T10:14:26Z"
     },
     {
       "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
@@ -32,6 +32,12 @@
       "source": "cbs19.tv",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3lMUU9qMTRoTGlnTndDYmNCNEU5VDN5RU50eFlyZDh1NmlhV25EcGdYV2g3bDVYUVlIZll4MGRscXJTWlZTbmhBa05Lc1lzUm5KUTRLdEVoQ2pZajBucnZYNGd6Sl81MG1aUXRJRWI4aWE5WHpNRXpINWlNU05raVNJMnVYRUZDb2ZTVDFFRW1yc1ZqdzhsRDYydTJlLWlkNkVHYU1TNTNTdjFUOVpF?oc=5",
       "published": "2026-12-23T18:14:37Z"
+    },
+    {
+      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRjVHbUstR2NVWk9yRUNLdExwTjd2aHhGdkxhaEwwTFlBUGdSanI4TV9BSVRvQ1dXSG81TW1zblpTcVA1QnRKSGR1aFRHSnJPb2IxWUJnWHM4Y0pCdF9yQUdKNk1oNC1sQ3FSemhuR1VUMTRsTXZ2RDJfalFjeTRBV0N4WndiaU5jNENyYjJlQzhjZnRNN0kyUFlRSXBNeXQ5QmVQaDBHeTBYREhpRmFuN09JWW8zNVBYczRja04zZE04djM1d1VsQTFyNWwzSTREWWtpeDU3WjMyVXRKNnc0WlVGckFtM0FzUk9MXzlIbkRSdw?oc=5",
+      "published": "2026-12-23T16:53:16Z"
     },
     {
       "title": "Microsoft Outlook outage impacts governments, courts, hospitals and universities",
@@ -86,16 +92,10 @@
       "source": "Daily Observer",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QNmlBZ0QtMllXbE41Y01sZ3FxWEVrY2xsbFR2NXpNMHdrVFlYVnJZbGxzYzRtczdxUDRaMlE1Sms2eWV5NmMxMXdR?oc=5",
       "published": "2026-12-23T04:45:36Z"
-    },
-    {
-      "title": "Coles hits two-month high as Woolworths online outage lifts earnings outlook",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYWs3WGZTSXIxeHlEOUF6SEJTeHVOeGFFb0MyM1A4WGxoMEQtZzlpb0F6UF9jbXVNTkNJcXBXMjdwYlAtX0dZNUVZTWpOUEk4UDMyb0tKTTUtTW10QlBtQldMa0pFR3pVTjd1NFluLXVXLTFaSXFQT1ExR21qSTR6SW1YSWM2R3hpVTY0a1ZIM1EwRExCa2VMelNEUkdmalJ2bFFTZ2xFWDhqNXZvLWVEUlE2NDFIbm1Mb29tQ1ZrNmdCbi1hb3BWdVRKNGJYYWV4anJQdGs3MXN1WTV0cGVn?oc=5",
-      "published": "2026-12-23T04:27:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T13:19:27Z",
+    "fetched_at": "2026-12-24T14:14:49Z",
     "items": [],
     "debug": {
       "bytes": 498,
