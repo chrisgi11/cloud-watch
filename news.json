@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T14:19:27Z",
+  "fetched_at": "2026-12-24T15:19:34Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -16,10 +16,10 @@
       "published": "2026-12-24T12:07:49Z"
     },
     {
-      "title": "Is Yahoo Mail down? Login outage hits UK and Europe on Christmas Eve",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9acmtXQ3d3Wk1nd2UweTdqckp0TzRBekxweFpYTjZ6MDk5aUJDQW5TQnJqemo2Q2NnRGl5NThUQ2h0NFJOSDFoVE1WUmdxWFJSOXF5TkFHTFRvdmtXWGVoRktQVzNyNi1vbzdJVUhLcm9ZRklx?oc=5",
-      "published": "2026-12-24T10:14:26Z"
+      "title": "Microsoft Explains Cause of Yesterday\u2019s Xbox Outage",
+      "source": "se7en.ws",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHdmV3hOZHU1ZzdvRVdPWHI4eEFZS2NPZFdZQWNFX3J2eEpZVVhHY3JaQlQtSVg1elNLVDdheUIwTWsyc0RCUkZfUzJ0WjJHOURhZW5Dam1SSmhXVUhNWGVkREJFbjZ0aFRfanh1WU5JYlBEakViblNMVURHcUZrc0V3?oc=5",
+      "published": "2026-12-24T06:36:52Z"
     },
     {
       "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
@@ -38,12 +38,6 @@
       "source": "cbs19.tv",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3lMUU9qMTRoTGlnTndDYmNCNEU5VDN5RU50eFlyZDh1NmlhV25EcGdYV2g3bDVYUVlIZll4MGRscXJTWlZTbmhBa05Lc1lzUm5KUTRLdEVoQ2pZajBucnZYNGd6Sl81MG1aUXRJRWI4aWE5WHpNRXpINWlNU05raVNJMnVYRUZDb2ZTVDFFRW1yc1ZqdzhsRDYydTJlLWlkNkVHYU1TNTNTdjFUOVpF?oc=5",
       "published": "2026-12-23T18:14:37Z"
-    },
-    {
-      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRjVHbUstR2NVWk9yRUNLdExwTjd2aHhGdkxhaEwwTFlBUGdSanI4TV9BSVRvQ1dXSG81TW1zblpTcVA1QnRKSGR1aFRHSnJPb2IxWUJnWHM4Y0pCdF9yQUdKNk1oNC1sQ3FSemhuR1VUMTRsTXZ2RDJfalFjeTRBV0N4WndiaU5jNENyYjJlQzhjZnRNN0kyUFlRSXBNeXQ5QmVQaDBHeTBYREhpRmFuN09JWW8zNVBYczRja04zZE04djM1d1VsQTFyNWwzSTREWWtpeDU3WjMyVXRKNnc0WlVGckFtM0FzUk9MXzlIbkRSdw?oc=5",
-      "published": "2026-12-23T16:53:16Z"
     },
     {
       "title": "Microsoft Outlook outage impacts governments, courts, hospitals and universities",
@@ -70,6 +64,12 @@
       "published": "2026-12-23T12:01:02Z"
     },
     {
+      "title": "Xbox reveals what caused major outage days before Christmas",
+      "source": "UNILAD Tech",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUJuanBBZmxQbWdWa0VNOEloTkFjQU9nVE5XSWJlYXVzRnpVakRDTldGT0RMb2t2Nkk1Sl9uWWlMWndXTWF1TENiX1VobDJTQ19nM29rREhlM1kxY29hT1FxcGo5cTdZZjdDNFRhR2kzc0t0NTIzTUVIbDR4bFNKejhOakRNazNaWXg4SHRMNA?oc=5",
+      "published": "2026-12-23T11:21:58Z"
+    },
+    {
       "title": "Can You Play Games You Have Already Bought? Xbox Outage Raises Questions Over Digital Game Ownership",
       "source": "ETV Bharat",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmNXUG9na2VIQ2JqWlJTOE0zeUEybVlnS1BVekR3OHJPN3NoVm1HdVNLVXRVNElIWGJFQnQ0MkQtWlhaZk9hcEtLbE5pRTJoeWNOUDVRTlQtTXFPLWxJWDRBMmdJemRwdXpKR1NqWlVTMnlrVWRsZ251V3Vpa1JQQkliNmx0ejJoVy00R1RsbGYzVFpmamRzejJDbkVlb1hyLTlTN0Nua3R1alk1NUtEX9IBtgFBVV95cUxNWEFhbWd4RFhUa1A5M3VMVF9NRlQyMXNFVzhoMnZCYklwQWc4WWlFQm1VTjFIZFlNTG1EcjRYMUJ1Z0pJVDNDa2M3WGE5M0pOUzFwc1BHT25rUUNDajllQU1DVWhuRTE1Z0RSNk5jLVgzR25PSkVjNnVWT2NmLXpXYzBLWWdQNFlMMTJ3TXg1c2VpaE16NnBQb0ZGRWtWT05neTFxMExqMVU1ZS03a29nenpYMmtPUQ?oc=5",
@@ -82,20 +82,20 @@
       "published": "2026-12-23T08:24:00Z"
     },
     {
+      "title": "GTA6 and Minecraft among games hit by major outage",
+      "source": "Hiru News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjZocHE1QkxOaGk2WWNMYW1PV0ZqTkJ0a1NrT2hWMWhoMDFJTkxUcXBXa0RpV0NJMGwwZnZBTE5vTWg5OWRVSmc1RzRmY2dtQXRQcHhOUlphUVp3Q3VvZXQ4MmdDZjV0cGg0UjhVMjRjLWVVNDZEMzVDNmtNd1VyRjlrVDFWRmRDM0hHSTF6X3kxQQ?oc=5",
+      "published": "2026-12-23T08:21:32Z"
+    },
+    {
       "title": "Xbox down: GTA6 and Minecraft among games hit by major outage",
       "source": "Yahoo News UK",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdzUxenQ4VTdycTlLOThzOUYyUFBXZFhNRElxX3hjNW1XejBTMWNTWWw0NW5YUXlhcGx3ekFyWF9ZalpJZmZ5ZVlnU3RDWXJwQ1NlMXVJaERndnZmNENJUFNQaVpMMDFIUS02a2tscVRUWmVfT015X1kwQ1A?oc=5",
       "published": "2026-12-23T07:45:00Z"
-    },
-    {
-      "title": "What the Azure-IndiGo outage reveals about global cloud dependence",
-      "source": "Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmU3Vjc3cXN6YzBJNEl2UVJhNktncXN4dWdRYjhDTGdqTU9uQmNWNGdjY3drZGpwZER2ZDJqTTBYU3A5ckxtUEZlaWpEMnRxVVUzbGFta3F0WjFHdnZDV25LVnpBU21VSXdqMFVHclROUlVRM1E4dGVKcEdnSGxQMzQ3a25RU3V3MERVSlJpeU9tejZrX1BHcTRJQ3pRblk1aHVSMnhJYWN0T2x3X2ZKZU9HZmp5WmRNQ0YwQ29ucjdtVU5LcE9TNlR5QkxKMmprQUM1c2VB?oc=5",
-      "published": "2026-12-23T06:44:57Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-24T14:19:27Z",
+    "fetched_at": "2026-12-24T15:19:34Z",
     "items": [],
     "debug": {
       "bytes": 498,
