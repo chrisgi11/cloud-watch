@@ -15,7 +15,7 @@
   "id": "m365-suite",
   "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
   "first_seen": "2026-12-19T17:53:29Z",
-  "last_seen": "2026-12-24T06:19:26Z",
+  "last_seen": "2026-12-24T07:19:36Z",
   "cleared_seen": null,
   "active": true,
   "start": "Dec 17, 2026 8:20 AM",
