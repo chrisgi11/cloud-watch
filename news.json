@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-25T21:19:26Z",
+  "fetched_at": "2026-12-25T22:19:29Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHpCSkQxakZfd3o4ZS0ycGhBYU1sUmFYZFlrNXdxSEV2SVpRdkctVGVZN1pobjBuT3Axd1F2Xzl3QjNpMXV6Vi00eXM0S2plNkp1TVdhVHZ6YTgxcXJQdy1RWE5YeEJjWmFOS1ZJUU9YTVZTOHFFYUM1QVNoMGNzV25paG5sNDFPdDVBV0tVaWpKdGk4VlM2X1FvM2hnVkpqLU1yMUJGVlZ2VkNGWmx6T21mTmVUb2lmTEVHWGlHT3Aza3NVZC1Z?oc=5",
+      "published": "2026-12-25T20:03:34Z"
+    },
     {
       "title": "December 22 Xbox Outage Leaves Gamers Locked Out for Over Six Hours Amid Microsoft Service Disruptions",
       "source": "Inkorr",
@@ -74,16 +80,10 @@
       "source": "Digital Boom",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNkJFWlJUcklqNEFuZXZRcDRWcEM1NGhZelBPeUVJeXh5eHlkNXJEUi1ITG1fdTdVUjVnd0M3Z3RnT2JNTmxlZTJWM0pBUXFmdjFaYzZ3?oc=5",
       "published": "2026-12-24T04:38:00Z"
-    },
-    {
-      "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
-      "source": "International Business Times UK",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXRaWlR1WTYwbE1WVmVqYlNSRjhnUVBDdVg0elI3Vm5IWHpjYjB2cGVOZ3lvMTlOcTBqVGEyRXlraTBKQlc0bnJZNkdBNHlPemVFN21peFg2NjZFX1lDQ2pyNE1DYjdUR3NqbVNyQXIxY0tOWVVtd0h3UjFabmpsYnJYcw?oc=5",
-      "published": "2026-12-23T21:33:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-25T21:19:26Z",
+    "fetched_at": "2026-12-25T22:19:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
