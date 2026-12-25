@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T19:19:27Z",
+  "fetched_at": "2026-12-25T19:27:13Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -80,16 +80,10 @@
       "source": "International Business Times UK",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXRaWlR1WTYwbE1WVmVqYlNSRjhnUVBDdVg0elI3Vm5IWHpjYjB2cGVOZ3lvMTlOcTBqVGEyRXlraTBKQlc0bnJZNkdBNHlPemVFN21peFg2NjZFX1lDQ2pyNE1DYjdUR3NqbVNyQXIxY0tOWVVtd0h3UjFabmpsYnJYcw?oc=5",
       "published": "2026-12-23T21:33:42Z"
-    },
-    {
-      "title": "Microsoft Apologises for Global Outage Affecting Millions of Customers and Partners",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE5LWl82NVczbFVZSnhyS0ZzcDlLcmZzNGJRclJLV1NvdE5Jel95WXFPRGppNVRoSVJzQ0RGUHBJby1SS0JkbEJ3TVE1VW80SHBxNzdwamJrQVllZlMzemM4WEljbjZ5VDBCanMtd29QVnBhX19jZFotZG5kVlVXSzduUUtycGpDTUZNdFNXa1hyVXRxd3d5enFZSm9iUzU1WmNvYy0tX1N5RTBFZ0E?oc=5",
-      "published": "2026-12-23T19:22:10Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-25T19:19:27Z",
+    "fetched_at": "2026-12-25T19:27:14Z",
     "items": [],
     "debug": {
       "bytes": 498,
