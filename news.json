@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-25T13:19:26Z",
+  "fetched_at": "2026-12-25T13:31:12Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "December 22 Xbox Outage Leaves Gamers Locked Out for Over Six Hours Amid Microsoft Service Disruptions",
+      "source": "Inkorr",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXc2Y3E3S0dxdkUxWFJ2NlFSMmNnX2xsODYwRU1Pa0k2VFhsMVdWTnM1blcza0ZSSU5xQ091YThLdU8wYl9TajlFUHE1N3FJMF8yQ3FPRFUxSXJ5ell5Y2FCb1R3ZjdkVnhCUUYxSmN2ZVhUeXl1NkxhbHFVZ3dtTmotWjRLQTc5SEstZ0Z1QzZuZ3FwTjJPTEtxS1FEMm5Mdi1vc0NiS3l4Ujd4RE4ycDU5LWxGS2JxRWd5b1pBMnVRWlRm0gHKAUFVX3lxTE5UMkFxNFJUYUV1dDhvVHN5TkVtN3pCYTRSb3NZZHVMaGw0Qy1BZ0JsYVpQTWhSQXk1NVNsWS1waEdsZHU4TGJWaENoNFA5dEFYTDdOSVB2WlJIZjd4ekVRbmg2ei1Ddk8wNHhVVmFCb0s2Tk80N1FrT2NpSFFiNkN3cFZuZlh4bkFkRERMNWJfN1lsYmZEUE5vMG1LR2NIemV1bkFhWVRyQW9faXZmYk9Kc2xpeUFDb1k5TVpuQnotcHRzYWEzdS1NNkE?oc=5",
+      "published": "2026-12-25T10:52:50Z"
+    },
     {
       "title": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor",
       "source": "The Times of India",
@@ -86,16 +92,10 @@
       "source": "cbs19.tv",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3lMUU9qMTRoTGlnTndDYmNCNEU5VDN5RU50eFlyZDh1NmlhV25EcGdYV2g3bDVYUVlIZll4MGRscXJTWlZTbmhBa05Lc1lzUm5KUTRLdEVoQ2pZajBucnZYNGd6Sl81MG1aUXRJRWI4aWE5WHpNRXpINWlNU05raVNJMnVYRUZDb2ZTVDFFRW1yc1ZqdzhsRDYydTJlLWlkNkVHYU1TNTNTdjFUOVpF?oc=5",
       "published": "2026-12-23T18:14:37Z"
-    },
-    {
-      "title": "Xbox Sign-In Outage: 1 Confirmed Issue, GTA 6 Unproven",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWxkaVVwZnl3OEJwSnlMWm5meXM4RlhORTdOZVFZZ2RnWE1LYUtsUmltMXc1dld3MV9JUC1ZOHZQS2N3QU1uMjBSUEl5bUlxOXZ0M2Z2aVNNekR6bGsxazJKWS02RFd4TG5wSjFIZkttYm9kQzRMb1RhdHlKNFllV0JJUXEzRWVpdElCMXBDNmo5bVlrUGdKaXpzZnM?oc=5",
-      "published": "2026-12-23T17:07:52Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-25T13:19:26Z",
+    "fetched_at": "2026-12-25T13:31:12Z",
     "items": [],
     "debug": {
       "bytes": 498,
