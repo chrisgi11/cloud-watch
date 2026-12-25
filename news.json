@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-25T06:19:31Z",
+  "fetched_at": "2026-12-25T07:19:26Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOamdwUFUtVnF1My0yclkydk9QbVlYQ1dNVTdtSFM1OEx4SF8wT1lWMy1JcmhLZFNSRzVWR0JudWxBNjZ6VWN2X3FkcGJadlZ4ZXl6OEZycmhfMlVkRVQ1Y3NXZDdIR2hXcEFVaEJNOGNRS3paT01tYUFmTzgxb1J4bmhmdEdSc3dlSTFXcjFPUkY5R1ZIWXJpbHc5UVgwZkl1clEyVWtwbmstZ2hLOUV0N2QzaHlmWTBKcnE1c2NXZWZldWVBeFk5LWRyV1dkRXZIT3pKMXRTdlFpWmhGZ3NUVHlucHdEZ1FCMjhDOUhHbW1DbTZmbDQ1TEJJc2xrUjlfbDROdlU3UWNnaXBTQ29PY2J3UHZIQ1c3RE5zOGJIYWJidUx6Y01yRmZ0YXAxbVFSdE9KeWpTd212Xy1SZ09nQXh0NmpGbXowMFlFWlBGX1JydzVpYXVQclNzOVJWV2lUTTJvRVZn0gHrAkFVX3lxTE1jZTJhazJlLVVWTnQzTUk0TFVjQWFreV9HQjZRLVF1UnlUVDU4bnRZRmRNUkc3eFNid0pfb2tacTVuQnlsS1VhajBjU3Z3VkUxT3Z4SUl5OUxDV3RGRWdic0VOazZ5UldWbzdpekp1N0tyd1BoTGFnNXRuX3JTS0ppR2dDMHNPbVBIY2V5cXVJZkJyRG1KYmFzSjdrcFBmeFF5RTBEMmd1cGs3MkQtY0xydDhZZ1B4UnZjb2c1WU9vZTJrTlBsMWdJcUw1eUlaTkgxdDFtQ3RybEF0TnV5VWpzQk8tVGFDdWM4TVRUSDZwd0hUalJOMWkwSTJBR01HWEk5cm15NmxDTGg2cDl2S0szOVlFNXhHWFdaM2t3OGowZ2ZReXFwaTNhb2p5MXVhemd2TGpQRnVUeWQ4NUZWcEJXYTdnNmxHeDF2Y0NGTVdxdUQ3bU5YS1AzUzlOcTV5RlZKcW94bEduZ0tEQQ?oc=5",
+      "published": "2026-12-25T06:16:00Z"
+    },
     {
       "title": "Tech outage wave reaches US government; Trump says all is \u2018fine\u2019",
       "source": "DD News",
@@ -86,16 +92,10 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWxkaVVwZnl3OEJwSnlMWm5meXM4RlhORTdOZVFZZ2RnWE1LYUtsUmltMXc1dld3MV9JUC1ZOHZQS2N3QU1uMjBSUEl5bUlxOXZ0M2Z2aVNNekR6bGsxazJKWS02RFd4TG5wSjFIZkttYm9kQzRMb1RhdHlKNFllV0JJUXEzRWVpdElCMXBDNmo5bVlrUGdKaXpzZnM?oc=5",
       "published": "2026-12-23T17:07:52Z"
-    },
-    {
-      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRjVHbUstR2NVWk9yRUNLdExwTjd2aHhGdkxhaEwwTFlBUGdSanI4TV9BSVRvQ1dXSG81TW1zblpTcVA1QnRKSGR1aFRHSnJPb2IxWUJnWHM4Y0pCdF9yQUdKNk1oNC1sQ3FSemhuR1VUMTRsTXZ2RDJfalFjeTRBV0N4WndiaU5jNENyYjJlQzhjZnRNN0kyUFlRSXBNeXQ5QmVQaDBHeTBYREhpRmFuN09JWW8zNVBYczRja04zZE04djM1d1VsQTFyNWwzSTREWWtpeDU3WjMyVXRKNnc0WlVGckFtM0FzUk9MXzlIbkRSdw?oc=5",
-      "published": "2026-12-23T16:53:16Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-25T06:19:31Z",
+    "fetched_at": "2026-12-25T07:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
