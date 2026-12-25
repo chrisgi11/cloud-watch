@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T08:19:25Z",
+  "fetched_at": "2026-12-25T09:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -46,12 +46,6 @@
       "published": "2026-12-24T10:58:30Z"
     },
     {
-      "title": "Is Yahoo Mail down? Dublin power cut hit UK and Europe on Christmas Eve, service recovering",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9acmtXQ3d3Wk1nd2UweTdqckp0TzRBekxweFpYTjZ6MDk5aUJDQW5TQnJqemo2Q2NnRGl5NThUQ2h0NFJOSDFoVE1WUmdxWFJSOXF5TkFHTFRvdmtXWGVoRktQVzNyNi1vbzdJVUhLcm9ZRklx?oc=5",
-      "published": "2026-12-24T10:14:26Z"
-    },
-    {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
       "source": "LiveChennai",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCODM1ek1fZDdmQzZtWVlBbU16Y1p4cl9BVGVsVnFRX1NraDFfanQ2RG9VbDIydzl4LTAyUV9NdDBVVnNUUHdQSEk1WF93MEpRQ1MwODQ4anh3NEJMSlg1TjROcmE1V3AtenZDeWk3OElmcTA0ZXFz?oc=5",
@@ -68,6 +62,12 @@
       "source": "https://safariindia.com/",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nMmpuM09Yc3Q5X0owOXVPUE9Fa2N6VHNNbGhrMjBjQkgyN3h2MXlWYWI2MU1ISUFOMmZXOTFyeklHZnEzVTA2SFhQQjcwTTlQSUhQcmFDSFFKdWZrY2t0VUFRbXRXbHpybm9PWmdvWFlWTndzWVVSU1F0MFMzS00?oc=5",
       "published": "2026-12-24T06:28:20Z"
+    },
+    {
+      "title": "Azure Outage Cause: Microsoft Blames Its Own Security Scan",
+      "source": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNkJFWlJUcklqNEFuZXZRcDRWcEM1NGhZelBPeUVJeXh5eHlkNXJEUi1ITG1fdTdVUjVnd0M3Z3RnT2JNTmxlZTJWM0pBUXFmdjFaYzZ3?oc=5",
+      "published": "2026-12-24T04:38:00Z"
     },
     {
       "title": "Xbox Outage Resolved: Microsoft Restores Gaming Services After Major Disruption Days Before Christmas",
@@ -95,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-25T08:19:25Z",
+    "fetched_at": "2026-12-25T09:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
