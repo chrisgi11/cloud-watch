@@ -3266,3 +3266,12 @@ t,id,status,status_text,reports_24h,active_incident,sg_last_checked,fetch_ok,sco
 2026-12-25T07:19:41Z,power-platform,up,Power Platform is up,0,,"December 25, 2026 at 7:15 AM UTC",1,
 2026-12-25T07:19:41Z,aws,up,All 270 AWS services in North America operational,,,"December 25, 2026 at 7:19 AM UTC",1,
 2026-12-25T07:19:41Z,gcp,up,All 242 Google Cloud products in North America operational,,,"December 25, 2026 at 7:19 AM UTC",1,
+2026-12-25T08:03:08Z,exchange,up,Exchange Online is up,0,,"December 25, 2026 at 7:58 AM UTC",1,
+2026-12-25T08:03:08Z,teams,up,Microsoft Teams is up,2,,"December 25, 2026 at 8:01 AM UTC",1,
+2026-12-25T08:03:08Z,entra,up,Microsoft Entra is up,0,,"December 25, 2026 at 7:58 AM UTC",1,
+2026-12-25T08:03:08Z,azure,up,Azure is up,0,,"December 25, 2026 at 8:00 AM UTC",1,
+2026-12-25T08:03:08Z,m365-suite,warn,Minor Microsoft 365 suite outage,,Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications,"December 25, 2026 at 7:58 AM UTC",1,elsewhere
+2026-12-25T08:03:08Z,m365-apps,warn,Minor Microsoft 365 apps outage,,,"December 25, 2026 at 8:02 AM UTC",1,
+2026-12-25T08:03:08Z,power-platform,up,Power Platform is up,0,,"December 25, 2026 at 8:00 AM UTC",1,
+2026-12-25T08:03:08Z,aws,up,All 270 AWS services in North America operational,,,"December 25, 2026 at 8:03 AM UTC",1,
+2026-12-25T08:03:08Z,gcp,up,All 242 Google Cloud products in North America operational,,,"December 25, 2026 at 8:03 AM UTC",1,
