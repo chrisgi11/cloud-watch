@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-25T05:58:40Z",
+  "fetched_at": "2026-12-25T06:19:31Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Tech outage wave reaches US government; Trump says all is \u2018fine\u2019",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3ZXUEhxOHNWLWk4azhZZHVKNFBwZFk1MWllU2dJSlQzM3ZVUzVpTUc3X3VJVU16VXRZaURqRU9qVE5jb0M4M3pVSG1lSHFlRVB1YjkyN2hrMmxSZzFYSUdhMG5tMERibGJYZllNQ0tqcHJKVTBQU3lyT1JkTGFTWkNpTmx4SDFUbG1xa0FVY3Y?oc=5",
+      "published": "2026-12-24T19:36:48Z"
+    },
     {
       "title": "Azure Storage Outage Triggered by Security Scan Disrupts IndiGo Flights; Microsoft 365 Hit Separately",
       "source": "Windows Forum",
@@ -64,6 +70,12 @@
       "published": "2026-12-23T21:33:42Z"
     },
     {
+      "title": "Microsoft Apologises for Global Outage Affecting Millions of Customers and Partners",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE5LWl82NVczbFVZSnhyS0ZzcDlLcmZzNGJRclJLV1NvdE5Jel95WXFPRGppNVRoSVJzQ0RGUHBJby1SS0JkbEJ3TVE1VW80SHBxNzdwamJrQVllZlMzemM4WEljbjZ5VDBCanMtd29QVnBhX19jZFotZG5kVlVXSzduUUtycGpDTUZNdFNXa1hyVXRxd3d5enFZSm9iUzU1WmNvYy0tX1N5RTBFZ0E?oc=5",
+      "published": "2026-12-23T19:22:10Z"
+    },
+    {
       "title": "Microsoft blames syncing error for major Xbox outage affecting thousands",
       "source": "cbs19.tv",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3lMUU9qMTRoTGlnTndDYmNCNEU5VDN5RU50eFlyZDh1NmlhV25EcGdYV2g3bDVYUVlIZll4MGRscXJTWlZTbmhBa05Lc1lzUm5KUTRLdEVoQ2pZajBucnZYNGd6Sl81MG1aUXRJRWI4aWE5WHpNRXpINWlNU05raVNJMnVYRUZDb2ZTVDFFRW1yc1ZqdzhsRDYydTJlLWlkNkVHYU1TNTNTdjFUOVpF?oc=5",
@@ -80,22 +92,10 @@
       "source": "CNA",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRjVHbUstR2NVWk9yRUNLdExwTjd2aHhGdkxhaEwwTFlBUGdSanI4TV9BSVRvQ1dXSG81TW1zblpTcVA1QnRKSGR1aFRHSnJPb2IxWUJnWHM4Y0pCdF9yQUdKNk1oNC1sQ3FSemhuR1VUMTRsTXZ2RDJfalFjeTRBV0N4WndiaU5jNENyYjJlQzhjZnRNN0kyUFlRSXBNeXQ5QmVQaDBHeTBYREhpRmFuN09JWW8zNVBYczRja04zZE04djM1d1VsQTFyNWwzSTREWWtpeDU3WjMyVXRKNnc0WlVGckFtM0FzUk9MXzlIbkRSdw?oc=5",
       "published": "2026-12-23T16:53:16Z"
-    },
-    {
-      "title": "Xbox Live outage: Microsoft says \u2018major\u2019 issue is resolved, reveals cause",
-      "source": "KXAN Austin",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2d2dDF0V3NuZE1tQ19PWERGc2xwem92NXh3c0tqcjFNazBEdjRIV21NUmVoMlowaU82WWFhMXFSVUdDS1I1OTNhQkFsci01VWhtMDdCeVFrQXRkeXctUGV3NU9pU3dpQlZ1MC02ZmNBZDdFOVFZanNvNW54bGtlaXFUTFBrOEluY2lnd3lrZjI4TEJaT0RYVUdSLUNlcnR6QmtuWHJzeE1CRzlKbnI00gG0AUFVX3lxTE9iNU4yNVRqQ0dzc3ZoSWdJQzRyRTN3UlhEekhtakpGX2lDcElDa2ZoRmM4Y1ZpZGJQQmdqS3hEcTRMNHRPY2JGUzB6cTUxUTBQOEFkTWtibDhaQVZncmJNQjVwckU4TnVueWJGLWxGdFQ3dzFTN2NOdnFhUTNFUUItR0h0cXgzZHhkYm42cWRBaFVRWnlyNzNkX3pnNXhHUVp5Ti1QUzdKUXM4aGxfSTBiNDhraw?oc=5",
-      "published": "2026-12-23T16:16:47Z"
-    },
-    {
-      "title": "Xbox Global Outage Disrupts User Sign-Ins And Digital Games Across Consoles",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGRYSWl5VlFEYkJpQ1VjVEphSDFlZFNZYko2NlpzU3k2elI1MjRQVm1fR2NmbVRqbk5jaTZWRUVzYlVwemZNS3o1eHNXaXpmQjFvSVhDbXlJM3pnMjluVGdHcVhMOExiZWRreHZNVHRJYThiV2FCNlJvVmh0MzB1TF96Vi1ydFI3WEdBeWVJczVySTNqWTE1N084c1BUV05td3ZsdzlORXM4SGFnSHVjTkpBWDdUaWM1dC1HckhLd18yQ2VzYXc?oc=5",
-      "published": "2026-12-23T14:44:42Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-25T05:58:40Z",
+    "fetched_at": "2026-12-25T06:19:31Z",
     "items": [],
     "debug": {
       "bytes": 498,
