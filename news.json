@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T13:19:23Z",
+  "fetched_at": "2026-12-26T14:19:18Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,16 +34,16 @@
       "published": "2026-12-25T00:02:50Z"
     },
     {
-      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
-      "source": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
-      "published": "2026-12-24T22:51:44Z"
-    },
-    {
       "title": "HotSchedules Outage: Is It Fixed, and Is Your Data Safe?",
       "source": "Digital Boom",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0Si1QM1A5aHFyN3Z5cmVVU0k1T0QzOGpnWWtkdW54NGRqQnY5ZFJLWnRQaW1pbThCREVQMEN3a1JZS1k3VUo0dG1zS3NGQmFwUEQyaDZnZ0VqQUlhb2o4?oc=5",
       "published": "2026-12-24T17:58:47Z"
+    },
+    {
+      "title": "Why did a power cut take down Yahoo Mail? What a Dublin data centre failure means",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalZfMUU5OXNqc0lWb3FVdk1LWkhYVHQtZ3NWM3dXeXRJbF8xaVB3c0RPRUZ2QWhTTGRTSDVEYXQ5QWJ0NE9mT09vTFlDVnQxbEE4MFdQT2pmeE5la25XUEF5WWRmOWc2VXRrU1MwOTV2dmZkYlU0WXEwNERCLWdhSXlDUEotU1FZdkt6U3h6MGtYd0pfT29FZjlLUzBLemNFTFI1LTM4cExiQi15ZnJ3ei1RVi03QS1xcWc?oc=5",
+      "published": "2026-12-24T16:39:15Z"
     },
     {
       "title": "Xbox Not Working? Steps to Take During a Microsoft Gaming Service Outage",
@@ -52,14 +52,14 @@
       "published": "2026-12-24T16:00:00Z"
     },
     {
-      "title": "IndiGo Cancels 260 Flights Following Microsoft Azure Outage",
-      "source": "https://safariindia.com/",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nMmpuM09Yc3Q5X0owOXVPUE9Fa2N6VHNNbGhrMjBjQkgyN3h2MXlWYWI2MU1ISUFOMmZXOTFyeklHZnEzVTA2SFhQQjcwTTlQSUhQcmFDSFFKdWZrY2t0VUFRbXRXbHpybm9PWmdvWFlWTndzWVVSU1F0MFMzS00?oc=5",
-      "published": "2026-12-24T13:57:26Z"
+      "title": "Was Yahoo Mail hacked? No, Yahoo blames a power cut at a Dublin data centre",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWJ2Smg4RWdfbE9nNzJ4NExnTE1wMlRLUWRDSzBZMkNwdm1TcHlYa1VJN25KNllBZVdNX3ZfQmJ0NmtaZllwQkE0UU5CUmhJZ1FRU0NFZ0JfLUFiVHZ3TURRMmYzTXlCNEhVTTZLc0E1X0VQN09DX013WjdpTDdQal9HSUo3cUdwOWoxdlRRYzZzZXluNnRXSFcwRER0amJrRmNXV3lqSTdMeFlzeUNBVmd1UWtidw?oc=5",
+      "published": "2026-12-24T15:36:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T13:19:23Z",
+    "fetched_at": "2026-12-26T14:19:18Z",
     "items": [],
     "debug": {
       "bytes": 498,
