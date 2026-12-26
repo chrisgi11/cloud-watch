@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T19:19:29Z",
+  "fetched_at": "2026-12-26T20:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -22,16 +22,16 @@
       "published": "2026-12-26T14:14:56Z"
     },
     {
-      "title": "PointClickCare Christmas outage hit medication records",
-      "source": "Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5",
-      "published": "2026-12-26T07:45:29Z"
-    },
-    {
       "title": "Microsoft restores service to Outlook and Teams after global outage",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
       "published": "2026-12-26T03:27:43Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IWHVpb0RVbDAzNkFudFZRRWRWdEw4bk9IbjR3Zl9lMGJsNU1wOTdiVGNGa1JVT3RLbS0xeFUtemQzblRiWGcxWFR2WlgxMWZrQlZnVko0NlRKMmRtdXVIS1VPSGxqczByV3RsZFZZNnNPRzhKMkhNZ0J3?oc=5",
+      "published": "2026-12-26T02:27:52Z"
     },
     {
       "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
@@ -56,10 +56,16 @@
       "source": "Central Oregon Daily",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeC14R05vVDdMUDgzTzJLOUNRbnZzeU1QR2NoSVBOWUExYm1yMXZiVDllVExXZUg5bjJMRmRFY3Y2Y1A0WnFrd3A5YUVzal9ZbVpDX1QtLWxtQ24xcUdQdlhuNEJ3UXBRNThYN0hLcDc2a3VTLUNfM1lXd0pZWjRhenV4OXJKcXB3UnhRZkYyME9fLVBCX1BBNVNoWS1UUUw0N3RncWl6YkY2MGgySFVDd0RVdTl0NlNjaHI0ZDdYU1YzbXM2Tkx2U1I2aw?oc=5",
       "published": "2026-12-25T00:02:50Z"
+    },
+    {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-24T22:51:44Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T19:19:29Z",
+    "fetched_at": "2026-12-26T20:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
