@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T18:19:23Z",
+  "fetched_at": "2026-12-26T19:19:29Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -22,6 +22,12 @@
       "published": "2026-12-26T14:14:56Z"
     },
     {
+      "title": "PointClickCare Christmas outage hit medication records",
+      "source": "Hacked.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5",
+      "published": "2026-12-26T07:45:29Z"
+    },
+    {
       "title": "Microsoft restores service to Outlook and Teams after global outage",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
@@ -32,12 +38,6 @@
       "source": "NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHpCSkQxakZfd3o4ZS0ycGhBYU1sUmFYZFlrNXdxSEV2SVpRdkctVGVZN1pobjBuT3Axd1F2Xzl3QjNpMXV6Vi00eXM0S2plNkp1TVdhVHZ6YTgxcXJQdy1RWE5YeEJjWmFOS1ZJUU9YTVZTOHFFYUM1QVNoMGNzV25paG5sNDFPdDVBV0tVaWpKdGk4VlM2X1FvM2hnVkpqLU1yMUJGVlZ2VkNGWmx6T21mTmVUb2lmTEVHWGlHT3Aza3NVZC1Z?oc=5",
       "published": "2026-12-25T20:03:34Z"
-    },
-    {
-      "title": "Power outage numbers climb sharply across Maine",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOE90SzFIWUpmN1U3T1o2ZmpZcFdCZVp2M05ydUdNdmVOQkpobWR0YzlJaUVJUzM0dXRqRGE4NGFwU1FBcVpEanpkcTNjRVhNT2lGUzdWZ2tXQ0FMZVVVMC1VN1J4dlZENDRCOU1QbjhJRVdJZUc5UlVIQ2RacDB2eHdXbjJCV01OSWFBNW9UWFBfOGVa?oc=5",
-      "published": "2026-12-25T12:28:55Z"
     },
     {
       "title": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor",
@@ -59,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T18:19:23Z",
+    "fetched_at": "2026-12-26T19:19:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
