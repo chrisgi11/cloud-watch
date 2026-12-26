@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-26T15:19:28Z",
+  "fetched_at": "2026-12-26T16:19:25Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Major Xbox Outage Resolved After Hours of Login Disruptions",
+      "source": "Dosya Haber",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnYwT3BJX3VlVG5DM2lnZ0xhVkk5cFQxVDZXOVdmU1dscS11NlR3alFxN2REX2xuR0ZVQ0N4RDZYRklwVnItQUhNNjd0ZllJQUExRjRlazFTU185TTFnaVNHblJPSHo1QXNQb2dUVHRNejctbEdacFN5U0ktSVYzVjNFdjRSU1lZYnNnLS0zdVlBcHFEN2lGRmNLTk5wUlQ2RWFJNw?oc=5",
+      "published": "2026-12-26T14:49:38Z"
+    },
     {
       "title": "Microsoft\u2019s Xbox Outage Disrupts Sign-ins Across Consoles, PCs",
       "source": "BW Businessworld",
@@ -14,6 +20,12 @@
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
       "published": "2026-12-26T03:27:43Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IWHVpb0RVbDAzNkFudFZRRWRWdEw4bk9IbjR3Zl9lMGJsNU1wOTdiVGNGa1JVT3RLbS0xeFUtemQzblRiWGcxWFR2WlgxMWZrQlZnVko0NlRKMmRtdXVIS1VPSGxqczByV3RsZFZZNnNPRzhKMkhNZ0J3?oc=5",
+      "published": "2026-12-26T02:27:52Z"
     },
     {
       "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
@@ -40,32 +52,20 @@
       "published": "2026-12-25T00:02:50Z"
     },
     {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-24T22:51:44Z"
+    },
+    {
       "title": "Why did a power cut take down Yahoo Mail? What a Dublin data centre failure means",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalZfMUU5OXNqc0lWb3FVdk1LWkhYVHQtZ3NWM3dXeXRJbF8xaVB3c0RPRUZ2QWhTTGRTSDVEYXQ5QWJ0NE9mT09vTFlDVnQxbEE4MFdQT2pmeE5la25XUEF5WWRmOWc2VXRrU1MwOTV2dmZkYlU0WXEwNERCLWdhSXlDUEotU1FZdkt6U3h6MGtYd0pfT29FZjlLUzBLemNFTFI1LTM4cExiQi15ZnJ3ei1RVi03QS1xcWc?oc=5",
       "published": "2026-12-24T16:39:15Z"
-    },
-    {
-      "title": "Video sharing site YouTube suffers widespread outage",
-      "source": "New Age BD",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrR1RBRTRzX1E2YVBWazhHc00wUkxJRmJfQ3k2V2FsOVV1bmpzc09mTE1GZlVha0RoUzBQeW0yb2M0R1ZaSzNmYW50UnN0OVA2OEVyN3FlMUlZZ1ZGZ2ZaQmZ4b3JJZEN4TWhCWm1JMFZZUGJ6?oc=5",
-      "published": "2026-12-24T16:11:46Z"
-    },
-    {
-      "title": "Xbox Not Working? Steps to Take During a Microsoft Gaming Service Outage",
-      "source": "Analytics Insight",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVROWmdrdklNZ1BRZ3pFYnJLbXRKd0tLNGlweWU0SXhQR0NuUjlzaTgxNVg2WFBreTdpWDRDcHF1Qm9FblZlTGRwd3NmeHNYN2J2dWRhak9CM2ZLZW1LZWxJU1N4QzJOTDRFaElaOFJlTmJGdDhZOWNZWTJYWGtyM3BiNkVkMkdNX0hTYmRmdm9OaGg1dl90d0s5VEczSTNseTlaczkwNnA5Z3FicU1TUNIBvgFBVV95cUxQcUdFV2hHRFp4VlFpWUhzZU9wR0NwWGpzck0yXzEwSVd0ZDdIRGVINmNDbzdfbXF4amJmamszZG15dVdsQ0RqWDlDZVJOMjdWcFlBQ1ZIaXVpaDFkcXVCMHFaUnY2NUh2U3pER2p5bHRSNnM1REdKNml1VXNfNVpFaEdXTXhqZzlZeTJ0MUtGWk5BRHBKRmctSkh0azdMQnBPSGdyVDM0MzNPUmpudVZYaV9ERkF6ZEJEM3M3dVBn?oc=5",
-      "published": "2026-12-24T16:00:00Z"
-    },
-    {
-      "title": "Was Yahoo Mail hacked? No, Yahoo blames a power cut at a Dublin data centre",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWJ2Smg4RWdfbE9nNzJ4NExnTE1wMlRLUWRDSzBZMkNwdm1TcHlYa1VJN25KNllBZVdNX3ZfQmJ0NmtaZllwQkE0UU5CUmhJZ1FRU0NFZ0JfLUFiVHZ3TURRMmYzTXlCNEhVTTZLc0E1X0VQN09DX013WjdpTDdQal9HSUo3cUdwOWoxdlRRYzZzZXluNnRXSFcwRER0amJrRmNXV3lqSTdMeFlzeUNBVmd1UWtidw?oc=5",
-      "published": "2026-12-24T15:36:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T15:19:28Z",
+    "fetched_at": "2026-12-26T16:19:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
