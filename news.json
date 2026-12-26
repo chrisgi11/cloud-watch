@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-26T14:19:18Z",
+  "fetched_at": "2026-12-26T15:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft\u2019s Xbox Outage Disrupts Sign-ins Across Consoles, PCs",
+      "source": "BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkoxaE1RZFRXRGRpbVZrNGZuRXlLRU12RnV6N0RPdEEzMkdCQlRhemxTZjN1aGNtdFZVVk4yQUhMdkQzRzBITS0zMVVPQTRwSHdqVldIR3cwN2I0eXhTS24weVQtUnNreV9RM3JPSmw0S1JyNF9RQ01RdG13LU03MWlOc05DQ1VPRmlPUGNHeUwxQ2dFZ3FoVEhHLVU5VUF1c3lzdlV0V3A?oc=5",
+      "published": "2026-12-26T14:14:56Z"
+    },
     {
       "title": "Microsoft restores service to Outlook and Teams after global outage",
       "source": "DD News",
@@ -34,16 +40,16 @@
       "published": "2026-12-25T00:02:50Z"
     },
     {
-      "title": "HotSchedules Outage: Is It Fixed, and Is Your Data Safe?",
-      "source": "Digital Boom",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0Si1QM1A5aHFyN3Z5cmVVU0k1T0QzOGpnWWtkdW54NGRqQnY5ZFJLWnRQaW1pbThCREVQMEN3a1JZS1k3VUo0dG1zS3NGQmFwUEQyaDZnZ0VqQUlhb2o4?oc=5",
-      "published": "2026-12-24T17:58:47Z"
-    },
-    {
       "title": "Why did a power cut take down Yahoo Mail? What a Dublin data centre failure means",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalZfMUU5OXNqc0lWb3FVdk1LWkhYVHQtZ3NWM3dXeXRJbF8xaVB3c0RPRUZ2QWhTTGRTSDVEYXQ5QWJ0NE9mT09vTFlDVnQxbEE4MFdQT2pmeE5la25XUEF5WWRmOWc2VXRrU1MwOTV2dmZkYlU0WXEwNERCLWdhSXlDUEotU1FZdkt6U3h6MGtYd0pfT29FZjlLUzBLemNFTFI1LTM4cExiQi15ZnJ3ei1RVi03QS1xcWc?oc=5",
       "published": "2026-12-24T16:39:15Z"
+    },
+    {
+      "title": "Video sharing site YouTube suffers widespread outage",
+      "source": "New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrR1RBRTRzX1E2YVBWazhHc00wUkxJRmJfQ3k2V2FsOVV1bmpzc09mTE1GZlVha0RoUzBQeW0yb2M0R1ZaSzNmYW50UnN0OVA2OEVyN3FlMUlZZ1ZGZ2ZaQmZ4b3JJZEN4TWhCWm1JMFZZUGJ6?oc=5",
+      "published": "2026-12-24T16:11:46Z"
     },
     {
       "title": "Xbox Not Working? Steps to Take During a Microsoft Gaming Service Outage",
@@ -59,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T14:19:18Z",
+    "fetched_at": "2026-12-26T15:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
