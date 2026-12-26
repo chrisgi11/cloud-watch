@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T05:19:19Z",
+  "fetched_at": "2026-12-26T06:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,12 +14,6 @@
       "source": "NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHpCSkQxakZfd3o4ZS0ycGhBYU1sUmFYZFlrNXdxSEV2SVpRdkctVGVZN1pobjBuT3Axd1F2Xzl3QjNpMXV6Vi00eXM0S2plNkp1TVdhVHZ6YTgxcXJQdy1RWE5YeEJjWmFOS1ZJUU9YTVZTOHFFYUM1QVNoMGNzV25paG5sNDFPdDVBV0tVaWpKdGk4VlM2X1FvM2hnVkpqLU1yMUJGVlZ2VkNGWmx6T21mTmVUb2lmTEVHWGlHT3Aza3NVZC1Z?oc=5",
       "published": "2026-12-25T20:03:34Z"
-    },
-    {
-      "title": "December 22 Xbox Outage Leaves Gamers Locked Out for Over Six Hours Amid Microsoft Service Disruptions",
-      "source": "Inkorr",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXc2Y3E3S0dxdkUxWFJ2NlFSMmNnX2xsODYwRU1Pa0k2VFhsMVdWTnM1blcza0ZSSU5xQ091YThLdU8wYl9TajlFUHE1N3FJMF8yQ3FPRFUxSXJ5ell5Y2FCb1R3ZjdkVnhCUUYxSmN2ZVhUeXl1NkxhbHFVZ3dtTmotWjRLQTc5SEstZ0Z1QzZuZ3FwTjJPTEtxS1FEMm5Mdi1vc0NiS3l4Ujd4RE4ycDU5LWxGS2JxRWd5b1pBMnVRWlRm0gHKAUFVX3lxTE5UMkFxNFJUYUV1dDhvVHN5TkVtN3pCYTRSb3NZZHVMaGw0Qy1BZ0JsYVpQTWhSQXk1NVNsWS1waEdsZHU4TGJWaENoNFA5dEFYTDdOSVB2WlJIZjd4ekVRbmg2ei1Ddk8wNHhVVmFCb0s2Tk80N1FrT2NpSFFiNkN3cFZuZlh4bkFkRERMNWJfN1lsYmZEUE5vMG1LR2NIemV1bkFhWVRyQW9faXZmYk9Kc2xpeUFDb1k5TVpuQnotcHRzYWEzdS1NNkE?oc=5",
-      "published": "2026-12-25T10:52:50Z"
     },
     {
       "title": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor",
@@ -77,7 +71,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T05:19:20Z",
+    "fetched_at": "2026-12-26T06:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
