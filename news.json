@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T11:19:23Z",
+  "fetched_at": "2026-12-26T12:19:34Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
       "published": "2026-12-26T03:27:43Z"
+    },
+    {
+      "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IWHVpb0RVbDAzNkFudFZRRWRWdEw4bk9IbjR3Zl9lMGJsNU1wOTdiVGNGa1JVT3RLbS0xeFUtemQzblRiWGcxWFR2WlgxMWZrQlZnVko0NlRKMmRtdXVIS1VPSGxqczByV3RsZFZZNnNPRzhKMkhNZ0J3?oc=5",
+      "published": "2026-12-26T02:27:52Z"
     },
     {
       "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
@@ -28,10 +34,10 @@
       "published": "2026-12-25T05:03:45Z"
     },
     {
-      "title": "Azure Storage Outage Triggered by Security Scan Disrupts IndiGo Flights; Microsoft 365 Hit Separately",
-      "source": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2d1SmdsYkJxUVRTc1ZUZzhLQmxRM2RJam03WGdQbEVMblh4MWYzUi1QaVNRSUZEQkZrb3FGbFlCU004NnR4ZjhCM3VwZjByVmRuWXNiR25qSzNNaEpaQVdfQjZlY0MyWnRTLTkzU1duOUZKSkROamNrQW4zZE5MQkdoQ1FZM1MtTENEYzFXMjE2RlBJeXhyT19QdzhMbGpmMnlGSm8zVlNhSXo4TW80Mk95YkZvUzRZT0ZHeEJTMkhWYVRLVmlnaTVmSllLaTRDTnVzeA?oc=5",
-      "published": "2026-12-24T16:33:54Z"
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-24T22:51:44Z"
     },
     {
       "title": "Xbox Not Working? Steps to Take During a Microsoft Gaming Service Outage",
@@ -50,22 +56,10 @@
       "source": "Outlook India",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWktVQ01YTldpS3ZOQW5WSmRlNVplWFJsUEJLV004UFpsaEQ5UXJFUmxzUE03NW1LZVFHT0hYeTZMQWNQaEUzX1pFZndfaFNYQkZ6YzFuNUh4R3djTkpuMjRRcXV3bWc5TGo1bkwtdjMwMmlNcXJ6Y0hsdlJqM25WaHlvRGx2TUsyLUNDWko2STZRQ3JPT0dlRzhrMGMzVzdMR0pNemgwR3YxcktOS0puQ2J0Q25hcWtxanNzOHpfUk4wMk1lMUNueTBWQm9peGs2RmNqUXE0endfTlM4aE5vY9IB7gFBVV95cUxPQ3BYU3pZU1hSeTQzRkhXNndCRHJCREt4UzJRVjNEa0JQV25ucFE0WWwycFZPZWlkMkdLVFVvOGNJY3VBOE8zaEFoX1dVNGZmdExlRVdJNDJQRk91SFZtUGxYaktIRUdxLTVtUTJqcXVET1p3X1BYX29PZG1mXzVYcWI4SHVFUWZsZE9qR0k4bGZMa3piSjVSWHR1UnJrdWgwZDNiSUdkMXBoTzM1ZHVzQkZfelhyaVJaMG9WRW4zYVZLUEV0VVZFUGxhQktrcE9CVWpEVmxuN1RvUVRncXJNZnN5cUJGU29uMXJBMmZn?oc=5",
       "published": "2026-12-24T13:14:09Z"
-    },
-    {
-      "title": "Yahoo Mail outage locks out thousands of users on Christmas Eve",
-      "source": "Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVJPeTQtWWlCZmtmeWN0RlprbnJWS1FvdmtHSW5Yc2otZFFKcFhZMy1YZmlzcG9YTkxTc1F0NFZLNzVnbTNlLUtlTTJFY2h1RUtSMUF1Ui1xN3AzZWo3MEJ6SjVDU2lYYUp6VzF3cXg5c2cyXzJQRnJsb2xFbm5DcmxUWG9Fb29fU0ZmOWZNbEtyOHlybHc?oc=5",
-      "published": "2026-12-24T12:29:25Z"
-    },
-    {
-      "title": "Yahoo Mail was affected by a global outage / Users were unable to log in or send emails",
-      "source": "Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmZMa21CdnBiUnJkaTNfUXdoV1lFU0Z2by0tcjEtT29tLVFxTnR0XzRmR1RTQlRLdHJ3MWtZQW5YNThrV3pJOTJJNDFrUVBiMV9XNjNRVV9sTVlyS3I1b3JlVWo0d2hva2RBd3NKRmdMSWlSQ1B6Y0V0bndkYzBGZGJpMDN3SVdMelM5UWNvNnFnTVdlazZ0WmhOOEZsMmluUHhHRTgzU1NEZUNHblNoYQ?oc=5",
-      "published": "2026-12-24T12:07:49Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T11:19:23Z",
+    "fetched_at": "2026-12-26T12:19:35Z",
     "items": [],
     "debug": {
       "bytes": 498,
