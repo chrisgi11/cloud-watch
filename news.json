@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T09:19:20Z",
+  "fetched_at": "2026-12-26T10:19:19Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -20,12 +20,6 @@
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOamdwUFUtVnF1My0yclkydk9QbVlYQ1dNVTdtSFM1OEx4SF8wT1lWMy1JcmhLZFNSRzVWR0JudWxBNjZ6VWN2X3FkcGJadlZ4ZXl6OEZycmhfMlVkRVQ1Y3NXZDdIR2hXcEFVaEJNOGNRS3paT01tYUFmTzgxb1J4bmhmdEdSc3dlSTFXcjFPUkY5R1ZIWXJpbHc5UVgwZkl1clEyVWtwbmstZ2hLOUV0N2QzaHlmWTBKcnE1c2NXZWZldWVBeFk5LWRyV1dkRXZIT3pKMXRTdlFpWmhGZ3NUVHlucHdEZ1FCMjhDOUhHbW1DbTZmbDQ1TEJJc2xrUjlfbDROdlU3UWNnaXBTQ29PY2J3UHZIQ1c3RE5zOGJIYWJidUx6Y01yRmZ0YXAxbVFSdE9KeWpTd212Xy1SZ09nQXh0NmpGbXowMFlFWlBGX1JydzVpYXVQclNzOVJWV2lUTTJvRVZn0gHrAkFVX3lxTE1jZTJhazJlLVVWTnQzTUk0TFVjQWFreV9HQjZRLVF1UnlUVDU4bnRZRmRNUkc3eFNid0pfb2tacTVuQnlsS1VhajBjU3Z3VkUxT3Z4SUl5OUxDV3RGRWdic0VOazZ5UldWbzdpekp1N0tyd1BoTGFnNXRuX3JTS0ppR2dDMHNPbVBIY2V5cXVJZkJyRG1KYmFzSjdrcFBmeFF5RTBEMmd1cGs3MkQtY0xydDhZZ1B4UnZjb2c1WU9vZTJrTlBsMWdJcUw1eUlaTkgxdDFtQ3RybEF0TnV5VWpzQk8tVGFDdWM4TVRUSDZwd0hUalJOMWkwSTJBR01HWEk5cm15NmxDTGg2cDl2S0szOVlFNXhHWFdaM2t3OGowZ2ZReXFwaTNhb2p5MXVhemd2TGpQRnVUeWQ4NUZWcEJXYTdnNmxHeDF2Y0NGTVdxdUQ3bU5YS1AzUzlOcTV5RlZKcW94bEduZ0tEQQ?oc=5",
       "published": "2026-12-25T06:16:00Z"
-    },
-    {
-      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
-      "source": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
-      "published": "2026-12-24T22:51:44Z"
     },
     {
       "title": "Azure Storage Outage Triggered by Security Scan Disrupts IndiGo Flights; Microsoft 365 Hit Separately",
@@ -65,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T09:19:20Z",
+    "fetched_at": "2026-12-26T10:19:19Z",
     "items": [],
     "debug": {
       "bytes": 498,
