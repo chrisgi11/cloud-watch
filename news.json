@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T10:19:19Z",
+  "fetched_at": "2026-12-26T10:29:38Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -20,6 +20,12 @@
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOamdwUFUtVnF1My0yclkydk9QbVlYQ1dNVTdtSFM1OEx4SF8wT1lWMy1JcmhLZFNSRzVWR0JudWxBNjZ6VWN2X3FkcGJadlZ4ZXl6OEZycmhfMlVkRVQ1Y3NXZDdIR2hXcEFVaEJNOGNRS3paT01tYUFmTzgxb1J4bmhmdEdSc3dlSTFXcjFPUkY5R1ZIWXJpbHc5UVgwZkl1clEyVWtwbmstZ2hLOUV0N2QzaHlmWTBKcnE1c2NXZWZldWVBeFk5LWRyV1dkRXZIT3pKMXRTdlFpWmhGZ3NUVHlucHdEZ1FCMjhDOUhHbW1DbTZmbDQ1TEJJc2xrUjlfbDROdlU3UWNnaXBTQ29PY2J3UHZIQ1c3RE5zOGJIYWJidUx6Y01yRmZ0YXAxbVFSdE9KeWpTd212Xy1SZ09nQXh0NmpGbXowMFlFWlBGX1JydzVpYXVQclNzOVJWV2lUTTJvRVZn0gHrAkFVX3lxTE1jZTJhazJlLVVWTnQzTUk0TFVjQWFreV9HQjZRLVF1UnlUVDU4bnRZRmRNUkc3eFNid0pfb2tacTVuQnlsS1VhajBjU3Z3VkUxT3Z4SUl5OUxDV3RGRWdic0VOazZ5UldWbzdpekp1N0tyd1BoTGFnNXRuX3JTS0ppR2dDMHNPbVBIY2V5cXVJZkJyRG1KYmFzSjdrcFBmeFF5RTBEMmd1cGs3MkQtY0xydDhZZ1B4UnZjb2c1WU9vZTJrTlBsMWdJcUw1eUlaTkgxdDFtQ3RybEF0TnV5VWpzQk8tVGFDdWM4TVRUSDZwd0hUalJOMWkwSTJBR01HWEk5cm15NmxDTGg2cDl2S0szOVlFNXhHWFdaM2t3OGowZ2ZReXFwaTNhb2p5MXVhemd2TGpQRnVUeWQ4NUZWcEJXYTdnNmxHeDF2Y0NGTVdxdUQ3bU5YS1AzUzlOcTV5RlZKcW94bEduZ0tEQQ?oc=5",
       "published": "2026-12-25T06:16:00Z"
+    },
+    {
+      "title": "Indian Bank denies cyber attack and confirms precautionary maintenance outage",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc3RyYml2MnVuSFN3X2Z6dl9oV1N1WG1UYmswemtHTlhCYUV2bVdreWtENlhjVDg3SWJXbDllYzMyYmN1SUdsQm91R1Bad1VEeEdqMmZwR3BzeU9zWDFpQjJ5dWUxVE9vTC1nekVHS1JnNEFvVENhZnYyTldmMG9lVXZqaUFiUDNVU2lua2pOZmZWX2luQVBISnc4dkdyMGpyQjhEOXJ3S0xQQ1pUNkpNaTFmVm1iMHFPVU1VQnpORUw2YjVY0gHKAUFVX3lxTE81ZVRBWTU5WVdiZDVHSHlwNHU3dVlDcEhFQXZveU5CMEJ4SnZZRDRmbTF3WVhGckdmU0ZhYzM3SVF3N0h2SHlicVpsTmxFWnI3VTJyX3JKRUxtc29wQU12ek04RENGTFZvMTBIWDVPaG1BbWhjU181YnQ0RVRMUDJsOWFIZXZfY0pwcC1rNFVlM25BODJrU0MzeGNqZ0k3VXVvZnFuNENvVDJJMXNIaWozb1JRb2k3ZEEyc1JiOXRnMDN0dHNwOFNhLVE?oc=5",
+      "published": "2026-12-25T05:03:45Z"
     },
     {
       "title": "Azure Storage Outage Triggered by Security Scan Disrupts IndiGo Flights; Microsoft 365 Hit Separately",
@@ -59,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T10:19:19Z",
+    "fetched_at": "2026-12-26T10:29:38Z",
     "items": [],
     "debug": {
       "bytes": 498,
