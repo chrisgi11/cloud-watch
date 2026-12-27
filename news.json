@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T21:57:22Z",
+  "fetched_at": "2026-12-27T22:19:20Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeUwxV3JQcnVDbVZQLTVqTW15eER2X3VuZlh5LVVJNW1mNFZSOHlFcEVhaDFKY3oxZXpULWh5N3IxcHFTUEEwNmJJWG42SWh2MTBydjBxUENnOG5JcEJqcm5BQk9YMmpVZVJjNmhSelo5VVFadTFpd19UdFlEbFFIdm1ac0tlSFFFOWxmbDNGazVmY0s5QTdyMHFqczU5dVl4dDdJbG5pN1dYeGZmZDZ6NWFZV3FwQmtuYmJoN2cxT09DMW9XMkt1djlNZ2c0Sk9YU01HdkxVLXhndDhGQUs2SzJQSFBhYW4zUWZPTkVyaVZWYTQyR0V1Ynk3ODM3cnlzVHJoZWttWW1QYlo0MVBCRkhIMVMyUlQ5alU1YXJBZ1lCTzRoT2lSb043LWhXRXEzSlNWSXlYaGZ1QVBGTFE5dmd1RWRCVDFPUDBCLdIB0gJBVV95cUxNWTgwUXEwcTZHN3FzLXhTQkxySlZjVHoyMnRaVDhiZnFGNUdCcXVVX2tmeGU4SHZ2MG0yZTdTZG5iWFdjeHQ2LXhMeHBYbE91R0hrYTIweUo4ODN1QzZIZnZVUFN0SXpWMFA0b3YyaEhBaDkxclhfdDFBc3NLZjNlcTVRMmhiRTZvY1U4Q1dhbGE4YUFqYS1TODh4NVpsZUtBblp6WXNEUTZzVGJaRDdETWhFeWNJVkREeHJ0Wlg1bS1zcXF0Tzc4ZWtuaWpMenJpbE5BS2M2X2x1V0VxeXpqdXBrMGxkLWtWNWVOSW81dmZteHIyejkxWWhSYl92NWdsdmhYSE1FQmctby1CUFhsaVF2d1hJOVFpbjBJM0t5eVJlNHhxa0FPbXVQaGxWR3FYa3ZXaDBuZVVmMTNpcDgyYXA4aHJSQjZFSFhHVWhmWkFfUQ?oc=5",
       "published": "2026-12-27T13:56:19Z"
-    },
-    {
-      "title": "Blackboard outage extends into December 27 after security incident",
-      "source": "Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SSFFMMWhnQTQ3Zk5HUVRIcGF3bENSY3FOX1ZOZ21wMVNUaTB3OEwtS3lDb2FPOUtCTjBlX0VFdV9hcDNQNUw5X3RlcElRdXpLbHhWTUJobXlCajI3REhyZ1NaRUpoWEpCSGpDa2czWmZ5cnBSaTg4cVg5OA?oc=5",
-      "published": "2026-12-27T09:35:43Z"
     },
     {
       "title": "PointClickCare confirms security incident behind Christmas outage at nursing homes",
@@ -59,7 +53,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-27T21:57:22Z",
+    "fetched_at": "2026-12-27T22:19:20Z",
     "items": [],
     "debug": {
       "bytes": 498,
