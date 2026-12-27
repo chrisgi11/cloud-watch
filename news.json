@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T14:19:28Z",
+  "fetched_at": "2026-12-27T15:19:24Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,6 +34,12 @@
       "published": "2026-12-26T12:59:37Z"
     },
     {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-26T12:00:03Z"
+    },
+    {
       "title": "PointClickCare confirms security incident after Christmas outage",
       "source": "Hacked.com",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5",
@@ -56,16 +62,10 @@
       "source": "NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHpCSkQxakZfd3o4ZS0ycGhBYU1sUmFYZFlrNXdxSEV2SVpRdkctVGVZN1pobjBuT3Axd1F2Xzl3QjNpMXV6Vi00eXM0S2plNkp1TVdhVHZ6YTgxcXJQdy1RWE5YeEJjWmFOS1ZJUU9YTVZTOHFFYUM1QVNoMGNzV25paG5sNDFPdDVBV0tVaWpKdGk4VlM2X1FvM2hnVkpqLU1yMUJGVlZ2VkNGWmx6T21mTmVUb2lmTEVHWGlHT3Aza3NVZC1Z?oc=5",
       "published": "2026-12-25T20:03:34Z"
-    },
-    {
-      "title": "4 ways to prep your finances before the next tech outage",
-      "source": "WGN Radio 720",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3JzSENTeW5yR0lGVG1PcVNPQjN5X25OQVRVMmxTV1BNdE9LaDlqNFpTaW92aTVwS2tISmtNZmJ0bmVfeTRzMmJQcUpHeHJ2R1lkQ2tiNzdlRks1ZGVHamp5VEY2eDJMUTNYdDU5QnMzTEhUNHFfTm1TNWRvSG82dzhhYzBwUkZtclJB0gGQAUFVX3lxTE14WF9la1JEeGxfYzlqclo3ci1JVDBXM0V1a0xIRlM0dVFXZTFWUndrSFZ6M01COEJiMWZhTmlnQlpoWXlwcFA5LXlycW5LaVZUUXZCZUtjVC1pQ19FZ24zUEdOa2JlRzA4WnVaWUNQRWZVVmg1SEZCakhrdlNvcTN2S0FBcTdWa1dDVWFKM2xqbg?oc=5",
-      "published": "2026-12-25T15:00:59Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-27T14:19:28Z",
+    "fetched_at": "2026-12-27T15:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
