@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T23:56:32Z",
+  "fetched_at": "2026-12-27T00:19:33Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -20,6 +20,12 @@
       "source": "BW Businessworld",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkoxaE1RZFRXRGRpbVZrNGZuRXlLRU12RnV6N0RPdEEzMkdCQlRhemxTZjN1aGNtdFZVVk4yQUhMdkQzRzBITS0zMVVPQTRwSHdqVldIR3cwN2I0eXhTS24weVQtUnNreV9RM3JPSmw0S1JyNF9RQ01RdG13LU03MWlOc05DQ1VPRmlPUGNHeUwxQ2dFZ3FoVEhHLVU5VUF1c3lzdlV0V3A?oc=5",
       "published": "2026-12-26T14:14:56Z"
+    },
+    {
+      "title": "Weekly tech recap: Xbox outage, new Oppo phones and more",
+      "source": "\u0639\u0631\u0628 \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lERGFfZktxMDh0MHhnclEtMFY5UUlTSjZ6ZUtpdU4yVHYtVk93ejlleTR2ejFhSlFnWlFnR0xKTnF4OGo2QUxtOGN2Sl94d3Y2V3BaRlFyRjZDTTRmaDhkQVoxSTZxNHI3LWVrMnM5WkUxdTg0b01wYVlpSmdnOVhfZ0VqY2c?oc=5",
+      "published": "2026-12-26T12:59:37Z"
     },
     {
       "title": "Microsoft restores service to Outlook and Teams after global outage",
@@ -56,16 +62,10 @@
       "source": "TechGig",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc3RyYml2MnVuSFN3X2Z6dl9oV1N1WG1UYmswemtHTlhCYUV2bVdreWtENlhjVDg3SWJXbDllYzMyYmN1SUdsQm91R1Bad1VEeEdqMmZwR3BzeU9zWDFpQjJ5dWUxVE9vTC1nekVHS1JnNEFvVENhZnYyTldmMG9lVXZqaUFiUDNVU2lua2pOZmZWX2luQVBISnc4dkdyMGpyQjhEOXJ3S0xQQ1pUNkpNaTFmVm1iMHFPVU1VQnpORUw2YjVY0gHKAUFVX3lxTE81ZVRBWTU5WVdiZDVHSHlwNHU3dVlDcEhFQXZveU5CMEJ4SnZZRDRmbTF3WVhGckdmU0ZhYzM3SVF3N0h2SHlicVpsTmxFWnI3VTJyX3JKRUxtc29wQU12ek04RENGTFZvMTBIWDVPaG1BbWhjU181YnQ0RVRMUDJsOWFIZXZfY0pwcC1rNFVlM25BODJrU0MzeGNqZ0k3VXVvZnFuNENvVDJJMXNIaWozb1JRb2k3ZEEyc1JiOXRnMDN0dHNwOFNhLVE?oc=5",
       "published": "2026-12-25T05:03:45Z"
-    },
-    {
-      "title": "Xbox Live suffers major outage",
-      "source": "Central Oregon Daily",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeC14R05vVDdMUDgzTzJLOUNRbnZzeU1QR2NoSVBOWUExYm1yMXZiVDllVExXZUg5bjJMRmRFY3Y2Y1A0WnFrd3A5YUVzal9ZbVpDX1QtLWxtQ24xcUdQdlhuNEJ3UXBRNThYN0hLcDc2a3VTLUNfM1lXd0pZWjRhenV4OXJKcXB3UnhRZkYyME9fLVBCX1BBNVNoWS1UUUw0N3RncWl6YkY2MGgySFVDd0RVdTl0NlNjaHI0ZDdYU1YzbXM2Tkx2U1I2aw?oc=5",
-      "published": "2026-12-25T00:02:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-26T23:56:32Z",
+    "fetched_at": "2026-12-27T00:19:33Z",
     "items": [],
     "debug": {
       "bytes": 498,
