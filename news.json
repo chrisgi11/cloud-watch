@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T13:19:21Z",
+  "fetched_at": "2026-12-27T14:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,6 +34,12 @@
       "published": "2026-12-26T12:59:37Z"
     },
     {
+      "title": "PointClickCare confirms security incident after Christmas outage",
+      "source": "Hacked.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5",
+      "published": "2026-12-26T07:45:29Z"
+    },
+    {
       "title": "Microsoft restores service to Outlook and Teams after global outage",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
@@ -59,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-27T13:19:21Z",
+    "fetched_at": "2026-12-27T14:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
