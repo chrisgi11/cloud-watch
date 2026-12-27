@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T19:19:29Z",
+  "fetched_at": "2026-12-27T20:19:25Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -40,6 +40,12 @@
       "published": "2026-12-26T12:59:37Z"
     },
     {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-26T12:00:03Z"
+    },
+    {
       "title": "PointClickCare confirms security incident after Christmas outage",
       "source": "Hacked.com",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5",
@@ -50,16 +56,10 @@
       "source": "LiveChennai",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IWHVpb0RVbDAzNkFudFZRRWRWdEw4bk9IbjR3Zl9lMGJsNU1wOTdiVGNGa1JVT3RLbS0xeFUtemQzblRiWGcxWFR2WlgxMWZrQlZnVko0NlRKMmRtdXVIS1VPSGxqczByV3RsZFZZNnNPRzhKMkhNZ0J3?oc=5",
       "published": "2026-12-26T02:27:52Z"
-    },
-    {
-      "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHpCSkQxakZfd3o4ZS0ycGhBYU1sUmFYZFlrNXdxSEV2SVpRdkctVGVZN1pobjBuT3Axd1F2Xzl3QjNpMXV6Vi00eXM0S2plNkp1TVdhVHZ6YTgxcXJQdy1RWE5YeEJjWmFOS1ZJUU9YTVZTOHFFYUM1QVNoMGNzV25paG5sNDFPdDVBV0tVaWpKdGk4VlM2X1FvM2hnVkpqLU1yMUJGVlZ2VkNGWmx6T21mTmVUb2lmTEVHWGlHT3Aza3NVZC1Z?oc=5",
-      "published": "2026-12-25T20:03:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-27T19:19:29Z",
+    "fetched_at": "2026-12-27T20:19:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
