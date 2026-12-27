@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-27T05:19:26Z",
+  "fetched_at": "2026-12-27T07:19:22Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
-      "published": "2026-12-27T03:57:04Z"
+      "title": "PointClickCare confirms security incident behind Christmas outage at nursing homes",
+      "source": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGROa19xbWhUWUJmeE1hN3JLVlZtMEF1a2hkdkx2dHVrSFhMbk5UV0E0cnR4VmxfYkpoMlVWaFp0eF92R2lBU2ZFT0VWWm5DWGlvUTB6NWRRQXo4UzNQOFBpdkdhcGUtWFJ5dnJzOXM3UHRvb2EzczBrS0JtRFFJMlFERDZYN2xFVU05alRpc1o5ZW0tVllvcFRLRHNEWEgyMFlDYXZVZGo3Q09lNHc?oc=5",
+      "published": "2026-12-26T23:45:19Z"
     },
     {
       "title": "Yahoo Mail outage interrupts email access on Dec. 24",
@@ -26,12 +26,6 @@
       "source": "\u0639\u0631\u0628 \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lERGFfZktxMDh0MHhnclEtMFY5UUlTSjZ6ZUtpdU4yVHYtVk93ejlleTR2ejFhSlFnWlFnR0xKTnF4OGo2QUxtOGN2Sl94d3Y2V3BaRlFyRjZDTTRmaDhkQVoxSTZxNHI3LWVrMnM5WkUxdTg0b01wYVlpSmdnOVhfZ0VqY2c?oc=5",
       "published": "2026-12-26T12:59:37Z"
-    },
-    {
-      "title": "Microsoft restores service to Outlook and Teams after global outage",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lLcmJLVUNBS3U3ZDQzTjE3UnR3LTNNS1RDRV8xYlZiR1ZZSWJWRXZVVl8xME9YZEdFMmhZeVFNU3BpY3JIRnpIMlpSZk52NWJRTncxR1lQemh4UlZnWmtudnItcUFTQzJwLUpmWERaejVfMUtHenZCMlRKX1p4R2NkZDBQVndKTXlqODFmdDYzSTJMM09RMw?oc=5",
-      "published": "2026-12-26T03:27:43Z"
     },
     {
       "title": "Global Microsoft Outlook Outage Disrupts Email Services; Chennai IT Sector Also Affected",
@@ -58,14 +52,14 @@
       "published": "2026-12-25T12:28:55Z"
     },
     {
-      "title": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOamdwUFUtVnF1My0yclkydk9QbVlYQ1dNVTdtSFM1OEx4SF8wT1lWMy1JcmhLZFNSRzVWR0JudWxBNjZ6VWN2X3FkcGJadlZ4ZXl6OEZycmhfMlVkRVQ1Y3NXZDdIR2hXcEFVaEJNOGNRS3paT01tYUFmTzgxb1J4bmhmdEdSc3dlSTFXcjFPUkY5R1ZIWXJpbHc5UVgwZkl1clEyVWtwbmstZ2hLOUV0N2QzaHlmWTBKcnE1c2NXZWZldWVBeFk5LWRyV1dkRXZIT3pKMXRTdlFpWmhGZ3NUVHlucHdEZ1FCMjhDOUhHbW1DbTZmbDQ1TEJJc2xrUjlfbDROdlU3UWNnaXBTQ29PY2J3UHZIQ1c3RE5zOGJIYWJidUx6Y01yRmZ0YXAxbVFSdE9KeWpTd212Xy1SZ09nQXh0NmpGbXowMFlFWlBGX1JydzVpYXVQclNzOVJWV2lUTTJvRVZn0gHrAkFVX3lxTE1jZTJhazJlLVVWTnQzTUk0TFVjQWFreV9HQjZRLVF1UnlUVDU4bnRZRmRNUkc3eFNid0pfb2tacTVuQnlsS1VhajBjU3Z3VkUxT3Z4SUl5OUxDV3RGRWdic0VOazZ5UldWbzdpekp1N0tyd1BoTGFnNXRuX3JTS0ppR2dDMHNPbVBIY2V5cXVJZkJyRG1KYmFzSjdrcFBmeFF5RTBEMmd1cGs3MkQtY0xydDhZZ1B4UnZjb2c1WU9vZTJrTlBsMWdJcUw1eUlaTkgxdDFtQ3RybEF0TnV5VWpzQk8tVGFDdWM4TVRUSDZwd0hUalJOMWkwSTJBR01HWEk5cm15NmxDTGg2cDl2S0szOVlFNXhHWFdaM2t3OGowZ2ZReXFwaTNhb2p5MXVhemd2TGpQRnVUeWQ4NUZWcEJXYTdnNmxHeDF2Y0NGTVdxdUQ3bU5YS1AzUzlOcTV5RlZKcW94bEduZ0tEQQ?oc=5",
-      "published": "2026-12-25T06:16:00Z"
+      "title": "CenturyLink Outage Today: Is CenturyLink Down in the US? Users Report Internet Connection, Wi-Fi, Broadband, TV and Phone Service Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQUWlVSnAxRFdMeDNMbFlnU3lFTVFYLUt5c2tNbU9nMlpSdHZLZFo2d0ZPbm9RbEppSFFudTZBcHRJZ0RDclRyX05pWXBqWENYWlVvcGlEYzlsZDZ6bWliVVdVUXMweUJnWTRQWkdrNzloQ09vSjNxQ1BqcEh2azFmN3JQZktvMGFjekEwNU04MHdyWFpmczF3UlY2ZWI4bE9vMVExcmxnUDFXdEgtOGdKYXBlQXJmdV94R2ZqSFdRR0lUVzJKQnN4alNXb3BXRnFGY0VROFVjRkV3dkMzY3VaNXpMaDU4YVpKV1l3VExtTE1kUW5OU3U1Uk93U0V5WnYxTjUxMTdkNzl5V2FDN3l5bzdKXzRRUWIyODVpSXZHTC0yS3VFTndVcjc0aXRrTURGa29SSFZLMNIBvAJBVV95cUxNOG9tdHVNNVItV1dLLXNtT3hGc0psNUctXzhBeEJIRmREb1A3dDR6UlRTdUMxWFVkNzNiWmMwRWNrcXpxM191OTk4LUhNdmR4TzRpSTlhOFExMUpuaGFLTnVOWkhzTlg0dExva2FHV042d01IVWZxRlgwcGZsNS1IQ1hvVXJ2YWJlMXVHSWE3WFVFRzJwMC1CVEo2MlpWa3RYUVdqTVVFUWJmb1pTelZMb3hfV2l4Vmp5T2hqY1VhQklzQllNZHRUWnZfd2hPOUVIU1lZUDRhcUw3c3Uyci05WUVPd2dOUFFyc2Y5UjNfWGxyM2NUWFJxeVR5T3BqU2VtNFdUSnU1RmpFMzdYTkNnNkJ2TlFtTXNiTC1qVE5ZdHBOZERMTE1rV28xZWdnVDA2T1dlWlFNRnJ6RFpF?oc=5",
+      "published": "2026-12-25T12:25:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-27T06:19:42Z",
+    "fetched_at": "2026-12-27T07:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
