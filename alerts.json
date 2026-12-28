@@ -185,5 +185,16 @@
   "incident": "",
   "url": "https://statusgator.com/services/exchange-online",
   "sent": true
+ },
+ {
+  "t": "2026-12-28T09:19:37+00:00",
+  "id": "power-platform",
+  "name": "Power Platform",
+  "from": "up",
+  "to": "warn",
+  "text": "Possible Power Platform outage",
+  "incident": "App and Power Automate not loading or connecting",
+  "url": "https://statusgator.com/services/power-platform",
+  "sent": true
  }
 ]
