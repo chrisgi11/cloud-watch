@@ -1312,3 +1312,8 @@ t,vendor,id,status,raw_status,title,ours,elsewhere,elsewhere_detail,fetch_ok
 2026-12-28T13:19:33Z,microsoft,power-platform,up,Available,,,,,1
 2026-12-28T13:19:33Z,aws,aws,up,No issues in North America,,0,2,Multiple services (UAE): Region Availability; Multiple services (Bahrain): Region Availability,1
 2026-12-28T13:19:33Z,google,gcp,up,No issues in North America,,0,0,,1
+2026-12-28T14:19:27Z,microsoft,m365,up,Available,,,,,1
+2026-12-28T14:19:27Z,microsoft,azure,up,Available,,,,,1
+2026-12-28T14:19:27Z,microsoft,power-platform,up,Available,,,,,1
+2026-12-28T14:19:27Z,aws,aws,up,No issues in North America,,0,3,Amazon Connect (Frankfurt): Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region; Multiple services (UAE): Region Availability; Multiple services (Bahrain): Region Availability,1
+2026-12-28T14:19:27Z,google,gcp,up,No issues in North America,,0,0,,1
