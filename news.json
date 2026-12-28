@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-28T14:19:25Z",
+  "fetched_at": "2026-12-28T15:19:34Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "HHAeXchange reports another nationwide outage after cyber incident",
+      "source": "DysruptionHub",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11d0J6M3pxT25KSGs4V0t5UDNPRHJmR2E3NDJ4NmpOcWtXWC1VUUk3LUg0VzBVRnVCU2lSOFhJbXFUcXN1Yk9DUGJWMnpzc0V2SXdpclRmLXJTN0xvdnpUQm92TWVhMG44YUlCYWZNdV8?oc=5",
+      "published": "2026-12-28T13:07:50Z"
+    },
     {
       "title": "Meta Used Just 34 Words to Respond to Its Outage. Here\u2019s What Companies Can Learn",
       "source": "Inc.com",
@@ -34,6 +40,12 @@
       "published": "2026-12-28T09:00:00Z"
     },
     {
+      "title": "Blackboard LMS Outage: Error 503 and Recovery",
+      "source": "Gridinsoft",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54TVRXWHczaVg0MF9DaGlzVU5DVmQycjY2RUZhVGh1QmczdFZQd005bWlLTzNmN0tFeHE4Qld2LVlDaDN3eW5RV2RUeFlZMXUxWHg0ZGNkMUtHWGFLUUdBQ04ya2E?oc=5",
+      "published": "2026-12-28T07:08:22Z"
+    },
+    {
       "title": "X (Twitter) Outage Today: Is X Down in the US? Users Report App Login, Website Access, Feed Loading, Posting, Notifications and Network Connectivity Issues | Check Latest Downdetector Status",
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeUwxV3JQcnVDbVZQLTVqTW15eER2X3VuZlh5LVVJNW1mNFZSOHlFcEVhaDFKY3oxZXpULWh5N3IxcHFTUEEwNmJJWG42SWh2MTBydjBxUENnOG5JcEJqcm5BQk9YMmpVZVJjNmhSelo5VVFadTFpd19UdFlEbFFIdm1ac0tlSFFFOWxmbDNGazVmY0s5QTdyMHFqczU5dVl4dDdJbG5pN1dYeGZmZDZ6NWFZV3FwQmtuYmJoN2cxT09DMW9XMkt1djlNZ2c0Sk9YU01HdkxVLXhndDhGQUs2SzJQSFBhYW4zUWZPTkVyaVZWYTQyR0V1Ynk3ODM3cnlzVHJoZWttWW1QYlo0MVBCRkhIMVMyUlQ5alU1YXJBZ1lCTzRoT2lSb043LWhXRXEzSlNWSXlYaGZ1QVBGTFE5dmd1RWRCVDFPUDBCLdIB0gJBVV95cUxNWTgwUXEwcTZHN3FzLXhTQkxySlZjVHoyMnRaVDhiZnFGNUdCcXVVX2tmeGU4SHZ2MG0yZTdTZG5iWFdjeHQ2LXhMeHBYbE91R0hrYTIweUo4ODN1QzZIZnZVUFN0SXpWMFA0b3YyaEhBaDkxclhfdDFBc3NLZjNlcTVRMmhiRTZvY1U4Q1dhbGE4YUFqYS1TODh4NVpsZUtBblp6WXNEUTZzVGJaRDdETWhFeWNJVkREeHJ0Wlg1bS1zcXF0Tzc4ZWtuaWpMenJpbE5BS2M2X2x1V0VxeXpqdXBrMGxkLWtWNWVOSW81dmZteHIyejkxWWhSYl92NWdsdmhYSE1FQmctby1CUFhsaVF2d1hJOVFpbjBJM0t5eVJlNHhxa0FPbXVQaGxWR3FYa3ZXaDBuZVVmMTNpcDgyYXA4aHJSQjZFSFhHVWhmWkFfUQ?oc=5",
@@ -50,22 +62,10 @@
       "source": "NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNNVRoZ1hRZXZaZDdRRVROQ0k2S3p0YVdyTHFwZ0tfSDFmS2VOZlV5ZXdRZUhMMHEwSXl2bll1N2ZaZUJCTDlNUnZVVUo1Q2dEbXFqalVQb3cyVG9PRWxuT3ozTFpUalpRVTJqcjNFa2JTdndzM3NrVlRDR2dEaWlkNlhwU2JEWFhRSTlabVJWanh4T1B5TjYyc0F5eUdOdzVNbllwOXpsQllUbi1Oci03UTZudzFsSTREc3lNQ015MjdpR2pIUkYxWWFnaG9FTzVTZEdnUGtwRm9fMlhKSlM4azZ5X3RqMlNaMWtGYkxpeTlPUGlfSVdBUDJzZDNFT3dCdGJabjVfem10UnduNy1YdGd5OUdXMHBsQU4tX2NoRzRCaXYtendVX1Q1R2xfSEQ1TWJKaDVTRjA3Vk81TE82OEhLMEVfbEJ5bmo2blk4RnROQzQtT21QYTZsVWZfRVlYZkdB?oc=5",
       "published": "2026-12-26T19:24:34Z"
-    },
-    {
-      "title": "Major Xbox Outage Resolved After Hours of Login Disruptions",
-      "source": "Dosya Haber",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnYwT3BJX3VlVG5DM2lnZ0xhVkk5cFQxVDZXOVdmU1dscS11NlR3alFxN2REX2xuR0ZVQ0N4RDZYRklwVnItQUhNNjd0ZllJQUExRjRlazFTU185TTFnaVNHblJPSHo1QXNQb2dUVHRNejctbEdacFN5U0ktSVYzVjNFdjRSU1lZYnNnLS0zdVlBcHFEN2lGRmNLTk5wUlQ2RWFJNw?oc=5",
-      "published": "2026-12-26T14:49:38Z"
-    },
-    {
-      "title": "CenturyLink Outage Today: Is CenturyLink Down in the US? Users Report Internet Connection, Wi-Fi, Broadband, Landline Phone and Network Connectivity Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPR0pFeHpYd0otZW5wMUxwOHpubEtnV2NlWklsbDIwSUFnWmh2QU0zQXhUUXU5N2FIM2FfNS1HSEVldGpwRm9mNkpzMHBRZEx5dDg2RzNkNER0M0hBeVlhS1YweDYzaFdLNWoxbUFfNk9BZkJ1OVJjc180T19lT1U1TGR4WVp5ZHNBdzh6V3pOMWN0NHZ1ZHE5OTNINThCY29EdlV2NTZ5cTlVVmk5Z3lzamFFVXpQNnlpbVhnZHNHTTBwcjBoWlAwT1luN1NDVjBKTnBmVXQ3cWxEREdaVWVsZmhXMThNMk8wN0NkSUUtTWZOSDNEUDNrT2FqQmZKRFVFOU9Xa1ZPc3dSZG83VHdyMGZoSVNZdnhDRXhfVlppT2lVejBPcUZ2TGtKakpHYmE4Y2NJVFk3WjNaQlhTMmNFOU1kc0dMX0lJX2lNMXhYd0XSAdYCQVVfeXFMTzN0bU9GR2szQktCR1FTTnF2NjI5YVd2TUhvQlRBUmltNk4ybWZQTjJNVzMyYlFFTkJqZ0hzTnBRR2tLSDhRTTNoLU1vRDVqbGlaZ1E1RjBPT29rQTdRTDhKdm04S1ZrQjlVdG9tQW16N1Q2dmhCOFJ2ZWxpXzBrR0RlckZWMDBtdUlmTXJfRWpEQkxaVlNIWDFEWmpCMkpyLVlOak9GUU9mTEJTOTRLRnVsSV9MWU1ZTTJVYXpTRlJtbEg1Mm50azFraU5XZ2V2MW0yT0h2NllzLXVoNm9TNGc0c1lsRDB0S2pjRkFWWHh6Wng2R01rbkNlTjlRWFhXMzlZOWQ2UFBMaE84R0t0Q29VbER2SEF1cDJ3WmxJcEJWMUR3emota0FWazJQQ1Y0VzdlMjgzN25fZFpSRFN2SGdVUURDbFBuMlVkVkF2bzU0Wk5wT3BB?oc=5",
-      "published": "2026-12-26T14:40:04Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T14:19:25Z",
+    "fetched_at": "2026-12-28T15:19:34Z",
     "items": [],
     "debug": {
       "bytes": 498,
