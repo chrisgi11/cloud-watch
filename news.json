@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T13:19:28Z",
+  "fetched_at": "2026-12-28T14:19:25Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,6 +34,12 @@
       "published": "2026-12-28T09:00:00Z"
     },
     {
+      "title": "X (Twitter) Outage Today: Is X Down in the US? Users Report App Login, Website Access, Feed Loading, Posting, Notifications and Network Connectivity Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeUwxV3JQcnVDbVZQLTVqTW15eER2X3VuZlh5LVVJNW1mNFZSOHlFcEVhaDFKY3oxZXpULWh5N3IxcHFTUEEwNmJJWG42SWh2MTBydjBxUENnOG5JcEJqcm5BQk9YMmpVZVJjNmhSelo5VVFadTFpd19UdFlEbFFIdm1ac0tlSFFFOWxmbDNGazVmY0s5QTdyMHFqczU5dVl4dDdJbG5pN1dYeGZmZDZ6NWFZV3FwQmtuYmJoN2cxT09DMW9XMkt1djlNZ2c0Sk9YU01HdkxVLXhndDhGQUs2SzJQSFBhYW4zUWZPTkVyaVZWYTQyR0V1Ynk3ODM3cnlzVHJoZWttWW1QYlo0MVBCRkhIMVMyUlQ5alU1YXJBZ1lCTzRoT2lSb043LWhXRXEzSlNWSXlYaGZ1QVBGTFE5dmd1RWRCVDFPUDBCLdIB0gJBVV95cUxNWTgwUXEwcTZHN3FzLXhTQkxySlZjVHoyMnRaVDhiZnFGNUdCcXVVX2tmeGU4SHZ2MG0yZTdTZG5iWFdjeHQ2LXhMeHBYbE91R0hrYTIweUo4ODN1QzZIZnZVUFN0SXpWMFA0b3YyaEhBaDkxclhfdDFBc3NLZjNlcTVRMmhiRTZvY1U4Q1dhbGE4YUFqYS1TODh4NVpsZUtBblp6WXNEUTZzVGJaRDdETWhFeWNJVkREeHJ0Wlg1bS1zcXF0Tzc4ZWtuaWpMenJpbE5BS2M2X2x1V0VxeXpqdXBrMGxkLWtWNWVOSW81dmZteHIyejkxWWhSYl92NWdsdmhYSE1FQmctby1CUFhsaVF2d1hJOVFpbjBJM0t5eVJlNHhxa0FPbXVQaGxWR3FYa3ZXaDBuZVVmMTNpcDgyYXA4aHJSQjZFSFhHVWhmWkFfUQ?oc=5",
+      "published": "2026-12-27T13:56:19Z"
+    },
+    {
       "title": "PointClickCare confirms security incident behind Christmas outage at nursing homes",
       "source": "Arageek",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGROa19xbWhUWUJmeE1hN3JLVlZtMEF1a2hkdkx2dHVrSFhMbk5UV0E0cnR4VmxfYkpoMlVWaFp0eF92R2lBU2ZFT0VWWm5DWGlvUTB6NWRRQXo4UzNQOFBpdkdhcGUtWFJ5dnJzOXM3UHRvb2EzczBrS0JtRFFJMlFERDZYN2xFVU05alRpc1o5ZW0tVllvcFRLRHNEWEgyMFlDYXZVZGo3Q09lNHc?oc=5",
@@ -56,16 +62,10 @@
       "source": "The Sunday Guardian",
       "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPR0pFeHpYd0otZW5wMUxwOHpubEtnV2NlWklsbDIwSUFnWmh2QU0zQXhUUXU5N2FIM2FfNS1HSEVldGpwRm9mNkpzMHBRZEx5dDg2RzNkNER0M0hBeVlhS1YweDYzaFdLNWoxbUFfNk9BZkJ1OVJjc180T19lT1U1TGR4WVp5ZHNBdzh6V3pOMWN0NHZ1ZHE5OTNINThCY29EdlV2NTZ5cTlVVmk5Z3lzamFFVXpQNnlpbVhnZHNHTTBwcjBoWlAwT1luN1NDVjBKTnBmVXQ3cWxEREdaVWVsZmhXMThNMk8wN0NkSUUtTWZOSDNEUDNrT2FqQmZKRFVFOU9Xa1ZPc3dSZG83VHdyMGZoSVNZdnhDRXhfVlppT2lVejBPcUZ2TGtKakpHYmE4Y2NJVFk3WjNaQlhTMmNFOU1kc0dMX0lJX2lNMXhYd0XSAdYCQVVfeXFMTzN0bU9GR2szQktCR1FTTnF2NjI5YVd2TUhvQlRBUmltNk4ybWZQTjJNVzMyYlFFTkJqZ0hzTnBRR2tLSDhRTTNoLU1vRDVqbGlaZ1E1RjBPT29rQTdRTDhKdm04S1ZrQjlVdG9tQW16N1Q2dmhCOFJ2ZWxpXzBrR0RlckZWMDBtdUlmTXJfRWpEQkxaVlNIWDFEWmpCMkpyLVlOak9GUU9mTEJTOTRLRnVsSV9MWU1ZTTJVYXpTRlJtbEg1Mm50azFraU5XZ2V2MW0yT0h2NllzLXVoNm9TNGc0c1lsRDB0S2pjRkFWWHh6Wng2R01rbkNlTjlRWFhXMzlZOWQ2UFBMaE84R0t0Q29VbER2SEF1cDJ3WmxJcEJWMUR3emota0FWazJQQ1Y0VzdlMjgzN25fZFpSRFN2SGdVUURDbFBuMlVkVkF2bzU0Wk5wT3BB?oc=5",
       "published": "2026-12-26T14:40:04Z"
-    },
-    {
-      "title": "Microsoft\u2019s Xbox Outage Disrupts Sign-ins Across Consoles, PCs",
-      "source": "BW Businessworld",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkoxaE1RZFRXRGRpbVZrNGZuRXlLRU12RnV6N0RPdEEzMkdCQlRhemxTZjN1aGNtdFZVVk4yQUhMdkQzRzBITS0zMVVPQTRwSHdqVldIR3cwN2I0eXhTS24weVQtUnNreV9RM3JPSmw0S1JyNF9RQ01RdG13LU03MWlOc05DQ1VPRmlPUGNHeUwxQ2dFZ3FoVEhHLVU5VUF1c3lzdlV0V3A?oc=5",
-      "published": "2026-12-26T14:14:56Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T13:19:28Z",
+    "fetched_at": "2026-12-28T14:19:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
