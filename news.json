@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-28T19:19:21Z",
+  "fetched_at": "2026-12-28T20:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Standard Chartered hit by second online banking outage this month across Asia, Africa",
+      "source": "Kitco",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVpyeEJRSEFOVVI1OWlwWVJ5ZWJIZzdpaHdKbEs1LXBpYUFfMjRjVGNSVWlxekhkNWpuaFYyQWFuRlZOTGgwZDc3b0VGMUFncDJIR0dHVk1lSmpYMnFvVEpUckdtaDdqZEJYZzBtNkFKUmIwQjlXM2hnYk94SzZQT1JpLUo4M0xFVlZndXl3amRlMmtYaGswLVlreU1VR3BpbDYwSE1ZQTRYQ2xqWlAySjM3NDJRVEJMc20xdQ?oc=5",
+      "published": "2026-12-28T18:26:40Z"
+    },
     {
       "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
       "source": "Windows Forum",
@@ -50,16 +56,10 @@
       "source": "TechRadar",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDhYMTZzTkpZWnJFNWhpRWtVLXBjNWtsNDRZRVMxQWItUC1acTBwb05Na21WRFdFeWRRNnZEM1pIYnpLQWtVb0E1NVdaa29mRk1rM2VNYU5FMUFmLVdtYzAtNUdOSHFjeUlYYWlTZU5qd0J1NHI4TnBmbm1FZTZoQ0NhWXFPOGF4TWtrSHR4d0JfNTFpdXZnNDZzdVBwM3Y0cC10NEFRRVBDX25iTjBKbmpOWmdoZGc3NndDclExenEzeDhyanJDOFpvYUVPdV8zX2NEM2lMOFBqOFR2RWc2NEdSTm1nUUZlZEpWdUFNbXRnUQ?oc=5",
       "published": "2026-12-28T09:00:00Z"
-    },
-    {
-      "title": "The \u201clargest IT outage in history\u201d and yet, #Bitcoin was complete",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNNVRoZ1hRZXZaZDdRRVROQ0k2S3p0YVdyTHFwZ0tfSDFmS2VOZlV5ZXdRZUhMMHEwSXl2bll1N2ZaZUJCTDlNUnZVVUo1Q2dEbXFqalVQb3cyVG9PRWxuT3ozTFpUalpRVTJqcjNFa2JTdndzM3NrVlRDR2dEaWlkNlhwU2JEWFhRSTlabVJWanh4T1B5TjYyc0F5eUdOdzVNbllwOXpsQllUbi1Oci03UTZudzFsSTREc3lNQ015MjdpR2pIUkYxWWFnaG9FTzVTZEdnUGtwRm9fMlhKSlM4azZ5X3RqMlNaMWtGYkxpeTlPUGlfSVdBUDJzZDNFT3dCdGJabjVfem10UnduNy1YdGd5OUdXMHBsQU4tX2NoRzRCaXYtendVX1Q1R2xfSEQ1TWJKaDVTRjA3Vk81TE82OEhLMEVfbEJ5bmo2blk4RnROQzQtT21QYTZsVWZfRVlYZkdB?oc=5",
-      "published": "2026-12-26T19:24:34Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T19:19:22Z",
+    "fetched_at": "2026-12-28T20:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
