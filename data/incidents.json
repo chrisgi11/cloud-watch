@@ -15,7 +15,7 @@
   "id": "m365-suite",
   "title": "Some users in Europe may be unable to sign-in to multiple Microsoft 365 applications",
   "first_seen": "2026-12-19T17:53:29Z",
-  "last_seen": "2026-12-28T09:19:37Z",
+  "last_seen": "2026-12-28T10:19:46Z",
   "cleared_seen": null,
   "active": true,
   "start": "Dec 17, 2026 8:20 AM",
@@ -53,10 +53,22 @@
   "scope": "unspecified",
   "first_seen": "2026-12-28T09:19:37Z",
   "last_seen": "2026-12-28T09:19:37Z",
-  "cleared_seen": null,
-  "active": true,
+  "cleared_seen": "2026-12-28T10:19:46Z",
+  "active": false,
   "start": "Sep 29, 2026 8:33 PM",
   "severity": "Unconfirmed",
   "duration": "43m"
+ },
+ {
+  "id": "power-platform",
+  "title": "App access issues",
+  "scope": "unspecified",
+  "first_seen": "2026-12-28T10:19:46Z",
+  "last_seen": "2026-12-28T10:19:46Z",
+  "cleared_seen": null,
+  "active": false,
+  "start": "Dec 28, 2026 8:59 AM",
+  "severity": "Unconfirmed",
+  "duration": "41m"
  }
 ]
