@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T10:19:29Z",
+  "fetched_at": "2026-12-28T11:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,16 +10,16 @@
       "published": "2026-12-28T09:12:20Z"
     },
     {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "source": "SecurityWeek",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFk5aEZhejR2VHZGQUVtX0xVWmttWkFRR0R1MEU3NS1JU2JsYnFlSmIxYXQ2WFlaaVhwdENkVHIxYm9BRWkyVVRTaUF5V0dRaHlPakQ1RFo0MGQ3SlMyLTR3VWE1OF9OcldtZEpGWnJHN25DdFNZdHhOMHY4UFk2aEVsdGtjdTl0eHRPdk5kZzIzQdIBlwFBVV95cUxPMDJmS2pkVmdfQ1NNSmF6U3hiWXQ0SEpwa3FuUkdVOWQ5Mk1pLWlyMThBSUlyRjBnS19KMFNZUmRGbjlSTXVaUDVwQ1pTQlhpVllXWk16RzF6VjRvaVBMb3hXTk1EcWlUTWp4M3pCZk82azg3aXBDNHdrQkF1aUNxcWZBWUNpWnVDeUdkNDBxNkxGREp0Wm8w?oc=5",
+      "published": "2026-12-28T09:04:53Z"
+    },
+    {
       "title": "Experts reveal why 2027 will feature even more tech outages than this year as they warn you should do these 5 things to stay safe",
       "source": "TechRadar",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDhYMTZzTkpZWnJFNWhpRWtVLXBjNWtsNDRZRVMxQWItUC1acTBwb05Na21WRFdFeWRRNnZEM1pIYnpLQWtVb0E1NVdaa29mRk1rM2VNYU5FMUFmLVdtYzAtNUdOSHFjeUlYYWlTZU5qd0J1NHI4TnBmbm1FZTZoQ0NhWXFPOGF4TWtrSHR4d0JfNTFpdXZnNDZzdVBwM3Y0cC10NEFRRVBDX25iTjBKbmpOWmdoZGc3NndDclExenEzeDhyanJDOFpvYUVPdV8zX2NEM2lMOFBqOFR2RWc2NEdSTm1nUUZlZEpWdUFNbXRnUQ?oc=5",
       "published": "2026-12-28T09:00:00Z"
-    },
-    {
-      "title": "X (Twitter) Outage Today: Is X Down in the US? Users Report App Login, Website Access, Feed Loading, Posting, Notifications and Network Connectivity Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeUwxV3JQcnVDbVZQLTVqTW15eER2X3VuZlh5LVVJNW1mNFZSOHlFcEVhaDFKY3oxZXpULWh5N3IxcHFTUEEwNmJJWG42SWh2MTBydjBxUENnOG5JcEJqcm5BQk9YMmpVZVJjNmhSelo5VVFadTFpd19UdFlEbFFIdm1ac0tlSFFFOWxmbDNGazVmY0s5QTdyMHFqczU5dVl4dDdJbG5pN1dYeGZmZDZ6NWFZV3FwQmtuYmJoN2cxT09DMW9XMkt1djlNZ2c0Sk9YU01HdkxVLXhndDhGQUs2SzJQSFBhYW4zUWZPTkVyaVZWYTQyR0V1Ynk3ODM3cnlzVHJoZWttWW1QYlo0MVBCRkhIMVMyUlQ5alU1YXJBZ1lCTzRoT2lSb043LWhXRXEzSlNWSXlYaGZ1QVBGTFE5dmd1RWRCVDFPUDBCLdIB0gJBVV95cUxNWTgwUXEwcTZHN3FzLXhTQkxySlZjVHoyMnRaVDhiZnFGNUdCcXVVX2tmeGU4SHZ2MG0yZTdTZG5iWFdjeHQ2LXhMeHBYbE91R0hrYTIweUo4ODN1QzZIZnZVUFN0SXpWMFA0b3YyaEhBaDkxclhfdDFBc3NLZjNlcTVRMmhiRTZvY1U4Q1dhbGE4YUFqYS1TODh4NVpsZUtBblp6WXNEUTZzVGJaRDdETWhFeWNJVkREeHJ0Wlg1bS1zcXF0Tzc4ZWtuaWpMenJpbE5BS2M2X2x1V0VxeXpqdXBrMGxkLWtWNWVOSW81dmZteHIyejkxWWhSYl92NWdsdmhYSE1FQmctby1CUFhsaVF2d1hJOVFpbjBJM0t5eVJlNHhxa0FPbXVQaGxWR3FYa3ZXaDBuZVVmMTNpcDgyYXA4aHJSQjZFSFhHVWhmWkFfUQ?oc=5",
-      "published": "2026-12-27T13:56:19Z"
     },
     {
       "title": "PointClickCare confirms security incident behind Christmas outage at nursing homes",
@@ -65,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T10:19:29Z",
+    "fetched_at": "2026-12-28T11:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
