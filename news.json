@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T12:19:37Z",
+  "fetched_at": "2026-12-28T13:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -7,7 +7,13 @@
       "title": "Meta Used Just 34 Words to Respond to Its Outage. Here\u2019s What Companies Can Learn",
       "source": "Inc.com",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXJrRjZRMTYyZXZvTUdDcHpEdGVVeUZlbFlZaDRodDJhMDNlbnpybHRiSlhld1I2TV9VOV9zQXZka2dqaG5mVFRSb0tPNU9sMURrcGFSLWpuTnlQam5NU3ZxQ3I5elJ4SHI0ejVja1NrdkNLRF9pM2NtSkFZcFdKbHlhUDNDMXBDdU5TcFlfYmN4VmtMbzJDM1hBblFfbGNNNlZpTFpwUFp1N09HWjFxWmJlZG5GbEtiRjZRNU9TMS1OMlF2?oc=5",
-      "published": "2026-12-28T12:10:59Z"
+      "published": "2026-12-28T12:14:23Z"
+    },
+    {
+      "title": "Xbox Outage Asks Who Really Owns Your Copy of GTA 6",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakt3REwxVk9QbFp2RFFLWmpoZ2t3bEdHdTBTUFMwNm9EM19zdVVjQ0ZVNlhWUmdVWmozbFpqQktPMXBNdkhlTURVdUZXQzVEQXZ1V2JTc0lZVk9nUXVfR2I5VFVLWXlta2Z2cTh0Q0pES2g2OENsM0Rrb2ZwSGFCcl9YcndjeFhDdlJRSjJLVlNreWhLaXBzV2lhdUJDUjJ3R213TDktSGtkektQTUVJVXplXzNGenVORk94UU90YndYeU1L?oc=5",
+      "published": "2026-12-28T11:00:27Z"
     },
     {
       "title": "2026 Microsoft Outage Lessons: Offline Backups, Recovery Codes and Authenticator Changes",
@@ -46,20 +52,20 @@
       "published": "2026-12-26T14:49:38Z"
     },
     {
+      "title": "CenturyLink Outage Today: Is CenturyLink Down in the US? Users Report Internet Connection, Wi-Fi, Broadband, Landline Phone and Network Connectivity Issues | Check Latest Downdetector Status",
+      "source": "The Sunday Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPR0pFeHpYd0otZW5wMUxwOHpubEtnV2NlWklsbDIwSUFnWmh2QU0zQXhUUXU5N2FIM2FfNS1HSEVldGpwRm9mNkpzMHBRZEx5dDg2RzNkNER0M0hBeVlhS1YweDYzaFdLNWoxbUFfNk9BZkJ1OVJjc180T19lT1U1TGR4WVp5ZHNBdzh6V3pOMWN0NHZ1ZHE5OTNINThCY29EdlV2NTZ5cTlVVmk5Z3lzamFFVXpQNnlpbVhnZHNHTTBwcjBoWlAwT1luN1NDVjBKTnBmVXQ3cWxEREdaVWVsZmhXMThNMk8wN0NkSUUtTWZOSDNEUDNrT2FqQmZKRFVFOU9Xa1ZPc3dSZG83VHdyMGZoSVNZdnhDRXhfVlppT2lVejBPcUZ2TGtKakpHYmE4Y2NJVFk3WjNaQlhTMmNFOU1kc0dMX0lJX2lNMXhYd0XSAdYCQVVfeXFMTzN0bU9GR2szQktCR1FTTnF2NjI5YVd2TUhvQlRBUmltNk4ybWZQTjJNVzMyYlFFTkJqZ0hzTnBRR2tLSDhRTTNoLU1vRDVqbGlaZ1E1RjBPT29rQTdRTDhKdm04S1ZrQjlVdG9tQW16N1Q2dmhCOFJ2ZWxpXzBrR0RlckZWMDBtdUlmTXJfRWpEQkxaVlNIWDFEWmpCMkpyLVlOak9GUU9mTEJTOTRLRnVsSV9MWU1ZTTJVYXpTRlJtbEg1Mm50azFraU5XZ2V2MW0yT0h2NllzLXVoNm9TNGc0c1lsRDB0S2pjRkFWWHh6Wng2R01rbkNlTjlRWFhXMzlZOWQ2UFBMaE84R0t0Q29VbER2SEF1cDJ3WmxJcEJWMUR3emota0FWazJQQ1Y0VzdlMjgzN25fZFpSRFN2SGdVUURDbFBuMlVkVkF2bzU0Wk5wT3BB?oc=5",
+      "published": "2026-12-26T14:40:04Z"
+    },
+    {
       "title": "Microsoft\u2019s Xbox Outage Disrupts Sign-ins Across Consoles, PCs",
       "source": "BW Businessworld",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkoxaE1RZFRXRGRpbVZrNGZuRXlLRU12RnV6N0RPdEEzMkdCQlRhemxTZjN1aGNtdFZVVk4yQUhMdkQzRzBITS0zMVVPQTRwSHdqVldIR3cwN2I0eXhTS24weVQtUnNreV9RM3JPSmw0S1JyNF9RQ01RdG13LU03MWlOc05DQ1VPRmlPUGNHeUwxQ2dFZ3FoVEhHLVU5VUF1c3lzdlV0V3A?oc=5",
       "published": "2026-12-26T14:14:56Z"
-    },
-    {
-      "title": "Weekly tech recap: Xbox outage, new Oppo phones and more",
-      "source": "\u0639\u0631\u0628 \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lERGFfZktxMDh0MHhnclEtMFY5UUlTSjZ6ZUtpdU4yVHYtVk93ejlleTR2ejFhSlFnWlFnR0xKTnF4OGo2QUxtOGN2Sl94d3Y2V3BaRlFyRjZDTTRmaDhkQVoxSTZxNHI3LWVrMnM5WkUxdTg0b01wYVlpSmdnOVhfZ0VqY2c?oc=5",
-      "published": "2026-12-26T12:59:37Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T12:19:37Z",
+    "fetched_at": "2026-12-28T13:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
