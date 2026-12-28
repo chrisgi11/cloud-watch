@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-28T09:40:16Z",
+  "fetched_at": "2026-12-28T10:19:29Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "2026 Microsoft Outage Lessons: Offline Backups, Recovery Codes and Authenticator Changes",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzdtUzNhYzhMSUpGSnJ3czN2bVpsb2daN21mNW1HTmhYbTByS1lzSi02M0NfY0Izc2MyMm1Lc00yX0lRa201cTFvSmE4NVBtRzRmSHVyLXp1V0QyMnE1ODBPWFU0bEFrenpFMm9nRVNVVk9aR3lkMTdSV3k2Y3ZCZ2VnTkpXblh5aV9NQi1nMjdaX0RhN3p1ZjdWUmxjQ3owVGpzTndZMGp1RHVVMzFRSm1DTnV6dEZOZkJkMlpYZ25pUQ?oc=5",
+      "published": "2026-12-28T09:12:20Z"
+    },
     {
       "title": "Experts reveal why 2027 will feature even more tech outages than this year as they warn you should do these 5 things to stay safe",
       "source": "TechRadar",
@@ -59,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T09:40:16Z",
+    "fetched_at": "2026-12-28T10:19:29Z",
     "items": [],
     "debug": {
       "bytes": 498,
