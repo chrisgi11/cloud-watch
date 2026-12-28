@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-28T17:19:33Z",
+  "fetched_at": "2026-12-28T18:19:31Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVFOaDZiZ3dJTkZCWk9XRFJibURYWldXclY4ZVhJZ0c2ajdyWWRVSUNCRmNpeUpvX0hHcTBnZnQwUEd0dVNzdXotM0dRUlRpcEdKY3I4dlBpWWM4d05wZnRqd2pZMmlNZjlhY21iOEx5d2lVZUY3WEdlM3dqNmFIQUtNYzRTMHRHeFdNYVFhbVNoRnUySm9Xb0hQbmZxTUh1TFh4VHlrQkNPV28yN3dxblFxSF93a0tVejlYQzFraDgxdllSWG9GZVNB?oc=5",
+      "published": "2026-12-28T14:38:25Z"
+    },
+    {
+      "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
+      "published": "2026-12-28T13:44:23Z"
+    },
     {
       "title": "HHAeXchange reports another nationwide outage after cyber incident",
       "source": "DysruptionHub",
@@ -40,18 +52,6 @@
       "published": "2026-12-28T09:00:00Z"
     },
     {
-      "title": "X (Twitter) Outage Today: Is X Down in the US? Users Report App Login, Website Access, Feed Loading, Posting, Notifications and Network Connectivity Issues | Check Latest Downdetector Status",
-      "source": "The Sunday Guardian",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeUwxV3JQcnVDbVZQLTVqTW15eER2X3VuZlh5LVVJNW1mNFZSOHlFcEVhaDFKY3oxZXpULWh5N3IxcHFTUEEwNmJJWG42SWh2MTBydjBxUENnOG5JcEJqcm5BQk9YMmpVZVJjNmhSelo5VVFadTFpd19UdFlEbFFIdm1ac0tlSFFFOWxmbDNGazVmY0s5QTdyMHFqczU5dVl4dDdJbG5pN1dYeGZmZDZ6NWFZV3FwQmtuYmJoN2cxT09DMW9XMkt1djlNZ2c0Sk9YU01HdkxVLXhndDhGQUs2SzJQSFBhYW4zUWZPTkVyaVZWYTQyR0V1Ynk3ODM3cnlzVHJoZWttWW1QYlo0MVBCRkhIMVMyUlQ5alU1YXJBZ1lCTzRoT2lSb043LWhXRXEzSlNWSXlYaGZ1QVBGTFE5dmd1RWRCVDFPUDBCLdIB0gJBVV95cUxNWTgwUXEwcTZHN3FzLXhTQkxySlZjVHoyMnRaVDhiZnFGNUdCcXVVX2tmeGU4SHZ2MG0yZTdTZG5iWFdjeHQ2LXhMeHBYbE91R0hrYTIweUo4ODN1QzZIZnZVUFN0SXpWMFA0b3YyaEhBaDkxclhfdDFBc3NLZjNlcTVRMmhiRTZvY1U4Q1dhbGE4YUFqYS1TODh4NVpsZUtBblp6WXNEUTZzVGJaRDdETWhFeWNJVkREeHJ0Wlg1bS1zcXF0Tzc4ZWtuaWpMenJpbE5BS2M2X2x1V0VxeXpqdXBrMGxkLWtWNWVOSW81dmZteHIyejkxWWhSYl92NWdsdmhYSE1FQmctby1CUFhsaVF2d1hJOVFpbjBJM0t5eVJlNHhxa0FPbXVQaGxWR3FYa3ZXaDBuZVVmMTNpcDgyYXA4aHJSQjZFSFhHVWhmWkFfUQ?oc=5",
-      "published": "2026-12-27T13:56:19Z"
-    },
-    {
-      "title": "PointClickCare confirms security incident behind Christmas outage at nursing homes",
-      "source": "Arageek",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGROa19xbWhUWUJmeE1hN3JLVlZtMEF1a2hkdkx2dHVrSFhMbk5UV0E0cnR4VmxfYkpoMlVWaFp0eF92R2lBU2ZFT0VWWm5DWGlvUTB6NWRRQXo4UzNQOFBpdkdhcGUtWFJ5dnJzOXM3UHRvb2EzczBrS0JtRFFJMlFERDZYN2xFVU05alRpc1o5ZW0tVllvcFRLRHNEWEgyMFlDYXZVZGo3Q09lNHc?oc=5",
-      "published": "2026-12-26T23:45:19Z"
-    },
-    {
       "title": "The \u201clargest IT outage in history\u201d and yet, #Bitcoin was complete",
       "source": "NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNNVRoZ1hRZXZaZDdRRVROQ0k2S3p0YVdyTHFwZ0tfSDFmS2VOZlV5ZXdRZUhMMHEwSXl2bll1N2ZaZUJCTDlNUnZVVUo1Q2dEbXFqalVQb3cyVG9PRWxuT3ozTFpUalpRVTJqcjNFa2JTdndzM3NrVlRDR2dEaWlkNlhwU2JEWFhRSTlabVJWanh4T1B5TjYyc0F5eUdOdzVNbllwOXpsQllUbi1Oci03UTZudzFsSTREc3lNQ015MjdpR2pIUkYxWWFnaG9FTzVTZEdnUGtwRm9fMlhKSlM4azZ5X3RqMlNaMWtGYkxpeTlPUGlfSVdBUDJzZDNFT3dCdGJabjVfem10UnduNy1YdGd5OUdXMHBsQU4tX2NoRzRCaXYtendVX1Q1R2xfSEQ1TWJKaDVTRjA3Vk81TE82OEhLMEVfbEJ5bmo2blk4RnROQzQtT21QYTZsVWZfRVlYZkdB?oc=5",
@@ -59,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T17:19:34Z",
+    "fetched_at": "2026-12-28T18:19:32Z",
     "items": [],
     "debug": {
       "bytes": 498,
