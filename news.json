@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T07:19:32Z",
+  "fetched_at": "2026-12-28T08:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,6 +34,12 @@
       "published": "2026-12-26T14:40:04Z"
     },
     {
+      "title": "Microsoft\u2019s Xbox Outage Disrupts Sign-ins Across Consoles, PCs",
+      "source": "BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkoxaE1RZFRXRGRpbVZrNGZuRXlLRU12RnV6N0RPdEEzMkdCQlRhemxTZjN1aGNtdFZVVk4yQUhMdkQzRzBITS0zMVVPQTRwSHdqVldIR3cwN2I0eXhTS24weVQtUnNreV9RM3JPSmw0S1JyNF9RQ01RdG13LU03MWlOc05DQ1VPRmlPUGNHeUwxQ2dFZ3FoVEhHLVU5VUF1c3lzdlV0V3A?oc=5",
+      "published": "2026-12-26T14:14:56Z"
+    },
+    {
       "title": "Weekly tech recap: Xbox outage, new Oppo phones and more",
       "source": "\u0639\u0631\u0628 \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lERGFfZktxMDh0MHhnclEtMFY5UUlTSjZ6ZUtpdU4yVHYtVk93ejlleTR2ejFhSlFnWlFnR0xKTnF4OGo2QUxtOGN2Sl94d3Y2V3BaRlFyRjZDTTRmaDhkQVoxSTZxNHI3LWVrMnM5WkUxdTg0b01wYVlpSmdnOVhfZ0VqY2c?oc=5",
@@ -44,16 +50,10 @@
       "source": "Herald.Wales",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
       "published": "2026-12-26T12:00:03Z"
-    },
-    {
-      "title": "PointClickCare confirms security incident after Christmas outage",
-      "source": "Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5",
-      "published": "2026-12-26T07:45:29Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-28T07:19:32Z",
+    "fetched_at": "2026-12-28T08:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
