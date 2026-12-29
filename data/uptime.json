@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:19:38Z",
+ "generated_at": "2026-12-29T11:34:26Z",
  "data_since": "2026-12-12T17:58:47Z",
  "core_ids": [
   "exchange",
@@ -168,8 +168,8 @@
      "down": 0.0
     },
     "teams": {
-     "up": 93.33,
-     "warn": 6.67,
+     "up": 93.34,
+     "warn": 6.66,
      "down": 0.0
     },
     "entra": {
@@ -188,8 +188,8 @@
      "down": 0.0
     },
     "m365-apps": {
-     "up": 10.47,
-     "warn": 89.53,
+     "up": 10.46,
+     "warn": 89.54,
      "down": 0.0
     },
     "power-platform": {
