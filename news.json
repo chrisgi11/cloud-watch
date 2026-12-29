@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T12:19:23Z",
+  "fetched_at": "2026-12-29T13:19:34Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -30,7 +30,7 @@
     {
       "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
       "source": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFJBeXNxZm4yRFdkV2lKOTlFaHd4Mm1IakFWVFpaWDY0Ym1PTHBpUzVmcEF1Z0ZwVHlha3k4UFhXYmtLWDJkTks2UExMOU51RWNsU2QwRl9tN3NzRG45Ql9PX19ZOHFXQnowaDU3aXRhbWE4cEFzakF4WWc3NXNmT3Bnb1N3aHI0MWNJdUtwVnhEWUF2X3d4RF8xVGJENzZSWnAyTjVtalFub3hlX290cjVydzE1Z0RsWjRJ?oc=5",
       "published": "2026-12-28T13:44:23Z"
     },
     {
@@ -52,14 +52,14 @@
       "published": "2026-12-28T09:00:00Z"
     },
     {
-      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
-      "source": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
-      "published": "2026-12-27T16:25:50Z"
+      "title": "HotSchedules Outage: Is It Fixed, and Is Your Data Safe?",
+      "source": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0Si1QM1A5aHFyN3Z5cmVVU0k1T0QzOGpnWWtkdW54NGRqQnY5ZFJLWnRQaW1pbThCREVQMEN3a1JZS1k3VUo0dG1zS3NGQmFwUEQyaDZnZ0VqQUlhb2o4?oc=5",
+      "published": "2026-12-28T04:32:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T12:19:23Z",
+    "fetched_at": "2026-12-29T13:19:34Z",
     "items": [],
     "debug": {
       "bytes": 498,
