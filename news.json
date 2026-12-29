@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T10:19:21Z",
+  "fetched_at": "2026-12-29T10:57:41Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "Business Recorder",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWowVWtUNElidFZ0SXZ1bFQ2RzhVb01wTzJDdlJ4LVdsbHg5ODROUmdkM2d2YThoUkJockk0bVprREdiY25lMmNqcDE4WFFpSjY4UUczLWRvdng2MmpWQXZYYUxDVXFhOGF0SmRsWUQ2UEZhM0laMVNSWlFJTU0xLW1oMXh5RzVrRVZ5Q1Zxb3EzOFFKUUs4dGtwMjRpdEdxS2xsZ1A1Ny10YkcxbGlMTkJMb0lCZDhHSWdhYS1jaXHSAVZBVV95cUxPU2o2TVRXeW9zTklaclp0SV9UOVdWWVRwTFZVQnIxMVktZ0IyS05VZEpJdVljdGZLcVZ5akU1NW5Ld3pkMV9pcXhrSFZSUkpHUkpuWDlxUQ?oc=5",
       "published": "2026-12-29T05:18:27Z"
-    },
-    {
-      "title": "Thousands report issues with Microsoft Outlook, 365 amid tech outage",
-      "source": "The Town Talk",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ma2VZZE9XX19ycjBXQmJnUUdCRXQ2ZzRMWUpHRmVDRmpwYzQ0cVBzV1JrLU11VS00N2tjUzllcW8tazFXMmVPM2xMSTRaWlZHUmxNMldaMHE3dE8yeFFWbUR3?oc=5",
-      "published": "2026-12-28T18:58:09Z"
     },
     {
       "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
@@ -26,6 +20,12 @@
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
       "published": "2026-12-28T13:44:23Z"
+    },
+    {
+      "title": "HDFC Bank Outage Exposes Hidden Risks in Digital Payments",
+      "source": "varindia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUlQaEtCaTlwNE1NOFp5bmlydkFGZTN3WFY1NnVINDBfanlCUkg2ZmdlVEQzRnJDY3RlOTMwYlE2Yy1pY3laNTI1Qml6T3g0M2d5MVhDWlhjR21KcVFuQ2owRFkwLXJ6VUlzQkd0SXFkdXA4ZjZKZjNPV2RjLUN0MWhkMDA0M0hqTFNNakJYMmw?oc=5",
+      "published": "2026-12-28T13:36:38Z"
     },
     {
       "title": "Meta Used Just 34 Words to Respond to Its Outage. Here\u2019s What Companies Can Learn",
@@ -59,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T10:19:21Z",
+    "fetched_at": "2026-12-29T10:57:41Z",
     "items": [],
     "debug": {
       "bytes": 498,
