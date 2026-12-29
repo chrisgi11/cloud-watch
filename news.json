@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T03:09:07Z",
+  "fetched_at": "2026-12-29T03:19:31Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -7,7 +7,7 @@
       "title": "UA cyber attack causes ongoing outage of university systems",
       "source": "The Daily Wildcat",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1l1QWtZSWd0d1k3NDlCV0F4VEJZS0lJVERNa0YyajNHMWRna3YzWnFpbV8zVzlBaGUxSDVrWmJsMnlxQm4wNUtEVkRDVGtfNWtkVE5qQVRoUVY4MHI3QmJZN0NjQlhhUENrNThST3kwWUlFcm85Qlp6eHVxeWdvd0pheDNnMS1GUjlTTzRTZEIyTjVNUUV4TjlVNldOLXlyS2c?oc=5",
-      "published": "2026-12-29T02:48:43Z"
+      "published": "2026-12-29T02:48:41Z"
     },
     {
       "title": "Meta outage disrupts Facebook, Instagram and WhatsApp in South Africa",
@@ -65,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T03:09:08Z",
+    "fetched_at": "2026-12-29T03:19:31Z",
     "items": [],
     "debug": {
       "bytes": 498,
