@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T06:19:25Z",
+  "fetched_at": "2026-12-29T07:19:26Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,10 +10,10 @@
       "published": "2026-12-29T02:48:41Z"
     },
     {
-      "title": "Meta outage disrupts Facebook, Instagram and WhatsApp in South Africa",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHc4aGRkYTg0M2FVbGtpeGZnTWtQZHJ5NTdHOV9pV0RYa3ZQMjVfQ2hIUV82MWN5ZEdmSG5zdzdoY0V2T0N4ZC1ZVzU1NmxXZVowdzdsZHVUNWFmY2RWNkVZZ2U1ZExFTDl4cm9XS3lPV2Fpanp4NHpVTWo5M0U1elFXdjNJdUpsM2p5LV83NG1mVTlYLWhGZGRGY0lua3ktOFUzbGpsSktFbG5jYnd4eQ?oc=5",
-      "published": "2026-12-29T00:17:26Z"
+      "title": "Thousands report issues with Microsoft Outlook, 365 amid tech outage",
+      "source": "The Town Talk",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ma2VZZE9XX19ycjBXQmJnUUdCRXQ2ZzRMWUpHRmVDRmpwYzQ0cVBzV1JrLU11VS00N2tjUzllcW8tazFXMmVPM2xMSTRaWlZHUmxNMldaMHE3dE8yeFFWbUR3?oc=5",
+      "published": "2026-12-28T18:58:09Z"
     },
     {
       "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
@@ -40,12 +40,6 @@
       "published": "2026-12-28T12:14:23Z"
     },
     {
-      "title": "Xbox Outage Asks Who Really Owns Your Copy of GTA 6",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakt3REwxVk9QbFp2RFFLWmpoZ2t3bEdHdTBTUFMwNm9EM19zdVVjQ0ZVNlhWUmdVWmozbFpqQktPMXBNdkhlTURVdUZXQzVEQXZ1V2JTc0lZVk9nUXVfR2I5VFVLWXlta2Z2cTh0Q0pES2g2OENsM0Rrb2ZwSGFCcl9YcndjeFhDdlJRSjJLVlNreWhLaXBzV2lhdUJDUjJ3R213TDktSGtkektQTUVJVXplXzNGenVORk94UU90YndYeU1L?oc=5",
-      "published": "2026-12-28T11:27:49Z"
-    },
-    {
       "title": "2026 Microsoft Outage Lessons: Offline Backups, Recovery Codes and Authenticator Changes",
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzdtUzNhYzhMSUpGSnJ3czN2bVpsb2daN21mNW1HTmhYbTByS1lzSi02M0NfY0Izc2MyMm1Lc00yX0lRa201cTFvSmE4NVBtRzRmSHVyLXp1V0QyMnE1ODBPWFU0bEFrenpFMm9nRVNVVk9aR3lkMTdSV3k2Y3ZCZ2VnTkpXblh5aV9NQi1nMjdaX0RhN3p1ZjdWUmxjQ3owVGpzTndZMGp1RHVVMzFRSm1DTnV6dEZOZkJkMlpYZ25pUQ?oc=5",
@@ -56,16 +50,10 @@
       "source": "TechRadar",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDhYMTZzTkpZWnJFNWhpRWtVLXBjNWtsNDRZRVMxQWItUC1acTBwb05Na21WRFdFeWRRNnZEM1pIYnpLQWtVb0E1NVdaa29mRk1rM2VNYU5FMUFmLVdtYzAtNUdOSHFjeUlYYWlTZU5qd0J1NHI4TnBmbm1FZTZoQ0NhWXFPOGF4TWtrSHR4d0JfNTFpdXZnNDZzdVBwM3Y0cC10NEFRRVBDX25iTjBKbmpOWmdoZGc3NndDclExenEzeDhyanJDOFpvYUVPdV8zX2NEM2lMOFBqOFR2RWc2NEdSTm1nUUZlZEpWdUFNbXRnUQ?oc=5",
       "published": "2026-12-28T09:00:00Z"
-    },
-    {
-      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
-      "source": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
-      "published": "2026-12-27T16:25:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T06:19:25Z",
+    "fetched_at": "2026-12-29T07:19:26Z",
     "items": [],
     "debug": {
       "bytes": 498,
