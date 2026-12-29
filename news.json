@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T15:19:25Z",
+  "fetched_at": "2026-12-29T18:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -12,7 +12,7 @@
     {
       "title": "Standard Chartered restores online, mobile banking after month's second outage",
       "source": "Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWowVWtUNElidFZ0SXZ1bFQ2RzhVb01wTzJDdlJ4LVdsbHg5ODROUmdkM2d2YThoUkJockk0bVprREdiY25lMmNqcDE4WFFpSjY4UUczLWRvdng2MmpWQXZYYUxDVXFhOGF0SmRsWUQ2UEZhM0laMVNSWlFJTU0xLW1oMXh5RzVrRVZ5Q1Zxb3EzOFFKUUs4dGtwMjRpdEdxS2xsZ1A1Ny10YkcxbGlMTkJMb0lCZDhHSWdhYS1jaXHSAVZBVV95cUxPU2o2TVRXeW9zTklaclp0SV9UOVdWWVRwTFZVQnIxMVktZ0IyS05VZEpJdVljdGZLcVZ5akU1NW5Ld3pkMV9pcXhrSFZSUkpHUkpuWDlxUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWtvV2RKOUl5dmpzS0xVVVJCTk0ySE1EMEppeEVabU01WE5VY2p3VFdxQ3MwWUl1OTVYWUJiSElqckZNZ2RTYnpIbE41ZVVZdHRtM2RzbFJuanhKZlZBby14aFJPU2JqUGZGem5VRVJLOHBEeTA3akJXcU9NdmhmVEJEYnlxVnUxME9QTFZHNG1YYk5ENXlKVmdqRGo2N1JveHRSUWpGODZHTUF1dGxSUjlMLUozNmfSAVZBVV95cUxPU2o2TVRXeW9zTklaclp0SV9UOVdWWVRwTFZVQnIxMVktZ0IyS05VZEpJdVljdGZLcVZ5akU1NW5Ld3pkMV9pcXhrSFZSUkpHUkpuWDlxUQ?oc=5",
       "published": "2026-12-29T05:18:27Z"
     },
     {
@@ -50,16 +50,10 @@
       "source": "TechRadar",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDhYMTZzTkpZWnJFNWhpRWtVLXBjNWtsNDRZRVMxQWItUC1acTBwb05Na21WRFdFeWRRNnZEM1pIYnpLQWtVb0E1NVdaa29mRk1rM2VNYU5FMUFmLVdtYzAtNUdOSHFjeUlYYWlTZU5qd0J1NHI4TnBmbm1FZTZoQ0NhWXFPOGF4TWtrSHR4d0JfNTFpdXZnNDZzdVBwM3Y0cC10NEFRRVBDX25iTjBKbmpOWmdoZGc3NndDclExenEzeDhyanJDOFpvYUVPdV8zX2NEM2lMOFBqOFR2RWc2NEdSTm1nUUZlZEpWdUFNbXRnUQ?oc=5",
       "published": "2026-12-28T09:00:00Z"
-    },
-    {
-      "title": "HotSchedules Outage: Is It Fixed, and Is Your Data Safe?",
-      "source": "Digital Boom",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0Si1QM1A5aHFyN3Z5cmVVU0k1T0QzOGpnWWtkdW54NGRqQnY5ZFJLWnRQaW1pbThCREVQMEN3a1JZS1k3VUo0dG1zS3NGQmFwUEQyaDZnZ0VqQUlhb2o4?oc=5",
-      "published": "2026-12-28T04:32:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T17:19:51Z",
+    "fetched_at": "2026-12-29T18:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
