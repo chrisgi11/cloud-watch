@@ -1,19 +1,13 @@
 {
-  "fetched_at": "2026-12-29T07:19:26Z",
+  "fetched_at": "2026-12-29T08:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "UA cyber attack causes ongoing outage of university systems",
-      "source": "The Daily Wildcat",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1l1QWtZSWd0d1k3NDlCV0F4VEJZS0lJVERNa0YyajNHMWRna3YzWnFpbV8zVzlBaGUxSDVrWmJsMnlxQm4wNUtEVkRDVGtfNWtkVE5qQVRoUVY4MHI3QmJZN0NjQlhhUENrNThST3kwWUlFcm85Qlp6eHVxeWdvd0pheDNnMS1GUjlTTzRTZEIyTjVNUUV4TjlVNldOLXlyS2c?oc=5",
-      "published": "2026-12-29T02:48:41Z"
-    },
-    {
-      "title": "Thousands report issues with Microsoft Outlook, 365 amid tech outage",
-      "source": "The Town Talk",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ma2VZZE9XX19ycjBXQmJnUUdCRXQ2ZzRMWUpHRmVDRmpwYzQ0cVBzV1JrLU11VS00N2tjUzllcW8tazFXMmVPM2xMSTRaWlZHUmxNMldaMHE3dE8yeFFWbUR3?oc=5",
-      "published": "2026-12-28T18:58:09Z"
+      "title": "Standard Chartered restores online, mobile banking after month's second outage",
+      "source": "Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWowVWtUNElidFZ0SXZ1bFQ2RzhVb01wTzJDdlJ4LVdsbHg5ODROUmdkM2d2YThoUkJockk0bVprREdiY25lMmNqcDE4WFFpSjY4UUczLWRvdng2MmpWQXZYYUxDVXFhOGF0SmRsWUQ2UEZhM0laMVNSWlFJTU0xLW1oMXh5RzVrRVZ5Q1Zxb3EzOFFKUUs4dGtwMjRpdEdxS2xsZ1A1Ny10YkcxbGlMTkJMb0lCZDhHSWdhYS1jaXHSAVZBVV95cUxPU2o2TVRXeW9zTklaclp0SV9UOVdWWVRwTFZVQnIxMVktZ0IyS05VZEpJdVljdGZLcVZ5akU1NW5Ld3pkMV9pcXhrSFZSUkpHUkpuWDlxUQ?oc=5",
+      "published": "2026-12-29T05:18:27Z"
     },
     {
       "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
@@ -50,10 +44,22 @@
       "source": "TechRadar",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDhYMTZzTkpZWnJFNWhpRWtVLXBjNWtsNDRZRVMxQWItUC1acTBwb05Na21WRFdFeWRRNnZEM1pIYnpLQWtVb0E1NVdaa29mRk1rM2VNYU5FMUFmLVdtYzAtNUdOSHFjeUlYYWlTZU5qd0J1NHI4TnBmbm1FZTZoQ0NhWXFPOGF4TWtrSHR4d0JfNTFpdXZnNDZzdVBwM3Y0cC10NEFRRVBDX25iTjBKbmpOWmdoZGc3NndDclExenEzeDhyanJDOFpvYUVPdV8zX2NEM2lMOFBqOFR2RWc2NEdSTm1nUUZlZEpWdUFNbXRnUQ?oc=5",
       "published": "2026-12-28T09:00:00Z"
+    },
+    {
+      "title": "HotSchedules Outage: Is It Fixed, and Is Your Data Safe?",
+      "source": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0Si1QM1A5aHFyN3Z5cmVVU0k1T0QzOGpnWWtkdW54NGRqQnY5ZFJLWnRQaW1pbThCREVQMEN3a1JZS1k3VUo0dG1zS3NGQmFwUEQyaDZnZ0VqQUlhb2o4?oc=5",
+      "published": "2026-12-28T04:32:00Z"
+    },
+    {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-27T16:25:50Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T07:19:26Z",
+    "fetched_at": "2026-12-29T08:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
