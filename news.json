@@ -1,13 +1,19 @@
 {
-  "fetched_at": "2026-12-29T01:19:38Z",
+  "fetched_at": "2026-12-29T02:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
-      "title": "Standard Chartered hit by second online banking outage this month across Asia, Africa",
-      "source": "Kitco",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVpyeEJRSEFOVVI1OWlwWVJ5ZWJIZzdpaHdKbEs1LXBpYUFfMjRjVGNSVWlxekhkNWpuaFYyQWFuRlZOTGgwZDc3b0VGMUFncDJIR0dHVk1lSmpYMnFvVEpUckdtaDdqZEJYZzBtNkFKUmIwQjlXM2hnYk94SzZQT1JpLUo4M0xFVlZndXl3amRlMmtYaGswLVlreU1VR3BpbDYwSE1ZQTRYQ2xqWlAySjM3NDJRVEJMc20xdQ?oc=5",
-      "published": "2026-12-28T18:26:40Z"
+      "title": "Meta outage disrupts Facebook, Instagram and WhatsApp in South Africa",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHc4aGRkYTg0M2FVbGtpeGZnTWtQZHJ5NTdHOV9pV0RYa3ZQMjVfQ2hIUV82MWN5ZEdmSG5zdzdoY0V2T0N4ZC1ZVzU1NmxXZVowdzdsZHVUNWFmY2RWNkVZZ2U1ZExFTDl4cm9XS3lPV2Fpanp4NHpVTWo5M0U1elFXdjNJdUpsM2p5LV83NG1mVTlYLWhGZGRGY0lua3ktOFUzbGpsSktFbG5jYnd4eQ?oc=5",
+      "published": "2026-12-29T00:17:26Z"
+    },
+    {
+      "title": "Asia, Africa: Standard Chartered hit by second online banking outage",
+      "source": "Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYW50NjZpSkRabGFHSXB3OWtBV2lGNUV1SHQ0TmxzUU1KTGVjYVBGTnJfVXRJc2lMX05WTV9nQU9WVGo0d3FDT2IySGJEM3dPYWp0aXo2aW1WM0FQQ2JpanNmU1NvSElGM0lpRWExM0puX0REckZBMDVGS3I0ZnM5V0dqTExZQ1RreTRQQ2ZWLW80VUwwMmJENkhjZDU5ZXNKUDB5NFF4clBKUdIBVkFVX3lxTE4zcDFmY2RWMXFUNXhvMFJhMHUwU0ZQVWo2OFlGZUVwMWhtV0tDaWdSN1lad3ZhS0dfeVNCYV9kenJxTlZ4WUhaMDkycFFEQVdJanh2akxn?oc=5",
+      "published": "2026-12-29T00:12:13Z"
     },
     {
       "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
@@ -59,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T01:19:38Z",
+    "fetched_at": "2026-12-29T02:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
