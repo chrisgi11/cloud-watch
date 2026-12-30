@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T03:19:30Z",
+  "fetched_at": "2026-12-30T04:19:24Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -22,28 +22,22 @@
       "published": "2026-12-29T18:43:48Z"
     },
     {
-      "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
-      "source": "UG Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5",
-      "published": "2026-12-29T14:39:05Z"
-    },
-    {
       "title": "Outage Postmortem Tracker: How AWS and Cloudflare Responded",
       "source": "Everything-PR",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oS2R2bDQzY2hnaURTeGZiNFJQWVpGMUF4MFhZX0cyYUQzV2ZJajJxM1h2NURRQU5DZjJQZW5CS3VldlRrTERtT2RzbDhPXzFBakRsclV2Yks0TzFBTERMSQ?oc=5",
       "published": "2026-12-29T12:10:00Z"
     },
     {
-      "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
-      "source": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
-      "published": "2026-12-29T07:28:02Z"
-    },
-    {
       "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
       "published": "2026-12-28T13:44:23Z"
+    },
+    {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-28T13:06:57Z"
     },
     {
       "title": "Meta Used Just 34 Words to Respond to Its Outage. Here\u2019s What Companies Can Learn",
@@ -65,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-30T03:19:31Z",
+    "fetched_at": "2026-12-30T04:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
