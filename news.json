@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T14:19:33Z",
+  "fetched_at": "2026-12-30T15:19:35Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -40,10 +40,16 @@
       "published": "2026-12-29T12:10:00Z"
     },
     {
-      "title": "Standard Chartered restores online, mobile banking after month's second outage",
-      "source": "Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWtvV2RKOUl5dmpzS0xVVVJCTk0ySE1EMEppeEVabU01WE5VY2p3VFdxQ3MwWUl1OTVYWUJiSElqckZNZ2RTYnpIbE41ZVVZdHRtM2RzbFJuanhKZlZBby14aFJPU2JqUGZGem5VRVJLOHBEeTA3akJXcU9NdmhmVEJEYnlxVnUxME9QTFZHNG1YYk5ENXlKVmdqRGo2N1JveHRSUWpGODZHTUF1dGxSUjlMLUozNmfSAVZBVV95cUxPU2o2TVRXeW9zTklaclp0SV9UOVdWWVRwTFZVQnIxMVktZ0IyS05VZEpJdVljdGZLcVZ5akU1NW5Ld3pkMV9pcXhrSFZSUkpHUkpuWDlxUQ?oc=5",
-      "published": "2026-12-29T05:18:27Z"
+      "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
+      "source": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
+      "published": "2026-12-29T07:28:02Z"
+    },
+    {
+      "title": "European banks have experienced issues due to a Google Cloud outage",
+      "source": "Radar Armenia",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZeUxXTVRrS2t1ZVM1ZGJ3Z2tIZENPcXVVZXpGNzJxMXo2VFozaGZtMWhQNlFycENYelZxVlhmTEJQQllrV2FjaE5saXU1alBYTk1N?oc=5",
+      "published": "2026-12-28T23:37:53Z"
     },
     {
       "title": "Microsoft Outage Cost Indian IT $200 Million? | ET Wealth Quick Take",
@@ -53,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-30T14:19:33Z",
+    "fetched_at": "2026-12-30T15:19:36Z",
     "items": [],
     "debug": {
       "bytes": 498,
