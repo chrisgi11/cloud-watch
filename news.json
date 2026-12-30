@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-30T15:19:35Z",
+  "fetched_at": "2026-12-30T16:19:40Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
+      "source": "Meghalaya Monitor",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkZxb2dpRURnMFN2VzJ4aGVKUkRCX3NzZHNnMF9oNTRqajdoc0lkaHBXY0dSYlpuT2Y4akN1OEZZQ2RHcWtGN0dDVVU5aS1RZzFWcDctUWQzU295MDFjOVEzSHJaU2hTVmZnSjNIVk45bUdra1lfRFZ3YmxIZ1pidmZYRWFKVERlRWpmWHB5d0lISGZQVTlhbmhiMU9pVHc?oc=5",
+      "published": "2026-12-30T14:13:39Z"
+    },
     {
       "title": "2026 Outage Roundup: 45 Disruptions and the Microsoft Exchange Online Gateway Failure",
       "source": "Windows Forum",
@@ -40,6 +46,12 @@
       "published": "2026-12-29T12:10:00Z"
     },
     {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-29T12:04:12Z"
+    },
+    {
       "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
@@ -50,16 +62,10 @@
       "source": "Radar Armenia",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZeUxXTVRrS2t1ZVM1ZGJ3Z2tIZENPcXVVZXpGNzJxMXo2VFozaGZtMWhQNlFycENYelZxVlhmTEJQQllrV2FjaE5saXU1alBYTk1N?oc=5",
       "published": "2026-12-28T23:37:53Z"
-    },
-    {
-      "title": "Microsoft Outage Cost Indian IT $200 Million? | ET Wealth Quick Take",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdXpZel9OOUhNUktEMjVWbUNEcVNQV3dUWTVXTXlhQ0JTRVVmU19qZlNxdzF6eEFvV3AydUZIU3U0b3NCbWluY0R6cVFRZXkxY3YtSGdyenY3R25LbGVtVnZnMXVsMzJRa25FaXN2amFRRElEc2JleGEtT2hPVVV0SGw5d2s0OG92Qi1xYmVOazROckRiN295ZlRCS0hkMloyaXBYS1VodHA3N2ZKWlFaLVVHVVpmbVJCTkl1c3U2ZnJXZkJ5LXJB0gHMAUFVX3lxTFBQQ2JqM0d1VVkyd0NnSDhkdWkxTVRYSFlBRy1xd1l5MkJBVEU3bExOVU92OFM3emlvZUVHVEtRVV9PLV9QaEJKcTBKdnVhb0huNDdhQjZUWVZEMzRROW84VzAyV1l4dGZNakp3bEJEZ2x6Xzk5c2VZc1hDcEhabUNWZjBDLURSUmpXNTNyS01Uckk4MnRzMGNTTjR5T0lKUzlmUmMtRUE2blZjVVEyWWNWYVlrQ2h5WDM5UXNLRkt3U1pwV0Z4NC1KbkxQYg?oc=5",
-      "published": "2026-12-28T15:23:06Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-30T15:19:36Z",
+    "fetched_at": "2026-12-30T16:19:40Z",
     "items": [],
     "debug": {
       "bytes": 498,
