@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T17:19:23Z",
+  "fetched_at": "2026-12-30T18:19:32Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -34,6 +34,12 @@
       "published": "2026-12-29T18:43:48Z"
     },
     {
+      "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
+      "source": "UG Diplomat",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5",
+      "published": "2026-12-29T14:39:05Z"
+    },
+    {
       "title": "Outage Postmortem Tracker: How AWS and Cloudflare Responded",
       "source": "Everything-PR",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oS2R2bDQzY2hnaURTeGZiNFJQWVpGMUF4MFhZX0cyYUQzV2ZJajJxM1h2NURRQU5DZjJQZW5CS3VldlRrTERtT2RzbDhPXzFBakRsclV2Yks0TzFBTERMSQ?oc=5",
@@ -46,20 +52,14 @@
       "published": "2026-12-29T07:28:02Z"
     },
     {
-      "title": "Standard Chartered restores online, mobile banking after month's second outage",
-      "source": "Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWtvV2RKOUl5dmpzS0xVVVJCTk0ySE1EMEppeEVabU01WE5VY2p3VFdxQ3MwWUl1OTVYWUJiSElqckZNZ2RTYnpIbE41ZVVZdHRtM2RzbFJuanhKZlZBby14aFJPU2JqUGZGem5VRVJLOHBEeTA3akJXcU9NdmhmVEJEYnlxVnUxME9QTFZHNG1YYk5ENXlKVmdqRGo2N1JveHRSUWpGODZHTUF1dGxSUjlMLUozNmfSAVZBVV95cUxPU2o2TVRXeW9zTklaclp0SV9UOVdWWVRwTFZVQnIxMVktZ0IyS05VZEpJdVljdGZLcVZ5akU1NW5Ld3pkMV9pcXhrSFZSUkpHUkpuWDlxUQ?oc=5",
-      "published": "2026-12-29T05:18:27Z"
-    },
-    {
-      "title": "Thousands report issues with Microsoft Outlook, 365 amid tech outage",
-      "source": "The Town Talk",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ma2VZZE9XX19ycjBXQmJnUUdCRXQ2ZzRMWUpHRmVDRmpwYzQ0cVBzV1JrLU11VS00N2tjUzllcW8tazFXMmVPM2xMSTRaWlZHUmxNMldaMHE3dE8yeFFWbUR3?oc=5",
-      "published": "2026-12-28T18:58:09Z"
+      "title": "European banks have experienced issues due to a Google Cloud outage",
+      "source": "Radar Armenia",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZeUxXTVRrS2t1ZVM1ZGJ3Z2tIZENPcXVVZXpGNzJxMXo2VFozaGZtMWhQNlFycENYelZxVlhmTEJQQllrV2FjaE5saXU1alBYTk1N?oc=5",
+      "published": "2026-12-28T23:37:53Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-30T17:19:23Z",
+    "fetched_at": "2026-12-30T18:19:32Z",
     "items": [],
     "debug": {
       "bytes": 498,
