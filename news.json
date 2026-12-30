@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T23:57:18Z",
+  "fetched_at": "2026-12-30T00:19:25Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -10,22 +10,22 @@
       "published": "2026-12-29T18:43:48Z"
     },
     {
-      "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
-      "source": "UG Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5",
-      "published": "2026-12-29T14:39:05Z"
-    },
-    {
       "title": "Outage Postmortem Tracker: How AWS and Cloudflare Responded",
       "source": "Everything-PR",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oS2R2bDQzY2hnaURTeGZiNFJQWVpGMUF4MFhZX0cyYUQzV2ZJajJxM1h2NURRQU5DZjJQZW5CS3VldlRrTERtT2RzbDhPXzFBakRsclV2Yks0TzFBTERMSQ?oc=5",
       "published": "2026-12-29T12:10:00Z"
     },
     {
-      "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
-      "source": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
-      "published": "2026-12-29T07:28:02Z"
+      "title": "Thousands report issues with Microsoft Outlook, 365 amid tech outage",
+      "source": "The Town Talk",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ma2VZZE9XX19ycjBXQmJnUUdCRXQ2ZzRMWUpHRmVDRmpwYzQ0cVBzV1JrLU11VS00N2tjUzllcW8tazFXMmVPM2xMSTRaWlZHUmxNMldaMHE3dE8yeFFWbUR3?oc=5",
+      "published": "2026-12-28T18:58:09Z"
+    },
+    {
+      "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVFOaDZiZ3dJTkZCWk9XRFJibURYWldXclY4ZVhJZ0c2ajdyWWRVSUNCRmNpeUpvX0hHcTBnZnQwUEd0dVNzdXotM0dRUlRpcEdKY3I4dlBpWWM4d05wZnRqd2pZMmlNZjlhY21iOEx5d2lVZUY3WEdlM3dqNmFIQUtNYzRTMHRHeFdNYVFhbVNoRnUySm9Xb0hQbmZxTUh1TFh4VHlrQkNPV28yN3dxblFxSF93a0tVejlYQzFraDgxdllSWG9GZVNB?oc=5",
+      "published": "2026-12-28T14:38:25Z"
     },
     {
       "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
@@ -53,7 +53,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-29T23:57:18Z",
+    "fetched_at": "2026-12-30T00:19:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
