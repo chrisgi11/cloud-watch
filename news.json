@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-12-30T08:19:22Z",
+  "fetched_at": "2026-12-30T09:19:21Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "2026 Outage Roundup: 45 Disruptions and the Microsoft Exchange Online Gateway Failure",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMENxaFRDZG9qWXZXV1RHczVLZ0k5VE42MzJQZnAxQUVicUJpYW04ZkE3SkpTMHJWZllhWXdXMi1oV2xXV3hWMG9WWDlYNTdQS2V5VklYaWtNSWg2UHJ1V3FQMUg4c0RjMjRseE9wd1dpME41QTloNWhWaWVwMVVHQXlQa3FwcVh5dGZ3azVzMjREdkdMdHBhdHdWY0VnX0VjRU1nM0VWWi1oTnlwTjBnRDNDSGdfSTA2c2RpamIyVQ?oc=5",
+      "published": "2026-12-30T08:14:42Z"
+    },
+    {
+      "title": "Microsoft 365 Tops 2026 Outage Ranking With 3.95 Million Reports; Gateway Failures Explained",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDVBdGVIYnN0am5hX2Z1MWJIbGtlOC1nWW9VSTR3Q05WZHZzaHBFUjh4NmJOZEFUM1pkUkZlTEpDU2pKdVRDMzRieUl0UFVhNy1wZ1FZNHdMcW12UUJHWVluRGREQTloVS0tMW1aOXVLRmFVaG91dmltYkRRMERLaDVSSHB3Szh3cjNmWmZJLVR5VlU0N3lHaUNDQjRqNEJHcGxRdV9rQlpORlo3QzZLNUF0d3dUMkFmZEt5Qm93cXB6NXRkWi1ueQ?oc=5",
+      "published": "2026-12-30T08:14:41Z"
+    },
     {
       "title": "RiverCity Ferries crew agreement approved despite late filing blamed on Microsoft 365 outage",
       "source": "onnotice.com.au",
@@ -16,10 +28,22 @@
       "published": "2026-12-29T18:43:48Z"
     },
     {
+      "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
+      "source": "UG Diplomat",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5",
+      "published": "2026-12-29T14:39:05Z"
+    },
+    {
       "title": "Outage Postmortem Tracker: How AWS and Cloudflare Responded",
       "source": "Everything-PR",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oS2R2bDQzY2hnaURTeGZiNFJQWVpGMUF4MFhZX0cyYUQzV2ZJajJxM1h2NURRQU5DZjJQZW5CS3VldlRrTERtT2RzbDhPXzFBakRsclV2Yks0TzFBTERMSQ?oc=5",
       "published": "2026-12-29T12:10:00Z"
+    },
+    {
+      "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
+      "source": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
+      "published": "2026-12-29T07:28:02Z"
     },
     {
       "title": "Microsoft Outage Cost Indian IT $200 Million? | ET Wealth Quick Take",
@@ -34,26 +58,20 @@
       "published": "2026-12-28T13:44:23Z"
     },
     {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-28T13:06:57Z"
+    },
+    {
       "title": "Meta Used Just 34 Words to Respond to Its Outage. Here\u2019s What Companies Can Learn",
       "source": "Inc.com",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXJrRjZRMTYyZXZvTUdDcHpEdGVVeUZlbFlZaDRodDJhMDNlbnpybHRiSlhld1I2TV9VOV9zQXZka2dqaG5mVFRSb0tPNU9sMURrcGFSLWpuTnlQam5NU3ZxQ3I5elJ4SHI0ejVja1NrdkNLRF9pM2NtSkFZcFdKbHlhUDNDMXBDdU5TcFlfYmN4VmtMbzJDM1hBblFfbGNNNlZpTFpwUFp1N09HWjFxWmJlZG5GbEtiRjZRNU9TMS1OMlF2?oc=5",
       "published": "2026-12-28T12:14:23Z"
-    },
-    {
-      "title": "2026 Microsoft Outage Lessons: Offline Backups, Recovery Codes and Authenticator Changes",
-      "source": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzdtUzNhYzhMSUpGSnJ3czN2bVpsb2daN21mNW1HTmhYbTByS1lzSi02M0NfY0Izc2MyMm1Lc00yX0lRa201cTFvSmE4NVBtRzRmSHVyLXp1V0QyMnE1ODBPWFU0bEFrenpFMm9nRVNVVk9aR3lkMTdSV3k2Y3ZCZ2VnTkpXblh5aV9NQi1nMjdaX0RhN3p1ZjdWUmxjQ3owVGpzTndZMGp1RHVVMzFRSm1DTnV6dEZOZkJkMlpYZ25pUQ?oc=5",
-      "published": "2026-12-28T09:12:20Z"
-    },
-    {
-      "title": "Experts reveal why 2027 will feature even more tech outages than this year as they warn you should do these 5 things to stay safe",
-      "source": "TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDhYMTZzTkpZWnJFNWhpRWtVLXBjNWtsNDRZRVMxQWItUC1acTBwb05Na21WRFdFeWRRNnZEM1pIYnpLQWtVb0E1NVdaa29mRk1rM2VNYU5FMUFmLVdtYzAtNUdOSHFjeUlYYWlTZU5qd0J1NHI4TnBmbm1FZTZoQ0NhWXFPOGF4TWtrSHR4d0JfNTFpdXZnNDZzdVBwM3Y0cC10NEFRRVBDX25iTjBKbmpOWmdoZGc3NndDclExenEzeDhyanJDOFpvYUVPdV8zX2NEM2lMOFBqOFR2RWc2NEdSTm1nUUZlZEpWdUFNbXRnUQ?oc=5",
-      "published": "2026-12-28T09:00:00Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-30T08:19:23Z",
+    "fetched_at": "2026-12-30T09:19:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
