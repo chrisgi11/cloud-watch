@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T13:19:19Z",
+  "fetched_at": "2026-12-30T14:00:21Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -56,16 +56,10 @@
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdXpZel9OOUhNUktEMjVWbUNEcVNQV3dUWTVXTXlhQ0JTRVVmU19qZlNxdzF6eEFvV3AydUZIU3U0b3NCbWluY0R6cVFRZXkxY3YtSGdyenY3R25LbGVtVnZnMXVsMzJRa25FaXN2amFRRElEc2JleGEtT2hPVVV0SGw5d2s0OG92Qi1xYmVOazROckRiN295ZlRCS0hkMloyaXBYS1VodHA3N2ZKWlFaLVVHVVpmbVJCTkl1c3U2ZnJXZkJ5LXJB0gHMAUFVX3lxTFBQQ2JqM0d1VVkyd0NnSDhkdWkxTVRYSFlBRy1xd1l5MkJBVEU3bExOVU92OFM3emlvZUVHVEtRVV9PLV9QaEJKcTBKdnVhb0huNDdhQjZUWVZEMzRROW84VzAyV1l4dGZNakp3bEJEZ2x6Xzk5c2VZc1hDcEhabUNWZjBDLURSUmpXNTNyS01Uckk4MnRzMGNTTjR5T0lKUzlmUmMtRUE2blZjVVEyWWNWYVlrQ2h5WDM5UXNLRkt3U1pwV0Z4NC1KbkxQYg?oc=5",
       "published": "2026-12-28T15:23:06Z"
-    },
-    {
-      "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
-      "source": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
-      "published": "2026-12-28T13:44:23Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-30T13:19:20Z",
+    "fetched_at": "2026-12-30T14:00:21Z",
     "items": [],
     "debug": {
       "bytes": 498,
