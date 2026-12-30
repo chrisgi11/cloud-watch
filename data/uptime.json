@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:19:28Z",
+ "generated_at": "2026-12-30T00:27:04Z",
  "data_since": "2026-12-12T17:58:47Z",
  "core_ids": [
   "exchange",
@@ -188,8 +188,8 @@
      "down": 0.0
     },
     "m365-apps": {
-     "up": 10.14,
-     "warn": 89.86,
+     "up": 10.13,
+     "warn": 89.87,
      "down": 0.0
     },
     "power-platform": {
