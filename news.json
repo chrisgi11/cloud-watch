@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-30T00:19:25Z",
+  "fetched_at": "2026-12-30T01:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft outage disrupts Outlook, Teams and AI services for over five hours",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWVRNEh2bDJ5MVF1ZUJ0NENmelRjY180NnQ4czFYamRlWk9PR1BxNHY0NTNFQ084M0cxSFNoSGw4Q2dncHJKa1BndkRLVGo0R09IbGpwbU9xdjZfQmM2Y1FUQmx2dThVMWJtVUpCU0YtN25mdmZpOXNkZTNCZmpKZXcwZXB1NlhrUWRVYkJ2M3NwUWMwMzZSbkxlRjdoOG9aQXVz?oc=5",
+      "published": "2026-12-29T18:50:24Z"
+    },
     {
       "title": "From the Microsoft outage to shocking corporate scandals: The top business stories of 2026",
       "source": "CNN",
@@ -20,12 +26,6 @@
       "source": "The Town Talk",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ma2VZZE9XX19ycjBXQmJnUUdCRXQ2ZzRMWUpHRmVDRmpwYzQ0cVBzV1JrLU11VS00N2tjUzllcW8tazFXMmVPM2xMSTRaWlZHUmxNMldaMHE3dE8yeFFWbUR3?oc=5",
       "published": "2026-12-28T18:58:09Z"
-    },
-    {
-      "title": "December 22 Xbox Network Outage: Server Sync Failure Disrupted Sign-Ins and Game Access",
-      "source": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVFOaDZiZ3dJTkZCWk9XRFJibURYWldXclY4ZVhJZ0c2ajdyWWRVSUNCRmNpeUpvX0hHcTBnZnQwUEd0dVNzdXotM0dRUlRpcEdKY3I4dlBpWWM4d05wZnRqd2pZMmlNZjlhY21iOEx5d2lVZUY3WEdlM3dqNmFIQUtNYzRTMHRHeFdNYVFhbVNoRnUySm9Xb0hQbmZxTUh1TFh4VHlrQkNPV28yN3dxblFxSF93a0tVejlYQzFraDgxdllSWG9GZVNB?oc=5",
-      "published": "2026-12-28T14:38:25Z"
     },
     {
       "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
@@ -53,7 +53,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-30T00:19:25Z",
+    "fetched_at": "2026-12-30T01:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
