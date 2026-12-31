@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T02:19:21Z",
+  "fetched_at": "2026-12-31T03:19:24Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -46,20 +46,20 @@
       "published": "2026-12-29T12:10:00Z"
     },
     {
+      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
+      "source": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
+      "published": "2026-12-29T12:04:12Z"
+    },
+    {
       "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
       "published": "2026-12-29T07:28:02Z"
-    },
-    {
-      "title": "Standard Chartered restores online, mobile banking after month's second outage",
-      "source": "Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWtvV2RKOUl5dmpzS0xVVVJCTk0ySE1EMEppeEVabU01WE5VY2p3VFdxQ3MwWUl1OTVYWUJiSElqckZNZ2RTYnpIbE41ZVVZdHRtM2RzbFJuanhKZlZBby14aFJPU2JqUGZGem5VRVJLOHBEeTA3akJXcU9NdmhmVEJEYnlxVnUxME9QTFZHNG1YYk5ENXlKVmdqRGo2N1JveHRSUWpGODZHTUF1dGxSUjlMLUozNmfSAVZBVV95cUxPU2o2TVRXeW9zTklaclp0SV9UOVdWWVRwTFZVQnIxMVktZ0IyS05VZEpJdVljdGZLcVZ5akU1NW5Ld3pkMV9pcXhrSFZSUkpHUkpuWDlxUQ?oc=5",
-      "published": "2026-12-29T05:18:27Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-31T02:19:21Z",
+    "fetched_at": "2026-12-31T03:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
