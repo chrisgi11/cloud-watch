@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T04:19:27Z",
+  "fetched_at": "2026-12-31T05:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -7,7 +7,7 @@
       "title": "Xbox Outage: 2nd Major Failure, 6 Hours, 1 Sync Error",
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0ZkbEF3Y2VsRy1yelZhNDZaS3FRS1FybGpBR1NuSmozcUpaOXZWRzBoNEkzNVZyWnR3NjlKMUZnYmVTbk9Za2NYUklIYkVxTnRoYk92VUg0cXF2TmtaQUtpbmxvOW5GdXhkWUdTNnY5QnN0RC1UUzFsOWRvME9OMmFHUkc1a0w5QUY0ag?oc=5",
-      "published": "2026-12-31T04:06:08Z"
+      "published": "2026-12-31T04:06:15Z"
     },
     {
       "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
@@ -52,12 +52,6 @@
       "published": "2026-12-29T12:10:00Z"
     },
     {
-      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
-      "source": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
-      "published": "2026-12-29T12:04:12Z"
-    },
-    {
       "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
       "source": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
@@ -65,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-31T04:19:27Z",
+    "fetched_at": "2026-12-31T05:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
