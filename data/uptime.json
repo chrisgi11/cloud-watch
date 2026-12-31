@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:19:53Z",
+ "generated_at": "2026-12-31T16:43:06Z",
  "data_since": "2026-12-12T17:58:47Z",
  "core_ids": [
   "exchange",
@@ -49,13 +49,13 @@
      "down": 0.0
     },
     "m365-suite": {
-     "up": 62.52,
-     "warn": 37.48,
+     "up": 64.13,
+     "warn": 35.87,
      "down": 0.0
     },
     "m365-apps": {
-     "up": 62.52,
-     "warn": 37.48,
+     "up": 64.13,
+     "warn": 35.87,
      "down": 0.0
     },
     "power-platform": {
@@ -116,13 +116,13 @@
      "down": 0.0
     },
     "m365-suite": {
-     "up": 8.93,
-     "warn": 91.07,
+     "up": 9.16,
+     "warn": 90.84,
      "down": 0.0
     },
     "m365-apps": {
-     "up": 8.93,
-     "warn": 91.07,
+     "up": 9.16,
+     "warn": 90.84,
      "down": 0.0
     },
     "power-platform": {
@@ -183,13 +183,13 @@
      "down": 0.0
     },
     "m365-suite": {
-     "up": 12.62,
-     "warn": 87.38,
+     "up": 12.69,
+     "warn": 87.31,
      "down": 0.0
     },
     "m365-apps": {
-     "up": 12.55,
-     "warn": 87.45,
+     "up": 12.62,
+     "warn": 87.38,
      "down": 0.0
     },
     "power-platform": {
