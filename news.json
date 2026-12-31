@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T07:19:45Z",
+  "fetched_at": "2026-12-31T08:19:30Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0ZkbEF3Y2VsRy1yelZhNDZaS3FRS1FybGpBR1NuSmozcUpaOXZWRzBoNEkzNVZyWnR3NjlKMUZnYmVTbk9Za2NYUklIYkVxTnRoYk92VUg0cXF2TmtaQUtpbmxvOW5GdXhkWUdTNnY5QnN0RC1UUzFsOWRvME9OMmFHUkc1a0w5QUY0ag?oc=5",
       "published": "2026-12-31T04:06:15Z"
+    },
+    {
+      "title": "AWS growth offsets outage risk, but massive severanc",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
+      "published": "2026-12-30T22:38:28Z"
     },
     {
       "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
@@ -56,16 +62,10 @@
       "source": "Herald.Wales",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
       "published": "2026-12-29T12:04:12Z"
-    },
-    {
-      "title": "PlayStation Network Outage Proves Sony\u2019s Disc Ban is a Huge Mistake!",
-      "source": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3ZqZkhITXR4RnRCcDFFWTB2Y2N5YUlmUm5CUnQySWg4MkpTQ3BLOGh1c29QQTBUS0lkR3BJZDJDbTItLVlEQXEzREhtMHliZmJnUnBFRVVkYkVQRl9iOVVzSFAzemxKTnBKWGlKVjJfczZNc0g1VjJuSXFudjc1ay1YdkRSbzdiaEMwVUVmOEVpMExWQWgw?oc=5",
-      "published": "2026-12-29T07:28:02Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-31T07:19:45Z",
+    "fetched_at": "2026-12-31T08:19:31Z",
     "items": [
       {
         "title": "The 10 most impactful outages of 2026 - Tom's Guide",
