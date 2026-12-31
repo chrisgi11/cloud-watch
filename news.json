@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2026-12-31T10:19:28Z",
+  "fetched_at": "2026-12-31T12:19:33Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Microsoft 365 November 12 Outage: Gateway Bug and Teams Failover Disrupted Services for Nearly 24 Hours",
+      "source": "Windows Forum",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMC1aY3BXVGhPd2E3MTJIb2IxSGpOd0hsUzNmRWd3X0tvbTJOQ2IwaU4wWlBNZDJDQi1CYVd0blhQUFdhakZHZ3hGanBObk9fMDU0cUV0SXBFd3JxYmJKTG43NW8xcmYxVEx1UmVPRUU3dWI2X3p2QkRTOE1OQ1RUMFN3WEc0VW82bjdxSUR3MHFma0dIRDJ2UXpTNnp0U2gwaTZXQmdlRHk3b3VnbDdVY0xHQ3Y1N00yRFFBNlpPaEZhbkF0eU4xOTAwQWFVaFpWVmNQR0xSNA?oc=5",
+      "published": "2026-12-31T10:14:48Z"
+    },
     {
       "title": "Xbox Outage: 2nd Major Failure, 6 Hours, 1 Sync Error",
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0ZkbEF3Y2VsRy1yelZhNDZaS3FRS1FybGpBR1NuSmozcUpaOXZWRzBoNEkzNVZyWnR3NjlKMUZnYmVTbk9Za2NYUklIYkVxTnRoYk92VUg0cXF2TmtaQUtpbmxvOW5GdXhkWUdTNnY5QnN0RC1UUzFsOWRvME9OMmFHUkc1a0w5QUY0ag?oc=5",
       "published": "2026-12-31T04:06:15Z"
+    },
+    {
+      "title": "AWS growth offsets outage risk, but massive severanc",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
+      "published": "2026-12-30T22:38:28Z"
     },
     {
       "title": "dec-14-meta-azure-outage-report",
@@ -56,22 +68,10 @@
       "source": "UG Diplomat",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5",
       "published": "2026-12-29T14:39:05Z"
-    },
-    {
-      "title": "Outage Postmortem Tracker: How AWS and Cloudflare Responded",
-      "source": "Everything-PR",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oS2R2bDQzY2hnaURTeGZiNFJQWVpGMUF4MFhZX0cyYUQzV2ZJajJxM1h2NURRQU5DZjJQZW5CS3VldlRrTERtT2RzbDhPXzFBakRsclV2Yks0TzFBTERMSQ?oc=5",
-      "published": "2026-12-29T12:10:00Z"
-    },
-    {
-      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
-      "source": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
-      "published": "2026-12-29T12:04:12Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-31T11:19:46Z",
+    "fetched_at": "2026-12-31T12:19:34Z",
     "items": [
       {
         "title": "The 10 most impactful outages of 2026 - Tom's Guide",
