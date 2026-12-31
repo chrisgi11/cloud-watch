@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:19:20Z",
+  "fetched_at": "2026-12-31T19:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -80,16 +80,10 @@
       "source": "https://onnotice.com.au/",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUVNSE1RdV9FWUNJTEhLeEhnUVdFY3FTTnBrX0lIQVNJdjVCQ2pfVEZYNGJEbHRCdWZ4NmYtanpRMVFSQktBay1aQjJmUmYyX2dfcklVYlpIeWtaZmpCMnlhNVR4clJoTFBWUEJ1Q05vaC1teHR5V2tIaWYzLS1kNUk4TVV6WHJWbUllS1FBNGwtQQ?oc=5",
       "published": "2026-12-30T01:50:00Z"
-    },
-    {
-      "title": "From the Microsoft outage to shocking corporate scandals: The top business stories of 2026",
-      "source": "CNN",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONWdLQmRzRkl5dGRwSThYemR0dTZJc1dkSkZNQ0VkbWxiSGpyeDN4TDNPZlkxanBnSURjYmZpcnpCV0Z5TmhMdXpLcW1LVE9wY1dPUkNtZklMUVhVSHA1TU5FVU5Od1U2VTh5ag?oc=5",
-      "published": "2026-12-29T18:43:48Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-31T18:19:20Z",
+    "fetched_at": "2026-12-31T19:19:23Z",
     "items": [
       {
         "title": "The 10 most impactful outages of 2026 - Tom's Guide",
