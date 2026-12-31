@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T09:19:31Z",
+  "fetched_at": "2026-12-31T10:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,12 +8,6 @@
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0ZkbEF3Y2VsRy1yelZhNDZaS3FRS1FybGpBR1NuSmozcUpaOXZWRzBoNEkzNVZyWnR3NjlKMUZnYmVTbk9Za2NYUklIYkVxTnRoYk92VUg0cXF2TmtaQUtpbmxvOW5GdXhkWUdTNnY5QnN0RC1UUzFsOWRvME9OMmFHUkc1a0w5QUY0ag?oc=5",
       "published": "2026-12-31T04:06:15Z"
-    },
-    {
-      "title": "AWS growth offsets outage risk, but massive severanc",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
-      "published": "2026-12-30T22:38:28Z"
     },
     {
       "title": "dec-14-meta-azure-outage-report",
@@ -38,6 +32,12 @@
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDVBdGVIYnN0am5hX2Z1MWJIbGtlOC1nWW9VSTR3Q05WZHZzaHBFUjh4NmJOZEFUM1pkUkZlTEpDU2pKdVRDMzRieUl0UFVhNy1wZ1FZNHdMcW12UUJHWVluRGREQTloVS0tMW1aOXVLRmFVaG91dmltYkRRMERLaDVSSHB3Szh3cjNmWmZJLVR5VlU0N3lHaUNDQjRqNEJHcGxRdV9rQlpORlo3QzZLNUF0d3dUMkFmZEt5Qm93cXB6NXRkWi1ueQ?oc=5",
       "published": "2026-12-30T08:14:41Z"
+    },
+    {
+      "title": "Google Explains the Root Cause of the 47 Minutes Global Outage of its Services",
+      "source": "CISO Mag",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0htNUVkXzMyNzI4alM3bTNRQ3ZYUjI4aEFrbXp1a2hLWTA2bTV4Y0llcWpydXprTVB0THd0XzBqSFFFWWJnRlBfaW1CbHp3ZmZqT1NZTzBGeGFSVWVKSnA4Tl9aSlliOWZ3ZVpuUC05RWE1amxIN0hkMzM3WjR0dS00Z3NLSzdPVTVGWGM4c3ZmMkdYR3JpNGJVRTRXTFM50gGgAUFVX3lxTE1XSG01RWRfMzI3MjhqUzdtM1FDdlhSMjhoQWttenVraEtZMDZtNXhjSWVxanJ1emtNUHRMd3RfMGpIUUVZYmdGUF9pbUJsendmZmpPU1lPMEZ4YVJVZUpKcDhOX1pKWWI5ZndlWm5QLTlFYTVqbEg3SGQzMzdaNHR1LTRnc0tLN09VNUZYYzhzdmYyR1hHcmk0YlVFNFdMUzk?oc=5",
+      "published": "2026-12-30T07:36:35Z"
     },
     {
       "title": "RiverCity Ferries crew agreement approved despite late filing blamed on Microsoft 365 outage",
@@ -71,7 +71,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-31T09:19:31Z",
+    "fetched_at": "2026-12-31T10:19:28Z",
     "items": [
       {
         "title": "The 10 most impactful outages of 2026 - Tom's Guide",
