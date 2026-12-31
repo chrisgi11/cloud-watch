@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2026-12-31T03:19:24Z",
+  "fetched_at": "2026-12-31T04:19:27Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "Xbox Outage: 2nd Major Failure, 6 Hours, 1 Sync Error",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0ZkbEF3Y2VsRy1yelZhNDZaS3FRS1FybGpBR1NuSmozcUpaOXZWRzBoNEkzNVZyWnR3NjlKMUZnYmVTbk9Za2NYUklIYkVxTnRoYk92VUg0cXF2TmtaQUtpbmxvOW5GdXhkWUdTNnY5QnN0RC1UUzFsOWRvME9OMmFHUkc1a0w5QUY0ag?oc=5",
+      "published": "2026-12-31T04:06:08Z"
+    },
     {
       "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
       "source": "Meghalaya Monitor",
@@ -59,7 +65,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2026-12-31T03:19:24Z",
+    "fetched_at": "2026-12-31T04:19:27Z",
     "items": [],
     "debug": {
       "bytes": 498,
