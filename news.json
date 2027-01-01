@@ -1,13 +1,25 @@
 {
-  "fetched_at": "2027-01-01T11:19:25Z",
+  "fetched_at": "2027-01-01T12:19:22Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl \u2014 But Cloudflare Says No Widespread Outage",
+      "source": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1dyRE5MaHVlOExDdzUtLTJHOVl5aDdRVUJZT2MtanVhZEF5UFotMWt5RXdzMnphc0VWRmpCWE9wYkJGNTB5MVl6QUtRNFJCaVJtSGdoX0ctMUNsa3hnV1VfVjl3X3ZoSk9TaU8wWmxyT09LUzF0U1BlRXV0bTl2b0lSLXQyZFFobWs5NWdBYXVxM0lSR3hFWmp2Q1dOTlJZTTQ5ZHlyOWJpanhBTjJlUGE4RXIwU2hsRW5lOEZYYk90eXhaLXJJYkxTUVVOYkxDdzNQREtSSQ?oc=5",
+      "published": "2027-01-01T04:08:23Z"
+    },
     {
       "title": "Viral CrowdStrike and Microsoft Outage Video Reuses 2024 NBC Report with False 2026 Dates",
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZnUyTTllVEdicnBfbkJCSzFBNzIxQXRxdU9tbFNJUzBXT2lKM1o4eDROc09JTmhJQlNxcjR6V25NbnRqck1sZzdnLUl1dWRhUUw2eDlvZ1lKb2hvOXg3VG5QVXMyYlk5Q1IyUVJzaXdOaXoyTklYc1dXWEMyYVFKSE5TWjNFNTdrM2w2eXlWQmFnT1d5bzg2WGozOWtzU1BDbm1XNGlsMC1CX2Z2QTcxbnZBLTBRcmdpb1ROM01tVDBWLVJoZUE?oc=5",
       "published": "2026-12-31T20:31:50Z"
+    },
+    {
+      "title": "Can You Change DNS Records During an Outage? Expert Explains",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUJlN3RkNHNxM0V3NUdOdi1SUzBUdkZIdnpiTzJueHZjc29meGw5aVBEVGlJSmlnV3ZqUXBLM1owQWRFR3hUUURFOVYxU2JoU3JJalhseHRwSzVhcVlHNnJtSjBaMVJEWlpwSzczaWZVYlliQmE3VEtoUkFCczlEcG9XcUt4U2MtUzl4YUczS0c?oc=5",
+      "published": "2026-12-31T15:13:03Z"
     },
     {
       "title": "Live updates as Amazon AWS outage hits Ring, Disney+, Tinder & dozens more",
@@ -83,7 +95,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-01T11:19:25Z",
+    "fetched_at": "2027-01-01T12:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
