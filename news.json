@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T14:19:44Z",
+  "fetched_at": "2027-01-01T15:19:22Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -8,6 +8,12 @@
       "source": "Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1dyRE5MaHVlOExDdzUtLTJHOVl5aDdRVUJZT2MtanVhZEF5UFotMWt5RXdzMnphc0VWRmpCWE9wYkJGNTB5MVl6QUtRNFJCaVJtSGdoX0ctMUNsa3hnV1VfVjl3X3ZoSk9TaU8wWmxyT09LUzF0U1BlRXV0bTl2b0lSLXQyZFFobWs5NWdBYXVxM0lSR3hFWmp2Q1dOTlJZTTQ5ZHlyOWJpanhBTjJlUGE4RXIwU2hsRW5lOEZYYk90eXhaLXJJYkxTUVVOYkxDdzNQREtSSQ?oc=5",
       "published": "2027-01-01T04:08:23Z"
+    },
+    {
+      "title": "\"Deeply sorry\": Microsoft apologises after global outage hits key services, reveals what caused it",
+      "source": "Dailyhunt",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQi1GeS1qUzlVT28wdGZSMTNPV3g0bjR3Q2dQdXlXNVZWcUE1UEJjN19xRUk3Q01JSG10VmJNc2pJeVVaeXRiWjY4R245eXozUFNDZGdqemwxd0M2aThFWU5oLU9QN1prVXdQNXdaU3JEX3BpdGdMZUNtS2d5X0RrbXFpNURLLVlYd1phX0RzR08xWDBtT0VORHpJWHdVY2I5ZkhnU0ZsczMyVVFMd19WWExMVXdoa0J6ZmIzOFFqbEFnR1M3OWNBZ1ZDaDhNOWRjc1FtdUhYZW9IRktLZFdhVXVRRDJhQVZsbXFXVTlVVmFiNmlQbTJncTVhRVNPX1FQSlVkQWxHSUhFQ0Q5dnZXbGdWZDRQRG4wckE?oc=5",
+      "published": "2027-01-01T03:41:10Z"
     },
     {
       "title": "Microsoft's global outage: How China escaped the worst; Real lesson on data sovereignty",
@@ -86,16 +92,10 @@
       "source": "Gizmo Times",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1JNMmtMLUktRk1kbW8tQUFaSGJXaFhaZVJnc3VOaUlMbXN0WGtqS0VaeDBIR2U1aVVHUHdGZUNacVY4WC1JSUE0RVZTSEtNV1FLUURfZnZrYzBzSE9PYzRRSHhmRHo0Sk1iSlB1VmQ0MXVNMWpGZVpGeXZtM0ZyX1B4TmFTcTRhMnJkM3o5TTJ3b1k3ZlEza1dFcjJoQm1NeG9vdGVwNzBhRDNlQnZmbC1ES2pTQzF5QXJyUEln?oc=5",
       "published": "2026-12-30T20:20:25Z"
-    },
-    {
-      "title": "Is Outlook down? Widespread outage hits Microsoft email and other apps",
-      "source": "1019por.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmduZm9YUXExUXdFMVhNalplVVc2UURucGcxdkFJNTZwMVlQVjJNeHpPWktpcEZCeDY3OFVqZGE5ZWxBbXBnc216Y3AzMDVUY2dwZTJRcHN4eE04bHRSUlZhWnUwUXNwclhzemtZMUt2TDhiR0pFRlRNZGRNbnBYZmxmSVBtMENLMHNDOEkzaUo0Z2FURVVTaUxncEhtTXBzSVhPWg?oc=5",
-      "published": "2026-12-30T15:03:49Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-01T14:19:44Z",
+    "fetched_at": "2027-01-01T15:19:22Z",
     "items": [],
     "debug": {
       "bytes": 498,
