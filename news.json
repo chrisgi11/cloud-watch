@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T03:19:22Z",
+  "fetched_at": "2027-01-01T04:19:26Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -14,6 +14,12 @@
       "source": "The Irish Sun",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZk8wYXlYam5yamY3UnJkZ1hteFQ4a3A0VkRSOVpJeEhaWEtkX3ZvNVczQk0zNElfWEozN2stVXRBbkVDc2RMLUNSbFhQak9NUUhYZjFRem85MmNjaFg5NnlXdXA3d3owSm40QTcxOU52aUZFRzBGd19rZzYtTjlfMVV2NnpGYjBCcFZZUUIycTlCc0xVOWRUMWdDYXk?oc=5",
       "published": "2026-12-31T14:08:09Z"
+    },
+    {
+      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQenJMV3NtSjZ1eU0zb2R6ZGpJLVNjSWtzeEc3VzlBbklRRjJtTER6NThZaFNkUkxvNUpoZEpDcmxmSEk2YTZ6VzlEZkZXTzBrTXBzaXNlVU1zeFRES2p0Smw4aDBfbUpQSzIyVWVBUVNTSUhBaE1zWFoxMEFuNk1hSUNrQXlRTWxwSUJoVElPY0s2eG9fOVp0UVhvaW45OFY5akJ1REJWNVpfSEdxNWZqc2gySFV4dFJqRW9UTmY5YnBPOVRDcVZDVTUycFY3MFE0ZDMxTHpkbkZUZDJWVWJxMVI3Um9jWG5faTFVX0NMWUg0QQ?oc=5",
+      "published": "2026-12-31T14:00:37Z"
     },
     {
       "title": "Is a New CrowdStrike and Microsoft Outage Cancelling Flights? No, the Video Is From 2024 |",
@@ -64,6 +70,12 @@
       "published": "2026-12-30T20:20:25Z"
     },
     {
+      "title": "Is Outlook down? Widespread outage hits Microsoft email and other apps",
+      "source": "1019por.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmduZm9YUXExUXdFMVhNalplVVc2UURucGcxdkFJNTZwMVlQVjJNeHpPWktpcEZCeDY3OFVqZGE5ZWxBbXBnc216Y3AzMDVUY2dwZTJRcHN4eE04bHRSUlZhWnUwUXNwclhzemtZMUt2TDhiR0pFRlRNZGRNbnBYZmxmSVBtMENLMHNDOEkzaUo0Z2FURVVTaUxncEhtTXBzSVhPWg?oc=5",
+      "published": "2026-12-30T15:03:49Z"
+    },
+    {
       "title": "IndiGo check-in systems restored after global Microsoft Azure outage",
       "source": "Meghalaya Monitor",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkZxb2dpRURnMFN2VzJ4aGVKUkRCX3NzZHNnMF9oNTRqajdoc0lkaHBXY0dSYlpuT2Y4akN1OEZZQ2RHcWtGN0dDVVU5aS1RZzFWcDctUWQzU295MDFjOVEzSHJaU2hTVmZnSjNIVk45bUdra1lfRFZ3YmxIZ1pidmZYRWFKVERlRWpmWHB5d0lISGZQVTlhbmhiMU9pVHc?oc=5",
@@ -80,16 +92,10 @@
       "source": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDVBdGVIYnN0am5hX2Z1MWJIbGtlOC1nWW9VSTR3Q05WZHZzaHBFUjh4NmJOZEFUM1pkUkZlTEpDU2pKdVRDMzRieUl0UFVhNy1wZ1FZNHdMcW12UUJHWVluRGREQTloVS0tMW1aOXVLRmFVaG91dmltYkRRMERLaDVSSHB3Szh3cjNmWmZJLVR5VlU0N3lHaUNDQjRqNEJHcGxRdV9rQlpORlo3QzZLNUF0d3dUMkFmZEt5Qm93cXB6NXRkWi1ueQ?oc=5",
       "published": "2026-12-30T08:14:41Z"
-    },
-    {
-      "title": "Google Explains the Root Cause of the 47 Minutes Global Outage of its Services",
-      "source": "CISO Mag",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0htNUVkXzMyNzI4alM3bTNRQ3ZYUjI4aEFrbXp1a2hLWTA2bTV4Y0llcWpydXprTVB0THd0XzBqSFFFWWJnRlBfaW1CbHp3ZmZqT1NZTzBGeGFSVWVKSnA4Tl9aSlliOWZ3ZVpuUC05RWE1amxIN0hkMzM3WjR0dS00Z3NLSzdPVTVGWGM4c3ZmMkdYR3JpNGJVRTRXTFM50gGgAUFVX3lxTE1XSG01RWRfMzI3MjhqUzdtM1FDdlhSMjhoQWttenVraEtZMDZtNXhjSWVxanJ1emtNUHRMd3RfMGpIUUVZYmdGUF9pbUJsendmZmpPU1lPMEZ4YVJVZUpKcDhOX1pKWWI5ZndlWm5QLTlFYTVqbEg3SGQzMzdaNHR1LTRnc0tLN09VNUZYYzhzdmYyR1hHcmk0YlVFNFdMUzk?oc=5",
-      "published": "2026-12-30T07:36:35Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-01T03:19:22Z",
+    "fetched_at": "2027-01-01T04:19:26Z",
     "items": [
       {
         "title": "The 10 most impactful outages of 2026 - Tom's Guide",
