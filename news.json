@@ -1,14 +1,8 @@
 {
-  "fetched_at": "2027-01-01T10:47:04Z",
+  "fetched_at": "2027-01-01T11:19:25Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
-    {
-      "title": "\"Deeply sorry\": Microsoft apologises after global outage hits key services, reveals what caused it",
-      "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQi1GeS1qUzlVT28wdGZSMTNPV3g0bjR3Q2dQdXlXNVZWcUE1UEJjN19xRUk3Q01JSG10VmJNc2pJeVVaeXRiWjY4R245eXozUFNDZGdqemwxd0M2aThFWU5oLU9QN1prVXdQNXdaU3JEX3BpdGdMZUNtS2d5X0RrbXFpNURLLVlYd1phX0RzR08xWDBtT0VORHpJWHdVY2I5ZkhnU0ZsczMyVVFMd19WWExMVXdoa0J6ZmIzOFFqbEFnR1M3OWNBZ1ZDaDhNOWRjc1FtdUhYZW9IRktLZFdhVXVRRDJhQVZsbXFXVTlVVmFiNmlQbTJncTVhRVNPX1FQSlVkQWxHSUhFQ0Q5dnZXbGdWZDRQRG4wckE?oc=5",
-      "published": "2027-01-01T03:41:10Z"
-    },
     {
       "title": "Viral CrowdStrike and Microsoft Outage Video Reuses 2024 NBC Report with False 2026 Dates",
       "source": "Windows Forum",
@@ -20,6 +14,12 @@
       "source": "The Irish Sun",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZk8wYXlYam5yamY3UnJkZ1hteFQ4a3A0VkRSOVpJeEhaWEtkX3ZvNVczQk0zNElfWEozN2stVXRBbkVDc2RMLUNSbFhQak9NUUhYZjFRem85MmNjaFg5NnlXdXA3d3owSm40QTcxOU52aUZFRzBGd19rZzYtTjlfMVV2NnpGYjBCcFZZUUIycTlCc0xVOWRUMWdDYXk?oc=5",
       "published": "2026-12-31T14:08:09Z"
+    },
+    {
+      "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQenJMV3NtSjZ1eU0zb2R6ZGpJLVNjSWtzeEc3VzlBbklRRjJtTER6NThZaFNkUkxvNUpoZEpDcmxmSEk2YTZ6VzlEZkZXTzBrTXBzaXNlVU1zeFRES2p0Smw4aDBfbUpQSzIyVWVBUVNTSUhBaE1zWFoxMEFuNk1hSUNrQXlRTWxwSUJoVElPY0s2eG9fOVp0UVhvaW45OFY5akJ1REJWNVpfSEdxNWZqc2gySFV4dFJqRW9UTmY5YnBPOVRDcVZDVTUycFY3MFE0ZDMxTHpkbkZUZDJWVWJxMVI3Um9jWG5faTFVX0NMWUg0QQ?oc=5",
+      "published": "2026-12-31T14:00:37Z"
     },
     {
       "title": "Is a New CrowdStrike and Microsoft Outage Cancelling Flights? No, the Video Is From 2024 |",
@@ -83,7 +83,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-01T10:47:04Z",
+    "fetched_at": "2027-01-01T11:19:25Z",
     "items": [],
     "debug": {
       "bytes": 498,
