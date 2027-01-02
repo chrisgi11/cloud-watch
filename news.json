@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T09:19:24Z",
+  "fetched_at": "2027-01-02T10:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -40,12 +40,6 @@
       "published": "2026-12-31T20:31:50Z"
     },
     {
-      "title": "Can You Change DNS Records During an Outage? Expert Explains",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUJlN3RkNHNxM0V3NUdOdi1SUzBUdkZIdnpiTzJueHZjc29meGw5aVBEVGlJSmlnV3ZqUXBLM1owQWRFR3hUUURFOVYxU2JoU3JJalhseHRwSzVhcVlHNnJtSjBaMVJEWlpwSzczaWZVYlliQmE3VEtoUkFCczlEcG9XcUt4U2MtUzl4YUczS0c?oc=5",
-      "published": "2026-12-31T15:13:03Z"
-    },
-    {
       "title": "Live updates as Amazon AWS outage hits Ring, Disney+, Tinder & dozens more",
       "source": "The Irish Sun",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZk8wYXlYam5yamY3UnJkZ1hteFQ4a3A0VkRSOVpJeEhaWEtkX3ZvNVczQk0zNElfWEozN2stVXRBbkVDc2RMLUNSbFhQak9NUUhYZjFRem85MmNjaFg5NnlXdXA3d3owSm40QTcxOU52aUZFRzBGd19rZzYtTjlfMVV2NnpGYjBCcFZZUUIycTlCc0xVOWRUMWdDYXk?oc=5",
@@ -68,16 +62,10 @@
       "source": "Outlook Money",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaWVaVzYxQmFoc2lYcUxXWF90RUYyTGlmUUpJRmkwaHRzRDFjQlJjN0hvY1pSeE9GellteEctOWZURVFFY1phNGdnd1gta1liZ0FNYXd4c1ZCeTN6YjEtS3h3NXpTRHNHWHdnaXJmZFQzN2Rwc0ZmcFBFOExtSS1TNzlIVkZPS0tUbEdCbFhDQWRzajdpV01fb0p6TzJmWGJmX0tnVUk5aldtdV93akQzc05lVzFfR2JhMnRUMUEtZzhobFphVW10SlczUzZ0QVFHQ1lBbEF30gHjAUFVX3lxTE5hNk9lOHZ3T01hd05GcTV6Y0l1eF85SGRfRVYtcTdvbl8zNnlfZHlIZzJJUERYZjNHUDRISkFWYmVtMWp1M25ZOXhwTi1PNVlCQWROS0RFQ3pFTHc2enJ6ZTNpSDJLRUV3dnNmcXh2THJJMW9pbjVOOHlhcW1zcjVBR2xjb1NETHdWV1Rad19aa21nSDRXNVRDV0ttS1FJZlVBTWxVR1Ffbnk4Y290UE5QbDdQYXlrdEFqelpCaXpIUWdXYjJMMzg0Mm1wemhtR01SUmt0NmFDQWdldkZVWHRJSGFv?oc=5",
       "published": "2026-12-31T12:22:39Z"
-    },
-    {
-      "title": "Microsoft 365 November 12 Outage: Gateway Bug and Teams Failover Disrupted Services for Nearly 24 Hours",
-      "source": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMC1aY3BXVGhPd2E3MTJIb2IxSGpOd0hsUzNmRWd3X0tvbTJOQ2IwaU4wWlBNZDJDQi1CYVd0blhQUFdhakZHZ3hGanBObk9fMDU0cUV0SXBFd3JxYmJKTG43NW8xcmYxVEx1UmVPRUU3dWI2X3p2QkRTOE1OQ1RUMFN3WEc0VW82bjdxSUR3MHFma0dIRDJ2UXpTNnp0U2gwaTZXQmdlRHk3b3VnbDdVY0xHQ3Y1N00yRFFBNlpPaEZhbkF0eU4xOTAwQWFVaFpWVmNQR0xSNA?oc=5",
-      "published": "2026-12-31T10:14:48Z"
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-02T09:19:24Z",
+    "fetched_at": "2027-01-02T10:19:23Z",
     "items": [],
     "debug": {
       "bytes": 498,
