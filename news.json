@@ -1,19 +1,13 @@
 {
-  "fetched_at": "2027-01-02T05:19:19Z",
+  "fetched_at": "2027-01-02T06:17:11Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
     {
       "title": "IndiGo Cancels 38 Flights in Chennai Amid Microsoft Service Outage: Passengers Face Disruption",
       "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55SkxXRzN2YkpnbERPNHNINks2aHI0b1V6ODBKZE1JX3RsaTdsdmV1VE42LTVjQ2gyb2l2WWlIeFJ6T1JZZlliaEQyaGMzTVBFcGdtNlFkd3JzZDA5X0VRengxYWRrS2U3VmlIVDFPSEMxWWxFT2M4?oc=5",
-      "published": "2027-01-01T23:37:31Z"
-    },
-    {
-      "title": "AWS growth offsets outage risk, but massive severanc",
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
-      "published": "2027-01-01T17:42:36Z"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YaTFvdFFNLWZjck9YS2Nxc2t5bG8tYWhtTlJJYzJtWGFpUXZSSEtwLWtocXNjNlB5ZklwS29iV0ktY0JrR0Z2Yk1vUDlFcnNBTjNYOUVSak91V3ZaMXprYXFldzk0R0lnRmlHY2xWNlhHZw?oc=5",
+      "published": "2027-01-01T08:06:10Z"
     },
     {
       "title": "Microsoft outage disrupts workplace apps worldwide; Indian users report connectivity issues",
@@ -89,7 +83,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-02T05:19:20Z",
+    "fetched_at": "2027-01-02T06:17:11Z",
     "items": [],
     "debug": {
       "bytes": 498,
