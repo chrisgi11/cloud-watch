@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T16:19:28Z",
+  "fetched_at": "2027-01-02T17:19:23Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
@@ -13,13 +13,7 @@
       "title": "AWS growth offsets outage risk, but massive severanc",
       "source": "NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
-      "published": "2027-01-01T17:42:36Z"
-    },
-    {
-      "title": "National court video failure postpones Llanelli cases amid Google Cloud outage",
-      "source": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHB4Zlk3MExsU1NxamhoWnU5WUw0bHJianlvSGhnYTVYQzhTODJaQ1JrZmZ4X3RQWlFPT3B4dmZELXIwTm5yd1RvZXdnZzhmaFlOaHJ1ZkxuUHduMEF1aW9hdktZWWxhYzBhUnduTEtrOUZBenZUbXZIbEJBemg4Z0RkOVJabXlSeGlmNUQ5TEl4NkVhWVJiRy1vbTlIMXV6UEJRSWR6Qi0zYURMYnB5SWUzUzRmdE15?oc=5",
-      "published": "2027-01-01T14:04:50Z"
+      "published": "2027-01-01T22:04:31Z"
     },
     {
       "title": "Microsoft Outlook outage impacts governments, courts, hospitals and universities",
@@ -65,7 +59,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-02T16:19:28Z",
+    "fetched_at": "2027-01-02T17:19:24Z",
     "items": [],
     "debug": {
       "bytes": 498,
