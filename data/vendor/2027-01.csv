@@ -159,3 +159,8 @@ t,vendor,id,status,raw_status,title,ours,elsewhere,elsewhere_detail,fetch_ok
 2027-01-02T03:19:47Z,microsoft,power-platform,up,Available,,,,,1
 2027-01-02T03:19:47Z,aws,aws,up,No issues in North America,,0,2,Multiple services (UAE): Region Availability; Multiple services (Bahrain): Region Availability,1
 2027-01-02T03:19:47Z,google,gcp,up,No issues in North America,,0,0,,1
+2027-01-02T04:19:19Z,microsoft,m365,up,Available,,,,,1
+2027-01-02T04:19:19Z,microsoft,azure,up,Available,,,,,1
+2027-01-02T04:19:19Z,microsoft,power-platform,up,Available,,,,,1
+2027-01-02T04:19:19Z,aws,aws,up,No issues in North America,,0,2,Multiple services (UAE): Region Availability; Multiple services (Bahrain): Region Availability,1
+2027-01-02T04:19:19Z,google,gcp,up,No issues in North America,,0,0,,1
