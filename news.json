@@ -1,8 +1,14 @@
 {
-  "fetched_at": "2027-01-02T00:19:17Z",
+  "fetched_at": "2027-01-02T01:19:28Z",
   "source": "Google News RSS",
   "query": "intitle:outage (\"Microsoft 365\" OR \"Microsoft Teams\" OR Outlook OR \"Exchange Online\" OR Azure OR Entra OR Microsoft OR AWS OR \"Amazon Web Services\" OR \"Google Cloud\" OR Cloudflare) when:2d",
   "items": [
+    {
+      "title": "AWS growth offsets outage risk, but massive severanc",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNclZzbWJlNUJLTU8xcHBnYm10ekcxS0NhR2pOSDlNMmtOYWFxR3JDdTVadlJScEV5dVJLLWg3dzJadDhsRGNsSy0zSWhwSWpDdndGUDhLenVVaTAwMlRaQldoTlZIOGtlTHQ2ZTNOd2FEV0dGNzdvRzV6SDEtTFZEaGFTWGROS3BSUmhwZXBBVTdCTkl2eEpNTml5M3RpcURoYzllV0VhZUtKdXBSX1BBWFZxaVdoSnVUaGxYU3lDd25oRUFZQVozR3hYOVVYZWs0NUFDUWo3cjk5RE1pXzAzNE5ORC1xai1OYmY1Rk9BbTFiYjk0czNyNDJLSnB5VGFoNXV0dHJZalBLeDlqeWZJWlRkSEw1ejJDeEVXUnE3aWtBOVh2M0QyamlISXM2LXVZR014cU5LMWZqYmYtaWVJNGMyZGhxc1FZeFhodVVnc1d6VjUtM0ZWTENOelU?oc=5",
+      "published": "2027-01-01T17:42:36Z"
+    },
     {
       "title": "NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl \u2014 But Cloudflare Says No Widespread Outage",
       "source": "Stocktwits",
@@ -10,16 +16,10 @@
       "published": "2027-01-01T14:02:51Z"
     },
     {
-      "title": "IndiGo Cancels 38 Flights in Chennai Amid Microsoft Service Outage: Passengers Face Disruption",
-      "source": "LiveChennai",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YaTFvdFFNLWZjck9YS2Nxc2t5bG8tYWhtTlJJYzJtWGFpUXZSSEtwLWtocXNjNlB5ZklwS29iV0ktY0JrR0Z2Yk1vUDlFcnNBTjNYOUVSak91V3ZaMXprYXFldzk0R0lnRmlHY2xWNlhHZw?oc=5",
-      "published": "2027-01-01T08:06:10Z"
-    },
-    {
-      "title": "Microsoft outage disrupts workplace apps worldwide; Indian users report connectivity issues",
+      "title": "\"Deeply sorry\": Microsoft apologises after global outage hits key services, reveals what caused it",
       "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNTmRSaV9LZWdrVTVsbW5Dd242dUdPQkpMOXh4eFJib1BkOFllZEE3X0VaOE1neE9ob29fbzZicFhsYTdfbWs4R1dQZ2FfQkpmLVpQZVN0dWZkNUxBYmlVU2dRM3VINHMtZG51TXZ0MkowbTN3OTczQ3lONDJoZmdxcDlReUZrUUFIMTRYX1BaTlI3NnJfUzcwTnowX2g4NjhTYkd6bV9XUUU5MjAyTE50dVpvaGJnTnVrTVBDT1Y3TDZTNWxoZmtGMGZSN05OVnd3clktYVJTeF9HZk1SQmpJRmJGQWV0a0tOMEttQlU0eGpUTUJjZjk5MFJLZkgwWktDVFJuOXFHTXlGOVVySWFHSkxYNUo?oc=5",
-      "published": "2027-01-01T04:31:40Z"
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQi1GeS1qUzlVT28wdGZSMTNPV3g0bjR3Q2dQdXlXNVZWcUE1UEJjN19xRUk3Q01JSG10VmJNc2pJeVVaeXRiWjY4R245eXozUFNDZGdqemwxd0M2aThFWU5oLU9QN1prVXdQNXdaU3JEX3BpdGdMZUNtS2d5X0RrbXFpNURLLVlYd1phX0RzR08xWDBtT0VORHpJWHdVY2I5ZkhnU0ZsczMyVVFMd19WWExMVXdoa0J6ZmIzOFFqbEFnR1M3OWNBZ1ZDaDhNOWRjc1FtdUhYZW9IRktLZFdhVXVRRDJhQVZsbXFXVTlVVmFiNmlQbTJncTVhRVNPX1FQSlVkQWxHSUhFQ0Q5dnZXbGdWZDRQRG4wckE?oc=5",
+      "published": "2027-01-01T03:41:10Z"
     },
     {
       "title": "Microsoft's global outage: How China escaped the worst; Real lesson on data sovereignty",
@@ -89,7 +89,7 @@
     }
   ],
   "alerts": {
-    "fetched_at": "2027-01-02T00:19:17Z",
+    "fetched_at": "2027-01-02T01:19:28Z",
     "items": [],
     "debug": {
       "bytes": 498,
